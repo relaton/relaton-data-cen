@@ -2,6 +2,7 @@
 
 require "date"
 require "digest/md5"
+require "json"
 require "relaton/cen"
 
 module CenFetcher
@@ -39,13 +40,19 @@ module CenFetcher
     #   handful of concurrent requests; 8 at once answers HTTP 500)
     # @param resume [Boolean] skip documents whose stored record was fetched
     #   today (restart an interrupted crawl without re-fetching its pages)
+    # @param skip_existing [Boolean] skip any document whose file exists
+    # @param rows_file [String, nil] JSON cache of the enumerated rows: read
+    #   when present, written after enumeration (a restart then skips the
+    #   ~50 minute enumeration)
     # @return [Integer] the number of files written
     def run(store:, client: nil, delay: DEFAULT_DELAY, limit: nil,
             committees: nil, prune: false, workers: DEFAULT_WORKERS,
-            resume: false)
+            resume: false, skip_existing: false, rows_file: nil)
       client ||= Search::Client.new
       client.open
-      rows = Enumerate.rows(client, delay: delay, committees: committees)
+      rows = load_rows(rows_file) ||
+             Enumerate.rows(client, delay: delay, committees: committees)
+      save_rows(rows_file, rows) if rows_file && !File.exist?(rows_file)
       rows = rows.first(limit) if limit
 
       slugs = slugs_for(rows)
@@ -68,7 +75,8 @@ module CenFetcher
 
             row, slug = item
             begin
-              if resume && fetched_today?(store, slug)
+              if (resume && fetched_today?(store, slug)) ||
+                 (skip_existing && store.exist?(slug))
                 mutex.synchronize do
                   processed += 1
                   seen[slug] = true
@@ -113,6 +121,29 @@ module CenFetcher
         a.open_timeout = 30
         a.read_timeout = 120
       end
+    end
+
+    # --- row cache: the enumerated rows as JSON, so a restarted crawl does
+    # not pay for the ~50 minute enumeration again ---------------------------
+
+    def load_rows(rows_file)
+      return unless rows_file && File.exist?(rows_file) && File.size(rows_file) > 2
+
+      rows = JSON.parse(File.read(rows_file)).map do |h|
+        Search::Row.new(code: h["code"], url: h["url"],
+                        committee: h["committee"], status: h["status"])
+      end
+      warn "loaded #{rows.size} rows from #{rows_file}"
+      rows
+    end
+
+    def save_rows(rows_file, rows)
+      dumped = rows.map do |r|
+        { "code" => r.code, "url" => r.url,
+          "committee" => r.committee, "status" => r.status }
+      end
+      File.write(rows_file, JSON.generate(dumped))
+      warn "saved #{rows.size} rows to #{rows_file}"
     end
 
     # A progress line every 500 documents, so a multi-hour crawl's log says

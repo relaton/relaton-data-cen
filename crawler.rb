@@ -15,6 +15,8 @@
 #   --delay SECONDS   pause between portal requests (default 0.5)
 #   --workers N       concurrent detail-page workers (default 4)
 #   --resume          skip documents already fetched today (restart a crawl)
+#   --skip-existing   skip documents whose data file exists (crash recovery)
+#   --rows-file PATH  cache the enumerated rows in a JSON file
 #   --reindex         skip the crawl, rebuild index-v2.yaml over data/
 
 require "bundler/setup"
@@ -30,13 +32,16 @@ FileUtils.rm Dir.glob("index-v*.{yaml,zip}")
 
 options = { delay: CenFetcher::Build::DEFAULT_DELAY,
             workers: CenFetcher::Build::DEFAULT_WORKERS,
-            limit: nil, committee: nil, reindex: false, resume: false }
+            limit: nil, committee: nil, reindex: false, resume: false,
+            skip_existing: false, rows_file: nil }
 OptionParser.new do |o|
   o.on("--limit N", Integer) { |n| options[:limit] = n }
   o.on("--committee ID") { |v| options[:committee] = v }
   o.on("--delay SECONDS", Float) { |v| options[:delay] = v }
   o.on("--workers N", Integer) { |n| options[:workers] = n }
   o.on("--resume") { options[:resume] = true }
+  o.on("--skip-existing") { options[:skip_existing] = true }
+  o.on("--rows-file PATH") { |v| options[:rows_file] = v }
   o.on("--reindex") { options[:reindex] = true }
 end.parse!(ARGV)
 
@@ -50,6 +55,8 @@ unless options[:reindex]
     committees: options[:committee] ? [options[:committee]] : nil,
     prune: options[:limit].nil? && options[:committee].nil?,
     resume: options[:resume],
+    skip_existing: options[:skip_existing],
+    rows_file: options[:rows_file],
   )
   warn "crawled #{count} documents"
 end
