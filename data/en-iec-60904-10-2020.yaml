@@ -1,0 +1,233 @@
+---
+id: ENIEC60904102020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Methods of linear dependence and linearity measurements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Photovoltaic devices - Part 10: Methods of linear dependence and linearity
+    measurements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67989,1258463&cs=1E4523931F90448EF908E17F40483D506
+docidentifier:
+- content: EN IEC 60904-10:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-10-23'
+- type: issued
+  at: '2020-11-06'
+- type: announced
+  at: '2021-01-23'
+- type: published
+  at: '2021-07-23'
+- type: obsoleted
+  at: '2023-10-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Solar photovoltaic energy systems
+      identifier:
+      - type: number
+        content: '82'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60904-10:2020 describes the procedures used to measure the dependence of any electrical parameter (Y) of a photovoltaic (PV) device with respect to a test parameter (X) and to determine the degree at which this dependence is close to an ideal linear (straight-line) function. It also gives guidance on how to consider deviations from the ideal linear dependence and in general on how to deal with non-linearities of PV device electrical parameters.
+
+    This third edition cancels and replaces the second edition published in 2009. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a. Modification of title.
+
+    b. Inclusion of an Introduction explanatory of the changes and the reasoning behind them.
+
+    c. Inclusion of a new Clause Terms and Definitions (Clause 3), with distinction between generic linear dependence and linear dependence of short-circuit current versus irradiance (linearity).
+
+    d. Explicit definition of equivalent sample (Clause 4).
+
+    e. Technical revision of the apparatus (Clause 5), of the measurement procedures (Clause 6 to Clause 8) and of the data analysis (Clause 9), with separation of the data analysis for a generic linear dependence from the data analysis specific to linearity (i.e. short-circuit current dependence on irradiance) assessment. Additionally, inclusion of impact of spectral effects on both linearity and linear dependence assessment.
+
+    f. Introduction of specific data analysis for two-lamp method, making it fully quantitative. Addition of extended version called N-lamp method.
+
+    g. Modification of the linearity assessment criterion with inclusion of a formula that can be used to correct the irradiance reading of a PV reference device for non-linearity of its short-circuit current versus irradiance. A linearity factor is specifically newly defined for this purpose.
+
+    h. Revision of the requirements for the report (Clause 10) in order to improve clearness about what information is always necessary and what is dependent on the procedure actually followed to measure the linear dependence, including the type of dependence measured (generic or linearity).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60904-10:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51357&cs=17617CF45FC655A4BC4F1F9AAFAE0CCBB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60904-1-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60904-1-1,67989&cs=1B1D000E6D11B4AF6627AFC41DA4492A5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60904-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60904-2,67989&cs=18247238E9BBD6445F55917F1BA6632AC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60904-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60904-8,67989&cs=10C1D372C46C63BCB349FDF8E107D63B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60904-8-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60904-8-1,67989&cs=15F0BCAD4FCB8D86FEB6B8E13B2875790
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61215
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61215,67989&cs=1E58C0DC0426BACB90615BD79C1E3E9A3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60891
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60891,67989&cs=18925A529BC96EE04366B203EDEBAE605
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60904-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60904-1,67989&cs=1F57FBD87FA60475E031873895B9CB89E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60904-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60904-3,67989&cs=14322AF78F8A3011B184B986BC5887BFB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60904-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60904-7,67989&cs=1FBDABF051C186569B5771B3E23E50057
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60904-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60904-9,67989&cs=1FB8AE68BC8C18C7031E09C01518CD338
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61724-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61724-1,67989&cs=1D0E7D8D92CDA57892AF79735A7B22E09
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 60904-1-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-60904-1-2,67989&cs=14C3F8F8BAEFD279B6E54B21F4C9319C5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61836
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61836,67989&cs=167E42EFC6FF439BA3F2A2DED5CE4EF6A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 28037
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-28037,67989&cs=1D4EFFFDFC151ACD4B72F3F12FCE28A2F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60904'
+    partnumber: '10'

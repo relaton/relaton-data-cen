@@ -1,0 +1,128 @@
+---
+id: EN6178432010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Functional safety fieldbuses -- General rules and profile definitions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 3: Functional safety
+    fieldbuses -- General rules and profile definitions'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:43192,1257871&cs=1B2B1E373695F0BD4073930BFB1860446
+docidentifier:
+- content: EN 61784-3:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-07-01'
+- type: issued
+  at: '2010-08-13'
+- type: announced
+  at: '2010-10-01'
+- type: published
+  at: '2011-04-01'
+- type: obsoleted
+  at: '2013-07-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61784-3:2010(E) series explains some common principles than can be
+    used in the transmission of safety-relevant messages among participants within
+    a distributed network using fieldbus technology in accordance with the requirements
+    of IEC 61508 series for functional safety. These principles can be used in various
+    industrial applications such as process control, manufacturing automation and
+    machinery. This second edition cancels and replaces the first edition published
+    in 2007. This edition constitutes a technical revision. The main changes with
+    respect to the previous edition are:  - clarifications and additional explanations
+    for requirements, updated references;  - updates of definitions and requirements
+    in relation with the new edition of IEC 61508;  - addition of a new informative
+    Annex D providing an assessment guideline;  - addition of new parts for CPF 8,
+    CPF 12, CPF 13, CPF 14;  - in CPF parts, addition of an annex to provide information
+    about test laboratories for testing and validating conformance of FSCP products.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43067&cs=14ED1F3BA3E898050F61BCDD75E835B8C
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58948&cs=19426C6C3B7B4F960DEC2433E32E30E9E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61784'
+    partnumber: '3'

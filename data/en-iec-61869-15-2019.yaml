@@ -1,0 +1,145 @@
+---
+id: ENIEC61869152019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Instrument transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 15: Additional requirements for voltage transformers for DC applications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Instrument transformers - Part 15: Additional requirements for voltage
+    transformers for DC applications'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58853,1258251&cs=125A2CC3410E85C413543206309D45D0C
+docidentifier:
+- content: EN IEC 61869-15:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-08-21'
+- type: issued
+  at: '2019-07-05'
+- type: announced
+  at: '2019-10-05'
+- type: published
+  at: '2020-01-05'
+- type: obsoleted
+  at: '2022-07-05'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Instrument transformers
+      identifier:
+      - type: number
+        content: '38'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61869-15:2018 provides all requirements specific to voltage transformers to be used in DC applications (DCVTs), whatever the technology used. The output signal can be analogue or digital.
+
+    It is applicable to newly manufactured voltage transformers used for measuring, protection and/or control applications in DC power systems with a rated voltage above 1,5 kV.
+
+    This document covers passive voltage dividers as well as active voltage transformers, used for measurement, control and protection.
+
+    The general configuration of a single-pole low-power instrument transformer is described in Figure 601 of IEC 61869-6:2016.
+
+    IEC 61869-15:2018 applies to voltage transformers (VT) intended to be used in DC applications with the following functions:
+
+    •    measure DC voltage (with significant harmonics);
+
+    •    withstand DC voltage.
+
+    Two main technologies of DC converters exist today: LCC and VSC
+
+    •    Line-commutated converters (LCC) are based on thyristor converters. They are characterized by a single direction of current flow, and a voltage polarity reversal possibility. Significant voltage and current harmonics exist up to frequencies of about 3 kHz to 4 kHz.
+
+    •    Voltage source converters (VSC) are based on transistor converters. They are characterized by a bi-directional current flow and a single voltage polarity.  Voltage and current harmonics exist up to frequencies of about 20 kHz.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61869-15:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:80501&cs=1060DF706D84ACB8030F2A68BFA7838B4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61869-1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43110&cs=15D87ADA38877630BEDD368B5B68B5960
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61869-6:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:52545&cs=13828815CFB0EE678F117ACB6EB1FCCB7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61869-9:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57685&cs=108CE882A5432E156A7A727E4E52ADAFE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61869'
+    partnumber: '15'

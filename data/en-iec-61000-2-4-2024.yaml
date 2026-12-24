@@ -1,0 +1,223 @@
+---
+id: ENIEC61000242024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-4: Environment'
+  type: title-main
+- language: en
+  script: Latn
+  content: Compatibility levels in power distribution systems in industrial locations
+    for low-frequency conducted disturbances
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 2-4: Environment - Compatibility
+    levels in power distribution systems in industrial locations for low-frequency
+    conducted disturbances'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72202,1258289&cs=1CF291A70D05B8B34CC7FACE0A09B21E1
+docidentifier:
+- content: EN IEC 61000-2-4:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-08-29'
+- type: issued
+  at: '2024-09-13'
+- type: announced
+  at: '2024-11-29'
+- type: published
+  at: '2025-05-29'
+- type: obsoleted
+  at: '2027-08-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61000-2-4:2024 is available as IEC 61000-2-4:2024 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 61000-2-4:2024 is related to conducted disturbances in the frequency range from 0 kHz to 150 kHz. It gives compatibility levels in differential mode (L-L and L-N) for industrial locations, with a nominal voltage up to 35 kV and a nominal frequency of 50 Hz or 60 Hz.
+
+    NOTE 1 Industrial locations are defined in 3.1.8.
+
+    Power distribution systems on ships, aircraft, offshore platforms and railways are not included.
+
+    NOTE 2 See also Annex E. The compatibility levels specified in this document apply at the in-plant point of coupling (IPC). The level of the low-frequency disturbances at the terminals of equipment receiving its supply from the IPC is generally assumed to be similar to the disturbance level at the IPC itself. However, in some situations this is not the case, particularly when a long feeder is dedicated to the supply of a particular load, or when a disturbance is generated or amplified within the installation of which the equipment forms a part.
+
+    Compatibility levels are specified for the types of low-frequency electromagnetic disturbances expected at any in-plant point of coupling (IPC) within industrial locations, for guidance in the definition of:
+
+    a) limits for disturbance emissions in industrial power distribution systems (including the planning levels defined in 3.1.5);
+
+    NOTE 3 A very wide range of conditions is possible in the electromagnetic environments of industrial networks. These are approximated in this document by the three classes described in Clause 4. However, it is the responsibility of the operator of such a network to take account of the particular electromagnetic and economic conditions, including equipment characteristics, in setting the above-mentioned limits.
+
+    b) immunity levels for the equipment within these systems.
+
+    The disturbance phenomena considered are:
+
+    - voltage deviations;
+
+    - voltage dips and short interruptions;
+
+    - voltage imbalance;
+
+    - power-frequency variations;
+
+    - harmonics up to order 40;
+
+    - interharmonics up to the 40th harmonic;
+
+    - voltage components above the 40th harmonic up to 150 kHz;
+
+    - DC component;
+
+    - transient overvoltages.
+
+    The compatibility levels are given for different classes of environment determined by the characteristics of the supply network and loads.
+
+    NOTE 4 Compatibility levels at the point of common coupling (PCC) on public networks are specified in IEC 61000‑2‑2 for low-voltage networks and IEC 61000‑2‑12 for medium-voltage networks. IEC TR 61000‑3‑6 and IEC TR 61000‑3‑7 describe the approach of power distribution system operators to the limitation of emissions from installations and large loads.
+
+    This third edition cancels and replaces the second edition published in 2002. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) introduction of new classes 2a, 2b and 2L (former class 2);
+
+    b) modification of existing compatibility levels for class 3;
+
+    c) addition of compatibility levels in the frequency range 2 kHz to 150 kHz;
+
+    d) addition of compatibility levels using a new quantity: partial weighted harmonic distortion (PWHD).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-4:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56172&cs=170ADAE7C5A90231CF71633ACABDC23AC
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-4:2002/AC:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58901&cs=13F7A9FD4B61182BF3061A0D19374471B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-2-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-55016-2-1,72202&cs=1471612F0848CCAEEEECE396A38BF74D1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-2-12,72202&cs=1799CF682A5FC240B436831BDBAF54886
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-2:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47660&cs=1843AB64D04222DA00B4EBD93905D4772
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-2:2002/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62624&cs=12AA4DDC58E805D8FE0F434BA96C79190
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-2:2002/A2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64872&cs=10DFD79FAA4C847E278D89351CCA574F0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-7,72202&cs=1BF7628D04695E17AD9D7233119459A28
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 55016-1-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-55016-1-1,72202&cs=1FFAB8AF4C279A07DF4812E2EFC0E5938
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.10
+    text: Emission
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '2'

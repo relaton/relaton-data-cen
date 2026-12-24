@@ -1,0 +1,141 @@
+---
+id: ENIEC61158342023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-4: Data-link layer service definition -- Type 4 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 3-4:
+    Data-link layer service definition -- Type 4 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77790,1257871&cs=1F633F6BA09C897F8F8DF1F0680A1E03A
+docidentifier:
+- content: EN IEC 61158-3-4:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-04-20'
+- type: issued
+  at: '2023-04-21'
+- type: announced
+  at: '2023-07-20'
+- type: published
+  at: '2024-01-20'
+- type: obsoleted
+  at: '2026-04-20'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61158-3-4:2023 provides common elements for basic time-critical messaging communications between devices in an automation environment. The term "time-critical" is used to represent the presence of a time-window, within which one or more specified actions are required to be completed with some defined level of certainty. Failure to complete specified actions within the time window risks failure of the applications requesting the actions, with attendant risk to equipment, plant and possibly human life.
+
+    This document defines in an abstract way the externally visible services provided by the Type 4 fieldbus data-link layer in terms of
+
+    the primitive actions and events of the services;
+
+    the parameters associated with each primitive action and event, and the form which they take; and
+
+    the interrelationship between these actions and events, and their valid sequences.
+
+    The purpose of this document is to define the services provided to
+
+    the Type 4 fieldbus application layer at the boundary between the application and data-link layers of the fieldbus reference model;
+
+    systems management at the boundary between the data-link layer and systems management of the fieldbus reference model.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-3-4:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69573&cs=11E578849E0EE6119C860ED145EE47978
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-1,77790&cs=16014C5940D9BD51C6F1293F42206D88C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-3,77790&cs=1E7F5243357BA02FFA66CFF752874C881
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '3'

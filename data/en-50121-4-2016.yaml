@@ -1,0 +1,216 @@
+---
+id: EN5012142016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Emission and immunity of the signalling and telecommunications
+    apparatus'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Electromagnetic compatibility - Part 4: Emission
+    and immunity of the signalling and telecommunications apparatus'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61985,1257173&cs=143929CDC0543424C3AA93A7AAA8B376E
+docidentifier:
+- content: EN 50121-4:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-10-24'
+- type: issued
+  at: '2016-12-23'
+- type: announced
+  at: '2017-01-24'
+- type: published
+  at: '2017-07-24'
+- type: obsoleted
+  at: '2019-10-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard applies to signalling and telecommunication apparatus
+    that is installed inside the railway environment. Signalling and telecommunication
+    apparatus mounted in vehicles is covered by FprEN 50121 3 2:2016, signalling and
+    telecommunication apparatus installed inside the substation and connected to substation
+    equipment is covered by FprEN 50121 5:2016.\r\nThis European Standard specifies
+    limits for emission and immunity and provides performance criteria for signalling
+    and telecommunications (S&T) apparatus (including power supply systems belonging
+    to S&T) which may interfere with other apparatus inside the railway environment,
+    or increase the total emissions for the railway environment and so risk causing
+    Electro-Magnetic Interference (EMI) to apparatus outside the railway system.\r\nThe
+    requirements specified given in this standard apply for:\r\n—\tvital equipment
+    such as interlocking or command and control;\r\n—\tapparatus inside the 3 m zone;\r\n—\tports
+    of apparatus inside the 10 m zone with connection inside the 3 m zone;\r\n—\tports
+    of apparatus inside the 10 m zone with cable length > 30 m.\r\nOther apparatus
+    not covered by at least one of these given cases should be in compliance with
+    EN 61000 6 2.\r\nIf a port is intended to transmit or receive for the purpose
+    of radio communication (intentional radiators, e.g. transponder systems), then
+    the radiated emission requirement in this standard are not intended to be applicable
+    to the intentional transmission from a radio-transmitter as defined by the ITU.\r\nImmunity
+    limits do not apply in the exclusion bands as defined in the corresponding EMC
+    related standard for radio equipment.\r\nThe standard does not specify basic personal
+    safety requirements for apparatus such as protection against electric shock, unsafe
+    operation, insulation co-ordination and related dielectric tests. The requirements
+    were developed for and are applicable to this set of apparatus when operating
+    under normal conditions. Fault conditions of the apparatus have not been taken
+    into account.\r\nThe frequency range considered is from DC to 400 GHz. No measurements
+    need to be performed at frequencies where no requirement is specified.\r\nFor
+    products in the scope of EN 61000 3 2, EN 61000 3 3, EN 61000 3 11 or EN 61000
+    3 12 the requirements of those standards also apply.\r\nThese specific provisions
+    are to be used in conjunction with the general provisions in FprEN 50121 1:2016.\r\nThe
+    immunity and emission levels do not of themselves guarantee that the integration
+    of apparatus will necessarily be satisfactory. The standard cannot cover all the
+    possible configurations of the apparatus, but the test levels are sufficient to
+    achieve satisfactory EMC in the majority of cases."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-4:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46950&cs=11267DCFB1E86BB6DCDFBB4BC7DAEBB71
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-4:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:79750&cs=1E9C8E65D6EAA99DFBFD85F1313B9E406
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN 50121-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:73231&cs=1C3D83E74BC32C84DF2B5412A77D72787
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61978&cs=112533EE53B07AA2557A8892553C8D07F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-2-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44458&cs=1AB4B96E661C4A65735136AEC62F004DB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50407&cs=1275DDE691939ED35394461DBF3D6BBB3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-4:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56570&cs=105D3F8A4486BA99BBEA2FF9005A950F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56414&cs=13E8D47F318FF390A8668AB8CB5FBF563
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-8:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48510&cs=150A43F858FA2C7DF19E09263613FA550
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:61985&cs=1C650226411FBF5E17609DB31A7F349F4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50121'
+    partnumber: '4'

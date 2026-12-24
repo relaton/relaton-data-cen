@@ -1,0 +1,217 @@
+---
+id: EN1615722019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: DATEX II data exchange specifications for traffic management and information
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Location referencing'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - DATEX II data exchange specifications
+    for traffic management and information - Part 2: Location referencing'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:60747,6259&cs=10FEEE7595D05334A6AB33ED783860C7E
+docidentifier:
+- content: EN 16157-2:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-12-02'
+- type: issued
+  at: '2019-03-06'
+- type: announced
+  at: '2019-06-30'
+- type: published
+  at: '2019-09-30'
+- type: obsoleted
+  at: '2019-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard series (EN 16157) specifies and defines component
+    facets supporting the exchange and shared use of data and information in the field
+    of traffic and travel.\r\nThe component facets include the framework and context
+    for exchanges, the modelling approach, data content, data structure and relationships.\r\nThis
+    European Standard series is applicable to:\r\n-\ttraffic and travel information
+    which is of relevance to road networks (non-urban and urban),\r\n-\tpublic transport
+    information that is of direct relevance to the use of a road network (e.g. road
+    link via train or ferry service),\r\n-\ttraffic and travel information in the
+    case of Cooperative intelligent transport systems (C-ITS).\r\nThis European Standard
+    series establishes specifications for data exchange between any two instances
+    of the following actors:\r\n-\tTraffic Information Centres (TICs),\r\n-\tTraffic
+    Control Centres (TCCs),\r\n-\tService Providers (SPs).\r\nUse of this European
+    Standard series may be applicable for use by other actors.\r\nThis European Standard
+    series covers, at least, the following types of informational content:\r\n-\troad
+    traffic event information – planned and unplanned occurrences both on the road
+    network and in the surrounding environment,\r\n-\toperator initiated actions,\r\n-\troad
+    traffic measurement data, status data, and travel time data,\r\n-\ttravel information
+    relevant to road users, including weather and environmental information,\r\n-\troad
+    traffic management information and instructions relating to use of the road network.\r\nThis
+    part of the EN 16157 series specifies the informational structures, relationships,
+    roles, attributes and associated data types, for the implementation of the location
+    referencing systems used in association with the different publications defined
+    in the Datex II framework. It also defines a DATEX II publication for exchanging
+    predefined locations. This is part of the DATEX II platform independent data model.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16157-2:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:31062&cs=159CDFCA01B095AE22EB83A0460ABCC9E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 16157-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:79930&cs=13FBDEEFF24D968D39501BBDBFA2251BE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 18234-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN-SPACE-ISO%2FTS-SPACE-18234-6,60747&cs=1C59928109218C74717F25BB0F47A4B0A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 24530-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN-SPACE-ISO%2FTS-SPACE-24530-2,60747&cs=16A315D23A9A24C2284855B6DFEB5B4EF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16157-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16157-7,60747&cs=150FB123B1EF421489F61D14467FA06C1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16803-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16803-1,60747&cs=1F05190BEC648F2A61F9D5DA1AC1571B0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14819-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-14819-1,60747&cs=1FE9F58EB9AC2F374DE5D18F7D58A91E1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 3166-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-3166-1,60747&cs=135993CA922BD0AF25C25739424ED9A2A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3166-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3166-2,60747&cs=10D03A51433703FB23A311DE150FB8A50
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19505-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19505-1,60747&cs=18ACBB6B967374A4B2BAD02DCE3C644A5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 21219-22
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-21219-22,60747&cs=1817121219428901C9ADAA7F08779B9C4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:60747&cs=1548A9DCC66FB017B2DE745EF9BEDA8C8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16157'
+    partnumber: '2'

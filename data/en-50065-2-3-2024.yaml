@@ -1,0 +1,163 @@
+---
+id: EN50065232024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-3: Immunity requirements for mains communicating equipment operating
+    in the range of frequencies 3 kHz to 95 kHz and intended for use by electricity
+    suppliers and distributors'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz - Part 2-3: Immunity requirements for mains communicating equipment
+    operating in the range of frequencies 3 kHz to 95 kHz and intended for use by
+    electricity suppliers and distributors'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65171,2798242&cs=1E9D3117600D615111AF97726F2532E33
+docidentifier:
+- content: EN 50065-2-3:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-06-03'
+- type: issued
+  at: '2024-07-26'
+- type: announced
+  at: '2024-12-03'
+- type: published
+  at: '2025-06-03'
+- type: obsoleted
+  at: '2027-06-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Mains communicating systems
+      identifier:
+      - type: number
+        content: '219'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document applies to electrical equipment using signals in the frequency
+    range 3 kHz to 95 kHz to transmit or receive information on low voltage electrical
+    systems, for electricity suppliers and distributors. \r\nMains communicating equipment
+    (MCE) may fall into one of the two following categories:\r\n-\tMCE implementing
+    transmission or reception of information on LV distribution networks or installations
+    of network users connected to the public electricity distribution network as the
+    sole function. Immunity requirements for such equipment are entirely covered by
+    this document;\r\n-\tMCE being equipment covered by the scope of other standards,
+    integrating mains communication as one of their functions. In this case, only
+    the immunity requirements for the mains communication function of such equipment
+    are covered by the scope of this document. Immunity requirements for all other
+    available functions of this equipment are covered by the relevant product standard
+    or generic standard. \r\nThe object of this document is to contribute to ensuring
+    EMC in general. It specifies essential immunity requirements and test methods,
+    including those tests which are to be performed during type-testing of MCE, for
+    electromagnetic interference (EMI) generated on LV installations.\r\nIt defines
+    the methods and requirements for testing immunity of MCE on meeting the essential
+    requirements of the EMCD. Test requirements are specified for each port considered.\r\nFurthermore,
+    it provides guidelines for the assessment of the performance of the communication
+    function of an MCE. Normative specifications are under consideration.\r\nThis
+    document gives immunity requirements which are applicable to MCE used by electricity
+    suppliers and distributors (e.g. DSOs) for purposes like energy management and
+    network monitoring and automation. The levels do not however cover extreme cases
+    which could occur in any location but with a low probability of occurrence. In
+    special cases situations will arise where the level of disturbances could exceed
+    the levels specified in this document, e.g. where a hand-held transmitter is used
+    in proximity of an apparatus. In these instances special mitigation measures might
+    have to be employed.\r\nIt does not specify immunity of MCE to signals from other
+    MCE operating in the same nominal frequency band or immunity to signals originating
+    from power line carrier systems operating on high or medium-voltage networks.\r\nSafety
+    considerations are not included in this document.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-2-3:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57377&cs=11E8F54DC20F556405528767ABA275C76
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-2-3:2003/A1:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55708&cs=10C19B52BCA45656B70411EB4AF812099
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-2-3:2003/corrigendum Aug. 2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56554&cs=107761D688052B763DBE9A018436E9EE2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:65171&cs=1053952E82FEC3ACBE9E70D0A1E374D89
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.040.30
+    text: Switching and signalling systems
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50065'
+    partnumber: '2:3'

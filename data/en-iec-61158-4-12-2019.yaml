@@ -1,0 +1,197 @@
+---
+id: ENIEC611584122019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-12: Data-link layer protocol specification -- Type 12 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-12:
+    Data-link layer protocol specification -- Type 12 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69568,1257871&cs=1E816CE055F5CD6FFAA7DDF8FCADEE274
+docidentifier:
+- content: EN IEC 61158-4-12:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-05-23'
+- type: issued
+  at: '2019-06-21'
+- type: announced
+  at: '2019-08-23'
+- type: published
+  at: '2020-02-23'
+- type: obsoleted
+  at: '2022-05-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61158-4-12:2019 specifies procedures for the timely transfer of data
+    and control information from one data-link user entity to a peer user entity,
+    and among the data-link entities forming the distributed data-link service provider
+    and the structure of the fieldbus DLPDUs used for the transfer of data and control
+    information by the protocol of this standard, and their representation as physical
+    interface data units. This fourth edition cancels and replaces the third edition
+    published in 2014 and constitutes a technical revision. The main changes are:
+    technical corrections and editorial improvements for clarification.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-12:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:59100&cs=183EDC7BA9498B16ABA09231D99A55961
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-3-12:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:69575&cs=1CC2F0173E929CE9010F10510BE046265
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61588
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61588,69568&cs=116F3B42A7B936D429573CEA1B33D0898
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE Std 802-2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-Std-SPACE-802-2001,69568&cs=1140C29BC0BEF45054074398E3C978621
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 768
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-768,69568&cs=1247B8FA4C693522F3CE99FE275ED5786
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 791
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-791,69568&cs=1FAAAEE07BABF574D93C949E077C72E01
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10731,69568&cs=12C337EC77532B985575DD07B77962C1F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-1,69568&cs=1D07CF44F53505981185DCFB5B05E51B1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-3,69568&cs=13AFBEB4172C8697B34964FBDC4AA7AC9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9899
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9899,69568&cs=155767A82259A549821262490B446FE07
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC/IEEE 8802-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC%2FIEEE-SPACE-8802-3,69568&cs=1AFBE02B62788ED3C765BAD410F716A45
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '4'

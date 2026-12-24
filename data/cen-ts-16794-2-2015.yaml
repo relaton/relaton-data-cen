@@ -1,0 +1,141 @@
+---
+id: CENTS1679422015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication between contactless readers and fare media
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Test plan for ISO/IEC 14443'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Communication between contactless readers and fare
+    media - Part 2: Test plan for ISO/IEC 14443'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:41723,6259&cs=10D7504ADE36A2EEA44A23A34A55E0D78
+docidentifier:
+- content: CEN/TS 16794-2:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-02-24'
+- type: issued
+  at: '2015-04-29'
+- type: announced
+  at: '2015-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification comes as a complement to the technical requirements
+    expressed in CEN/TS 16794-1, Public transport - Communication between contactless
+    readers and fare media - Part 1: Implementation requirements for ISO/IEC 14443,
+    for ensuring contactless communication interoperability between contactless fare
+    management system terminals and contactless fare media hosting a transport ticketing
+    application.\r\nThis test plan lists all the test conditions to be performed on
+    a contactless reader or a contactless fare media in order to ensure that all the
+    requirements specified in CEN/TS 16794-1 are met for the device under test. \r\nThis
+    Technical Specification is then applicable to:\r\n-\tany contactless fare management
+    system terminals acting as a PCD contactless reader based on ISO/IEC 14443-series
+    standards;\r\n-\tany contactless fare media acting as a PICC contactless object
+    based on ISO/IEC 14443-series standards.\r\nThis test plan applies solely to the
+    contactless communication layers described in parts 1 to 4 of the ISO/IEC 14443
+    series of standards. Application-to-application exchanges executed once contactless
+    communication has been established at RF level fall outside the scope of this
+    test plan. However, a transport ticketing application will need to be used so
+    as to make end-to-end transactions during tests on the RF communication layer.\r\nThis
+    test plan does not duplicate the contents of ISO/IEC 14443 series or ISO/IEC 10373
+    6 standards. It makes reference to the ISO/IEC 10373 6 applicable tests methods,
+    specifies the test conditions to be used and describes the additional specific
+    test conditions that may be run.\r\nThe list of test conditions applicable to
+    the device under test will be conditioned by the Information Conformance Statement
+    (ICS) declaration made by the device manufacturer. For each test case, the test
+    conditions are clearly specified in order to determine the pertinence to run or
+    not the test case in accordance with the device capabilities or in accordance
+    with the device manufacturer’s choice.\r\nIn order to facilitate the test report
+    issuance, a test report template is included in Annex A of the present test plan.\r\nAlthough
+    the present test plan aims at becoming the primary basis for certification of
+    contactless communication protocol between contactless reader and contactless
+    object, it does not describe any certification or qualification processes as such
+    processes should be defined between local or global transit industry stakeholders
+    and not within this CEN work group.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16794-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61271&cs=19AF9D308D2A61D2E5F8B137B22B120BB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:41723&cs=1291A1D149393324EBE4FC2C384FB4736
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16794'
+    partnumber: '2'

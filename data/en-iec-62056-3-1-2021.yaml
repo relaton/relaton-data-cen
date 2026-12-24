@@ -1,0 +1,161 @@
+---
+id: ENIEC62056312021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-1: Use of local area networks on twisted pair with carrier signalling'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS/COSEM suite - Part 3-1:
+    Use of local area networks on twisted pair with carrier signalling'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68539,1257151&cs=1E36C83530CC159585A966570D3B0E063
+docidentifier:
+- content: EN IEC 62056-3-1:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-08-11'
+- type: issued
+  at: '2021-08-27'
+- type: announced
+  at: '2021-11-11'
+- type: published
+  at: '2022-05-11'
+- type: obsoleted
+  at: '2024-08-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62056-3-1:2021 is available as IEC 62056-3-1:2021 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.
+
+
+
+    IEC 62056-3-1:2021 describes two sets of profiles: the first set of profiles allows a bidirectional communication between a client and a server. This set of profiles is made of three profiles allowing local bus data exchange with stations either energized or not. For non-energized stations, the bus supplies energy for data exchange. Three different profiles are supported:
+
+    • base profile: this three-layer profile provides remote communication services;
+
+    NOTE 1 This first profile was published in IEC 61142:1993 and became known as the Euridis standard.
+
+    • profile with DLMS: this profile allows using DLMS services as specified in IEC 61334 4 41;
+
+    NOTE 2 This second profile was published in IEC 62056-31:1999.
+
+    • profile with DLMS/COSEM: this profile allows using the DLMS/COSEM Application layer and the COSEM object model as specified in IEC 62056 5 3 and in IEC 62056 6 2 respectively.
+
+    The three profiles use the same physical layer and they are fully compatible, meaning that devices implementing any of these profiles can be operated on the same bus. The transmission medium is twisted pair using carrier signalling and it is known as the Euridis Bus.
+
+    The second set of profiles allows unidirectional communication between a given Energy Metering device and a Customer Energy Management System. This second set is made up of three profiles.
+
+    Subclause 4.2.1 to Clause 8 included specify the bidirectional communication using twisted pair signalling and Clause 9 to 9.5 the unidirectional communication using twisted pair signalling.
+
+    This second edition cancels and replaces the first edition of IEC 62056-3-1, issued in 2013, and constitutes a technical revision.
+
+    The main technical changes with regard to the previous edition are as follows:
+
+    • addition of a profile which makes use of the IEC 62056 DLMS/COSEM Application layer and COSEM object model;
+
+    • review of the data link layer which is split into two parts:
+
+    – a pure Data Link layer;
+
+    – a "Support Manager" entity managing the communication media;
+
+    • ability to negotiate the communication speed, bringing baud rate up to 9 600 bauds.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-3-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58028&cs=1A57E09D76F6B0CB9E38F3D079B5CF0E1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EIA 485
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EIA-SPACE-485,68539&cs=1396B02DD1AF1B814B81FE70E6B65BBA9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61334-4-41:1996
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:45950&cs=15AE2427A547E192B53C2CD3002077DB4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '35.110'
+    text: Networking
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62056'
+    partnumber: '3'

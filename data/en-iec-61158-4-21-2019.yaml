@@ -1,0 +1,127 @@
+---
+id: ENIEC611584212019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-21: Data-link layer protocol specification -- Type 21 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-21:
+    Data-link layer protocol specification -- Type 21 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69570,1257871&cs=10FB0C253866D8EC2A6DBC7EE937C77BB
+docidentifier:
+- content: EN IEC 61158-4-21:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-05-15'
+- type: issued
+  at: '2019-06-21'
+- type: announced
+  at: '2019-08-15'
+- type: published
+  at: '2020-02-15'
+- type: obsoleted
+  at: '2022-05-15'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61158-4-21:2019 describes procedures for the timely transfer of data and control information from one data link user entity to a peer user entity, and among the data link entities forming the distributed data link service provider and procedures for giving communication opportunities based on standard ISO/IEC 8802-3 MAC, with provisions for nodes to be added or removed during normal operation; structure of the fieldbus data link protocol data units (DLPDUs) used for the transfer of data and control information by the protocol of this standard, and their representation as physical interface data units. This second edition cancels and replaces the first edition published in 2010. This edition constitutes a technical revision. The main changes are:
+
+    •added Frame control Value, DLM function and DLL constants;
+
+    •changed NCM_RETRY_RNMS to NCM_CHECK_NET_INTEGRITY_REQ;
+
+    •updated DLM state table;
+
+    •miscellaneous editorial corrections.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-21:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57682&cs=165AA782E4EE587D225278971537B2547
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-4-21:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:77865&cs=1E580353AF3B055945A218C92596C85E7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '4'

@@ -1,0 +1,118 @@
+---
+id: CLCTR5054232026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Driver's cab Train Display Controller (TDC)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Other Train Systems FIS'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Driver''s cab Train Display Controller (TDC) -
+    Part 3: Other Train Systems FIS'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:81070,1257173&cs=15AA13A7CC700924927DFDEE2351E5864
+docidentifier:
+- content: CLC/TR 50542-3:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-05-18'
+- type: issued
+  at: '2026-06-05'
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The scope of this document is the definition of the functional interface
+    between the TDC and other train systems. These \"Other Train Systems\" are the
+    train systems interfacing with the TDC excluding the displays (CLC/TR 50542-2),
+    ETCS/STM onboard (Subset-121) and already designed class B ATP systems.\r\nThe
+    functional interface deals with data exchanged between the TDC and these train
+    systems as shown in Figure 1.\r\nThe TDC is defined in document CLC/TR 50542-1.\r\n(...)"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 50542-3:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60248&cs=1F2F3992F66698ACBAB5AEA429D3ED361
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:81070&cs=1D6B8B07BED7B1CC510F2B8B28C1B15F2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50542'
+    partnumber: '3'

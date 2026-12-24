@@ -1,0 +1,133 @@
+---
+id: CENTS287012010
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification of fixed objects in public transport
+  type: title-part
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics - Public transport - Identification
+    of fixed objects in public transport
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:27144,6259&cs=1A4E46B45559B2D177DFD8E1F82CE6C1A
+docidentifier:
+- content: CEN/TS 28701:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-07-21'
+- type: issued
+  at: '2010-01-20'
+- type: announced
+  at: '2010-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tGeneral\r\nThis Technical Specification defines a model and identification
+    principles for the main fixed objects related to public access to Public Transport
+    (e.g. stop points, stop areas, stations, connection links, entrances, etc.), in
+    particular:\r\n-\tTo identify the relevant functions which need a unique identification
+    of fixed objects especially for the Passenger Information domain in a multi-modal,
+    multi-operator context;\r\n-\tTo identify the main fixed objects related to the
+    Public Transport system, choosing a certain viewpoint, i.e. considering a certain
+    level of detail (\"granularity\") of the given description taking into account
+    the needs of the identified functions;\r\n-\tTo give a typology of these objects
+    together with definitions;\r\n-\tTo present relationships between the identified
+    Public Transport objects;\r\n-\tTo unambiguously describe these objects through
+    their main properties (attributes);\r\n-\tTo describe how to locate these objects
+    in space through coordinates and through the link to topographic objects with
+    a clear separation between the \"Public Transport layer\" and the \"topographic
+    layer\" described in its turn by geographic objects;\r\n-\tTo enable the assignment
+    of data administration (responsibility for data maintenance) of each fixed object.\r\nGeospatial
+    location referencing techniques of PT objects (e.g. use of satellites, roadside
+    equipment for positioning) or representation techniques on maps (projections)
+    are outside the scope of this standard.\r\n1.2\tExplicit Exclusions from Scope\r\nIn
+    order to limit the scope for this version of the Fixed Object Standard, certain
+    types of potential Fixed Object have been excluded for the time being, but will
+    be proposed for inclusion in a second or subsequent part of the standard. These
+    include:\r\n-\tRoadside Equipment such as Traffic Signals and Traffic Lights and
+    approach information for Urban Traffic Management and Control Systems;\r\n-\tRoad
+    crossings and interchange data (though Access links may project onto (...) "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 28701:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:37596&cs=1F767B4F51B3C8C826D9BD8F11951F48B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:27144&cs=107CAA026380E1CEE2E1FEF60A9BB96C4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '28701'

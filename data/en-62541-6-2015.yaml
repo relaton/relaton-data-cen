@@ -1,0 +1,118 @@
+---
+id: EN6254162015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Mappings'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 6: Mappings'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55394,1257871&cs=1C83CEABD1EC0B8C6FB08BC96103432E7
+docidentifier:
+- content: EN 62541-6:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-04-29'
+- type: issued
+  at: '2015-05-29'
+- type: announced
+  at: '2015-07-29'
+- type: published
+  at: '2016-01-29'
+- type: obsoleted
+  at: '2018-04-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 62541-6:2015 specifies the OPC Unified Architecture (OPC UA) mapping between the security model described in IEC TR 62541-2, the abstract service definitions, described in IEC 62541-4, the data structures defined in IEC 62541-5 and the physical network protocols that can be used to implement the OPC UA specification. This second edition cancels and replaces the first edition published in 2011 and constitutes a technical revision. This edition includes the following changes:
+
+    - A new HTTPS transport has been defined;
+
+    - Added an additional padding byte to handle asymmetric key sizes larger than 2048 bits. Fixed errors in SOAP action URIs;
+
+    - Needed a standard way to serialize nodes in an address space. Added the UANodeSet schema defined in Annex F.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-6:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:54939&cs=1C2D072A4BD43D79545726C400F5D7195
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-6:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67642&cs=136729BFB72F10B05B4E7F3A3360E813B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '6'

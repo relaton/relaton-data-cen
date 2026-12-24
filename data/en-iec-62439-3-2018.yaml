@@ -1,0 +1,137 @@
+---
+id: ENIEC6243932018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: High availability automation networks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Parallel Redundancy Protocol (PRP) and High-availability Seamless
+    Redundancy (HSR)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - High availability automation networks
+    - Part 3: Parallel Redundancy Protocol (PRP) and High-availability Seamless Redundancy
+    (HSR)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66054,1257871&cs=14ED22CC2B7CD6DEBAA697F3E37501A98
+docidentifier:
+- content: EN IEC 62439-3:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-05-05'
+- type: issued
+  at: '2018-02-02'
+- type: announced
+  at: '2018-05-02'
+- type: published
+  at: '2018-08-02'
+- type: obsoleted
+  at: '2021-02-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62439-3:2016 is available as IEC 62439-3:2016
+    RLV which contains the International Standard and its Redline
+    version, showing all changes of the technical content compared to
+    the previous edition.
+
+
+    IEC 62439-3:2016 is applicable to high-availability automation networks based on the Ethernet technology. This part of IEC 62439 specifies two redundancy protocols designed to provide seamless recovery in case of single failure of an inter-bridge link or bridge in the network, which are based on the same scheme: parallel transmission of duplicated information. This third edition cancels and replaces the second edition published in 2012. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - technical corrections and extension of specifications;
+
+    - consideration of IEC 61588 clock synchronization with end-to-end delay measurement alongside the existing peer-to-peer delay measurement in PRP.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439-3:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43072&cs=1B852978B85297C788F3604E6B0C0E1A0
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62439-3:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69282&cs=15CFAF74E10A3A79C4C1DDB29862D7773
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:66054&cs=16ACDC6099BED620DA68C18CBBB2F034B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62439'
+    partnumber: '3'

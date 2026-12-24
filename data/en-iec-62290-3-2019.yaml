@@ -1,0 +1,133 @@
+---
+id: ENIEC6229032019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Urban guided transport management and command/control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: System requirements specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Urban guided transport management and command/control
+    systems - Part 3: System requirements specification'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:64993,1257173&cs=1620A1DFC8091CB2E32E40ACBAFAC59FD
+docidentifier:
+- content: EN IEC 62290-3:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-10-24'
+- type: issued
+  at: '2019-11-15'
+- type: announced
+  at: '2020-01-24'
+- type: published
+  at: '2020-07-24'
+- type: obsoleted
+  at: '2022-10-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62290-3:2019 specifies the system architecture for Urban Guided Transport Management and Command/Control systems (UGTMS) as defined in IEC 62290-1 and IEC 62290-2, and the allocation of functions and requirements defined in IEC 62290-2 to the different UGTMS subsystems (designated as system constituents in IEC 62290-1 and IEC 62290-2), for use in urban guided passenger transport lines and networks. This document is applicable for new lines or for upgrading existing signalling and command control systems.
+
+    This document is applicable to applications using:
+
+    - continuous data transmission
+
+    - continuous supervision of train movements by train protection profile
+
+    - localisation by reporting trains, and optionally by external wayside equipment for non-reporting ones (e.g. in case of mixed operation or degraded operation)
+
+    This document is applicable as a basis to define FIS and FFFIS. For specific applications, some elements may be added to meet the requirements coming from additional functions or equipment.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62290-3:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:77717&cs=1E9DA96972A3EA9CEC5A72FA805F1F2F4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62290-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:52521&cs=1A0F71934E33939D335049925A92CCD0A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62290-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57417&cs=1FD145AB6E9F6F8885726339B4ED56F13
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62290'
+    partnumber: '3'

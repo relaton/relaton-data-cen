@@ -1,0 +1,116 @@
+---
+id: EN173502020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: SCM
+  type: title-intro
+- language: en
+  script: Latn
+  content: Scheduling and Commanding Message
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard
+  type: title-part
+- language: en
+  script: Latn
+  content: SCM - Scheduling and Commanding Message - Standard
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:65897,887985&cs=1792210108DFA2E5A32A040BAA5A3A9AC
+docidentifier:
+- content: EN 17350:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-05-17'
+- type: issued
+  at: '2020-08-05'
+- type: announced
+  at: '2020-11-30'
+- type: published
+  at: '2021-02-28'
+- type: obsoleted
+  at: '2021-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tPurpose:\r\nThe \"Scheduling and Commanding Messages\" (SCM) specifies
+    a standard format for observing system commanding and scheduling. This document
+    aims to ease the planning and operation processes and to reduce the effors from
+    researchers that use several different observing systems and/or simulation software
+    products.\r\nThe SCM establishes a common language for exchanging information
+    on planning, scheduling, and executing observations of celestial objects. In the
+    end this will:\r\na)\tFacilitate interoperability and enable consistent warning
+    between data originators who supply celestial observations and the entities or
+    researchers who use it; and\r\nb)\tFacilitate the automation of observation processes.\r\n1.2\tApplicability:\r\nThe
+    SCM is applicable to ground-based activities related to the planning, scheduling,
+    and execution of the observations of celestial objects. It is used by planning
+    software, scheduling software, telescope commanding software. It is applicable
+    for optical telescopes."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:65897&cs=12EAE734B925C49256B10C9652CD821F2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17350'

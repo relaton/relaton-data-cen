@@ -1,0 +1,124 @@
+---
+id: ENIEC62443332019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Network and system security
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-3: System security requirements and security levels'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Network and system security - Part
+    3-3: System security requirements and security levels'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66556,1257871&cs=1C719D6A71DA84ABA21AA08C14571565C
+docidentifier:
+- content: EN IEC 62443-3-3:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-04-03'
+- type: issued
+  at: '2019-04-19'
+- type: announced
+  at: '2019-10-03'
+- type: published
+  at: '2020-04-03'
+- type: obsoleted
+  at: '2022-04-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of the IEC 62443 series provides detailed technical control
+    system requirements (SRs) associated with the seven foundational requirements
+    (FRs) described in IEC 62443‑1‑1 including defining the requirements for control
+    system capability security levels, SL-C(control system). These requirements would
+    be used by various members of the industrial automation and control system (IACS)
+    community along with the defined zones and conduits for the system under consideration
+    (SuC) while developing the appropriate control system target SL, SL-T(control
+    system), for a specific asset.\r\nAs defined in IEC 62443‑1‑1 there are a total
+    of seven FRs:\r\na) Identification and authentication control (IAC),\r\nb) Use
+    control (UC),\r\nc) System integrity (SI),\r\nd) Data confidentiality (DC),\r\ne)
+    Restricted data flow (RDF),\r\nf) Timely response to events (TRE), and\r\ng) Resource
+    availability (RA).\r\nThese seven requirements are the foundation for control
+    system capability SLs, SL-C (control system). Defining security capability at
+    the control system level is the goal and objective of this standard as opposed
+    to target SLs, SL-T, or achieved SLs, SL-A, which are out of scope.\r\nSee IEC
+    62443‑2‑1 for an equivalent set of non-technical, program-related, capability
+    SRs necessary for fully achieving a control system target SL."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:66556&cs=1D0B2CFA7F8A2F4C719DF990AE4184555
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62443'
+    partnumber: '3'

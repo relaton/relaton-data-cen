@@ -1,0 +1,129 @@
+---
+id: CENTS1521352006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: After-theft systems for the recovery of stolen vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Messaging interface'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road transport and traffic telematics - After-theft systems for the recovery
+    of stolen vehicles - Part 5: Messaging interface'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:25520,6259&cs=15B330AB40894B415ECCB6CCD09330D91
+docidentifier:
+- content: CEN/TS 15213-5:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-09-05'
+- type: issued
+  at: '2006-11-01'
+- type: announced
+  at: '2007-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification specifies guidelines for co-operation and
+    the procedures to be followed between the LEA and ATSVR System Operating Centers
+    (SOC) in response to alarm signals by ATSVR systems. For purposes of optimum mutual
+    communication, this Technical Specification also includes suggestions and a format
+    for the electronic exchange of information.\r\nATSVR are electronic systems that
+    enable a communication centre or other authorised facility, such as the LEA, to
+    monitor the location and theft status of a vehicle. Other information may also
+    be available including the speed and direction of the vehicle. These systems may
+    be automatically activated by a signal from an\r\nanti-theft security device or
+    upon receipt of a signal from an authorised SOC following confirmation of theft.
+    \r\nSystems may be short range or long range and may use different technology
+    to achieve results.  Systems may identify the vehicle from on-board data or via
+    reference to data held externally to the vehicle. Nevertheless, the standards
+    of data and speed of communication should be compliant with requirements in this
+    set of standards. System reliability and good, consistent procedures are extremely
+    important. \r\nSystem operators and users must remain aware that the level and
+    timing of any response ultimately remains the responsibility of the LEA where
+    the vehicle is currently located by an ATSVR system.  It is implicit that there
+    should be a uniform way of dealing internationally with these systems when a stolen
+    vehicle is in a country other than where the originating SOC is located.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15213-5:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38491&cs=11830DB00409B52AA6F89BE3071353FCE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:25520&cs=15B7502C97A0C6F3C6B322A6FD9D8C241
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15213'
+    partnumber: '5'

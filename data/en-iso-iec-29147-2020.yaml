@@ -1,0 +1,138 @@
+---
+id: ENISOIEC291472020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Vulnerability disclosure (ISO/IEC 29147:2018)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Vulnerability disclosure
+    (ISO/IEC 29147:2018)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69310,2307986&cs=1C8885F4242887DC60C1A4A0BC2ACFA37
+docidentifier:
+- content: EN ISO/IEC 29147:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-05-03'
+- type: issued
+  at: '2020-05-27'
+- type: announced
+  at: '2020-08-31'
+- type: published
+  at: '2020-11-30'
+- type: obsoleted
+  at: '2020-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document provides requirements and recommendations to vendors on the disclosure of vulnerabilities in products and services. Vulnerability disclosure enables users to perform technical vulnerability management as specified in ISO/IEC 27002:2013, 12.6.1[1]. Vulnerability disclosure helps users protect their systems and data, prioritize defensive investments, and better assess risk. The goal of vulnerability disclosure is to reduce the risk associated with exploiting vulnerabilities. Coordinated vulnerability disclosure is especially important when multiple vendors are affected. This document provides:
+    —          guidelines on receiving reports about potential vulnerabilities;
+    —          guidelines on disclosing vulnerability remediation information;
+    —          terms and definitions that are specific to vulnerability disclosure;
+    —          an overview of vulnerability disclosure concepts;
+    —          techniques and policy considerations for vulnerability disclosure;
+    —          examples of techniques, policies (Annex A), and communications (Annex B).
+    Other related activities that take place between receiving and disclosing vulnerability reports are described in ISO/IEC 30111.
+    This document is applicable to vendors who choose to practice vulnerability disclosure to reduce risk to users of vendors' products and services.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO/IEC 29147 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:82765&cs=128C034332747FCF0EE75CF8C71A92E44
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-27000,69310&cs=1741B1ADA7431E73C87B0BB00E852C691
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 30111
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-30111,69310&cs=1AE57D7392B376DF20F676CAA6157E792
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:69310&cs=193731ADB3D22BB3BEF78AB9CA20E5879
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '29147'

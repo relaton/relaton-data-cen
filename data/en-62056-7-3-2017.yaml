@@ -1,0 +1,113 @@
+---
+id: EN62056732017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7-3: Wired and wireless M-Bus communication profiles for local and
+    neighbourhood networks'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS/COSEM suite - Part 7-3:
+    Wired and wireless M-Bus communication profiles for local and neighbourhood networks'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61938,1257151&cs=18237C49CCED0EE3C16F757437FBA85E7
+docidentifier:
+- content: EN 62056-7-3:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-04-11'
+- type: issued
+  at: '2017-06-09'
+- type: announced
+  at: '2017-07-11'
+- type: published
+  at: '2018-01-11'
+- type: obsoleted
+  at: '2020-04-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 62056-7-3:2017(E) specifies DLMS/COSEM wired and wireless M-Bus communication profiles for local and neighbourhood networks. It is restricted to aspects concerning the use of communication protocols in conjunction with the COSEM data model and the DLMS/COSEM application layer.
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62056-6-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62056-6-2,61938&cs=1EEFB0F23313F6E1ECE32DC57AA3D097A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62056'
+    partnumber: '7:3'

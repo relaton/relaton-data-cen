@@ -1,0 +1,177 @@
+---
+id: EN507162023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway Applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for software development
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway Applications - Requirements for software development
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72410,1257173&cs=1063891C80DD8622939D1419958ACBB2D
+docidentifier:
+- content: EN 50716:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-10-30'
+- type: issued
+  at: '2023-11-17'
+- type: announced
+  at: '2024-04-30'
+- type: published
+  at: '2024-10-30'
+- type: obsoleted
+  at: '2026-10-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1 This document specifies the process and technical requirements for
+    the development of software for programmable electronic systems for use in:\r\n-
+    control, command for signalling applications,\r\n- applications on-board of rolling
+    stock.\r\nThis document is not intended to be applied in the area of electric
+    traction power supply (fixed installations) or for power supply and control of
+    conventional applications, e.g. station power supply for offices, shops. These
+    applications are typically covered by standards for energy distribution and/or
+    non-railway sectors and/or local legal frameworks.\r\n1.2 This document is applicable
+    exclusively to software and the interaction between software and the system of
+    which it is part.\r\n1.3 Intentionally left blank\r\n1.4 This document applies
+    to software as per subclause 1.1 of this document used in railway systems, including:\r\n-
+    application programming,\r\n- operating systems,\r\n- support tools,\r\n- firmware.\r\nApplication
+    programming comprises high level programming, low level programming and special
+    purpose programming (for example: programmable logic controller ladder logic).\r\n1.5
+    This document also addresses the use of pre-existing software (as defined in 3.1.16)
+    and tools. Such software can be used if the specific requirements in 7.3.4.7 and
+    6.5.4.16 on pre-existing software and for tools in 6.7 are fulfilled.\r\n1.6 Intentionally
+    left blank\r\n1.7 This document considers that modern application design often
+    makes use of software that is suitable as a basis for various applications. Such
+    software is then configured by application data for producing the executable software
+    for the application.\r\n1.8 Intentionally left blank\r\n1.9 This document is not
+    intended to be retrospective. It therefore applies primarily to new developments
+    and only applies in its entirety to existing systems if these are subjected to
+    major modifications. For minor changes, only 9.2 applies. However, application
+    of this document during upgrades and maintenance of existing software is advisable.\r\n1.10
+    For the development of User Programmable Integrated Circuits (e.g. field programmable
+    gate arrays (FPGA) and complex programmable logic devices (CPLD)) guidance is
+    provided in EN 50129:2018 Annex F for safety related functions and in EN 50155:2017
+    for non-safety related functions. Software running on softcore processors of User
+    Programmable Integrated Circuits is within the scope of this document."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50128:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43626&cs=1E6B6E02B120EFCC88F43B01A890188DE
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50128:2011/A1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:70120&cs=1508086F60827681AC89F3DB1BC07E5DB
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50128:2011/A2:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:68080&cs=13080696DADE303A3342BE8A73667F97E
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50128:2011/AC:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51529&cs=18E96D9CA40F795F68C8808D24D237293
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50657:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:61081&cs=187A7B1F7EF0B1AB0D8BECEAF99BB079C
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50657:2017/A1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:76618&cs=109A40F0BD7F3692A327B371EE92D3F02
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:72410&cs=127AF858488DC25D36B7F07296A87F230
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50716'

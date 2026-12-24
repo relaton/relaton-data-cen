@@ -1,0 +1,118 @@
+---
+id: ENIEC60749412020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 41: Standard reliability testing methods of non-volatile memory devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 41:
+    Standard reliability testing methods of non-volatile memory devices'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63858,3289823&cs=10D62C80E7BFD07F4F8D820D462EC2452
+docidentifier:
+- content: EN IEC 60749-41:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-08-26'
+- type: issued
+  at: '2020-09-04'
+- type: announced
+  at: '2020-11-26'
+- type: published
+  at: '2021-05-26'
+- type: obsoleted
+  at: '2023-08-26'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60749-41:2020 specifies the procedural requirements for performing
+    valid endurance, retention and cross-temperature tests based on a qualification
+    specification. Endurance and retention qualification specifications (for cycle
+    counts, durations, temperatures, and sample sizes) are specified in JESD47 or
+    are developed using knowledge-based methods such as in JESD94.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-23
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-23,63858&cs=16C63717B12C9FF0D0BB69B0C044EAD4C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-6,63858&cs=1F2A97CA4A490C504B358688795AC2125
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60749'
+    partnumber: '41'

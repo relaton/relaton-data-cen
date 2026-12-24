@@ -1,0 +1,201 @@
+---
+id: ENIEC61158422023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-2: Data-link layer protocol specification -- Type 2 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-2:
+    Data-link layer protocol specification -- Type 2 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72136,1257871&cs=134D0BA0FCA71BDFE2D8451093AA9535B
+docidentifier:
+- content: EN IEC 61158-4-2:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-04-13'
+- type: issued
+  at: '2023-04-14'
+- type: announced
+  at: '2023-07-13'
+- type: published
+  at: '2024-01-13'
+- type: obsoleted
+  at: '2026-04-13'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61158-4-2:2023 is one of a series produced to facilitate the interconnection of automation system components. It is related to other standards in the set as defined by the "three-layer" fieldbus reference model described in IEC 61158‑1.
+
+    The data-link protocol provides the data-link service by making use of the services available from the physical layer. The primary aim of this document is to provide a set of rules for communication expressed in terms of the procedures to be carried out by peer data-link entities (DLEs) at the time of communication. These rules for communication are intended to provide a sound basis for development in order to serve a variety of purposes:
+
+    - as a guide for implementers and designers;
+
+    - for use in the testing and procurement of equipment;
+
+    - as part of an agreement for the admittance of systems into the open systems environment;
+
+    - as a refinement to the understanding of time-critical communications within OSI.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-4-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69565&cs=1F063A66683F703283BCB05823970B15F
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61158-4-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:84293&cs=1547ECD26DDABB63358B077E5E99C697E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61131-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61131-3,72136&cs=194C332935625128F0AB9F30909BA4755
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62026-3:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51292&cs=1F012718946E64C872FE38B5C9ED5519F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-3-2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72127&cs=1A71268AC5389FA87C5C7959EE977848F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-3-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61784-3-2,72136&cs=1E4A2AA1B7DBF214BD0E520EA664990B5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61588
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61588,72136&cs=15D14F4C2F91548400C02CE54E45343C1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 13239
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-13239,72136&cs=13F541FBAA3EB0D8114DB068C56A9BD8D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-1,72136&cs=15C090209E1806F2D5123A1072B50EDCD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-3,72136&cs=14625676369EE3FB0F82649D620833FBD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC/IEEE 8802-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC%2FIEEE-SPACE-8802-3,72136&cs=102B80AE7C15505A00F2F3A78675D5349
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '4'

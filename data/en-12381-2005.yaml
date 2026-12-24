@@ -1,0 +1,134 @@
+---
+id: EN123812005
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Time standards for healthcare specific problems
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Time standards for healthcare specific problems
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12611,6232&cs=1DB9633674AF29EB58AC39C406C2BE15A
+docidentifier:
+- content: EN 12381:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-01-20'
+- type: issued
+  at: '2005-02-09'
+- type: announced
+  at: '2005-05-31'
+- type: published
+  at: '2005-08-31'
+- type: obsoleted
+  at: '2005-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies a set of representational primitives and semantic
+    relations required for an unambiguous representation of explicit time-related
+    expressions in health informatics. This document does not introduce or force a
+    specific ontology of time, nor does it force the use of a fixed representation
+    scheme for such an ontology. Rather this document provides a set of principles
+    for syntactic and semantic representation that allow the comparability of specific
+    ontologies on time, and the exchange of time-related information that is expressed
+    explicitly. \r\nThis document is applicable to:\r\n1)\tdevelopers of medical information
+    systems in which the need is felt to have explicit time-related concepts for internal
+    organization (e.g. temporal data bases, temporal reasoning systems);\r\n2)\tinformation
+    modellers or knowledge engineers building models for the systems mentioned in
+    (1);\r\n3)\texperts involved in the development of semantic standards on precise
+    subdomains in health care where time-related information need to be covered, (e.g.
+    in the study of Pathochronology, i.e. the discipline dealing with the time course
+    of specific diseases);\r\n4)\tdevelopers of interchange formats for messages in
+    which time-related information is embedded.\r\nThis document is not intended to
+    be used directly for:\r\n1)\trepresenting what is true in time;\r\n2)\treasoning
+    about time;\r\n3)\trepresentation of metrological time (which is covered in other
+    standards).\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12381:1996
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12519&cs=161D22642D68ECDF61138DD09326146CA
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12381:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:66099&cs=1F8C6558B39985758570DDCB8552E164C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12611&cs=175372960DC46F6716B34A50C08438808
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12381'

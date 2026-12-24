@@ -1,0 +1,171 @@
+---
+id: EN6126012014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electroacoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Octave-band and fractional-octave-band filters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Specifications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electroacoustics - Octave-band and fractional-octave-band filters - Part
+    1: Specifications'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:46000,1257963&cs=17500A31BA8C55773DFFD7411D39393D6
+docidentifier:
+- content: EN 61260-1:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-03-21'
+- type: issued
+  at: '2014-06-20'
+- type: announced
+  at: '2014-06-21'
+- type: published
+  at: '2014-12-21'
+- type: obsoleted
+  at: '2017-03-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electroacoustics
+      identifier:
+      - type: number
+        content: '29'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61260-1:2014 specifies performance requirements for analogue, sampled-data,
+    and digital implementations of band-pass filters. The extent of the pass-band
+    region of a filter''s relative attenuation characteristic is a constant percentage
+    of the exact mid-band frequency for all filters of a given bandwidth. An instrument
+    conforming to the requirements of this standard may contain any number of contiguous
+    band-pass filters covering any desired frequency range. Performance requirements
+    are provided for two filter classes: class 1 and class 2. In general, specifications
+    for class 1 and class 2 filters have the same design goals and differ mainly in
+    the acceptance limits and the range of operational temperature. Acceptance limits
+    for class 2 are greater than, or equal to, those for class 1. Maximum-permitted
+    expanded uncertainties of measurement are also specified. Band-pass filters conforming
+    to the performance requirements of this standard may be part of various measurement
+    systems or may be an integral component of a specific instrument such as a spectrum
+    analyser. This standard specifies the ranges of environmental conditions for operation
+    of the filters. The required range depends on whether the instrument containing
+    the filters is designed to be operated in a controlled environment or more generally
+    in the field. Band-pass filters conforming to the requirements of this standard
+    are capable of providing frequency-band-filtered spectral information for a wide
+    variety of signals, for example, time-varying, intermittent or steady; broadband
+    or discrete frequency; and long or short durations. This first edition of IEC
+    61260-1, future IEC 61260-2 and future IEC 61260-3, cancel and replace the first
+    edition of IEC 61260 (1995) and its amendment 1 (2001). This edition constitutes
+    a technical revision which includes the following significant technical changes
+    with respect to the IEC 61260 (1995) and its amendment 1 (2001):  - the single
+    document in the first edition of IEC 61260 (1995) and its amendment 1 (2001) is
+    in IEC 61260 series separated into the three parts covering: specifications, pattern
+    evaluation tests and periodic tests;  - the performance category class 0 is removed;  -
+    the design goals for the specification can be based only base-10;  - the reference
+    environmental conditions have been changed from 20 °C / 65 % RH to 23 °C / 50
+    % RH; and  - IEC 61260 (1995) specified tolerance limits without considering the
+    uncertainty of measurement for verification of the specifications. IEC 61260 series
+    specifies acceptance limits for the observed values and maximum-permitted uncertainty
+    of measurements for laboratories testing conformance to specifications in the
+    standard.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61260:1995
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45239&cs=18022FB105BB2012635517358871BCF4C
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61260:1995/A1:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55816&cs=186C7CA793A7E591958BB80BD00C98959
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-2,46000&cs=1BA03FB08104AEF513BDCE8F620DD3927
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61672-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61672-1,46000&cs=16E15385E67809803551AB23BF67313C1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC Guide 98-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-Guide-SPACE-98-3,46000&cs=1417C81B735B49DD3D1A5FF52FBA3FAFC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61260'
+    partnumber: '1'

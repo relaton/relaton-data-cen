@@ -1,0 +1,147 @@
+---
+id: CENTS176612021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Personal identification – European enrolment guide for biometric ID documents
+    (EEG)
+  type: title-main
+- language: en
+  script: Latn
+  content: Personal identification – European enrolment guide for biometric ID documents
+    (EEG)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:70154,6205&cs=13BF0836A51448B70B42A91DF15CCC5E8
+docidentifier:
+- content: CEN/TS 17661:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-08-16'
+- type: issued
+  at: '2021-11-24'
+- type: announced
+  at: '2022-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    This document consolidates information relating to successful and high quality biometric enrolment processes of facial and fingerprint systems, while indicating risk factors and providing appropriate mitigations. This information supports decisions regarding procurement, design, deployment and operation of these biometric systems.
+    This document provides guidance on:
+    —	capturing of facial images to be used as reference images in identity and secure documents;
+    —	capturing of fingerprint images to be used as reference images in identity and secure documents;
+    —	data quality maintenance for biometric reference data;
+    —	data authenticity maintenance for biometric reference data.
+    The document addresses the following aspects which are specific for biometric reference data capturing:
+    —	biometric data quality and interoperability ensurance;
+    —	data authenticity ensurance;
+    —	morphing and other presentation attack detection as well as other unauthorized changes;
+    —	accessibility and usability;
+    —	privacy and data protection;
+    —	optimal enrolment design.
+    The following aspects are out of scope:
+    —	IT security;
+    —	data capturing for verification purposes, e.g. in ABC gates;
+    —	capturing biometric data for enrolment in other systems different from data enrolment for integration in secure MRTD, like entry/exit systems.
+    This document consolidates the role of the enrolment process in a biometric system and differentiates the enrolment from the authentication, while mentioning key factors of the enrolment process that are feature independent.
+    Interests of the existing stakeholders are broken down and provide an insight on different views of the enrolment. In addition, organisational enrolment approaches are covered.
+    This document is not concerned with IT requirements or the capturing of biometric data for inspection, identification or verification purposes without the required step of creating an identity document using the captured data.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61966-2-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61966-2-1,70154&cs=1090A2868B2D19E56131030A3C81C8D0D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10918-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10918-1,70154&cs=1D14CB9631BFD482CA59751CBF3244A68
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15444-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-15444-1,70154&cs=1DC111E3BC3F7BEDF4708A114D32FB142
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 39794-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-39794-4,70154&cs=1CD95042AF87CAD00C4C6B64C3397F291
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:70154&cs=1147AFFADAAC0120A9547534CFC629E28
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17661'

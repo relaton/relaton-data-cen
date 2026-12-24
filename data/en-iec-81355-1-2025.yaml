@@ -1,0 +1,135 @@
+---
+id: ENIEC8135512025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial systems, installations and equipment and industrial products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Classification and designation of information
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Basic rules and classification of information'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial systems, installations and equipment and industrial products
+    - Classification and designation of information - Part 1: Basic rules and classification
+    of information'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74877,1257883&cs=166269120A801B7D8334811E8B594BEE1
+docidentifier:
+- content: EN IEC 81355-1:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-01-10'
+- type: issued
+  at: '2025-01-24'
+- type: announced
+  at: '2025-07-31'
+- type: published
+  at: '2026-01-31'
+- type: obsoleted
+  at: '2028-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Information structures, documentation and graphical symbols
+      identifier:
+      - type: number
+        content: '3'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 81355-1:2024 provides rules and guidelines for the classification and designation of information containers based on their inherent content. This document is applicable for information used in the life cycle of a system, e.g., industrial plants, construction entities and equipment.
+
+    This document defines classes of information and their information kind classification code (ICC). The defined classes and codes provided are used as values associated with metadata, e.g., in information management systems (see IEC 82045-1 and IEC 82045-2).
+
+    The rules, guidelines and classes are general and are applicable to all technical areas, for example, mechanical engineering, electrical engineering, construction engineering and process engineering. They can be used for systems based on different technologies or for systems combining several technologies.
+
+    This document also has the status of a horizontal publication in accordance with IEC Guide 108. It is intended for use by technical committees in preparation of publications related to classification and designation of information.
+
+    IEC 81355-1:2024 cancels and replaces the second edition of IEC 61355-1 published in 2008. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to IEC 61355-1:2008:
+
+    a) focusing on classification of information rather that classification of document kinds;
+
+    b) introduced a classification scheme based on inherent content of information;
+
+    c) introduced a distinction between an information container and a document, the latter being for human perception;
+
+    d) introduction of information kind classification code (ICC), replacing document kind classification code (DCC);
+
+    e) introduced structuring of information containers;
+
+    f) introduced an information model of the concepts dealt with;
+
+    g) introduced a conversion table for merging from the use of DCC to the use of ICC.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61355-1:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51903&cs=1951D4EFA36F52D21D893EAB6BD498FA7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 01.080.01
+    text: Graphical symbols in general
+  - code: 01.080.30
+    text: Graphical symbols for use on mechanical engineering and construction drawings,
+      diagrams, plans, maps and in relevant technical product documentation
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '81355'
+    partnumber: '1'

@@ -1,0 +1,140 @@
+---
+id: ENIEC603082024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydraulic turbines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Testing of governing systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydraulic turbines - Testing of governing systems
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77926,1257893&cs=1D753E8BF283EA03E6E390EA6727D2173
+docidentifier:
+- content: EN IEC 60308:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-10-28'
+- type: issued
+  at: '2024-11-01'
+- type: announced
+  at: '2025-05-31'
+- type: published
+  at: '2025-11-30'
+- type: obsoleted
+  at: '2027-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Hydraulic turbines
+      identifier:
+      - type: number
+        content: '4'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60308:2024 deals with the definition and the characteristics of control
+    systems. It is not limited to the actual controller tasks but also includes other
+    tasks which may be assigned to a control system, such as sequence control tasks,
+    safety and provision for the actuating energy. The following systems are included,
+    speed, power, opening, water level and flow control for all turbine types; electronic,
+    electrical and fluid power devices; safety devices as well as start-up and shutdown
+    devices. The significant technical changes introduced by the third edition are
+    the adoption of parts of IEC 61362:2024 which deal with test matters and the introduction
+    of new technical aspects.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60308:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44388&cs=1E92FA4709CCD713E9C9FCE0DA6682D23
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60041
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60041,77926&cs=10A75A277CA8D60FDBC96A55FBE9ED29B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60545
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60545,77926&cs=1F78660493AF8C03E1408EF96312A4902
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61362
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61362,77926&cs=1657B5B379610416E1B55CCE11D1A91D5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4406
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4406,77926&cs=10477B5907899DEDDC727AA71C1322361
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.140'
+    text: Hydraulic energy engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60308'

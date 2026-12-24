@@ -1,0 +1,201 @@
+---
+id: ENIEC62055312022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Payment systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 31: Particular requirements -- Static payment meters for active energy
+    (classes 0,5, 1 and 2)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering - Payment systems - Part 31: Particular requirements
+    -- Static payment meters for active energy (classes 0,5, 1 and 2)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71813,1257151&cs=109BC7D62099B074EFB5202F2F431A971
+docidentifier:
+- content: EN IEC 62055-31:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-07-26'
+- type: issued
+  at: '2022-08-12'
+- type: announced
+  at: '2022-10-26'
+- type: published
+  at: '2023-04-26'
+- type: obsoleted
+  at: '2025-07-26'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 62055 applies to newly manufactured, static watt-hour
+    payment meters of accuracy classes 0,5, 1 and 2 for direct connection, for the
+    measurement of alternating current electrical energy consumption of a frequency
+    in the range 45 Hz to 65 Hz that include a supply control switch for the purpose
+    of interruption or restoration of the electricity supply to the load in accordance
+    with the current value of the available credit maintained in the payment meter.
+    It does not apply to static watt-hour payment meters where the voltage across
+    the connection terminals exceeds 1 000 V (line-to-line voltage for meters for
+    polyphase systems).\r\nIt applies to payment meters for indoor application, operating
+    under normal climatic conditions where the payment meter is mounted as for normal
+    service (i.e. together with a specified matching socket where applicable).\r\nPayment
+    meters are implementations where all the main functional elements are incorporated
+    in a single enclosure, together with any specified matching socket. There are
+    also multi-device payment metering installations where the various main functional
+    elements, such as the measuring element, the user interface unit, token carrier
+    interface, and the supply control switch are implemented in more than one enclosure,
+    involving additional interfaces.\r\nFunctional requirements that apply to payment
+    meters are also defined in this document, and include informative basic functional
+    requirements and tests for the prepayment mode of operation in Annex A. Allowances
+    are made for the relatively wide range of features, options, alternatives, and
+    implementations that may be found in practice. The diverse nature and functionality
+    of payment meters prevent the comprehensive specification of detailed test methods
+    for all of these requirements. However, in this case, the requirements are stated
+    in such a way that tests can then be formulated to respect and validate the specific
+    functionality of the payment meter being tested.\r\nThis document does not cover
+    specific functionality or performance requirements for circuit protection, isolation
+    or similar purposes that may be specified through reference to other specifications
+    or standards. Safety requirements removed from Edition 1.0 have been replaced
+    with references to the safety requirements now contained in IEC 62052-31:2015,
+    the product safety standard for newly manufactured electricity meters. In-service
+    safety testing (ISST) is not covered by IEC 62052-31:2015 and is left to national
+    best practice usually as an extension of existing in-service testing (IST) of
+    metrology stability.\r\nThis document does not cover software requirements. This
+    document covers type-testing requirements only. For acceptance testing, the requirements
+    given in IEC 62058‑11:2008 and IEC 62058-31:2008 may be used.\r\nDependability
+    aspects are addressed in the IEC 62059 series of standards. Additional reliability,
+    availability, maintenance and life cycle aspects are provided by IEC TC 56.\r\nThis
+    document does not cover conformity tests and system compliance tests that may
+    be required in connection with legal or other requirements of some markets."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62055-31:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:49017&cs=1ED97818ACFED28E996C84B0C9ABACEF9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62052-31:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56362&cs=15E621204685410D9BE45F3EA69EFCAE1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62054-21:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:49799&cs=1149C6DE35A25C874C9E4CEF7C7DC163D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62054-21:2004/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60518&cs=133692D1AB9EB06DE776F7B62C33C3098
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62058-11:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51281&cs=19B3F1A046E244C216B25688622CA1D2E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62058-31:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50830&cs=1311BA21E6A80F37359A5475F3CF01CA7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62052-11:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63672&cs=168EC325DB360FFE909768B662CF2C320
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62053-21:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63673&cs=102E4A2FDDE06991FD355BA6040B908CF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62055'
+    partnumber: '31'

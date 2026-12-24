@@ -1,0 +1,173 @@
+---
+id: ENIEC61557132024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical safety in low voltage distribution systems up to 1 000 V AC
+    and 1 500 V DC
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment for testing, measuring or monitoring of protective measures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 13: Hand-held and hand-manipulated current clamps and sensors for
+    measurement of leakage currents in electrical distribution systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical safety in low voltage distribution systems up to 1 000 V AC
+    and 1 500 V DC - Equipment for testing, measuring or monitoring of protective
+    measures - Part 13: Hand-held and hand-manipulated current clamps and sensors
+    for measurement of leakage currents in electrical distribution systems'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74123,1258743&cs=17D6BE54101510601BC2D17624D64B146
+docidentifier:
+- content: EN IEC 61557-13:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-10-16'
+- type: issued
+  at: '2024-12-13'
+- type: announced
+  at: '2025-06-30'
+- type: published
+  at: '2025-12-31'
+- type: obsoleted
+  at: '2027-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Measuring equipment for electrical and electromagnetic quantities
+      identifier:
+      - type: number
+        content: 85X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61557-13:2023 defines special performance requirements for hand-held and hand manipulated current clamps and sensors for measurement of leakage currents in electrical distribution systems up to 1 000 V AC and 1 500 V DC taking into account the influence of high external low-frequency magnetic fields and other influencing quantities. See Annex A for examples of measurement applications.
+
+    This document does not apply to current clamps or sensors that are used in combination with devices for insulation fault location in accordance with IEC 61557-9, unless it is specified by the manufacturer.
+
+    IEC 61557-13:2023 cancels and replaces the first edition published in 2011. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) the term "fixing device" has been removed;
+
+    b) the measuring range was changed to a display range, the indication of DC or peak values has been added in 4.1;
+
+    c) the frequency for the test of sensitivity for low-frequency magnetic fields has been defined in 4.2;
+
+    d) the specified measuring range is now defined as the range of indicated values based on the operating uncertainty in 4.3;
+
+    e) alignment of the structure with that of the whole IEC 61557 series;
+
+    f) the variation E12 (maximum load current), may be specified according to the manufacturer’s specification.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61557-13:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50198&cs=1E97D06C1D9335E8BC97F83C0606594D3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-8,74123&cs=1282DADD0DEAC330791B9CA8E672901E8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61010-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61010-1,74123&cs=1A28BC53421E96D8698A97FEE8599A7B6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61010-2-032:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:65605&cs=1B1641ED82DFF55B66093097F30537F95
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61326-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:66916&cs=19FD12C6BDFC040064EBF92F817A914FD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61557-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:65436&cs=1A232E7C6E04675F0921AF96549953D1B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 29.080.01
+    text: Electrical insulation in general
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61557'
+    partnumber: '13'

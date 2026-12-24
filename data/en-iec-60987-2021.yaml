@@ -1,0 +1,251 @@
+---
+id: ENIEC609872021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumentation and control important to safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Hardware requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear power plants - Instrumentation and control important to safety
+    - Hardware requirements
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73539,1258679&cs=13A7520ABB7361DE60DF2392B9BAC6CD5
+docidentifier:
+- content: EN IEC 60987:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-08-16'
+- type: issued
+  at: '2021-09-17'
+- type: announced
+  at: '2022-02-16'
+- type: published
+  at: '2022-08-16'
+- type: obsoleted
+  at: '2024-08-16'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Instrumentation, control and electrical power systems of nuclear
+          facilities
+      identifier:
+      - type: number
+        content: 45AX
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60987:2021 provides requirements and recommendations for the hardware aspects of I&C systems whatever the technology and applies for all safety classes in a graded manner (as defined by IEC 61513). The requirements defined within this document guide, in particular, the selection of pre-existing components, hardware aspects of system detailed design and implementation and equipment manufacturing.
+
+    This third edition cancels and replaces the second edition published in 2007. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) Title modified;
+
+    b) Take account of the fact that hardware requirements apply to all I&C technologies, including conventional hardwired equipment, programmable digital equipment or by using a combination of both types of equipment;
+
+    c) Align the standard with the new revisions of IAEA documents SSR-2/1, which include as far as possible an adaptation of the definitions;
+
+    d) Replace, as far as possible, the requirements associated with standards published since the edition 2.1, especially IEC 61513, IEC 60880, IEC 62138, IEC 62566 and IEC 62566‑2;
+
+    e) Review the existing requirements and update the terminology and definitions;
+
+    f) Extend the scope of the standard to all hardware (computerized and non-computerized) and to all safety classes 1, 2 and 3;
+
+    g) Complete, update the IEC and IAEA references and vocabulary;
+
+    h) Check possible impact of other IAEA requirements and recommendations considering extension of the scope of SC 45A;
+
+    i) Highlight the use of IEC 62566 and IEC 62566-2 for HPD development;
+
+    j) Introduce specific activities for pre-existing items (selection, acceptability and/or mitigation);
+
+    k) Introduce clearer requirements for electronic module-level design, manufacturing and control;
+
+    l) Complete reliability assessment methods;
+
+    m) Introduce requirements when using automated tests or control activities;
+
+    n) Complete description of manufacturing control activities (control process, assessment of manufactured equipment, preservation of products);
+
+    o) Define and ensure the inclusion of a graded approach for dealing with the 3 different classes of equipment and related requirements.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60987:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48483&cs=136C55119F4CF72B7835F927DE5B8F6BA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60780-323
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60780-323,73539&cs=132C11BACFAFDD8000ABFFCA4E26F08AC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60880
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60880,73539&cs=1852213A721112AC58980EDF1ECEC7420
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-1 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-1-SPACE-series,73539&cs=13198268F9726DB89F980F886BE6FCC4D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61025,73539&cs=133E08E9914F4DD6ADB4DE8DA66A731CD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61513:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48237&cs=1A3D71661D7276798205C531F27330CD3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61709
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61709,73539&cs=1CB774A3ADEA7B936CAA535D599AB6B1F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62566:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:49266&cs=1018B96373C590399E7303CE23ACD35F1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60812
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60812,73539&cs=180D38CACE6B42AA0B0B34E3FF4FE1585
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62003,73539&cs=1947B5A1825BFD0BDD61D8A7C9CD4D01D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62138:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:68128&cs=1552DE972F82204309DF0248280BE3709
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62566-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62566-2,73539&cs=107F8148671117A8EE0C3A41937005693
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC/IEEE 60980-344
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC%2FIEEE-SPACE-60980-344,73539&cs=1E2816E45540A6E67540A0443BE93FBA5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 2859-0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-2859-0,73539&cs=1FCBFB6177641E78F81964674FD935C8A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:73539&cs=18BBFB7243EC9C060C4DD1EB1C977FDF4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60987'

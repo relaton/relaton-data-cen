@@ -1,0 +1,125 @@
+---
+id: ENISO1360652010
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic health record communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Interface specification (ISO 13606-5:2010)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Electronic health record communication - Part 5:
+    Interface specification (ISO 13606-5:2010)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:28634,6232&cs=19C7C92DF7E7567E8FDC482C8F1EC3186
+docidentifier:
+- content: EN ISO 13606-5:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-02-13'
+- type: issued
+  at: '2010-03-01'
+- type: announced
+  at: '2010-06-30'
+- type: published
+  at: '2010-09-30'
+- type: obsoleted
+  at: '2010-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 13606-5:2010 specifies the information architecture required for interoperable
+    communications between systems and services that need or provide EHR data.\r\nThe
+    subject of the record or record extract to be communicated is an individual person,
+    and the scope of the communication is predominantly with respect to that person's
+    care.\r\nISO 13606-5:2010 defines a set of interfaces to request and provide:\r\nan
+    EHR_EXTRACT for a given subject of care as defined in ISO 13606-1; \r\none or
+    more ARCHETYPE(s) as defined in ISO 13606-2; \r\nan EHR_AUDIT_LOG_EXTRACT for
+    a given subject of care as defined in ISO/TS 13606-4. \r\nISO 13606-5:2010 defines
+    the set of interactions for requesting each of these artefacts, and for providing
+    the data to the requesting party or declining the request. An interface to query
+    an EHR or populations of EHRs, for example for clinical audit or research, are
+    beyond its scope, although provision is made for certain selection criteria to
+    be specified when requesting an EHR_EXTRACT which might also serve for population
+    queries.\r\nISO 13606-5:2010 defines the Computational Viewpoint for each interface,
+    without specifying or restricting particular engineering approaches to implementing
+    these as messages or as service interfaces.\r\nISO 13606-5:2010 effectively defines
+    the payload to be communicated at each interface. It does not specify the particular
+    information that different transport protocols will additionally require, nor
+    the security or authentication procedures that might be agreed between the communicating
+    parties or required by different jurisdictions."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13606-5:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:39521&cs=12B0EAFC2A87886A47B9D4264F21F18E5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13606'
+    partnumber: '5'

@@ -1,0 +1,126 @@
+---
+id: EN60118132011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electroacoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hearing aids
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 13: Electromagnetic compatibility (EMC)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electroacoustics - Hearing aids - Part 13: Electromagnetic compatibility
+    (EMC)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:53924,1257963&cs=1580D2DD0BCCFAC27D8E8F350D8E47280
+docidentifier:
+- content: EN 60118-13:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-05-16'
+- type: issued
+  at: '2011-08-05'
+- type: announced
+  at: '2011-08-16'
+- type: published
+  at: '2012-02-16'
+- type: obsoleted
+  at: '2014-05-16'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electroacoustics
+      identifier:
+      - type: number
+        content: '29'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60118-13:2011 in principle covers all relevant EMC phenomena for hearing
+    aids. Hearing aid immunity to high frequency electromagnetic fields originating
+    from digital wireless devices operating in the frequency ranges 0,8 GHz to 0,96
+    GHz and 1,4 GHz to 2,48 GHz is currently identified as the only relevant EMC phenomenon
+    regarding hearing aids. Future editions of this part of IEC 60118 may add tests
+    for other frequency bands, as they come into more common use. IEC 61000-4-3 is
+    the basis for relevant EMC tests to be conducted on hearing aids. Measurement
+    methods and acceptance levels are described in this part of IEC 60118. This third
+    edition cancels and replaces the second edition published in 2004 and constitutes
+    a technical revision. It introduces a new set of requirements for use of hearing
+    aids with mobile phones.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60118-13:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53953&cs=1912C801DE0B371D627F7AA66C9012973
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60118-13:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64212&cs=11246307097E4F85D807A19AA1ED29881
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60118'
+    partnumber: '13'

@@ -1,0 +1,311 @@
+---
+id: ENIEC6124312021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Live working
+  type: title-intro
+- language: en
+  script: Latn
+  content: Voltage detectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Capacitive type to be used for voltages exceeding 1 kV AC'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Live working - Voltage detectors - Part 1: Capacitive type to be used
+    for voltages exceeding 1 kV AC'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67902,1257169&cs=1B0AB93D1824EDFD867E6A8E739236EF3
+docidentifier:
+- content: EN IEC 61243-1:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-05-26'
+- type: issued
+  at: '2021-06-04'
+- type: announced
+  at: '2021-08-26'
+- type: published
+  at: '2022-02-26'
+- type: obsoleted
+  at: '2024-05-26'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Equipment and tools for live working
+      identifier:
+      - type: number
+        content: '78'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61243-1:2021 is applicable to portable voltage detectors, with or without built-in power sources, to be used on electrical systems for voltages of 1 kV to 800 kV AC, and frequencies of 50 Hz and/or 60 Hz.
+
+    This document applies only to voltage detectors of capacitive type used in contact with the bare part to be tested, as a complete device including its insulating element or as a separate device, adaptable to an insulating stick which, as a separate tool, is not covered by this document (see 4.4.2.1 for general design).
+
+    Other types of voltage detectors are not covered by this document.
+
+    Self ranging voltage detectors (formally "multi range voltage detectors") are not covered by this document.
+
+    Some restrictions or formal interdictions on their use are applicable in case of switchgear of IEC 62271 series design, due to insulation coordination, on overhead line systems of electrified railways (see Annex B) and systems without neutral reference. For systems without neutral reference, the insulating level is adapted to the maximum possible voltage to the earth (ground).
+
+    Products designed and manufactured according to this document contribute to the safety of users provided they are used by persons trained for the work, in accordance with the hot stick working method and the instructions for use.
+
+    Except where otherwise specified, all the voltages defined in this document refer to values of phase-to-phase voltages of three-phase systems. In other systems, the applicable phase-to-phase or phase-to-earth (ground) voltages are used to determine the operating voltage.
+
+    This third edition cancels and replaces the second edition published in 2003 and Amend-ment 1:2009. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) The scope is more precise, stating that only bare contact to the part to be tested is reliable for these contact voltage detectors. The rationale is that tests on painted or coated conductors have led to wrong indications, as this non-conductive paint or coat acts as a capacitor with different capacity according to the thickness. This capacity has an effect on the threshold voltage.
+
+    b) A contact probe is introduced as a new type of non-conductive contact electrode.
+
+    c) A new type "exclusively outdoor type" has been defined and implemented into the requirements and test procedure.
+
+    d) A selector for voltage and frequency is allowed if foreseeable misuse is excluded.
+
+    e) The marking for voltage detectors with low interference voltage has been made more precise.
+
+    f) The indication groups have been made more precise and requirements and tests for the "ready to operate state" and "stand-by state" added.
+
+    g) Requirements and tests for electromagnetic compatability have been implemented.
+
+    h) An example for good electrical connection for the tests is introduced.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61243-1:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56744&cs=146C9792814BEC369A8F360362047E99F
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61243-1:2005/A1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44140&cs=1BC3D95536A33CE3EF917DE25E6A76E7B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CIE 015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CIE-SPACE-015,67902&cs=14E16E4F49E7698ECE04DBF12C17B60AA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-55011,67902&cs=137F61261725C9B2F73E1C33262DD3771
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60060-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43645&cs=19F038D3C1B015190C8913458D1144991
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-1,67902&cs=1FDF81DD21423D05C99DE76AF3A0EB67E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-2-14,67902&cs=1B704FF13C646DB1504F2839ACCB6A97C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-31
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-2-31,67902&cs=13C9596F6A2FAA95E3D79EB1ED223C329
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-2-6,67902&cs=1DB86E44056AE2972154E43E317257C07
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-75
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-2-75,67902&cs=1DFD878F6520F46CDA86194ECA297EABE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61260
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61260,67902&cs=1D39869F7C59BCBEA0218488DA00237C7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61318
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61318,67902&cs=1BE309B0FD6635F74F5AB85A779720D2E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61477
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61477,67902&cs=1186E10152F14557693E470E7FA766071
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61672-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61672-1,67902&cs=16E5E3D35201646437A429891D25E6C78
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62271 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62271-SPACE-series,67902&cs=1F89671299B2795DDB9D37304D1F5049B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60071-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:66215&cs=181B5ACBE5F1AC2C4D084749C886A7434
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60942
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60942,67902&cs=1656039E388F8D4CC6C8FFBEE23C0D87A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-6-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60994&cs=183E440BAA4DF3F4A233E8693F82DF90D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61326-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61326-1,67902&cs=13DED10884F97EA88B015F6F8FB172A61
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 286-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-286-1,67902&cs=1ED80671A9CBA3DA64D929BDC5498074C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 286-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-286-2,67902&cs=1722117304EFE271974092087DC410496
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 243 S12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:HD-SPACE-243-SPACE-S12,67902&cs=1CA7A6EAB4B50D0DA6A01215A9DCEA198
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 29.260.99
+    text: Other electrical equipment for working in special conditions
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61243'
+    partnumber: '1'

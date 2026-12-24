@@ -1,0 +1,120 @@
+---
+id: EN6196722005
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrated circuits
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of electromagnetic emissions, 150 kHz to 1 GHz
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Measurement of radiated emissions -- TEM cell and wideband TEM
+    cell method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Integrated circuits - Measurement of electromagnetic emissions, 150 kHz
+    to 1 GHz - Part 2: Measurement of radiated emissions -- TEM cell and wideband
+    TEM cell method'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:48617,3289823&cs=1AF6B2FB38CD1288522CCCDD0FB4E9700
+docidentifier:
+- content: EN 61967-2:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-09-01'
+- type: issued
+  at: '2005-10-25'
+- type: announced
+  at: '2006-01-01'
+- type: published
+  at: '2006-07-01'
+- type: obsoleted
+  at: '2008-09-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This test procedure defines a method for measuring the electromagnetic
+    radiation from an integrated circuit (IC). The IC being evaluated is mounted on
+    an IC test printed circuit board (PCB) that is clamped to a mating port (referred
+    to as a wall port) cut in the top or bottom of a transverse electromagnetic (TEM)
+    or wideband gigahertz TEM (GTEM) cell. The test board is not inside the cell,
+    as in the conventional usage, but becomes a part of the cell wall. This method
+    is applicable to any TEM or GTEM cell modified to incorporate the wall port; however,
+    the measured radio frequency (RF) voltage will be affected by many factors. The
+    primary factor affecting the measured RF voltage is the septum to IC test board
+    (cell wall) spacing. This procedure was developed using a 1 GHz TEM cell with
+    a septum to floor spacing of 45 mm and a GTEM cell with average septum to floor
+    spacing of 45 mm over the port area. Other cells may not produce identical spectral
+    output but may be used for comparative measurements, subject to their frequency
+    and sensitivity limitations. A conversion factor may allow comparisons between
+    data measured on TEM or GTEM cells with different septum to floor spacing. The
+    IC test board controls the geometry and orientation of the operating IC relative
+    to the cell and eliminates any connecting leads within the cell (these are on
+    the backside of the board, which is outside the cell). For the TEM cell, one of
+    the 50 ports is terminated with a 50 load. The other 50 port for a TEM cell, or
+    the single 50 port for a GTEM cell, is connected to the input of a spectrum analyser
+    or receiver that measures the RF emissions emanating from the integrated circuit
+    and impressed onto the septum of the cell.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61967'
+    partnumber: '2'

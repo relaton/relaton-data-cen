@@ -1,0 +1,128 @@
+---
+id: EN619703012014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 301: Common information model (CIM) base'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    301: Common information model (CIM) base'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:51692,1258723&cs=10F9692165393FAFFC231E60FD3463446
+docidentifier:
+- content: EN 61970-301:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-01-17'
+- type: issued
+  at: '2014-07-18'
+- type: announced
+  at: '2014-10-18'
+- type: published
+  at: '2015-01-18'
+- type: obsoleted
+  at: '2017-01-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61970-301:2013 defines the Common Information Model (CIM), that is
+    an abstract model representing all the major objects in an electric utility enterprise
+    typically involved in utility operations. By providing a standard way of representing
+    power system resources as object classes and attributes, along with their relationships,
+    the CIM facilitates the integration of Energy Management System (EMS) applications
+    developed independently by different vendors, between entire EMS systems developed
+    independently, or between an EMS system and other systems concerned with different
+    aspects of power system operations, such as generation or distribution management.
+    SCADA is modeled to the extent necessary to support power system simulation and
+    inter-control center communication. The CIM facilitates integration by defining
+    a common language (i.e. semantics) based on the CIM to enable these applications
+    or systems to access public data and exchange information independent of how such
+    information is represented internally. Major changes from the fourth edition include
+    the following:  - transformer models have been modified to be consistent for use
+    by distribution and transmission purposes;  - a more general and clear naming
+    approach was added and several ambiguous attributes related to naming were dropped;  -
+    phase component wires models have been enhanced to describe internal phase specific
+    attributes and connections;  - addition of diagram layout models to facilitate
+    the exchange of diagram layout information.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-301:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48030&cs=1329DBD633E8B083FC8A2A39CEF9B3851
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-301:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60475&cs=1577A10A425EFEC03A28C9B37665459D1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61970'
+    partnumber: '301'

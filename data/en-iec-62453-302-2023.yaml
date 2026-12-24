@@ -1,0 +1,194 @@
+---
+id: ENIEC624533022023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field device tool (FDT) interface specification
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 302: Communication profile integration -- IEC 61784 CPF 2'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field device tool (FDT) interface specification - Part 302: Communication
+    profile integration -- IEC 61784 CPF 2'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74215,1257871&cs=10DC13696D5F5266C1EB59B3F148C82ED
+docidentifier:
+- content: EN IEC 62453-302:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-12-13'
+- type: issued
+  at: '2023-12-15'
+- type: announced
+  at: '2024-03-13'
+- type: published
+  at: '2024-09-13'
+- type: obsoleted
+  at: '2026-12-13'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "Communication Profile Family 2 (commonly known as CIPTM1) defines communication
+    profiles based on IEC 61158-2 Type 2, IEC 61158-3-2, IEC 61158-4-2, IEC 61158-5-2,
+    IEC 61158-6-2, and IEC 62026-3. The basic profiles CP 2/1 (ControlNetTM2), CP
+    2/2 (EtherNet/IPTM3), and CP 2/3 (DeviceNetTM1) are defined in IEC 61784-1 and
+    IEC 61784-2. An additional communication profile (CompoNetTM1), also based on
+    CIPTM, is defined in [15].\r\nThis part of IEC 62453 provides information for
+    integrating the CIPTM technology into the FDT interface specification (IEC 62453-2).\r\nThis
+    part of IEC 62453 specifies communication and other services.\r\nThis specification
+    neither contains the FDT specification nor modifies it."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62453-302:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44633&cs=16C039FBEAEBE612260E0485EB0B3A22B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62026-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62026-3,74215&cs=1D897665ECD0477FEFEBAFDFE0CE0A6CF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62026-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62026-7,74215&cs=113939212667FEBFF008F0FBFF3C4777F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61158-2,74215&cs=18C08AB2B0912642D85BCEA834548014C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-3-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61158-3-2,74215&cs=1CA8EDDE1A23B032671E7CE787694D458
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-4-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61158-4-2,74215&cs=1C8B5785A1EEC5F3A4609D4365A2A00E9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61784-1,74215&cs=10B88D64CAFAA77457BB50E364FB97608
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61784-2,74215&cs=17F05C25E1ADFD704AAFD84B774D897B8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-3-2:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:69469&cs=1A7B9E01BC0A2095D8E51BDE6BCEB00E3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62453-1:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74735&cs=103741AA6378A8C6776BE8214FAC6027E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62453-2:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:73380&cs=1DB0CBBECC92513C01431A1816DA485C0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62453'
+    partnumber: '302'

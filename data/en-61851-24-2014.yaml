@@ -1,0 +1,142 @@
+---
+id: EN61851242014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric vehicle conductive charging system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 24: Digital communication between a d.c. EV charging station and
+    an electric vehicle for control of d.c. charging'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electric vehicle conductive charging system - Part 24: Digital communication
+    between a d.c. EV charging station and an electric vehicle for control of d.c.
+    charging'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:50106,1258145&cs=1BF9D757D9529FE2DBB28D46551138205
+docidentifier:
+- content: EN 61851-24:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-04-11'
+- type: issued
+  at: '2014-05-30'
+- type: announced
+  at: '2014-07-11'
+- type: published
+  at: '2015-01-11'
+- type: obsoleted
+  at: '2017-04-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical systems for electric road vehicles
+      identifier:
+      - type: number
+        content: 69X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61851-24:2014, together with IEC 61851-23, applies to digital communication
+    between a d.c. EV charging station and an electric road vehicle (EV) for control
+    of d.c. charging, with an a.c. or d.c. input voltage up to 1 000 V a.c. and up
+    to 1 500 V d.c. for the conductive charging procedure. The EV charging mode is
+    mode 4, according to IEC 61851-23. Annexes A, B, and C give descriptions of digital
+    communications for control of d.c. charging specific to d.c. EV charging systems
+    A, B and C as defined in Part 23.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61851-24:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:63679&cs=137AEF76EB636AACA4E5BBADCED4E3B5B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61851-23:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53900&cs=168BF194DAE363ABEEFF463EA4D666111
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15118-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-15118-1,50106&cs=17E26738806D13E9CAD7647031E14C2AC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15118-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-15118-2,50106&cs=17C3D036E8FE3B6BEF6490C5BB0663084
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15118-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-15118-3,50106&cs=1046155F7549B44516735099E3845360C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61851'
+    partnumber: '24'

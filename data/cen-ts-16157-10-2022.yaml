@@ -1,0 +1,128 @@
+---
+id: CENTS16157102022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: DATEX II data exchange specifications for traffic management and information
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Energy infrastructure publications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - DATEX II data exchange specifications
+    for traffic management and information - Part 10: Energy infrastructure publications'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:71189,6259&cs=1362557381BE6582EAB08FD015B2DD29C
+docidentifier:
+- content: CEN/TS 16157-10:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-01-10'
+- type: issued
+  at: '2022-03-02'
+- type: announced
+  at: '2022-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    The EN 16157 series specifies and defines component facets supporting the exchange and shared use of data and information in the field of traffic and travel.
+    The component facets include the framework and context for exchanges, the modelling approach, data content, data structure and relationships.
+    The EN 16157 series is applicable to:
+    - traffic and travel information which is of relevance to road networks (non-urban and urban);
+    - public transport information that is of direct relevance to the use of a road network (e.g. road link via train or ferry service);
+    - traffic and travel information in the case of Cooperative intelligent transport systems (C-ITS).
+    This series establishes specifications for data exchange between any two instances of the following actors:
+    - Traffic Information Centres (TICs);
+    - Traffic Control Centres (TCCs);
+    - Service Providers (SPs).
+    Use of this series can be applicable for use by other actors.
+    This series covers, at least, the following types of informational content:
+    - road traffic event information – planned and unplanned occurrences both on the road network and in the surrounding environment;
+    - operator initiated actions;
+    - road traffic measurement data, status data, and travel time data;
+    - travel information relevant to road users, including weather and environmental information;
+    - road traffic management information and instructions relating to use of the road network.
+    This part of the CEN/TS 16157 series specifies details of infrastructure for vehicle energy supply. The provided data model is separated into two publications for static and dynamic information. The static information regarding the infrastructure is not subject to frequent changes, whereas the dynamic part offers the ability to provide highly up-to-date information. The static part covers all relevant information on vehicle energy infrastructure, e.g. sites, stations and refill points for electric vehicles as well as petrol, gasoline or gas-based refuelling for vehicles. In terms of dynamic information, the availability of the infrastructure, possible faults and a price indication are covered.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16157-10:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:80892&cs=189AC94AC95BBEB9D62CCC6EAFD5102C9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:71189&cs=15B2A7903E88E5003052EBCB163752668
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16157'
+    partnumber: '10'

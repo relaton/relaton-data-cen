@@ -1,0 +1,122 @@
+---
+id: ENIEC622711072019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 107: Alternating current fused circuit-switchers for rated voltages
+    above 1 kV up to and including 52 kV'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 107: Alternating current
+    fused circuit-switchers for rated voltages above 1 kV up to and including 52 kV'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65914,1258623&cs=1EA9A4084048489D5954B8F1CA5CBC16A
+docidentifier:
+- content: EN IEC 62271-107:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-07-02'
+- type: issued
+  at: '2019-07-12'
+- type: announced
+  at: '2019-10-02'
+- type: published
+  at: '2020-04-02'
+- type: obsoleted
+  at: '2022-07-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: High-voltage switchgear and controlgear
+      identifier:
+      - type: number
+        content: 17AC
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62271-107:2019 is available as IEC 62271-107:2019 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 62271-107:2019 applies to three-pole-operated fused circuit-switchers designed with rated voltages above 1 kV up to and including 52 kV for use on three-phase alternating current systems of either 50 Hz or 60 Hz. This third edition cancels and replaces the second edition published in 2012. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) technical changes introduced by the second edition of IEC 62271-1 are applied, where relevant;
+
+    b) rated TRV is removed and TRV is now treated as a test parameter), as in IEC 62271-100;
+
+    c) the term "thermal current" is no longer used; the rated continuous current is linked to the installed fuse-links, and values shall be provided by the manufacturer together with the list of the acceptable fuse-links; for tests purpose, the highest rated continuous current listed is referred, where previously the wording was "rated maximum thermal current", for consistency with IEC 62271-105;
+
+    d) making and breaking test duties are independent type tests (as some may be omitted if the switching device has been validated as a load-break switch). However, TDIt0 and TDIlow are kept as a sequence as they are linked to the same rated value (It0);
+
+    e) differentiation has been introduced between requirements expressed for fulfilling the function expected from a fused circuit-switcher, from requirements only relevant when the function is performed by a stand-alone device. The goal is to avoid duplication or conflicts of requirements with a standard dealing with assemblies, when the function is implemented within such an assembly.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62271-107:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53133&cs=15AF553B888D34086399EE1A12AAF64B9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62271-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62563&cs=13DCC028AA08B4319006DCE436A258D25
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62271'
+    partnumber: '107'

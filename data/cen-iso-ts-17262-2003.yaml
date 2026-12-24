@@ -1,0 +1,127 @@
+---
+id: CENISOTS172622003
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automatic vehicle and equipment identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Intermodal goods transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Numbering and data structures (ISO/TS 17262:2003)
+  type: title-part
+- language: en
+  script: Latn
+  content: Automatic vehicle and equipment identification - Intermodal goods transport
+    - Numbering and data structures (ISO/TS 17262:2003)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:14042,6259&cs=1515A16ADE55032A00F24FBFD0B4BD669
+docidentifier:
+- content: CEN ISO/TS 17262:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2002-11-25'
+- type: issued
+  at: '2003-06-01'
+- type: announced
+  at: '2003-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO/TS 17262:2003 defines generic numbering and data structures for unambiguous
+    identification of equipment used for Intermodal goods transport. These data are
+    known as Intermodal Goods Transport Numbering and Data Structures.\r\nISO/TS 17262:2003
+    defines data independently of the data carrier. The modelling of data is based
+    on Abstract Syntax Notation One (ASN.1) as defined in ISO/IEC 8824. ISO/TS 17262:2003
+    excludes any physical aspects such as interfaces, dimensions etc. Data that form
+    part of transmission or storage protocols (headers, frame markers and checksums)
+    are excluded.\r\nData defined in ISO/TS 17262:2003 require a system for control
+    and distribution of number series independent of the different AVI/AEI systems.
+    This is required in order to avoid ambiguity and to provide the necessary level
+    of security where appropriate. For this reason the registration authority defined
+    in ENV ISO 14816 applies for ISO/TS 17262:2003.\r\nISO/TS 17262:2003 enables the
+    use of optimised encoding schemes such as ASN.1 Basic Packed Encoding Rules (PER).\r\nISO/TS
+    17262:2003 provides interoperability, not only between simple AVI/AEI and more
+    complex RTTT/TICS functions, but also with pre-existing Standards such as container
+    (ISO 10374). Specifications for protecting against changes, classifying and qualifying
+    security aspects of the data are out of scope of ISO/TS 17262:2003.\r\nISO/TS
+    17262:2003 relates to AVI/AEI units, but not to smaller containers and units being
+    transported. For smaller units (pallet loads, trays, parcels etc.) please refer
+    to ISO/IEC SC 31 standards, ISO 18000 series. The Numbering Structure defined
+    in ISO/TS 17262:2003 is designed to enable combinations with the data definitions
+    from ISO 18000 series. This combination will be covered in CEN ISO/TS 17264 (under
+    preparation).\r\nISO/TS 17262:2003 provides the capability to carry application
+    data, associated with the identification, to be carried as part of the AVI/AEI
+    message. Within ISO/TS 17262:2003 this is provided as a \"black box\" facility.
+    The definition of the structure and contents of such messages are outside the
+    scope of ISO/TS 17262:2003 (examples will be shown in CEN ISO/TS 17264)."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17262:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:33975&cs=19DE1AEA55A824956DD3C96C79C268E30
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17262'

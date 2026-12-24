@@ -1,0 +1,140 @@
+---
+id: CENTS140142015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hybrid mail
+  type: title-main
+- language: en
+  script: Latn
+  content: XML definition of encapsulation of letters for automated postal handling
+  type: title-part
+- language: en
+  script: Latn
+  content: Postal services - Hybrid mail - XML definition of encapsulation of letters
+    for automated postal handling
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:41310,6301&cs=1E5A34F07B116A4A75C0714A562623F95
+docidentifier:
+- content: CEN/TS 14014:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-03-14'
+- type: issued
+  at: '2015-05-06'
+- type: announced
+  at: '2015-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The purpose of this Technical Specification is to define the syntax rules
+    for a data stream for the submission of printing data to a Hybrid Mail operator
+    or between Hybrid Mail operators. The Technical Specification defines a XML Schema
+    Definition (XSD) describing the data stream.\r\nThe description is based upon
+    the XML (eXtended Mark-up Language) definition of rules and semantics for defining
+    an XSD. The purpose of this is to offer a generalised syntax description that
+    can provide seamless integration with a number of existing applications generating
+    data that is liable to be forwarded to or from a Hybrid Mail operator.\r\nThe
+    use of an XSD will ensure that the documents confirm to the standard defined and
+    that the output has the correct syntax. Software manufacturers can use an XSD
+    to program applications that will produce correct outputs.\r\nThis Technical Specification
+    defines the syntax for creating a data stream that will eventually be converted
+    into a deliverable. The overall object (a batch) can be divided into one or more
+    objects that again can be divided into objects. The hierarchy includes bundles
+    that contain a common part and letters. Each object has a number of characteristics
+    attached to it.\r\nThis diagram shows the structure of a HML (Hybrid Mail Language)
+    document: each letter is self-contained (contains all the necessary information
+    to be delivered on a certain destination).\r\nEach letter can have one contact.
+    Each contact can have multiple alternatives for delivery.\r\nThis Technical Specification
+    does not define the specific services offered by local operators (Hybrid Mail
+    operators).\r\nThis Technical Specification does not define the communication
+    method used. It does only define the format of Hybrid Mail as such.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 14014:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:24276&cs=1847114BD067C52266D300C0EEE1A05D5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10646,41310&cs=1FD02FB0F8BF49F4A4586607660F4C643
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:41310&cs=195922EFFB8D05E2222387A9E1E7C2E6F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.240'
+    text: Postal services
+  - code: 35.240.69
+    text: IT applications in postal services
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14014'

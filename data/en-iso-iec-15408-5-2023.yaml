@@ -1,0 +1,124 @@
+---
+id: ENISOIEC1540852023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Evaluation criteria for IT security
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Pre-defined packages of security requirements (ISO/IEC 15408-5:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information security, cybersecurity and privacy protection - Evaluation
+    criteria for IT security - Part 5: Pre-defined packages of security requirements
+    (ISO/IEC 15408-5:2022)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77289,2307986&cs=125F7BE58B68DB470D60C5A5EBF6B83E2
+docidentifier:
+- content: EN ISO/IEC 15408-5:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-11-20'
+- type: issued
+  at: '2023-12-06'
+- type: announced
+  at: '2024-03-31'
+- type: published
+  at: '2024-06-30'
+- type: obsoleted
+  at: '2024-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document provides packages of security assurance and security functional requirements that have been identified as useful in support of common usage by stakeholders.
+    EXAMPLE        Examples of provided packages include the evaluation assurance levels (EAL) and the composed assurance packages (CAPs).
+    This document presents:
+    —    evaluation assurance level (EAL) family of packages that specify pre-defined sets of security assurance components that may be referenced in PPs and STs and which specify appropriate security assurances to be provided during an evaluation of a target of evaluation (TOE);
+    —    composition assurance (CAP) family of packages that specify sets of security assurance components used for specifying appropriate security assurances to be provided during an evaluation of composed TOEs;
+    —    composite product (COMP) package that specifies a set of security assurance components used for specifying appropriate security assurances to be provided during an evaluation of a composite product TOEs;
+    —    protection profile assurance (PPA) family of packages that specify sets of security assurance components used for specifying appropriate security assurances to be provided during a protection profile evaluation;
+    —    security target assurance (STA) family of packages that specify sets of security assurance components used for specifying appropriate security assurances to be provided during a security target evaluation.
+    The users of this document can include consumers, developers, and evaluators of secure IT products.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 15408-5:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:80044&cs=1F7DFB74B921C6D66E3608AF3D62A2A26
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:77289&cs=1485B7EB4E76E3189D496C4577085BA69
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15408'
+    partnumber: '5'

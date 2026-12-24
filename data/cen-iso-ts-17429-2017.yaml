@@ -1,0 +1,179 @@
+---
+id: CENISOTS174292017
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cooperative ITS
+  type: title-main
+- language: en
+  script: Latn
+  content: ITS station facilities for the transfer of information between ITS stations
+    (ISO/TS 17429:2017)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Cooperative ITS - ITS station facilities
+    for the transfer of information between ITS stations (ISO/TS 17429:2017)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:35915,6259&cs=137DBAD1D79EDFA62B07E00EDCE50F08B
+docidentifier:
+- content: CEN ISO/TS 17429:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-09-19'
+- type: issued
+  at: '2017-04-26'
+- type: announced
+  at: '2017-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO/TS 17429:2017 specifies generic mechanisms enabling the exchange of information between ITS stations for applications related to Intelligent Transport Systems. It complies with the ITS station reference architecture (ISO 21217) and defines the following ITS station facilities layer functionalities:
+    -      Communication Profile Handler (CPH);
+    -      Content Subscription Handler (CSH);
+    -      Facilities Services Handler (FSH).
+    These functionalities are used by ITS-S application processes (ITS-S-AP) to communicate with other ITS-S application processes and share information. These functionalities describe
+    -      how lower-layer communication services assigned to a given data flow are applied to the service data units at the various layers in the communication protocol stack (CPH, see 6.2.3),
+    -      how content from data dictionaries can be published and subscribed to by ITS-S application processes (CSH, see 6.2.5),
+    -      how well-known ITS station facilities layer and management services can be applied to application process data units (FSH, see 6.2.4), relieving (ITS-S) application processes from having to implement these services on their own,
+    -      how service access points (SAP) primitives specified in ISO 24102‑3 are used,
+    -      service primitives for the exchange of information between ITS-S application processes and the ITS station facilities layer (FA-SAP), and
+    -      a set of communication requirements and objectives (profiles) using the methods defined in ISO/TS 17423 to select the level of performance (best effort or real-time, etc.), confidence and security (authentication, encryption, etc.) for information exchange between ITS stations, such as data provision, event notification, roadside configuration, map update.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 17429
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:64996&cs=15339474E53AFC862FECD91573894D7B9
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN ISO/TS 17429-3 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:70987&cs=19B628104A237E17AB1AD8BECB5809B8B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN ISO/TS 17429-2 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:70986&cs=15B7CE1ADBC5255E6DE048C9038F9774A
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN ISO/TS 17429-1 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:70985&cs=1C87D7D09628C97619694D285A892E638
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 21217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-21217,35915&cs=1DD99C509A3ADA59ABE00B24038FE84AE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 24102-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-24102-3,35915&cs=1EEB3EDAC0EFE9D75165B81A1D44EA244
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 24102-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-24102-6,35915&cs=1FFF767F50EB097E2FCAF85028D0A53AD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 17419
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-17419,35915&cs=105A0D2F3B56B017A59370ED32827942F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 17423
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-17423,35915&cs=1EB5354A80BA918EC557FDDFE44EE4081
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17429'

@@ -1,0 +1,155 @@
+---
+id: EN61375232015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic railway equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Train communication network (TCN)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-3: TCN communication profile'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic railway equipment - Train communication network (TCN) - Part
+    2-3: TCN communication profile'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:52070,1257173&cs=1006A6E08D8D9F41DF23782264E3D4B17
+docidentifier:
+- content: EN 61375-2-3:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-08-13'
+- type: issued
+  at: '2015-09-11'
+- type: announced
+  at: '2015-11-13'
+- type: published
+  at: '2016-05-13'
+- type: obsoleted
+  at: '2018-08-13'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61375-2-3:2015 specifies rules for the data exchange between consists in trains. The aggregation of these rules defines the TCN communication profile. The objective of the communication profile is to ensure interoperability between consists of the said trains with respect to the exchange of information. For this purpose it defines all items which are necessary for communication interoperability:
+
+    - an architecture with defined train directions related to different train views;
+
+    - a common functional addressing concept;
+
+    - common communication protocol for data exchange between functions;
+
+    - a set of services for train communication control.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61375-2-3:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:80194&cs=1FE8CE9C8B2387D05398055B33D1A6A60
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61375-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61375-1,52070&cs=110096754FA62DB7357C65E5EA08B2357
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61375-2-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61375-2-1,52070&cs=10059BAEDF594A7E8FA1855A6833AF158
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61375-2-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61375-2-5,52070&cs=17E05A56430908E312B5BAD61EF4F0477
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62280
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-62280,52070&cs=1F9FD5055EDD20155194CBC872C7454FF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61375-2-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61375-2-4,52070&cs=13A9EA6DA7DED16416AA43E56AB007983
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61375'
+    partnumber: '2:3'

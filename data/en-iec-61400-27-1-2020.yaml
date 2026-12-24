@@ -1,0 +1,133 @@
+---
+id: ENIEC614002712020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 27-1: Electrical simulation models'
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic models
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 27-1: Electrical simulation models
+    - Generic models'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63681,1258461&cs=1D7F2EE7500833BA8E1B287B7A6AE61BC
+docidentifier:
+- content: EN IEC 61400-27-1:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-09-03'
+- type: issued
+  at: '2020-09-11'
+- type: announced
+  at: '2020-12-03'
+- type: published
+  at: '2021-06-03'
+- type: obsoleted
+  at: '2023-09-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Wind turbines
+      identifier:
+      - type: number
+        content: '88'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61400-27-1:2020 defines standard electrical simulation models for wind turbines and wind power plants. The specified models are time domain positive sequence simulation models, intended to be used in power system and grid stability analyses. The models are applicable for dynamic simulations of short term stability in power systems. This document defines the generic terms and parameters for the electrical simulation models.
+
+    This document specifies electrical simulation models for the generic wind power plant topologies / configurations currently on the market. The wind power plant models include wind turbines, wind power plant control and auxiliary equipment. The wind power plant models are described in a modular way which can be applied for future wind power plant concepts and with different wind turbine concepts.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-27-1:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47372&cs=1957E780AF00924E7921D8A9F37C5D327
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61400-27-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:83100&cs=1B368007861823190B74D28ED7186DB37
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61970-301
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61970-301,63681&cs=1F1CE8B5CE1DCDBC8A3C03CEFFE49D57C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61970-302
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61970-302,63681&cs=1B6D8B530A29A533B4A43D48EB05968F2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61400'
+    partnumber: '27'

@@ -1,0 +1,152 @@
+---
+id: ENISO191642024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Indoor feature model (ISO 19164:2024)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Indoor feature model (ISO 19164:2024)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:74992,6268&cs=1A3AFA35469CF7A1C3666A15E0F68FDE5
+docidentifier:
+- content: EN ISO 19164:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-06-16'
+- type: issued
+  at: '2024-08-28'
+- type: announced
+  at: '2024-11-30'
+- type: published
+  at: '2025-02-28'
+- type: obsoleted
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies a core semantic classification system of essential indoor features to describe indoor environments required commonly in various location-based indoor applications of buildings. The scope includes the following:
+    —     semantic description of indoor features and their attributes;
+    —     feature association between indoor features.
+    The semantic classification system in this document is compatible with the building model defined in existing related standards. Geometric and topological descriptions of indoor features are not considered in this document. This document does not apply to other architectural structures, such as tunnels.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16739-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-16739-1,74992&cs=1B708F012EDA0F9F6BD3D00E9E7377C0A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19103
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19103,74992&cs=14DFE931A8CFFBE364FC67DA8EBB9E9BF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19107
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19107,74992&cs=1688FAAD9BE05B68A6C09EED5C2B42325
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19108
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19108,74992&cs=1D16C94F919E66EFA3488EE7B4B34CDDC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19109
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19109,74992&cs=18110AF205D5AF6231072E24DDB2E294E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19115-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19115-1,74992&cs=1D0AC4459780F94301869B570CBCB5AD6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6707-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-6707-1,74992&cs=1B526776B0CA57B2E4568F98DC8ABC7D7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19164'

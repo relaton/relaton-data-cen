@@ -1,0 +1,162 @@
+---
+id: CENTS154482014
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Open standard interface between image controller and enrichment devices
+    (OCRs, video coding systems, voting systems)
+  type: title-main
+- language: en
+  script: Latn
+  content: Postal services - Open standard interface between image controller and
+    enrichment devices (OCRs, video coding systems, voting systems)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:39267,6301&cs=124D2CCEFE61101F28548B02037AF8152
+docidentifier:
+- content: CEN/TS 15448:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-03-15'
+- type: issued
+  at: '2014-12-03'
+- type: announced
+  at: '2015-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The purpose of this Technical Specification is to define the requirements
+    of the OCR/VCS Standard interface and to convey these requirements in context
+    to the reader.\r\nThis document is arranged under 4 main clauses as described
+    in Figure 1:\r\n-\tUCM (Use Case Model) describes the use cases for the IC/ED
+    Interface using sequence diagrams with messages.\r\n-\tIDD (Interface Design Description)
+    defines the data model for the IC/ED interface.\r\n-\tSDD (System Design Description)
+    defines the mandatory specification of the IC/ED interface in terms of architecture,
+    services and behavioural models. In the Common Part of this clause no middleware
+    or transport layer is specified. The common part of this clause is intended to
+    be middleware-independent.\r\n-\tSDD-TCP/IP, SDD-CORBA, in these specialized clauses.
+    The specifications for 2 compatible transport solutions TCP/IP, CORBA are provided.
+    Further middleware solutions (such as SOAP) can be added when available, provided
+    that they are fully compatible with the Common Part.\r\n\r\nAs shown on Figure
+    2, there are many interfaces from an Enrichment Device to the rest of the system.
+    This document is only concerned with the Mailpiece Processing part of the complete
+    Standard Interface.\r\nThe mailpiece processing is concerned with the passing
+    of a mailpiece to an Enrichment Device for processing.\r\n \r\nFigure 3 depicts
+    the system model of an Enrichment Device. As visible on the figure, an Enrichment
+    Device is one of:\r\n-\tan OCR:\r\na single or a pool of automatic recognition
+    and interpretation engines, which are capable of retrieving information from an
+    image of a mailpiece without human intervention;\r\n-\ta VCS:\r\na single or a
+    pool of video coding desks, which produce results from images of mailpieces; all
+    tasks related to the management of the coders and the coding desks are encapsulated
+    within the VCS system, or are accessible via interfaces which are outside the
+    scope of the interface described within this document;\r\n-\ta Voter:\r\na system
+    which can determine the most appropriate result for a mailpiece using data and/or
+    an image of a mailpiece; typically, a voter determines the most appropriate result
+    from two or more results.\r\nThis document therefore covers the Mailpiece Processing
+    interface between the Image Controller and the Enrichment Devices.\r\nThe document
+    describes the requirements in the case of real-time enrichment: operational mode
+    of an Enrichment Device, where the ED replies within the specified expiration
+    time to the IC; the IC has to keep track of all mailpieces waiting for a reply
+    from an ED. The ED does not keep persistence of mailpieces outside a channel connection
+    with the IC. The ED has to have the processing power available to enrich a mailpiece.
+    There is one and only one response for a mailpiece.\r\nA later version of the
+    document shall describe the case of deferred enrichment: operational mode of an
+    Enrichment Device, where the ED may pre-request mailpieces from the IC. The ED
+    has to keep persistence of the mailpiece to enrich it later and keep the result
+    available for a result request from the IC. There is no response expected by IC
+    from the ED.\r\nThe interface between Image Controller and Image Controller is
+    NOT part of this document.\r\nFurthermore, there may be many IC connected to many
+    ED’s, as shown in the following object model:\r\n \r\nThe submission strategy
+    in case of one IC connected to many ED’s is not part of the interface. It is for
+    optimizing the mail flow in case of identical ED’s, or for defining the order
+    in which different ED’s are activated (cascaded versus parallel submission).\r\nThe
+    submission strategy of the IC shall be part of the specification and certification
+    of the IC, which is not part of this document.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15448:2006/AC:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:28935&cs=1F37CEE5BDE6E5D010F055FFA5BDEEE0F
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15448:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:24270&cs=157B6C2B851D2649BB9FA11A93F3E98A7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:39267&cs=1E916C790E1BBEB8144B7A1CDA061611F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.240'
+    text: Postal services
+  - code: 35.240.69
+    text: IT applications in postal services
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15448'

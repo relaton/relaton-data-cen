@@ -1,0 +1,170 @@
+---
+id: EN1543712009A12022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Axlebox condition monitoring
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Interface and design requirements -- Part 1: Track side equipment and
+    rolling stock axlebox'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Axlebox condition monitoring - Interface and design
+    requirements -- Part 1: Track side equipment and rolling stock axlebox'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76914,6237&cs=19EF170D83A3AD68464D54F995380BA9F
+docidentifier:
+- content: EN 15437-1:2009+A1:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-11-21'
+- type: issued
+  at: '2022-12-21'
+- type: announced
+  at: '2023-03-31'
+- type: published
+  at: '2023-06-30'
+- type: obsoleted
+  at: '2023-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Railway applications
+      identifier:
+      - type: number
+        content: '256'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This part of EN 15437 defines the minimum characteristics for the interface between a trackside Hot Axlebox Detector (HABD) and Rolling Stock (RST) that comply with the European Directives for Interoperability to ensure that the minimum functional requirement of the interface is achieved.
+    The minimum requirements of the interface apply to:
+    a)	Rolling stock conforming to standard European railway gauge, that is 1 435 mm;
+    b)	Rolling stock axles fitted with outboard bearings;
+    NOTE 1	The design of rolling stock axles fitted with inboard bearings should respect the requirements set out in Note 2 of 5.2.
+    c)	Rolling stock with a maximum design speed lower than 250 km/h;
+    NOTE 2	Interoperable rolling stock with a maximum design speed higher than or equal to 250 km/h are mandated to have on-board equipment for axlebox condition monitoring. The requirements for on-board equipment are described in !EN 15437-2:2012+A1:2022.
+    NOTE 3	Interoperable rolling stock with a maximum design speed higher than or equal to 250 km/h are outside the scope of this Part of the standard. However, if such rolling stock are required to be monitored by HABDs their target area should comply with the requirements specified in this standard, except where stated otherwise.
+    d)	Trackside HABDs that are required to monitor rolling stock with a maximum design speed higher than or equal to 250 km/h.
+    The rolling stock requirements of the interface are described in Clause 5 and for the HABD requirements of the interface are described in Clause 6.
+    The scope of this part (part 1) of the standard does not include:
+    -	Hot Wheel (Hot Disc) Detectors (HWDs). However, HWD are often installed in combination with trackside HABD to provide a dual monitoring system. This standard does not prevent the use of such a combination;
+    -	how a HABD measures the temperature and identifies axle box position. This is part of an individual equipment design and not part of the functional requirements of this standard;
+    -	operational requirements for acting on the information reported by the HABD system;
+    -	maintenance requirements for HABD systems.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15437-1:2009/FprA1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:71135&cs=1536D1AB9D99FE5D0E5504D1F9DD9D40C
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15437-1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12978&cs=10BFFF3FE8BE7E8DBF48532761453FAB9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15437-2:2012+A1:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:76915&cs=156AE18DB5F1416DB55B68EBD5E0574C0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-4:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:61985&cs=1F955B4561FB41F2CAFAAAC6223202F5D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50125-3:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:53455&cs=188CF3CDFAF3D101841D2114B4EE6F7E7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62368-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:67625&cs=1B7FB74818D4B91F3CA29217E3B6ED8EA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:76914&cs=1ED4842F8CEBA3B46142EEAC25879AEE8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15437'
+    partnumber: '1'

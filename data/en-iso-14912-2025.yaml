@@ -1,0 +1,130 @@
+---
+id: ENISO149122025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas analysis
+  type: title-intro
+- language: en
+  script: Latn
+  content: Conversion of gas mixture composition data (ISO 14912:2025)
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas analysis - Conversion of gas mixture composition data (ISO 14912:2025)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76596,6219&cs=17334767081151E62931AC2F798811654
+docidentifier:
+- content: EN ISO 14912:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-05-08'
+- type: issued
+  at: '2025-05-21'
+- type: announced
+  at: '2025-08-31'
+- type: published
+  at: '2025-11-30'
+- type: obsoleted
+  at: '2025-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Test gases, test pressures, appliance categories and gas appliance
+          types
+      identifier:
+      - type: number
+        content: '238'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines the following quantities commonly used to express
+    the composition of gas mixtures:\n—     amount fraction and concentration;\n—    
+    mass fraction and concentration;\n—     volume fraction and concentration.\nFor
+    these quantities of composition, this document specifies methods for:\n—     conversion
+    between different quantities; \n—     conversion between different state conditions.\nConversion
+    between different quantities means calculating the value of the content of a specified
+    component in terms of one of the quantities listed above from the value of the
+    same content, at the same pressure and temperature of the gas mixture, given in
+    terms of another of these quantities. Conversion between different state conditions
+    means calculating the value of the content of a specified component, in terms
+    of one of the quantities listed above, under one set of state conditions from
+    the value of the same quantity under another set of state conditions, i.e., pressure
+    and temperature, of the gas mixture. Gas mixture composition can be converted
+    simultaneously between different quantities of composition and different state
+    conditions by combination of the two types of conversion.\nThis document is applicable
+    only to homogeneous and stable gas mixtures. Therefore, any state conditions (pressure
+    and temperature) considered need to be well outside the condensation region of
+    the gas mixture. In addition, volume concentrations can only be used if the component
+    under consideration is completely gaseous, and for the use of volume fractions,
+    all components need to be completely gaseous. Further restrictions of state conditions
+    apply for approximations of compression factors using virial coefficients (see
+    Annex A)."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14912:2006/AC:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:29178&cs=1E7DBA75EEE6AE4F5CB5EC63E0B4F75D5
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14912:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:25704&cs=1EF90682152ABB143A7302901402AE841
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14912'

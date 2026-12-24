@@ -1,0 +1,185 @@
+---
+id: ENIEC6271452022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Engineering data exchange format for use in industrial automation systems
+    engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automation markup language
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Communication'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Engineering data exchange format for use in industrial automation systems
+    engineering - Automation markup language - Part 5: Communication'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72096,1257871&cs=1ADEBF1DE61E9E9E4DE9F1D0B2CD241EB
+docidentifier:
+- content: EN IEC 62714-5:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-04-15'
+- type: issued
+  at: '2022-04-29'
+- type: announced
+  at: '2022-07-15'
+- type: published
+  at: '2023-01-15'
+- type: obsoleted
+  at: '2025-04-15'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "Engineering processes of technical systems and their embedded automation
+    systems have to be executed with increasing efficiency and quality. Especially
+    since the project duration tends to increase as the complexity of the engineered
+    system increases. To solve this problem, the engineering process is more often
+    being executed by exploiting software based engineering tools exchanging engineering
+    information and artefacts along the engineering process related tool chain.\r\nCommunication
+    systems establish an important part of modern technical systems and, especially,
+    of automation systems embedded within them. Following the increasing decentralisation
+    of automation systems and the application of fieldbus and Ethernet technology
+    connecting automation devices and further interacting entities have to fulfil
+    special requirements on communication quality, safety and security. Thus, within
+    the engineering process of modern technical systems, engineering information and
+    artefacts relating to communication systems also have to be exchanged along the
+    engineering process tool chain.\r\nIn each phase of the engineering process of
+    technical systems, communication system related information can be created which
+    can be consumed in later engineering phases. A typical application case is the
+    creation of configuration information for communication components of automation
+    devices including communication addresses and communication package structuring
+    within controller programming devices during the control programming phase and
+    its use in a device configuration tool. Another typical application case is the
+    transmission of communication device configurations to virtual commissioning tools,
+    to documentation tools, or to diagnosis tools.\r\nAt present, the consistent and
+    lossless transfer of communication system engineering information along the complete
+    engineering chain of technical systems is unsolved. While user organisations and
+    companies have provided data exchange formats for parts of the relevant information
+    like FDCML, EDDL, and GSD the above named application cases cannot be covered
+    by a data exchange format. Notably the networking related information describing
+    communication relations and their properties and qualities cannot be modelled
+    by a data exchange format."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62714-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:82699&cs=10500ECEB1DA2BE2B749E24FEA0F80CA0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61131-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61131-3,72096&cs=147214A316702B43C8298427A97C87C34
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62424:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55426&cs=15CA2AB42224EA137904AC08DB536FC85
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61131-10:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64479&cs=1101926D7262EA74F7243FF433340E7C7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62714-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62714-1,72096&cs=12D4FFE3B2C40DA5A7438270AF444EDEA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62714-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62714-4,72096&cs=10B1D7C3852D94163C11A4DC277A0F3B8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 81346 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-81346-SPACE-series,72096&cs=134FED9161A3CB90027D6AA7D1CD8E9ED
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62714'
+    partnumber: '5'

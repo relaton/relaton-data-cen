@@ -1,0 +1,131 @@
+---
+id: ENIEC6197060012021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 600-1: Common Grid Model Exchange Standard (CGMES)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Structure and rules
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    600-1: Common Grid Model Exchange Standard (CGMES) - Structure and rules'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71072,1258723&cs=18FD2C2A46215ABBBD201875F1EDEA692
+docidentifier:
+- content: EN IEC 61970-600-1:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-07-09'
+- type: issued
+  at: '2021-08-06'
+- type: announced
+  at: '2021-10-09'
+- type: published
+  at: '2022-04-09'
+- type: obsoleted
+  at: '2024-07-09'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61970-600-1:2021 covers the definition of Common Grid Model Exchange Standard (CGMES), defines the main rules and application’s requirements to meet business requirements for assembled and merged model to fit relevant business services. This document does not define the business requirements, business processes nor how applications are implemented. This document defines how relevant Common Information Model (CIM) standards work together so that specific business requirements can be resolved.
+
+    It also includes extensions to the Common Information Model (CIM). The current extensions are defined in IEC 61970-301:2020 and will be covered in its future Amendment 1, but additional extensions can be defined in other standards in the IEC 61970-600-series. The extensions can be used to define additional profiles or to expand IEC 61970-450-series or IEC 61968-13 profiles. However, primary CGMES includes additional constraints on existing profiles and validation of assembled and merged models that is based on existing profiles. This can be done by making optional attributes and associations mandatory (required).
+
+    In addition, this document includes the specification of the serialisation that must be supported by referring to an existing standard defined in IEC 61970-550-series, e.g. IEC 61970-552, and making relevant constraints related to it.
+
+    The goal is to achieve interoperability between applications using CGMES in a high-performance environment with combined minimum effort so that relevant business processes are satisfied.
+
+    This first edition cancels and replaces IEC TS 61970-600-1 published in 2017. This edition constitutes a technical revision.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-552:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61199&cs=1DD1B6E9F105731C7B20B1D54206C10FD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61970-301:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:69441&cs=1EAB63841B6A5641E66018A9C13C6877D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61970-302:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62426&cs=1D2E652B32E50B860F5F6B6417EFF87E4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61970'
+    partnumber: '600'

@@ -1,0 +1,118 @@
+---
+id: ENISOIEC270422016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for the analysis and interpretation of digital evidence (ISO/IEC
+    27042:2015)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Guidelines for the analysis
+    and interpretation of digital evidence (ISO/IEC 27042:2015)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:61349,2307986&cs=14B380DC7961FCE1D0DEDD702FF4A764C
+docidentifier:
+- content: EN ISO/IEC 27042:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-06-19'
+- type: issued
+  at: '2016-08-24'
+- type: announced
+  at: '2016-11-30'
+- type: published
+  at: '2017-02-28'
+- type: obsoleted
+  at: '2017-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO/IEC 27042:2015 provides guidance on the analysis and interpretation of digital evidence in a manner which addresses issues of continuity, validity, reproducibility, and repeatability. It encapsulates best practice for selection, design, and implementation of analytical processes and recording sufficient information to allow such processes to be subjected to independent scrutiny when required. It provides guidance on appropriate mechanisms for demonstrating proficiency and competence of the investigative team.
+    Analysis and interpretation of digital evidence can be a complex process. In some circumstances, there can be several methods which could be applied and members of the investigative team will be required to justify their selection of a particular process and show how it is equivalent to another process used by other investigators. In other circumstances, investigators may have to devise new methods for examining digital evidence which has not previously been considered and should be able to show that the method produced is "fit for purpose".
+    Application of a particular method can influence the interpretation of digital evidence processed by that method. The available digital evidence can influence the selection of methods for further analysis of digital evidence which has already been acquired.
+    ISO/IEC 27042:2015 provides a common framework, for the analytical and interpretational elements of information systems security incident handling, which can be used to assist in the implementation of new methods and provide a minimum common standard for digital evidence produced from such activities.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27041
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-27041,61349&cs=1DAC651F453E21B5308B7674DD2D65907
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:61349&cs=12081C9B5435CCAA543EBAED1DCFF41F4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '27042'

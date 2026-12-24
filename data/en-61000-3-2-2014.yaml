@@ -1,0 +1,158 @@
+---
+id: EN61000322014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-2: Limits'
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits for harmonic current emissions (equipment input current ≤ 16 A per
+    phase)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 3-2: Limits - Limits for harmonic
+    current emissions (equipment input current ≤ 16 A per phase)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:54706,1258289&cs=123D13938D31AB8E02421E608BC749F94
+docidentifier:
+- content: EN 61000-3-2:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-06-30'
+- type: issued
+  at: '2014-08-22'
+- type: announced
+  at: '2014-09-30'
+- type: published
+  at: '2015-03-30'
+- type: obsoleted
+  at: '2017-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61000-3-2:2014 deals with the limitation of harmonic currents injected into the public supply system. It specifies limits of harmonic components of the input current which may be produced by equipment tested under specified conditions. It is applicable to electrical and electronic equipment having an input current up to and including 16 A per phase, and intended to be connected to public low voltage distribution systems. Arc welding equipment which is not professional equipment, with input current up to and including 16 A per phase, is included in this standard. Arc welding equipment intended for professional use, as specified in IEC 60974-1, is excluded from this standard and may be subject to installation restrictions as indicated in IEC/TR 61000-3-4 or IEC 61000-3-12. The tests according to this standard are type tests. Test conditions for particular equipment are given in Annex C. For systems with nominal voltages less than 220 V (line-to-neutral), the limits have not yet been considered. This fourth edition cancels and replaces the third edition published in 2005, Amendment 1:2008, Amendment 2:2009 and Corrigendum of August 2009. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - a clarification of the repeatability and reproducibility of measurements;
+
+    - a more accurate specification of the general test conditions for information technology equipment;
+
+    - the addition of optional test conditions for information technology equipment with external power supplies or battery chargers;
+
+    - the addition of a simplified test method for equipment that undergoes minor changes or updates;
+
+    - an update of the test conditions for washing machines;
+
+    - a clarification of the requirements for Class C equipment with active input power ≤ 25 W;
+
+    - an update of the test conditions for audio amplifiers;
+
+    - a clarification of the test conditions for lamps;
+
+    - an update of the test conditions for vacuum cleaners;
+
+    - the addition of test conditions for high pressure cleaners;
+
+    - an update of the test conditions for arc welding equipment;
+
+    - the reclassification of refrigerators and freezers with variable-speed drives into Class D;
+
+    - and the addition of test conditions for refrigerators and freezers.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-2:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47738&cs=13AD6B90ED2B12646464E958894E80933
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-2:2006/A1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48171&cs=1409979418F899E2F4608999E3A558915
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-2:2006/A2:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55448&cs=18691592E5ACCEC6B2DDBBB0D1185F582
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-3-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:63381&cs=1108640B6A771BA6831D905F9871EF9AF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '3:2'

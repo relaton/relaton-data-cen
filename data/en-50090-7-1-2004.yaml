@@ -1,0 +1,123 @@
+---
+id: EN50090712004
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Home and Building Electronic Systems (HBES)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-1: System management'
+  type: title-main
+- language: en
+  script: Latn
+  content: Management procedures
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Home and Building Electronic Systems (HBES) - Part 7-1: System management
+    - Management procedures'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:53183,1258281&cs=1C748AB438889503AC10117028C87B455
+docidentifier:
+- content: EN 50090-7-1:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2003-12-02'
+- type: issued
+  at: '2004-02-24'
+- type: announced
+  at: '2004-06-01'
+- type: published
+  at: '2004-12-01'
+- type: obsoleted
+  at: '2006-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Home and Building Electronic Systems (HBES)
+      identifier:
+      - type: number
+        content: '205'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This international standard establishes general principles for network-
+    and device-management shared by and independent of the installation mode. The
+    goal is to standardize the interaction, between a management client and a management
+    server, that shall lead to the successful configuration of the devices. In this
+    way, these management procedures thus specify the highest level communication
+    requirements between a management client and a management server. These requirements
+    specify:\r\na)\tthe sequence of messages that shall be exchanged between a management
+    client and a management server, and\r\nb)\tthe contents and interpretation of
+    the transported data, and\r\nc)\tthe action to take based on these data (setting
+    internal resources, state machines, physical actions, …), and\r\nd)\tthe error
+    and exception handling.\r\nThe management procedures base on the application layer
+    services.\r\nSome management procedures solely base on the use of one or a sequence
+    of dedicated application layer services to achieve the required goal. For these,
+    the documents EN 50090-4-1 and EN 50090-4-2 provide sufficient information for
+    the underlying mechanisms.\r\nOther management procedures additionally use the
+    application layer services to access internal data in the management server to
+    achieve the required goal. These data are laid down as objects as specified in
+    EN 50090 3 2.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:53183&cs=12380CCD615422BFA0606232141977CF6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50090'
+    partnumber: '7:1'

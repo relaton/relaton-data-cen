@@ -1,0 +1,95 @@
+---
+id: FprCENTS185011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Decomposition of the EUDI Wallet – Part 1: Decomposition of the Solution
+    by Module in the objective of Functional and Security Certifications'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Decomposition of the EUDI Wallet – Part 1: Decomposition of the Solution
+    by Module in the objective of Functional and Security Certifications'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:81429,6205&cs=1023F0F99751D058FBE196F51C9AC09C8
+docidentifier:
+- content: FprCEN/TS 18501-1
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The scope of this TS is a normalized decomposition of the EUDI wallet
+    solution and EUDI wallet provider environment, so as to allow some consistency
+    in the assessment and certification of EUDI wallet solutions and related EUDI
+    Wallet providers.\r\n\r\nFor Part 1, the “Decomposition of the EUDI Wallet Solution
+    in the objective of Functional and Security Certifications” targets to provide:\r\n•\tdescription
+    of a generalized model of the EUDI-wallet-solution (as operated by the holder)\r\n•\tlist
+    all the modules in a normalized way\r\n•\tlist respective functional requirements\r\n•\tlist
+    respective identified legal requirements\r\n•\tlist respective identified risks
+    (for which compensated controls should be present)\r\n\r\nThe list of component-categories
+    considered in this document, is: Wallet FrontEnd modules, Wallet Core modules,
+    Wallet Acquisition modules, Wallet Authentication modules, Wallet Presentation
+    modules, Wallet Security modules, Wallet Interface modules.\r\n\r\nThe list of
+    services-categories considered in this document, is: Wallet Provider Core services,
+    Wallet Provider Cloud Wallet services, Wallet Provider Backend services, PID Issuance
+    Front services (*), PID Issuance Backend services (*).\r\n\r\n(*) while the later
+    are not formally part of the wallet, the regulation provides a clear requirement
+    that a wallet must have an active PID (and else is not a EUDI wallet) + that it
+    needs to properly integration in the national eID scheme, hence proper integration
+    must be part of the reference model."
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

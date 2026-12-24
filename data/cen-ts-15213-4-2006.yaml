@@ -1,0 +1,129 @@
+---
+id: CENTS1521342006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: After-theft systems for the recovery of stolen vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Interface and system requirements for long range communication'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road transport and traffic telematics - After-theft systems for the recovery
+    of stolen vehicles - Part 4: Interface and system requirements for long range
+    communication'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:25519,6259&cs=1B159BFD5B998EBEC9C49C33F12CFEF48
+docidentifier:
+- content: CEN/TS 15213-4:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-09-05'
+- type: issued
+  at: '2006-11-01'
+- type: announced
+  at: '2007-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification specifies the characteristics required to
+    operate the Long Range ATSVR Architecture. \r\nAn ATSVR consists of various elements
+    that communicate and interact through a range of interfaces in accordance with
+    standard procedures and protocols in order to facilitate the recovery of stolen
+    vehicles.  These processes may involve a human operator.\r\nATSVR elements include
+    an OBE installed in the vehicles, a range of Detecting Equipment and one or more
+    System Operating Centres. One or more supporting Infrastructure Networks provide
+    communications to support the ATSVR.  The ATSVR location function may also include
+    one or more supporting Position Reference Sources.  \r\nThe LR systems use an
+    interface that allows the Detection Equipment to operate some ATSVR Functions
+    at distances greater than the direct line of sight. These LR systems are generally
+    operated with ATSVR Location Functions using long-range communications.\r\nThis
+    Technical Specification permits existing proprietary systems to operate using
+    these interface specifications at ATSVR application level.\r\nThe main subject
+    areas are:\r\n\tDefinition of classes and categories.\r\n\tInteroperability and
+    compatibility of systems at:\r\n\tFunctional level;\r\n\tInformation level;\r\n\tPerformance
+    level;\r\n\tIdentification of communications supporting infrastructures.\r\n\tSpecification
+    of compatible interfaces for ATSVR applications.\r\n\tRestriction of specifications
+    to:\r\n\tApplication level;\r\n\tOperating level;\r\n\tUser level.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15213-4:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38488&cs=1132484238D70048595562EB21E96AADA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:25519&cs=159FC5B2F7B8A0F6A3F00AC9EA51EDD32
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15213'
+    partnumber: '4'

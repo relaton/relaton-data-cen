@@ -1,0 +1,141 @@
+---
+id: EN1660260132015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for the use of COTS components
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Requirements for the use of COTS components
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:41483,887985&cs=15CD3B5E78977274072C731AD2F5C2E09
+docidentifier:
+- content: EN 16602-60-13:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-11-16'
+- type: issued
+  at: '2015-08-12'
+- type: announced
+  at: '2015-11-30'
+- type: published
+  at: '2016-02-29'
+- type: obsoleted
+  at: '2016-02-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard defines the requirements for selection, control, procurement
+    and usage of EEE commercial components for space projects. \rThis standard is
+    applicable to commercial encapsulated active monolithic parts (integrated circuits
+    and discrete):\r•\tdiodes\r•\tmicrowave diodes\r•\tintegrated circuits\r•\tmicrowave
+    integrated circuits (MMIC)\r•\ttransistors\r•\tmicrowave transistors\rThis standard
+    is not applicable to the commercial parts from the following families:\r•\tcapacitors\r•\tconnectors\r•\tcrystals\r•\tfilters\r•\tfuses\r•\theaters\r•\tinductors\r•\tmicrowave
+    passive parts\r•\toscillators\r•\trelays\r•\tresistors\r•\tswitches\r•\tthermistors\r•\ttransformers\r•\tcables
+    & wires\r•\thybrids\r•\tsurface acoustic waves (SAW)\r•\tcharge coupled devices
+    (CCD)\r•\tactive pixel sensors (APS)\rIn addition, the following families of EEE
+    components are not addressed by the present ECSS standard but it can be used as
+    guideline and revisited on case/case basis:\r•\tphotodiodes\r•\tlight emitting
+    diodes (LED)\r•\tphototransistors\r•\topto-couplers\r•\tlaser diodes\rIn line
+    with ECSS-Q-ST-60, this standard differentiates between three classes of components
+    through three different sets of standardization requirements (clauses) to be met.\rThe
+    three classes provide for three levels of trade-off between assurance and risk.
+    The highest assurance and lowest risk is provided by class 1 and the lowest assurance
+    and highest risk by class 3. Procurement costs are typically highest for class
+    1 and lowest for class 3. Mitigation and other engineering measures can decrease
+    the total cost of ownership differences between the three classes. The project
+    objectives, definition and constraints determine which class or classes of components
+    are appropriate to be utilised within the system and subsystems.\ra.\tClass 1
+    components are described in Clause 4 \rb.\tClass 2 components are described in
+    Clause 5\rc.\tClass 3 components are described in Clause 6\rAnnex G includes a
+    diagram that summarizes the difference between these three classes for evaluation,
+    screening and lot acceptance.\rThe requirements of this document are applicable
+    to all parties involved at all levels in the integration of EEE commercial components
+    into space segment hardware and launchers.\rFor easy tailoring and implementation
+    of the requirements into a Requirement Management Tool, and for direct traceability
+    to ECSS-Q-ST-60, requirements in this standards have been written in the way of
+    a ECSS Applicability Requirement Matrix (EARM), as defined in Annex A of ECSS-S-ST-00
+    “ECSS system – Description, implementation and general requirements”.\rThis standard
+    may be tailored for the specific characteristics and constrains of a space project
+    in conformance with ECSS-S-ST-00.\r"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-60-13:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:73860&cs=1EBA7194CEF366D0BA08E6D11D43B7662
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:41483&cs=1A29FB7E6102589B1F2EC687FBD55954A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16602'
+    partnumber: '60:13'

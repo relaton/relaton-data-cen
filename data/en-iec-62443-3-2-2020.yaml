@@ -1,0 +1,115 @@
+---
+id: ENIEC62443322020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security for industrial automation and control systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-2: Security risk assessment for system design'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Security for industrial automation and control systems - Part 3-2: Security
+    risk assessment for system design'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65827,1257871&cs=151C42CB5BC49F8590D7370844A42F431
+docidentifier:
+- content: EN IEC 62443-3-2:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-29'
+- type: issued
+  at: '2020-08-28'
+- type: announced
+  at: '2020-10-29'
+- type: published
+  at: '2021-04-29'
+- type: obsoleted
+  at: '2023-07-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62443-3-2:2020(E) establishes requirements for:
+
+    • defining a system under consideration (SUC) for an industrial automation and control system (IACS);
+
+    • partitioning the SUC into zones and conduits;
+
+    • assessing risk for each zone and conduit;
+
+    • establishing the target security level (SL-T) for each zone and conduit; and
+
+    • documenting the security requirements.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-3-3:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:66556&cs=1BADC469A95C90365461A33FF47C6B770
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62443'
+    partnumber: '3'

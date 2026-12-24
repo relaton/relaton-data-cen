@@ -1,0 +1,115 @@
+---
+id: ENIEC60512990022019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electrical and electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 99-002: Endurance test schedules -- Test 99b: Test schedule for unmating
+    under electrical load'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electrical and electronic equipment - Tests and measurements
+    - Part 99-002: Endurance test schedules -- Test 99b: Test schedule for unmating
+    under electrical load'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63813,1258221&cs=1097B5228527930553897371644BB1205
+docidentifier:
+- content: EN IEC 60512-99-002:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-04-12'
+- type: issued
+  at: '2019-04-19'
+- type: announced
+  at: '2019-07-12'
+- type: published
+  at: '2020-01-12'
+- type: obsoleted
+  at: '2022-04-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical connectors
+      identifier:
+      - type: number
+        content: 48B
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 60512 is used for testing connectors within the scope
+    of SC 48B that are used in twisted pair communication cabling with remote power,
+    such as ISO/IEC 11801 Class D (or better), balanced cabling in support of IEEE
+    Std 802.3bt, (PoE Plus - Power over Ethernet Plus).\r\nThe object of this document
+    is to detail a test schedule to determine the ability of pairs of connectors to
+    withstand a sequence of tests with a total of 100 engagements and separations.
+    The electrical current is passed through the connectors during the separation
+    (unmating) step only, in accordance with IEC 60512-9-3."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60512-99-002:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:73257&cs=11FE633DBB50267737455EF63EB7F3A1F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60512'
+    partnumber: '99'

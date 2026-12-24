@@ -1,0 +1,153 @@
+---
+id: ENIEC621534152021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metallic cables and other passive components test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-15: Electromagnetic compatibility (EMC)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for measuring transfer impedance and screening attenuation
+    -- or coupling attenuation with triaxial cell
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Metallic cables and other passive components test methods - Part 4-15:
+    Electromagnetic compatibility (EMC) - Test method for measuring transfer impedance
+    and screening attenuation -- or coupling attenuation with triaxial cell'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68567,1257241&cs=1BA12D6009095E6F54EC0EC23D2EC8078
+docidentifier:
+- content: EN IEC 62153-4-15:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-09-07'
+- type: issued
+  at: '2021-09-17'
+- type: announced
+  at: '2021-12-07'
+- type: published
+  at: '2022-06-07'
+- type: obsoleted
+  at: '2024-09-07'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication cables
+      identifier:
+      - type: number
+        content: 46X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62153-4-15:2021 is available as IEC 62153-4-15:2021 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 62153-4-15:2021 specifies the procedures for measuring with triaxial cell the transfer impedance, screening attenuation or the coupling attenuation of connectors, cable assemblies and components, for example accessories for analogue and digital transmission systems, and equipment for communication networks and cabling. This second edition cancels and replaces the first edition published in 2015.This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) measurement of coupling attenuation of balanced connectors, assemblies and components with balun and balunless added;
+
+    b) application of a test adapter was added;
+
+    c) application of a moveable shorting plane;
+
+    d) application of the triaxial "absorber" cell;
+
+    e) correction of test results in the case that the receiver input impedance R is higher than the characteristic impedance of the outer circuit Z2.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62153-4-16
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62153-4-16,68567&cs=149E9BDE7BA8EFCEA391FB978736DDCC5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62153-4-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62153-4-7,68567&cs=1FB6729D02871727F6F96F2E1F62F7257
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62153-4-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-62153-4-11,68567&cs=1C3A1216FC62441E18D05BE58896B9004
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62153-4-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-62153-4-3,68567&cs=13D2B23550CC50D0F0FF1358A8F02E3E3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62153-4-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-62153-4-4,68567&cs=17B0794E966EED76CF0F0894B8432EB60
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.10
+    text: Emission
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62153'
+    partnumber: '4'

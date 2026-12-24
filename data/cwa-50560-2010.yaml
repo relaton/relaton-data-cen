@@ -1,0 +1,145 @@
+---
+id: CWA505602010
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interoperability framework requirements specification for service to the
+    home (IFRS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Interoperability framework requirements specification for service to the
+    home (IFRS)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58367,1258719&cs=1E38EA44E31E826ED70E3BBF64337413B
+docidentifier:
+- content: CWA 50560:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+  at: '2010-06-11'
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Interoperability framework requirements specification for services
+          to the home (IFRS)
+      identifier:
+      - type: number
+        content: '04'
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This CWA contains a specification of an Interoperability Requirements
+    Framework, specifying seven levels of interoperability, based on four groups of
+    interoperability steps specified by five types of interaction, plus a methodology
+    based on conformance clauses for satisfying requirements related to the claimed
+    level of interoperability of devices installed in a Home and Building Electronic
+    System (HBES, HES). It is applicable to installations of a single type of HBES,
+    or that interconnect two or more dissimilar HBESs. Within a HBES of a single type
+    any of its capabilities for service, applications and connectivity topology can
+    be used. Interconnection technologies used to interconnect dissimilar HBES are
+    similarly unconstrained. For applicable installations, the scope of its provisions
+    applies to: the connection of devices to the various communications services to
+    enable them to communicate end-to-end across internetworked media; the processes
+    of discovery by which devices find out about each other and configuration to associate
+    them with each other; and the generic aspects of application operation; and management.
+    This CWA is not applicable to the interoperability required between devices to
+    implement specific applications, such as heating or lighting control, energy management,
+    or entertainment. The interoperability requirements defined in this CWA are necessary
+    for such application interoperability but not sufficient. This CWA does not define
+    how measurements are made; nor the algorithms that receive, process and respond
+    to them; nor the interaction between users, service providers, and the HBES application(s).
+    This is the responsibility of experts and organisations that specialise in particular
+    application domains. The users of the CWA will be installers, system integrators,
+    application designers and service providers of HBES applications and services.
+    It will allow them to select devices and their functionality, including end-points
+    and gateways and software applications hosted in them, that may be deployed in
+    customer premises. Given specific application functional requirements, which are,
+    as noted above, themselves a separate, vertical, collection of interoperability
+    rules, the CWA will allow its users to select specific products consistent with
+    their application objectives. Products can be substituted for each other with
+    expectations that the system and its applications will continue to perform their
+    specified function being set by the level of interoperability that is claimed.
+    The CWA is applied by completion by its implementer of PICS proformas and related
+    PIXIT proformas for a device. The PICS/PIXIT method was standardized by ISO/JTC1/SC21
+    as part of the means by which conformance was claimed to the protocols and services
+    of the Open Systems Interconnection (OSI) family of standards, and has been refined
+    by ETSI subsequently. Consistent with the CWA, the proformas represent a voluntary
+    disclosure of information. Their status and acceptability will be enhanced by
+    a certification issued by a test house that has verified the interoperability
+    claims that the PICS contains. The PIXIT provides information to the test house
+    to instruct testers on test configuration and any extra information required to
+    place the device in the correct state for individual claims to be verified. Devices
+    and services interacting to form new applications across application and system
+    domains may result in multiple applications or services requiring access and control
+    of individual devices and objects in the premises. Clusters of applications will
+    intersect and will have to coexist. Therefore this CWA will address the requirements
+    for safety, security and priority of access and control. (...)'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 50560:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55413&cs=15C589AE0DF9A9C94A20D6CA07B78D139
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:58367&cs=129969B4C2317267F3A33BC250E60FA54
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50560'

@@ -1,0 +1,215 @@
+---
+id: EN1375712021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Data exchange'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters - Part 1: Data exchange'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:65216,6275&cs=16E58A570A406DB593A8D6CA5294A9746
+docidentifier:
+- content: EN 13757-1:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-08-16'
+- type: issued
+  at: '2021-12-01'
+- type: announced
+  at: '2022-03-31'
+- type: published
+  at: '2022-06-30'
+- type: obsoleted
+  at: '2022-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication systems for meters
+      identifier:
+      - type: number
+        content: '294'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    This document specifies data exchange and communications for meters in a generic way.
+    This document establishes a protocol specification for the Application Layer for meters and establishes several protocols for meter communications which can be applied depending on the application being fulfilled.
+    This document also specifies the overall structure of the Object Identification System (OBIS) and the mapping of all commonly used data items in metering equipment to their identification codes.
+    NOTE	Electricity meters are not covered by this document, as the standardization of remote readout of electricity meters is a task for CENELEC/IEC.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:34339&cs=1F53C541D9CB6378CB5B389D08A43F0EC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-5:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:36150&cs=19607FBF437E6F0AB4A42DA8FCC17975B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-13757-6,65216&cs=1687417CC8A54563E61D44FDAD02460F9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60870-5-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60870-5-2,65216&cs=132E0CFBE99B2BF941378C666D034059E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-21:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:53308&cs=18FFE08166F72CA7F4AF3386E6BB2B341
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-3-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62056-3-1,65216&cs=1379888A3117B37AC8D4210C6A2F32B6A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-4-7:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:50136&cs=11E03DFCB2182868BE9EE84342A6DB442
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-42
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62056-42,65216&cs=1BEA305F25D19F8355349331541545BFD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-46:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:48531&cs=12CF66ED894F2B80E5813C16622904244
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-5-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62056-5-3,65216&cs=10F2852F928C0C15533C6B137941EF2B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-6-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:62352&cs=19CB91C1FC2B48D8C1BCEFF15A29FB742
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-9-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62056-9-7,65216&cs=194DE6E9AB949BB76DD222DEFE91DEC8A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-T V.250
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-T-SPACE-V.250,65216&cs=1B75789F34FA16BD168FFC3EC6D52F7C3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:65216&cs=1CF0051A87065806EC50303958B23A370
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.70
+    text: Application layer
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13757'
+    partnumber: '1'

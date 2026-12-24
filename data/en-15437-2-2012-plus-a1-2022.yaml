@@ -1,0 +1,201 @@
+---
+id: EN1543722012A12022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Axlebox condition monitoring
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Interface and design requirements -- Part 2: Performance and design requirements
+    of on-board systems for temperature monitoring'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Axlebox condition monitoring - Interface and design
+    requirements -- Part 2: Performance and design requirements of on-board systems
+    for temperature monitoring'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76915,6237&cs=1E93559938614586B4ED0650A7376F872
+docidentifier:
+- content: EN 15437-2:2012+A1:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-11-21'
+- type: issued
+  at: '2022-12-21'
+- type: announced
+  at: '2023-03-31'
+- type: published
+  at: '2023-06-30'
+- type: obsoleted
+  at: '2023-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Railway applications
+      identifier:
+      - type: number
+        content: '256'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This European Standard defines the minimum performance requirements of on-board monitoring systems for axlebox condition monitoring by means of temperature measurements.
+    This European Standard refers to temperature monitoring of the axlebox. However, the design may be such that the rolling bearing itself is monitored directly.
+    The requirements of this European Standard are intended to apply equally to basic monitoring systems for monitoring the axlebox temperature through to more technically complex systems that may employ a combination of mechatronics.
+    To ensure the compatibility of monitoring systems and the effective monitoring functions, this European Standard defines the requirements in the following areas:
+    -	equipment and characteristics;
+    -	monitoring performance;
+    -	operation and interface.
+    This part of EN 15437 does not include:
+    -	systems that do not give an indication to the driver;
+    -	how an on-board monitoring system is structured and how it measures the temperature and identifies axlebox position. This is considered part of equipment design and not part of the functional requirements set out in this standard;
+    -	operational requirements for acting on the information reported by the on-board monitoring system;
+    -	operational requirements for conflict of information between trackside monitoring systems and on-board monitoring systems;
+    -	maintenance requirements for on-board temperature monitoring systems.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15437-2:2012/FprA1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:71150&cs=129AB89AD87CBB58D37E08BB933DD924C
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15437-2:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:26947&cs=19175D7F6221CC3A81594728489F3F26D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:61981&cs=121BBAC113B8850B889A0AE2F91157076
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-3-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:61982&cs=109F07F6AE54EEFD5E0F637BD080703E9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-3-2:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:61983&cs=1D140E501E79698BE86BDBDA3E3ECE5A8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50125-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:58169&cs=10BBA97DCDE20823677F801970150277C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50126-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:60236&cs=1D7A82C67DC7096E10125060140C75F38
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50129:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:60242&cs=1805A643EEF59E366CEF81981F4D1EEF5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61373:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:55991&cs=1C7EE5D6728DFDBA2F6A9103D3994DCBF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61508-SPACE-series,76915&cs=1590BD38AFFAAD3CCE6E0B0EC683FE231
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:76915&cs=1BF4BB3726D209497F11555DF0836B5AD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15437'
+    partnumber: '2'

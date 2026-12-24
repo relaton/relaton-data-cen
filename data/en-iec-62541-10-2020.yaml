@@ -1,0 +1,156 @@
+---
+id: ENIEC62541102020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC Unified Architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Programs'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC Unified Architecture - Part 10: Programs'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67648,1257871&cs=1D21CA660CC51F98259F4FDD3F317FD27
+docidentifier:
+- content: EN IEC 62541-10:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-08-11'
+- type: issued
+  at: '2020-09-04'
+- type: announced
+  at: '2020-11-11'
+- type: published
+  at: '2021-05-11'
+- type: obsoleted
+  at: '2023-08-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62541-10:2020 is available as IEC 62541-10:2020 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 62541-10:2020 defines the information model associated with Programs in the OPC Unified Architecture. This includes the description of the NodeClasses, standard Properties, Methods and Events and associated behaviour and information for Programs. The complete Address Space model including all NodeClasses and Attributes is specified in IEC 62541-3. The Services such as those used to invoke the Methods used to manage Programs are specified in IEC 62541 4. This third edition cancels and replaces the second edition published in 2015. This edition includes several clarifications and in addition the following significant technical changes with respect to the previous edition:
+
+    a) Changed ProgramType to ProgramStateMachineType. This is in line with the NodeSet (and thus implementations). In ProgramDiagnosticDataType: changed the definition of lastInputArguments and lastOutputArguments and added two additional fields for the argument values. Also changed StatusResult into StatusCode. Created new version of the type to ProgramDiagnostic2DataType.
+
+    b) Changed Optional modelling rule to OptionalPlaceHolder for Program control Methods. Following the clarification in IEC 62541-3, this now allows subtypes (or instances) to add arguments.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-10:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42079&cs=1B30136DF36A1C5B7293CC0B0B920AE2B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-10:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:77448&cs=14A0F971297F291A3D8DEC2D34C4BA3B4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 62541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTR-SPACE-62541-1,67648&cs=18B5F852432C0961CB32EAEB2429A4C0A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-3,67648&cs=1BE951A82D2F05E610295BA57D8508D90
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,67648&cs=181D30CE8C5E49E2AB7CD8D3B40D55575
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-5,67648&cs=13D1EE251784CDB594EB1176A988FEE32
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-7,67648&cs=1103A6B9E9AE8D51D0E7A39EA6DAA65B2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '10'

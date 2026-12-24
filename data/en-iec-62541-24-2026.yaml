@@ -1,0 +1,146 @@
+---
+id: ENIEC62541242026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 24: Scheduler'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 24: Scheduler'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:78077,1257871&cs=1856D52CED8C9389B78A5E0C5EBCF75E3
+docidentifier:
+- content: EN IEC 62541-24:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-02-12'
+- type: issued
+  at: '2026-02-20'
+- type: announced
+  at: '2026-08-31'
+- type: published
+  at: '2027-02-28'
+- type: obsoleted
+  at: '2029-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62541-24:2026 specifies an OPC UA information model to expose information, at what dates and times specific actions are executed by the OPC UA Server. Those schedules can optionally also be manipulated via the information model.
+
+    The schedule defines on which dates they are active, and can also reference global calendars representing specific dates, for example public holidays. In addition, the schedule defines times and actions that will be executed at that time. The model defines writing Variables and calling Methods but can be extended to other actions as well.
+
+    The NamespaceUri for all NodeIds defined in this document is defined in Annex A.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-1,78077&cs=133EEFBA17912BA51C1A9E458DA2A676C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-3,78077&cs=16BA62F115FC3A406CEB9051062463B2A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,78077&cs=15EB47C95A593476AFB65484A74A5F896
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-5,78077&cs=18F1675FB04CB743C332C84F2EFA54B58
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-6,78077&cs=134F0D8F6147BA30DA7D569F527B4CAE1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-7,78077&cs=1CBF7C90078FEA11AE36BB28DF872CBF7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '24'

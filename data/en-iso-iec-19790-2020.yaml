@@ -1,0 +1,120 @@
+---
+id: ENISOIEC197902020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Security requirements for cryptographic modules (ISO/IEC 19790:2012, including
+    corrected version 2015-12)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Security requirements for
+    cryptographic modules (ISO/IEC 19790:2012, including corrected version 2015-12)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69303,2307986&cs=138C9B3EFD8880FDCB5D6F0F508A0243C
+docidentifier:
+- content: EN ISO/IEC 19790:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-03-02'
+- type: issued
+  at: '2020-03-18'
+- type: announced
+  at: '2020-06-30'
+- type: published
+  at: '2020-09-30'
+- type: obsoleted
+  at: '2020-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "\uFEFFISO/IEC 19790:2012 the security requirements for a cryptographic
+    module utilised within a security system protecting sensitive information in computer
+    and telecommunication systems.  This International Standard defines four security
+    levels for cryptographic modules to provide for a wide spectrum of data sensitivity
+    (e.g. low value administrative data, million dollar funds transfers, life protecting
+    data, personal identity information, and sensitive information used by government)
+    and a diversity of application environments (e.g. a guarded facility, an office,
+    removable media, and a completely unprotected location).  This International Standard
+    specifies four security levels for each of 11 requirement areas with each security
+    level increasing security over the preceding level.\nISO/IEC 19790:2012 specifies
+    security requirements specifically intended to maintain the security provided
+    by a cryptographic module and compliance with this International Standard is not
+    sufficient to ensure that a particular module is secure or that the security provided
+    by the module is sufficient and acceptable to the owner of the information that
+    is being protected."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:69303&cs=1F933B1894F56B2069118C73DFE6EC88B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19790'

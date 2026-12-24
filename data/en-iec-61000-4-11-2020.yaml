@@ -1,0 +1,127 @@
+---
+id: ENIEC610004112020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-11: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Voltage dips, short interruptions and voltage variations immunity tests
+    for equipment with input current up to 16 A per phase
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-11: Testing and measurement
+    techniques - Voltage dips, short interruptions and voltage variations immunity
+    tests for equipment with input current up to 16 A per phase'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67797,1258289&cs=1EE5C14DF7C0FF2795D9EC150247D0160
+docidentifier:
+- content: EN IEC 61000-4-11:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-03-03'
+- type: issued
+  at: '2020-03-27'
+- type: announced
+  at: '2020-06-03'
+- type: published
+  at: '2020-12-03'
+- type: obsoleted
+  at: '2023-03-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61000-4-11:2020 is available as IEC 61000-4-11:2020 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 61000-4-11:2020 defines the immunity test methods and range of preferred test levels for electrical and electronic equipment connected to low-voltage power supply networks for voltage dips, short interruptions, and voltage variations. This document applies to electrical and electronic equipment having a rated input current not exceeding 16 A per phase, for connection to 50 Hz or 60 Hz AC networks. It does not apply to electrical and electronic equipment for connection to 400 Hz AC networks. Tests for these networks will be covered by future IEC documents. The object of this document is to establish a common reference for evaluating the immunity of electrical and electronic equipment when subjected to voltage dips, short interruptions and voltage variations.
+
+    NOTE 1 Voltage fluctuation immunity tests are covered by IEC 61000-4-14. The test method documented in this document describes a consistent method to assess the immunity of equipment or a system against a defined phenomenon.
+
+    NOTE 2 As described in IEC Guide 107, this is a basic EMC publication for use by product committees of the IEC. As also stated in Guide 107, the IEC product committees are responsible for determining whether this immunity test standard should be applied or not, and, if applied, they are responsible for defining the appropriate test levels. Technical committee 77 and its sub-committees are prepared to co-operate with product committees in the evaluation of the value of particular immunity tests for their products. This third edition cancels and replaces the second edition published in 2004 and Amendment 1:2017. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - rise time and fall time of transients are now defined terms in Clause 3;
+
+    - the origin of voltage dips and short interruptions is now stated in Clause 4.
+
+    Keywords: immunity test methods, low-voltage power supply networks
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-11:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53687&cs=1B336ADEC54FD0F76A2AE3BB26AD1FCE1
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-11:2004/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:62414&cs=148E8B66E73CF867446FDA42AF20D4DE5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '4'

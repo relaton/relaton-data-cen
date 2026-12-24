@@ -1,0 +1,156 @@
+---
+id: CENTS1615712011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: DATEX II data exchange specifications for traffic management and information
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Context and framework'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - DATEX II data exchange specifications
+    for traffic management and information - Part 1: Context and framework'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:31061,6259&cs=163C0A8F6651F5AFAF985D51B24FC13DA
+docidentifier:
+- content: CEN/TS 16157-1:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-04-10'
+- type: issued
+  at: '2011-10-05'
+- type: announced
+  at: '2012-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification (CEN/TS 16157-1) specifies and defines component
+    facets required to support the exchange and shared use of data and information
+    in the field of traffic and travel.\r\nThe component facets include the framework
+    and context for exchanges, the modelling approach, data content, data structure
+    and relationships, communications specification.\r\nThis Technical Specification
+    is applicable to: \r\n-\ttraffic and travel information which is of relevance
+    to road networks (non urban and urban);\r\n-\tpublic transport information that
+    is of direct relevance to the use of a road network (e.g. road link via train
+    or ferry service).\r\nThis Technical Specification establishes specifications
+    for data exchange between any two instances of the following actors:\r\n-\tTraffic
+    Information Centres (TICs);\r\n-\tTraffic Control Centres (TCCs);\r\n-\tService
+    Providers (SPs).\r\nUse of this Technical Specification may be applicable for
+    use by other actors.\r\nThis Technical Specification covers, at least, the following
+    types of informational content:\r\n-\troad traffic event information - planned
+    and unplanned occurrences both on the road network and in the surrounding environment;\r\n-\toperator
+    initiated actions;\r\n-\troad traffic measurement data, status data, and travel
+    time data;\r\n-\ttravel information relevant to road users, including weather
+    and environmental information;\r\n-\troad traffic management information and information
+    and advice relating to use of the road network.\r\nThis part of CEN/TS 16157 specifies
+    the DATEX II framework of all parts of this Technical Specification, the context
+    of use and the modelling approach taken and used throughout these Technical Specifications.
+    This approach is described using formal methods and provides the mandatory reference
+    framework for all other parts.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 13777:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14026&cs=1FAAD8E1E572ED54A23F738D88EBCDF05
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 13106:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14074&cs=1E5800152479DCE5BD5B86B93363CFDE0
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16157-7:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:62524&cs=19D79907B76A840D7C3B2AE464B4FB1FF
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16157-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:62523&cs=1F91762406CB9B509E633BB60A7478B4F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:31061&cs=1955FE61ED7D644D3E4E455C5A58B507F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16157'
+    partnumber: '1'

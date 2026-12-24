@@ -1,0 +1,127 @@
+---
+id: ENISO174192025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Globally unique identification (ISO 17419:2025)
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Globally unique identification (ISO 17419:2025)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78995,6259&cs=1639A5C59F5BAF7B6A72363E94E057E5E
+docidentifier:
+- content: EN ISO 17419:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-12-19'
+- type: issued
+  at: '2025-06-04'
+- type: announced
+  at: '2025-09-30'
+- type: published
+  at: '2025-12-31'
+- type: obsoleted
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document:
+    —    describes and specifies globally unique addresses and identifiers (ITS-S object identifiers) that are both internal and external to ITS stations and are used for ITS station management;
+    —    describes how ITS-S object identifiers and related technical parameters are used for classification, registration and management of ITS applications and ITS application classes;
+    —    describes how ITS-S object identifiers are used in the ITS communication protocol stack;
+    —    introduces an organizational framework for registration and management of ITS-S objects;
+    —    defines and specifies management procedures at a high functional level;
+    —    specifies an ASN.1 module for the identifiers, addresses and registry records identified in this document; and
+    —    specifies an ASN.1 module for a C-ITS data dictionary containing ASN.1 type definitions of general interest.
+    This document is based on the architecture of an ITS station specified in ISO 21217 as a bounded secured managed domain (BSMD).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17419:2018/A1:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:77362&cs=101FD3186453C2AEF48CD8B9BBCD69D04
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17419:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61594&cs=1A7A14C36385BF74F1DF56D0AC6CFB028
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 21217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-21217,78995&cs=13176EB0D149BF8F30FC84490741A13AB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17419'

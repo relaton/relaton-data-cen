@@ -1,0 +1,217 @@
+---
+id: ENISO192992020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security framework (ISO 19299:2020)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Security framework (ISO 19299:2020)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69611,6259&cs=16C325AB920B9B1432DB104466B4EBE0B
+docidentifier:
+- content: EN ISO 19299:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-08-10'
+- type: issued
+  at: '2020-09-09'
+- type: announced
+  at: '2020-12-31'
+- type: published
+  at: '2021-03-31'
+- type: obsoleted
+  at: '2021-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines an information security framework for all organizational and technical entities of an EFC scheme and for the related interfaces, based on the system architecture defined in ISO 17573-1. The security framework describes a set of security requirements and associated security measures.
+    Annex D contains a list of potential threats to EFC systems and a possible relation to the defined security requirements. These threats can be used for a threat analysis to identify the relevant security requirements for an EFC system.
+    The relevant security measures to secure EFC systems can then be derived from the identified security requirements.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 19299:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40745&cs=1B127002535EBBD15D17D3A9C199053CA
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 19299 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84243&cs=17BF76055CBC30D652F442D11789E3DD8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16702-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-16702-1,69611&cs=1F9DF091AFFEDBDDDB4DD014F283FD454
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 12813
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-12813,69611&cs=1F9D0EED751B0BE4F708C6C38A92D5D10
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 12855
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-12855,69611&cs=14245CF4C783AEC391672BE73C09B53BC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13141
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-13141,69611&cs=14B6E0EFD02D7FA15CAB819C6C201C95F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14906
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14906,69611&cs=129EC5799F64F3065CCA0283C8467BD7D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17575-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17575-1,69611&cs=1AA753692E34AFECE21A49C6BE6592083
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 2859-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-2859-1,69611&cs=10451296CC9500B184719769EB740FC34
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 18031
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-18031,69611&cs=1B6CC28D36D02CBB5760259A2EF394374
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 18033-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-18033-2,69611&cs=144F6FF8A6378DFB7DD5950DB1EB3AFAB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19790
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19790,69611&cs=15284C8218AF76A2420A7FD7E35705BEC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7816-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7816-3,69611&cs=1A2F0611ECAF96F8197B6577915D3C529
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-1,69611&cs=1024E4CB97F7DD80F5B5266DFF8A471B6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 17573-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-17573-2,69611&cs=13F7BBD55B77E0FCD4EF3E0384C4B612F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19299'

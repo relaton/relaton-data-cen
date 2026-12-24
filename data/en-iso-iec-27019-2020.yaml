@@ -1,0 +1,129 @@
+---
+id: ENISOIEC270192020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Information security controls for the energy utility industry (ISO/IEC
+    27019:2017, Corrected version 2019-08)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Information security controls
+    for the energy utility industry (ISO/IEC 27019:2017, Corrected version 2019-08)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69309,2307986&cs=1A8D780922E9AAF39FE6E1FBF0F5636CD
+docidentifier:
+- content: EN ISO/IEC 27019:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-03-02'
+- type: issued
+  at: '2020-03-18'
+- type: announced
+  at: '2020-06-30'
+- type: published
+  at: '2020-09-30'
+- type: obsoleted
+  at: '2020-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO/IEC 27019:2017 provides guidance based on ISO/IEC 27002:2013 applied to process control systems used by the energy utility industry for controlling and monitoring the production or generation, transmission, storage and distribution of electric power, gas, oil and heat, and for the control of associated supporting processes. This includes in particular the following:
+    -      central and distributed process control, monitoring and automation technology as well as information systems used for their operation, such as programming and parameterization devices;
+    -      digital controllers and automation components such as control and field devices or Programmable Logic Controllers (PLCs), including digital sensor and actuator elements;
+    -      all further supporting information systems used in the process control domain, e.g. for supplementary data visualization tasks and for controlling, monitoring, data archiving, historian logging, reporting and documentation purposes;
+    -      communication technology used in the process control domain, e.g. networks, telemetry, telecontrol applications and remote control technology;
+    -      Advanced Metering Infrastructure (AMI) components, e.g. smart meters;
+    -      measurement devices, e.g. for emission values;
+    -      digital protection and safety systems, e.g. protection relays, safety PLCs, emergency governor mechanisms;
+    -      energy management systems, e.g. of Distributed Energy Resources (DER), electric charging infrastructures, in private households, residential buildings or industrial customer installations;
+    -      distributed components of smart grid environments, e.g. in energy grids, in private households, residential buildings or industrial customer installations;
+    -      all software, firmware and applications installed on above-mentioned systems, e.g. DMS (Distribution Management System) applications or OMS (Outage Management System);
+    -      any premises housing the above-mentioned equipment and systems;
+    -      remote maintenance systems for above-mentioned systems.
+    ISO/IEC 27019:2017 does not apply to the process control domain of nuclear facilities. This domain is covered by IEC 62645.
+    ISO/IEC 27019:2017 also includes a requirement to adapt the risk assessment and treatment processes described in ISO/IEC 27001:2013 to the energy utility industry-sector?specific guidance provided in this document.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27019:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:82081&cs=1CE80187C0EAE3AE88C11F2F70E03F846
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:69309&cs=1A0A7F1ED4F8BEB9121791AC87994734F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '27019'

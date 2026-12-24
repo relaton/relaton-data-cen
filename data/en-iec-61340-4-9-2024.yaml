@@ -1,0 +1,159 @@
+---
+id: ENIEC61340492024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrostatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-9: Standard test methods for specific applications'
+  type: title-main
+- language: en
+  script: Latn
+  content: Garments -- Resistive characterization
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrostatics - Part 4-9: Standard test methods for specific applications
+    - Garments -- Resistive characterization'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73837,1258339&cs=1BDF1774BDB425C76CB5B8458B15EA912
+docidentifier:
+- content: EN IEC 61340-4-9:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-11-27'
+- type: issued
+  at: '2024-11-29'
+- type: announced
+  at: '2025-05-31'
+- type: published
+  at: '2025-11-30'
+- type: obsoleted
+  at: '2027-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrostatics
+      identifier:
+      - type: number
+        content: '101'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 61340 provides test methods for measuring the electrical
+    resistance of garments used for static control applications. These test methods
+    can be used for evaluating outer garments that are homogenously conductive or
+    homogeneously dissipative, or that utilize surface conductive or surface dissipative
+    components or elements.\r\nNOTE The test methods defined in this standard might
+    not be able to measure materials with buried conductive layers.\r\nThe resistance
+    point-to-point test method tests the electrical resistance between the two sleeves,
+    any two panels or any two or more electrically interconnected components of the
+    static control garment, including the electrical resistance across the seams and
+    cuffs of the garment as applicable.\r\nAn alternate sleeve-to-sleeve test method
+    is allowed, using clamps to hang a garment.\r\nStatic control garments that electrically
+    bond to the wearer and provide a path to ground from the wearer are evaluated
+    using the resistance point-to-point test method, the resistance point to groundable
+    point test method, as well as a system test to determine the resistance from the
+    person through the garment to the groundable point of the garment system.\r\nA
+    band resistance measurement test is provided in IEC 61340-4-6 which can be used
+    for garments so equipped with cuffs that are intended to perform the same function
+    as a wrist strap band.\r\nThe system test with a person wearing a groundable static
+    control garment system includes the ground cord that connects to the groundable
+    point of the garment."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61340-4-9:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58502&cs=168538EE9FE8C7F6672909B62C655ED4D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61010-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61010-1,73837&cs=1F01B340C06320F30B8B53E03AEC1DF67
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61340-2-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61340-2-3,73837&cs=1B2283699F7AD5ACFCDB87E87E27DB746
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61340-4-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61340-4-6,73837&cs=127D7A1F8DCC3F9408D881702F190CCF0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN IEC 61010-2-030
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FprEN-SPACE-IEC-SPACE-61010-2-030,73837&cs=1E0370F5A12649727DA6C2290D077B8D4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.200.99
+    text: Other standards related to thermodynamics
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61340'
+    partnumber: '4'

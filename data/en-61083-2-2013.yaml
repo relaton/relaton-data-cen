@@ -1,0 +1,173 @@
+---
+id: EN6108322013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Instruments and software used for measurement in high-voltage and high-current
+    tests
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Requirements for software for tests with impulse voltages and
+    currents'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Instruments and software used for measurement in high-voltage and high-current
+    tests - Part 2: Requirements for software for tests with impulse voltages and
+    currents'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:48505,1258009&cs=16F426C6A8B1A7F8B44B22E0FEAAEBA45
+docidentifier:
+- content: EN 61083-2:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-04-24'
+- type: issued
+  at: '2013-05-31'
+- type: announced
+  at: '2013-07-24'
+- type: published
+  at: '2014-01-24'
+- type: obsoleted
+  at: '2016-04-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: High-voltage and high-current test techniques
+      identifier:
+      - type: number
+        content: '42'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61083-2:2013 applies to software used for evaluation of impulse parameters
+    from recorded impulse voltages and currents. It provides test waveforms and reference
+    values for the software required to meet the measuring uncertainties and procedures
+    specified in IEC 60060-1, IEC 60060-2, IEC 60060-3 and IEC 62475. Hardware with
+    built-in firmware that cannot accept external numerical input data is not covered
+    by this standard. The object of this standard is to establish the tests which
+    are necessary to show that the performance of the software complies with the requirements
+    of the relevant IEC standards, define the terms specifically related to digital
+    processing, specify reference values and the acceptance limits for the reference
+    impulses, specify the requirements for the record of performance and define the
+    methods to assess the contribution of software to the measurement uncertainty.
+    This second edition cancels and replaces the first edition published in 1996 and
+    constitutes a technical revision. The main changes with respect to the previous
+    edition are:  - the test data generator software has been updated,  - the number
+    of reference impulse waveforms included in the test data generator has been significantly
+    increased,  - all reference values have been recalculated according to new definitions
+    in IEC 60060-1 and IEC 62475 and  - methods for estimating the uncertainty of
+    parameter evaluation have been introduced and are in line with the procedure introduced  in
+    IEC 60060-2. Keywords: High voltage, High current, Impulse voltage, Impulse current.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61083-2:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46673&cs=132CB6D46ADD2BDC9D32758D16AF2EFB4
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61083-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:83447&cs=1E6DABD81B47985F14C3B24533E849902
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60060-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43645&cs=19F038D3C1B015190C8913458D1144991
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60060-2:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43452&cs=1F86C1AC55611F4BD66424290B948BDD3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60060-3:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55055&cs=10F438B65E59309D67DE0277C5387C974
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61083-1:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:52641&cs=1C7F8A0CDE7321B156A6E012B980E6635
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62475:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54914&cs=16D77FB761EE55B324021D319C6D189B9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61083'
+    partnumber: '2'

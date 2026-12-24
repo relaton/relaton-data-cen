@@ -1,0 +1,118 @@
+---
+id: ENISOIEC1540832020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Evaluation criteria for IT security -- Part 3: Security assurance components
+    (ISO/IEC 15408-3:2008, Corrected version 2011-05)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Security techniques - Evaluation criteria for
+    IT security -- Part 3: Security assurance components (ISO/IEC 15408-3:2008, Corrected
+    version 2011-05)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69299,2307986&cs=171D5F09034E766331B8479D354B641D9
+docidentifier:
+- content: EN ISO/IEC 15408-3:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-03-02'
+- type: issued
+  at: '2020-03-18'
+- type: announced
+  at: '2020-06-30'
+- type: published
+  at: '2020-09-30'
+- type: obsoleted
+  at: '2020-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO/IEC 15408-3:2008 defines the assurance requirements of the evaluation criteria. It includes the evaluation assurance levels that define a scale for measuring assurance for component targets of evaluation (TOEs), the composed assurance packages that define a scale for measuring assurance for composed TOEs, the individual assurance components from which the assurance levels and packages are composed, and the criteria for evaluation of protection profiles and security targets.
+    ISO/IEC 15408-3:2008 defines the content and presentation of the assurance requirements in the form of assurance classes, families and components and provides guidance on the organization of new assurance requirements. The assurance components within the assurance families are presented in a hierarchical order.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 15408-3:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:77287&cs=18E9B7738A829486B7169401B4DB4F6E4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:69299&cs=1EA2DAFAAFB99088242D6CD88EF20CD7F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15408'
+    partnumber: '3'

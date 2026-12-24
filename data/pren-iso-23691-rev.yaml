@@ -1,0 +1,104 @@
+---
+id: prENISO23691rev
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microbiology of the food chain — Determination and use of cardinal values
+  type: title-main
+- language: en
+  script: Latn
+  content: Microbiology of the food chain — Determination and use of cardinal values
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:84541,2648347&cs=18ADBA47F4F31B3D8DEC6E849BD938D93
+docidentifier:
+- content: prEN ISO 23691 rev
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Microbiology of the food chain
+      identifier:
+      - type: number
+        content: '463'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document establishes basic principles and specifies requirements and methods to determine the cardinal values of bacteria and yeast strains and use them to predict microbial growth.
+    The four main steps of the approach are:
+
+    determination of the cardinal values in culture medium;
+    determination of the correction factor in the target food;
+    validation of the model;
+    simulations.
+
+    Four environmental factors are considered: temperature, pH, aw and inhibitors (e.g. organic acids).
+    NOTE 1        Microbial competition is not considered as an inhibitor in this document and can be addressed by proper modelling approaches.
+    The determination of cardinal values is performed in a two-step approach:
+
+    the determination of maximum specific growth rates of the studied strain grown in broth under a defined range of values of the studied environmental factor(s);
+    the use of recognized predictive microbiology secondary models to fit the obtained experimental data to obtain the cardinal values.
+
+    The use of cardinal values in microbial growth simulation is based on predictive microbiology primary and secondary models. The cardinal values are combined with challenge test data to consider the matrix effect. Depending on the goal of the growth simulation, it is important to account for variation of cardinal values between strains within a bacterial or yeast species.
+    Cardinal values are a good indicator of a strain growth ability for the studied environmental factors. They are therefore used as criteria to select strains, in addition to their origin and virulence, when performing growth challenge tests (see ISO 20976-1) or in methods validation (see ISO 16140 series).
+    NOTE 2        This document focuses on the determination of cardinal values for one strain. The same methodology can be used to characterize multiple strains independently to cover biological strain variability and include these results in the predictions.
+status:
+  stage:
+    content: Under Drafting
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 23691:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:75124&cs=1BF44C128E4562730BD17A6AFB87F0872
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+  - agency:
+    - CEN

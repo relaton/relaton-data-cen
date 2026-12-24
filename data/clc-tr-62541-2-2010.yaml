@@ -1,0 +1,115 @@
+---
+id: CLCTR6254122010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Security model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 2: Security model'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57507,1257871&cs=1B3AE6BD56F4909838AAE6E0A7121AAF3
+docidentifier:
+- content: CLC/TR 62541-2:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-06-25'
+- type: issued
+  at: '2010-08-20'
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC/TR 62541-2:2010(E) describes the OPC Unified Architecture (OPC UA)
+    security model. It describes the security threats of the physical, hardware and
+    software environments in which OPC UA is expected to run. It describes how OPC
+    UA relies upon other standards for security. It gives an overview of the security
+    features that are specified in other parts of the OPC UA specification. It references
+    services, mappings, and profiles that are specified normatively in other parts
+    of this series of standards. It is directed to readers who will develop OPC UA
+    client or server applications or implement the OPC UA services layer.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC IEC/TR 62541-2:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:73175&cs=1EFBEED66F0A0AD881F6B5D1686747F39
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:57507&cs=13FD71A06E788B293F6AE64AD95A31F49
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '2'

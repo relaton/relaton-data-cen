@@ -1,0 +1,121 @@
+---
+id: CENTR177412021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidance for understanding and utilize EN/ISO 29481-1 Building information
+    models
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information delivery manual
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Methodology and format'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Guidance for understanding and utilize EN/ISO 29481-1 Building information
+    models - Information delivery manual - Part 1: Methodology and format'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68722,1991542&cs=18D84AD9EFAB69A7695BCDCCE0FBAD172
+docidentifier:
+- content: CEN/TR 17741:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-12-05'
+- type: issued
+  at: '2021-12-22'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Information Modelling (BIM)
+      identifier:
+      - type: number
+        content: '442'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document provides guidance on how to develop an information delivery manual (IDM) in compliance with EN ISO 29481-1 hereafter referred to as the “IDM standard”. This document explains the core components and development process of the IDM methodology in non-technical terms. This document aims to help users and software vendors understand and utilize the IDM standard in defining information requirements and deliverables.
+    The technical implementation of IDM in a data model, model view definition  (MVD), is excluded from this document’s scope. IDM standard introduces the MVD concept but does not specify it in detail.
+    This document also utilizes some transaction framework concepts introduced in EN ISO 29481-2. The technical XML- and XSD-schema definitions supporting the software solutions are excluded from this document.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 29481-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-29481-1,68722&cs=122F87E9D23C4C5410AC2E162C59A3B33
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 29481-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-29481-2,68722&cs=138D5893FFB67106D549748EDC3E2A58B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:68722&cs=17F21BB34740FE8F0D70DF7C20F06AF43
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.010.01
+    text: Construction industry in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17741'

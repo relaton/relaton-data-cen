@@ -1,0 +1,143 @@
+---
+id: CENISOTS1490722016
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test procedures for user and fixed equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Conformance test for the on-board unit application interface (ISO/TS
+    14907-2:2016)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic fee collection - Test procedures for user and fixed equipment
+    - Part 2: Conformance test for the on-board unit application interface (ISO/TS
+    14907-2:2016)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:61358,6259&cs=1802C6DE72A82A2F2013CE8A957AB0FAF
+docidentifier:
+- content: CEN ISO/TS 14907-2:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-06-26'
+- type: issued
+  at: '2016-08-10'
+- type: announced
+  at: '2016-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO/TS 14907-2:2016 describes tests that verify on-board unit (OBU) conformance
+    of implementations of functions and data structures, as defined in the implementation
+    conformance statement based on ISO 14906:2011/Amd1:2015, for electronic fee collection
+    (EFC) applications. After the tests of isolated data items and functions (C.2
+    to C.4), an example is given for testing of a complete EFC transaction (C.3).\r\nIt
+    comprises definitions of OBU conformance assessment tests of\r\n- basic dedicated
+    short-range communication (DSRC) L7 functionality,\r\n- EFC application functions,\r\n-
+    EFC attributes (i.e. EFC application information),\r\n- the addressing procedures
+    of EFC attributes and (hardware) components [e.g. integrated circuit cards (ICC)
+    and man-machine interfaces (MMI)],\r\n- the EFC transaction model, which defines
+    the common elements and steps of any EFC transaction, and\r\n- the behaviour of
+    the interface so as to support interoperability on an EFC-DSRC application interface
+    level.\r\nThe purpose of this part of ISO/TS 14907 is to define tests that\r\n-
+    assess OBU capabilities,\r\n- assess OBU behaviour,\r\n- serve as a guide for
+    OBU conformance evaluation and type approval,\r\n- achieve comparability between
+    the results of the corresponding tests applied in different places at different
+    times, and\r\n- facilitate communications between parties.\r\nWhereas, ISO/TS
+    14907-2:2016 defines examples of test cases for DSRC and EFC functionality in
+    Annex C, it does not intend to specify a complete test suite for a certain implementation.
+    To compose a test suite for a specific EFC implementation, the test cases may
+    have to be modified and new test cases may have to be defined and added in order
+    for the conformance test to be complete. It can be useful to take into account
+    the following considerations when defining a complete test suite:\r\n- small range:
+    \"exhaustive testing\" of critical interoperability/compatibility features,\r\n-
+    large range: testing of boundaries and random values, and\r\n- composite types:
+    testing of individual items in sequence or parallel.\r\nIt is outside the scope
+    of ISO/TS 14907-2:2016 to define tests that assess\r\n- performance,\r\n- robustness,
+    and\r\n- reliability of an implementation.\r\nAnnex D provides an informative
+    overview of Japanese OBE conformance tests that are based on the ISO/TS 14907
+    series, in order to illustrate how these can be applied in practice."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 14907-2:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:35838&cs=18E711561F22F72562C41AF9A08EBCD51
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14907-2:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:71959&cs=1C3B1DF3BCE5B1E1014D28D9E32721A3E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14907'
+    partnumber: '2'

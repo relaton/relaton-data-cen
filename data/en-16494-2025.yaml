@@ -1,0 +1,172 @@
+---
+id: EN164942025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for ERTMS Trackside Boards
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications - Requirements for ERTMS Trackside Boards
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73408,6237&cs=191EF8F790C229B3C938AE1FFC74006A3
+docidentifier:
+- content: EN 16494:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-02-24'
+- type: issued
+  at: '2025-04-09'
+- type: announced
+  at: '2025-07-31'
+- type: published
+  at: '2025-10-31'
+- type: obsoleted
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Railway applications
+      identifier:
+      - type: number
+        content: '256'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document is applicable to the heavy rail system.
+    This document defines the requirements for the provision, visibility, readability, maintenance and testing of a specific set of ERTMS trackside boards associated with the following DMI and ETCS track conditions:
+    —	ETCS stop marker
+    —	ETCS location marker
+    —	level transition, corresponding to transitions between ETCS levels
+    —	lower pantograph
+    —	pantograph lowered
+    —	raise pantograph
+    —	neutral section announcement
+    —	neutral section
+    —	end of neutral section
+    —	GSM-R network border marker
+    —	no traction system fitted announcement
+    —	no traction system fitted indication
+    —	traction system AC 25 kV 50 Hz announcement
+    —	traction system AC 25 kV 50 Hz indication
+    —	traction system AC 15 kV 16,7 Hz announcement
+    —	traction system AC 15 kV 16,7 Hz indication
+    —	traction system DC 3 kV announcement
+    —	traction system DC 3 kV indication
+    —	traction system DC 1,5 kV announcement
+    —	traction system DC 1,5 kV indication
+    —	traction system DC 600/750 V announcement
+    —	traction system DC 600/750 V indication
+    —	activate the audible warning device (horn) indication
+    —	safe stopping area announcement
+    —	safe stopping area indication for start
+    —	safe stopping area indication for end
+    —	inhibition of brake announcement/indication for start/indication for revocation
+    —	level crossing marker
+    NOTE 1 the brake MBs apply for any of the three brake types (eddy current, magnetic shoe, regenerative), whereas the exact type concerned would be known by the driver via existing Route knowledge.
+    The following ETCS track conditions are outside the scope of this Standard:
+    —	Safe stopping area semi-continuous indication for in-between
+    —	Non-stopping area announcement
+    —	Non-stopping area announcement
+    —	Non stopping area indication for start
+    —	Non stopping area indication for end
+    —	Non stopping area semi-continuous indication for in-between
+    —	Close air conditioning intake announcement
+    —	Close air conditioning intake indication
+    —	Open air conditioning intake announcement
+    —	Open air conditioning intake indication
+    This document includes the arrangement of the boards and their interface with existing systems (track, cab design including cab sight lines, visibility by the driver and train head lamps).
+    Mobile, backlit and temporary signs are not within the scope of this document.
+    The application of ERTMS trackside boards is not within the scope of this document.
+    Sighting requirements are not within the scope of this document. The sighting process needs to be implemented in accordance with national rules.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16494:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38171&cs=1A3276EB015F165008428CE3CAB9F7E40
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12899-1:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:25977&cs=1AA3C209F7733D47432049BD8CADD9856
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50125-3:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:53455&cs=188CF3CDFAF3D101841D2114B4EE6F7E7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:73408&cs=15B8AC4A7C1ECCF7EF4CB1BCA4E9A05BD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.30
+    text: Transport by rail
+  - code: 33.070.50
+    text: Global System for Mobile Communication (GSM)
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16494'

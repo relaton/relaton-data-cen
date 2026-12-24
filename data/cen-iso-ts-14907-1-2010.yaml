@@ -1,0 +1,150 @@
+---
+id: CENISOTS1490712010
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test procedures for user and fixed equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Description of test procedures (ISO/TS 14907-1:2010)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic fee collection - Test procedures for user and fixed equipment
+    - Part 1: Description of test procedures (ISO/TS 14907-1:2010)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:31821,6259&cs=1355BC999F915F48488190832477A9509
+docidentifier:
+- content: CEN ISO/TS 14907-1:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-06-05'
+- type: issued
+  at: '2010-06-15'
+- type: announced
+  at: '2010-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO/TS 14907-1:2010 specifies the test procedures of EFC road-side equipment
+    (RSE) and on-board equipment (OBE) with regard to the conformance to standards
+    and requirements for type approval and acceptance testing which is within the
+    realm of EFC application specifically.\r\nISO/TS 14907-1:2010 is restricted to
+    systems operating within the radio emission, EMC regulations, traffic and other
+    regulations of the countries in which they are operated and it is therefore a
+    requirement that all required equipment approvals from an authenticated and accredited
+    test house have been obtained in order to claim compliance.\r\nISO/TS 14907-1:2010
+    identifies a set of suitable parameter and provides test procedures to enable
+    the proof of a complete EFC-system as well as components of an EFC-system e.g.
+    OBE related to the defined requirements of an application. The defined parameter
+    and tests are assigned to the following groups of parameters:\r\n— functionality;\r\n—
+    quality;\r\n— referenced pre-tests.\r\nISO/TS 14907-1:2010 describes procedures,
+    methods and tools, and a test plan which shows the relation between all tests
+    and the sequence of these tests. It lists all tests that are required to measure
+    the performance of EFC equipment. It describes which EFC-equipment is covered
+    by the test procedures; the values of the parameters to be tested are not included.
+    It also describes how the tests are to be performed, and which tools and pre-requisites
+    are necessary before this series of tests can be undertaken. It is assumed that
+    the security of the system is inherent in the communications and EFC functionality
+    tests, therefore they are not addressed here. All tests in ISO/TS 14907-1:2010
+    provide instructions to evaluate the test results.\r\nThe test procedures can
+    be used for prototype testing, type approvals, test of installations and periodic
+    inspections. ISO/TS 14907-1:2010 defines only the test and test procedures, not
+    the benchmark figures that these are to be measured against.\r\nEFC-systems for
+    DSRC consist, in principle, of a group of technical components, which in combination
+    fulfil the functions required for the collection of fees by electronic automatic
+    means. These components comprise all, or most of, the following:\r\n— on-board
+    equipment (OBE) within a vehicle;\r\n— on-board unit containing the communications
+    and computing sub-functions;\r\n— optional integrated circuit card which may carry
+    electronic money, service rights and other secured information;\r\n— communication
+    between OBE and RSE based on DSRC;\r\n— equipment for the fee collection at the
+    road-side (RSE) containing the communications and computing sub-functions;\r\n—
+    equipment for the enforcement at the road-side;\r\n— central equipment for the
+    administration and operation of the system.\r\nISO/TS 14907-1:2010 relates solely
+    to OBE and RSE and the DSRC interface between OBE and RSE including its functions
+    to perform the fee collection. All the equipment used for enforcement (e.g. detection,
+    classification, localization and registration) and central equipment are outside
+    the scope of ISO/TS 14907-1:2010."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 14907-1:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:23150&cs=128191F94F781043796881DDB1E5FFB0E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 14907-1:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:59539&cs=17FDEC56B6F4F7A497D4B54A57E39C0F7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14907'
+    partnumber: '1'

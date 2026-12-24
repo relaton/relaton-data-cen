@@ -1,0 +1,158 @@
+---
+id: ENISO116912020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of insertion loss of ducted silencers without flow
+  type: title-main
+- language: en
+  script: Latn
+  content: Laboratory survey method (ISO 11691:2020)
+  type: title-part
+- language: en
+  script: Latn
+  content: Acoustics - Measurement of insertion loss of ducted silencers without flow
+    - Laboratory survey method (ISO 11691:2020)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:61466,6192&cs=1461D754A30EC196913AFA97F7C19BB09
+docidentifier:
+- content: EN ISO 11691:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-22'
+- type: issued
+  at: '2020-11-25'
+- type: announced
+  at: '2021-02-28'
+- type: published
+  at: '2021-05-31'
+- type: obsoleted
+  at: '2021-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Acoustics
+      identifier:
+      - type: number
+        content: '211'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies a laboratory substitution method to determine the insertion loss without flow of ducted, mainly absorbent, circular and rectangular silencers, as well as other duct elements for use in ventilating and air-conditioning systems.
+    NOTE    Laboratory measurement procedures for ducted silencers with superimposed flow are described in ISO 7235[5].
+    This document is applicable to silencers where the design velocity does not exceed 15 m/s. As the method does not include self-generated flow noise, this document is not suitable for tests on silencers where this type of noise is of great importance for the evaluation of the silencer performance. As most silencers, particularly in offices and dwelling, have design velocities below 15 m/s, this document can often be a cost-efficient alternative to ISO 7235[5].
+    The insertion loss determined according to this document in a laboratory is not necessarily the same as the insertion loss obtained in an installation in the field. Different sound and flow fields in the duct yield different results. In this document, the sound field is dominated by plane wave modes. Due to the use of regular test ducts, the results can include some flanking transmission via structural vibrations in the duct walls that sets an upper limit to the insertion loss that can be determined.
+    This document is intended to be used for circular silencers with diameters of 80 mm to 2 000 mm or for rectangular silencers with cross-sectional areas within the same range.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11691:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:32585&cs=166137F3C0D89F5386A6B40CC0F78F721
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60942
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60942,61466&cs=1993A93F165995A4D3CCA63C3256BF81A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61183
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61183,61466&cs=1931BE3AB5659EBE1C418B7551F109178
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61260-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61260-1,61466&cs=19904F4396F5FE0CA45EA51D3261D0F0F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61672-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61672-1,61466&cs=1F174B03FB71A9CA7E69D832EA28AB9A4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61672-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61672-3,61466&cs=1904085933476B787D98AD2D23940ED9E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3741
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3741,61466&cs=104C71C5767F22DED29507C1D39EB4749
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.120.20
+    text: Acoustics in building. Sound insulation
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11691'

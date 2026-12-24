@@ -1,0 +1,126 @@
+---
+id: EN50065432003
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-3: Low voltage decoupling filter'
+  type: title-main
+- language: en
+  script: Latn
+  content: Incoming filter
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz - Part 4-3: Low voltage decoupling filter - Incoming filter'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42582,2798242&cs=1589DCD351E2C0340991E4D0240E80DA1
+docidentifier:
+- content: EN 50065-4-3:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2001-09-01'
+- type: issued
+  at: '2003-01-23'
+- type: announced
+  at: '2002-02-01'
+- type: published
+  at: '2003-08-01'
+- type: obsoleted
+  at: '2004-08-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Mains communicating systems
+      identifier:
+      - type: number
+        content: '219'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard applies to incoming filters used to control the coupling
+    of signals between the utility area and the consumer area (see Figure 1). \r\nThe
+    standard defines\r\n•\tthe minimum impedance in the relevant frequency band(s)
+    at both Utility port and Consumer port,\r\n•\tthe minimum attenuation of unwanted
+    signals transmitted from the utility side to the consumer side and vice versa,\r\n•\tthe
+    transmission characteristics:\r\n-\toperating frequency domain for both utility
+    side and consumer side,\r\n-\tattenuation between the utility side and the consumer
+    side and vice versa,\r\n-\timpedance at the utility side and at the consumer side.\r\nThis
+    standard applies to incoming filters designed for and used in single or multiphase
+    installations.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-4-3:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69659&cs=1B6AE86C9091E50DA6CA9536F5D72E810
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:42582&cs=18A3984E88C16BFA423593088C17D5499
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.160'
+    text: Electric filters
+  - code: 33.040.30
+    text: Switching and signalling systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50065'
+    partnumber: '4:3'

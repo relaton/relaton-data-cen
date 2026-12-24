@@ -1,0 +1,136 @@
+---
+id: EN5008391998
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Interfaces for CATV/SMATV headends and similar professional equipment
+    for DVB/MPEG-2 transport streams'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 9: Interfaces for CATV/SMATV headends and similar professional equipment
+    for DVB/MPEG-2 transport streams'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:53644,1258287&cs=16156CE2B2C075ABC41B89D53C876DADB
+docidentifier:
+- content: EN 50083-9:1998
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1998-01-01'
+- type: issued
+  at: '1998-06-24'
+- type: announced
+  at: '1998-06-01'
+- type: published
+  at: '1998-12-01'
+- type: obsoleted
+  at: '2002-09-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cable networks for television signals, sound signals and interactive
+          services
+      identifier:
+      - type: number
+        content: '209'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard describes physical interfaces for the interconnection of
+    signal processing devices for professional CATV/SMATV headend equipment or for
+    similar systems, such as in uplink stations. Especially this document specifies
+    the transfer of DVB/MPEG-2 data signals in the standardized transport layer format
+    between devices of different signal processing functions. RF interfaces and interfaces
+    to telecom networks are not covered in this document. In addition references are
+    made to all other parts of EN 50083 series (Cable networks for television signals,
+    sound signals and interactive services) and in particular for RF, video and audio
+    interfaces to part 5: Headend equipment. For connections to telecom networks a
+    special Data Communication Equipment (DCE) is necessary to adapt the serial or
+    parallel interfaces specified in this document to the bitrates and transmission
+    formats of the public Plesiochronic Digital Hierarchy (PDH) networks. Other emerging
+    technologies such as Connectionless Broadband Data Services (CBDS), Synchronous
+    Digital Hierarchy (SDH), Asynchronous Transfer Mode (ATM) etc. can be used for
+    transmitting MPEG-2 Transport Streams (TS) between remote locations. ATM is particularly
+    suitable for providing bandwidth on demand and it allows for high data rates'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50083-9:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43228&cs=1F163CD10FB2D759FDB51D515DF6FEA85
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50083-9:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57456&cs=14FDBE522E6DE4445BEF718FC9CC0FDF2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:53644&cs=15D626EFB81AB3C090B4DAF4BD87061F6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50083'
+    partnumber: '9'

@@ -1,0 +1,119 @@
+---
+id: EN60534212011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process control valves
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-1: Flow capacity'
+  type: title-main
+- language: en
+  script: Latn
+  content: Sizing equations for fluid flow under installed conditions
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial-process control valves - Part 2-1: Flow capacity - Sizing equations
+    for fluid flow under installed conditions'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:49298,1257871&cs=1779A0C4C161B74AEAB305E924D6989C3
+docidentifier:
+- content: EN 60534-2-1:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-05-04'
+- type: issued
+  at: '2011-05-20'
+- type: announced
+  at: '2011-08-04'
+- type: published
+  at: '2012-02-04'
+- type: obsoleted
+  at: '2014-05-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60534-2-1:2011 includes equations for predicting the flow of compressible
+    and incompressible fluids through control valves. The equations for incompressible
+    flow are based on standard hydrodynamic equations for Newtonian incompressible
+    fluids. They are not intended for use when non-Newtonian fluids, fluid mixtures,
+    slurries or liquid-solid conveyance systems are encountered. The equations for
+    incompressible flow may be used with caution for non-vaporizing multi-component
+    liquid mixtures. This second edition cancels and replaces the first edition published
+    in 1998. This edition constitutes a technical revision. It includes the following
+    significant technical changes with respect to the previous edition:  - the same
+    fundamental flow model, but changes the equation framework to simplify the use
+    of the standard by introducing the notion of  Δpsizing;  - changes to the non-turbulent
+    flow corrections and means of computing results;  - multi-stage sizing as an Annex.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60534-2-1:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48414&cs=1E62F8586BA830CFCFC5A37513653A119
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 23.060.40
+    text: Pressure regulators
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60534'
+    partnumber: '2:1'

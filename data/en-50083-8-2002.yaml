@@ -1,0 +1,156 @@
+---
+id: EN5008382002
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Electromagnetic compatibility for networks'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 8: Electromagnetic compatibility for networks'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:56754,1258287&cs=1AC3C0F160E9AE0E9BCE2DFA50ADEF911
+docidentifier:
+- content: EN 50083-8:2002
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2001-12-01'
+- type: issued
+  at: '2002-05-24'
+- type: announced
+  at: '2002-06-01'
+- type: published
+  at: '2002-12-01'
+- type: obsoleted
+  at: '2004-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cable networks for television signals, sound signals and interactive
+          services
+      identifier:
+      - type: number
+        content: '209'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tGeneral\r\nStandards of EN 50083 series deal with cable networks
+    for television signals, sound signals and interactive services including equipment,
+    systems and installations\r\n•\tfor headend-reception, processing and distribution
+    of sound and television signals and their associated data signals and\r\n•\tfor
+    processing, interfacing and transmitting all kinds of signals for interactive
+    services \r\nusing all applicable transmission media.\r\nAll kinds of networks
+    like\r\n•\tCATV-networks\r\n•\tMATV- and SMATV-networks\r\n•\tindividual receiving
+    networks\r\n\tand all kinds of equipment, systems and installations installed
+    in such networks, are within this scope\r\nThe extent of this standardisation
+    work is from the antennas, special signal source inputs to the headend or other
+    interface points to the network up to the system outlet or the terminal input,
+    where no system outlet exists.\r\n\tThe standardisation of any user terminals
+    (i.e. tuners, receivers, decoders, multimedia terminals etc.) as well as of any
+    coaxial and optical cables and accessories therefor is excluded.\r\n\t1.2\tSpecific
+    scope of this part 8\r\n\tThis standard applies to the radiation characteristics
+    and immunity to electromagnetic disturbance of cable networks for television signals,
+    sound signals and interactive services and covers the frequency range 0,15 MHz
+    to 3,0 GHz.\r\n\tThis standard specifies EMC performance requirements and lays
+    down the methods of measurement.\r\n\tCable networks beyond the system outlets
+    (e.g. the receiver lead, in simplest terms) which begin at the system outlet and
+    end at the subscriber's terminal equipment shall comply with these recommendations
+    provided that no other specific provisions apply.\r\nRequirements for the electromagnetic
+    compatibility of receiver leads are laid down in EN 6096624, EN 6096625 and
+    EN 6096626.\r\n\tTo minimise the risk of interference to other radio services
+    caused by possible radiation from a cable network and to limit the possible penetration
+    of external signals which may interfere with the operation of a network, it is
+    necessary not only to use equipment which satisfies the requirements of EN 50083-2
+    regarding limits of radiation and of immunity to external fields but also to ensure
+    the integrity of all cable connections on each item of active or passive cable
+    network equipment.\r\n\tCable networks employing coaxial cables can be a source
+    of interference to a wide range of services that utilise the radio frequency spectrum.
+    These include not only the emergency services, safety of life, broadcasting, aeronautical
+    and radio navigation services but also land mobile, amateur and cellular radio
+    services.\r\n\tAs existing and planned radio services need to be protected, radiation
+    limits specified for cable networks should complied with.\r\n\tAdditional protection
+    for certain services may be required by national regulations.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50083-8:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53560&cs=1C4604B697F6D0BF78A541901B6B7D732
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50083-8:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52027&cs=1BBE38090DFD6D5E1F95D812F0F62F9B7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:56754&cs=1305C03B6BAA413B4227D45696BF2FFAD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50083'
+    partnumber: '8'

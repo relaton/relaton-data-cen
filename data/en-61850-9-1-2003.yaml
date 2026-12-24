@@ -1,0 +1,102 @@
+---
+id: EN61850912003
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems in substations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 9-1: Specific Communication Service Mapping (SCSM)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampled values over serial unidirectional multidrop point to point link
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems in substations - Part 9-1: Specific
+    Communication Service Mapping (SCSM) - Sampled values over serial unidirectional
+    multidrop point to point link'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:47262,1258723&cs=18CDC2B9FD32B1C666F08D350F6F78578
+docidentifier:
+- content: EN 61850-9-1:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2003-05-01'
+- type: issued
+  at: '2003-06-05'
+- type: announced
+  at: '2003-08-01'
+- type: published
+  at: '2004-02-01'
+- type: obsoleted
+  at: '2006-05-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Lays down the specific communication service mappings for the communication
+    between bay and process level; specifies a mapping on a serial unidirectional
+    multidrop point to point link in accordance with EN 60044-8. Applies to the communication
+    between merging units of electronic current or voltage-transformers and bay devices
+    such as protection relays.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61850'
+    partnumber: '9:1'

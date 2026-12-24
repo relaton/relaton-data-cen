@@ -1,0 +1,168 @@
+---
+id: ENIEC6222862022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrated circuit
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC evaluation of transceivers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: PSI5 transceivers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Integrated circuit - EMC evaluation of transceivers - Part 6: PSI5 transceivers'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73569,3289823&cs=101F7CBE5AED846EA9AE2D7D11D5573A5
+docidentifier:
+- content: EN IEC 62228-6:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-12-13'
+- type: issued
+  at: '2022-12-16'
+- type: announced
+  at: '2023-03-13'
+- type: published
+  at: '2023-09-13'
+- type: obsoleted
+  at: '2025-12-13'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies test and measurement methods for EMC evaluation
+    of Peripheral Sensor Interface 5 (PSI5) transceiver integrated circuits (ICs)
+    under network condition. It defines test configurations, test conditions, test
+    signals, failure criteria, test procedures, test setups and test boards. It is
+    applicable for PSI5 satellite ICs (e.g. sensors) and ICs with embedded PSI5 transceivers
+    (e.g. PSI5 Electronic control unit IC). The document covers\r\n- the emission
+    of RF disturbances,\r\n- the immunity against RF disturbances,\r\n- the immunity
+    against impulses and\r\n- the immunity against electrostatic discharges (ESD)."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62132-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62132-1,73569&cs=1C50B2B46B0E0A0198E0EE47727BB9CDE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62132-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62132-4,73569&cs=1D0EB33E52F57BE49963A7EBAF7ACFC23
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62215-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62215-3,73569&cs=167CC931E906868A688249827D4EBEDBD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61967-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61967-1,73569&cs=1E78438160F44C8F33D2F14D038F77B59
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61967-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61967-4,73569&cs=105B78A2EB3CE0A2D640DC8C18EBD4FC5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62228-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62228-1,73569&cs=1B65FAB40B540DBBA17F5AE8736B10910
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10605
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10605,73569&cs=1DCDE26B4947E926ABFBB2D304DAC384F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 7637-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-7637-2,73569&cs=1B76B684F03B88CCF022EAC37AC9AB1C0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62228'
+    partnumber: '6'

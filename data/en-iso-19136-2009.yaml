@@ -1,0 +1,128 @@
+---
+id: ENISO191362009
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Geography Markup Language (GML) (ISO 19136:2007)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Geography Markup Language (GML) (ISO 19136:2007)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:30988,6268&cs=1B647271783DF488B78AB94B1F5123A56
+docidentifier:
+- content: EN ISO 19136:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-01-25'
+- type: issued
+  at: '2009-03-04'
+- type: announced
+  at: '2009-06-30'
+- type: published
+  at: '2009-09-30'
+- type: obsoleted
+  at: '2009-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The Geography Markup Language (GML) is an XML encoding in compliance with
+    ISO 19118 for the transport and storage of geographic information modelled in
+    accordance with the conceptual modelling framework used in the ISO 19100 series
+    of International Standards and including both the spatial and non-spatial properties
+    of geographic features.\r\nISO 19136:2007 defines the XML Schema syntax, mechanisms
+    and conventions that:\r\nprovide an open, vendor-neutral framework for the description
+    of geospatial application schemas for the transport and storage of geographic
+    information in XML; \r\nallow profiles that support proper subsets of GML framework
+    descriptive capabilities; \r\nsupport the description of geospatial application
+    schemas for specialized domains and information communities; \r\nenable the creation
+    and maintenance of linked geographic application schemas and datasets; \r\nsupport
+    the storage and transport of application schemas and data sets; \r\nincrease the
+    ability of organizations to share geographic application schemas and the information
+    they describe. \r\nImplementers may decide to store geographic application schemas
+    and information in GML, or they may decide to convert from some other storage
+    format on demand and use GML only for schema and data transport.\r\nNOTE If an
+    ISO 19109 conformant application schema described in UML is used as the basis
+    for the storage and transportation of geographic information, ISO 19136 provides
+    normative rules for the mapping of such an application schema to a GML application
+    schema in XML Schema and, as such, to an XML encoding for data with a logical
+    structure in accordance with the ISO 19109 conformant application schema."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19136-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:66996&cs=19047412D004D49D136BD2F6C666AB8A9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:30988&cs=11BD6EBF894BE1CBF05B0D97AB715B53A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19136'

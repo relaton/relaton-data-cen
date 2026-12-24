@@ -1,0 +1,135 @@
+---
+id: CWA178152025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Materials characterization
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terminology and structured documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Materials characterization - Terminology and structured documentation
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80380,3480033&cs=175AF28F4B3066D146EEF472303210479
+docidentifier:
+- content: CWA 17815:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-12-04'
+- type: issued
+  at: '2025-01-15'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Materials characterization - terminology and structured documentation
+      identifier:
+      - type: number
+        content: NAN
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The objective of this CWA is to provide a standard set of concepts, metadata
+    and terminology that form the basis for documentation of materials characterisation.
+    Its aim is to cover the most wide-ranging in-terpretation of “materials characterisation”,
+    including the whole range of processes by which the struc-ture and properties
+    of a material, or even a system of materials, are ascertained. It includes any
+    materials analysis process including macroscopic techniques. Also, the related
+    field of materials testing is likely to benefit from this standardised documentation.\r\nThe
+    CHADA starts with documenting the context and the rationale for the specific characterisation
+    to be undertaken. For example, the performance of a candidate material (or combination
+    of materials) for a given application could be determined by the appreciation
+    of different material properties. Following that, the CHADA documents the material
+    or materials systems under investigation and the sample(s) that are tested. Subsequently,
+    the characterisation workflow is documented, covering all possible experi-mental
+    and data processing workflow stages (with tables for each stage) until the aggregated
+    outcome. The overall workflow consists of a combination of different workflow
+    stages executed consecutively or in parallel.\r\nThe modular approach provides
+    flexibility to repeat or skip stages depending on the case to be docu-mented.
+    If necessary, attributes of entities can be added, extended, or otherwise enriched
+    to describe their properties and specifications at the desired level of detail
+    related to the domain of academic or in-dustrial expertise, and the intended scope
+    or application.\r\nTime series, multiple probes/samples and multi-materials cases
+    (such as systems) can be documented by interpreting each concept to represent
+    a list/series (that is, an array). By using the material and sam-ple entity as
+    an array representing several materials in a system, the CHADA can be applied
+    to the docu-mentation of the characterisation of materials systems, that is, systems
+    of interacting materials (for ex-ample, tribological characterisations, structural
+    health monitoring, component tests).\r\nThe output of a characterisation workflow
+    can be either qualitative, semi-quantitative or quantitative. Finally, the outcome,
+    which is the digestion and/or interpretation of the characterisation output(s),
+    is presented.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CWA 17815:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:74897&cs=1EDD0618264B0079382C5CB7EB523A722
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:80380&cs=1332CEDEFD6E1A4B4C010D0905956DE36
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 01.040.07
+    text: Natural and applied sciences (Vocabularies)
+  - code: '07.120'
+    text: Nanotechnologies
+  - code: '17.020'
+    text: Metrology and measurement in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17815'

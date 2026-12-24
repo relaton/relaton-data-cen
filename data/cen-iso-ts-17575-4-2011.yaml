@@ -1,0 +1,110 @@
+---
+id: CENISOTS1757542011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application interface definition for autonomous systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Roaming (ISO/TS 17575-4:2011)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic fee collection - Application interface definition for autonomous
+    systems - Part 4: Roaming (ISO/TS 17575-4:2011)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:31947,6259&cs=18D9A7034A30370FEC269B5F848041745
+docidentifier:
+- content: CEN ISO/TS 17575-4:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-10-18'
+- type: issued
+  at: '2011-04-15'
+- type: announced
+  at: '2011-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO/TS 17575 defines the information exchange between the Front End and
+    the Back End in Electronic Fee Collection (EFC) based on autonomous on-board equipment
+    (OBE). ISO/TS 17575-4:2011 defines the functional details and data elements required
+    to operate more than one EFC regime in parallel. The domains of these EFC regimes
+    may or may not overlap. The charge rules of different overlapping EFC regimes
+    may be linked, i.e. they may include rules that an area pricing scheme shall not
+    be charged if an overlapping toll road is used and already paid for.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 17575-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40892&cs=15A35AA78E59CD02D08A0A77518EB0C54
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17575'
+    partnumber: '4'

@@ -1,0 +1,137 @@
+---
+id: EN155092014
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperability application profile for DSRC
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Interoperability application profile for DSRC
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38347,6259&cs=147EB1DF2E6DB4A344DA69D428E7C11AC
+docidentifier:
+- content: EN 15509:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-07-18'
+- type: issued
+  at: '2014-09-03'
+- type: announced
+  at: '2014-12-31'
+- type: published
+  at: '2015-03-31'
+- type: obsoleted
+  at: '2015-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The scope for this European Standard is limited to:\r\n-\tpayment method:
+    Central account based on EFC-DSRC;\r\n-\tphysical systems: OBU, RSE and the DSRC
+    interface between them (all functions and information flows related to these parts);\r\n-\tDSRC-link
+    requirements;\r\n-\tEFC transactions over the DSRC interface;\r\n-\tdata elements
+    to be used by OBU and RSE used in EFC-DSRC transactions;\r\n-\tsecurity mechanisms
+    for OBU and RSE used in EFC-DSRC transactions.\r\nThe scope of this European Standard
+    is illustrated in Figure 1.\r\nIt is outside the scope of this European Standard
+    to define:\r\n-\tcontractual and procedural interoperability requirements (including
+    issues related to a Memorandum of Understanding, MoU);\r\n-\tconformance procedures
+    and test specification (this is provided in a separate set of standards);\r\n-\tsetting-up
+    of operating organizations (e.g. toll charger, toll service provider, trusted
+    third party, etc.);\r\n-\tlegal issues;\r\n-\tother payment methods in DSRC-based
+    EFC (e.g. on-board accounts using integrated circuit cards);\r\n-\tother basic
+    technologies (e.g. GNSS/CN or video registration based EFC). However, this European
+    Standard may be used for defining the DSRC-EFC parts for the use in applications
+    that implement a mix of different technologies;\r\n-\tnon-EFC transactions over
+    the DSRC interface (e.g. CCC and LAC communication, which is defined in other
+    standards);\r\n-\tother interfaces or functions in EFC-systems than those specified
+    above (i.e. information flows and data exchange between operators or personalization,
+    initialization and customization of the OBU).\r\nSome of these issues are subject
+    to separate standards prepared by CEN/TC 278, ISO/TC 204 or ETSI ERM.\r\nFigure
+    2 shows the scope of this European Standard from a DSRC-stack perspective.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15509:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:25515&cs=1BA6DA4F45C4298B7A27EEF6FBCF5AD47
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15509:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:71840&cs=1FB15F8657EF2D12BCC0EF2AAB9F568E9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:38347&cs=11F4776B3CB3AB8F706905F1658CCE92B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15509'

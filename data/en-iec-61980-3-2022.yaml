@@ -1,0 +1,164 @@
+---
+id: ENIEC6198032022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric vehicle wireless power transfer (WPT) systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Specific requirements for magnetic field wireless power transfer
+    systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electric vehicle wireless power transfer (WPT) systems - Part 3: Specific
+    requirements for magnetic field wireless power transfer systems'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71010,1258145&cs=1FC5A90A6CB4C67918B780B5BCED2C36A
+docidentifier:
+- content: EN IEC 61980-3:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-12-22'
+- type: issued
+  at: '2022-12-23'
+- type: announced
+  at: '2023-03-22'
+- type: published
+  at: '2023-09-22'
+- type: obsoleted
+  at: '2025-12-22'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical systems for electric road vehicles
+      identifier:
+      - type: number
+        content: 69X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 61980 applies to the off-board supply equipment for wireless
+    power transfer via magnetic field (MF-WPT) to electric road vehicles for purposes
+    of supplying electric energy to the RESS (rechargeable energy storage system)
+    and/or other on-board electrical systems. The MF-WPT system operates at standard
+    supply voltage ratings per IEC 60038 up to 1 000 V AC and up to 1 500 V DC from
+    the supply network. The power transfer takes place while the electric vehicle
+    (EV) is stationary.\r\nOff-board supply equipment fulfilling the requirements
+    in this document are intended to operate with EV devices fulfilling the requirements
+    described in ISO 19363.\r\nThe aspects covered in this document include\r\n- the
+    characteristics and operating conditions,\r\n- the required level of electrical
+    safety,\r\n- requirements for basic communication for safety and process matters
+    if required by a MF111 WPT system,\r\n- requirements for positioning to assure
+    efficient and safe MF-WPT power transfer, and\r\n- specific EMC requirements for
+    MF-WPT systems.\r\nThe following aspects are under consideration for future documents:\r\n-
+    requirements for MF-WPT systems for two- and three-wheel vehicles,\r\n- requirements
+    for MF-WPT systems supplying power to EVs in motion, and\r\n- requirements for
+    bidirectional power transfer.\r\n- requirements for flush mounted primary devices\r\n-
+    requirements for MF-WPT systems for heavy duty vehicles\r\n- requirements for
+    MF-WPT systems with inputs greater than 11,1 kVA\r\nThis standard does not apply
+    to\r\n- safety aspects related to maintenance, and\r\n- trolley buses, rail vehicles
+    and vehicles designed primarily for use off-road.\r\nNOTE The terms used in this
+    document are specifically for MF-WPT."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC IEC/TS 61980-3:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:61610&cs=13F8B26DB42F1B8A1FED00E70AB8E34A2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61439-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61954&cs=1418F60B2E1B2EB5A25C7D272EF764FEB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61980-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:69603&cs=1D2DCBF22B08FE4416444D881B9F496B8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ICNIRP LF Guidelines
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ICNIRP-SPACE-LF-SPACE-Guidelines,71010&cs=1233F8D0A7551FEFF0BA35502E445B0E0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60529
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60529,71010&cs=1A7DD34A189C6B29C3559B987FEACB13D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 20653
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-20653,71010&cs=1F461CB9AF9D894D9E8CB62F86265D89C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61980'
+    partnumber: '3'

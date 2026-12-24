@@ -1,0 +1,135 @@
+---
+id: EN61757222017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic sensors
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-2: Temperature measurement'
+  type: title-main
+- language: en
+  script: Latn
+  content: Distributed sensing
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic sensors - Part 2-2: Temperature measurement - Distributed
+    sensing'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:60486,1258127&cs=1E1F76140BE3B8AA7F46EFAE7AD23D5FC
+docidentifier:
+- content: EN 61757-2-2:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-06-16'
+- type: issued
+  at: '2017-10-06'
+- type: announced
+  at: '2018-01-06'
+- type: published
+  at: '2018-04-06'
+- type: obsoleted
+  at: '2020-10-06'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic systems and active devices
+      identifier:
+      - type: number
+        content: 86C
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 61757-2-2:2016(E) defines detail specifications for distributed temperature measurement by a fibre optic sensor, also known as fibre optic distributed temperature sensing (DTS). DTS includes the use of Raman scattering, Brillouin scattering and Rayleigh scattering effects. In addition, Raman scattering and Rayleigh scattering based measurements are performed with a single-ended fibre configuration only. Brillouin scattering based measurements are performed with a single-ended fibre or fibre loop configuration. The technique accessible from both sides at same time (e. g. Brillouin optical time domain analysis, BOTDA) is referred to here as a loop configuration. Generic specifications for fibre optic sensors are defined in IEC 61757-1:2012. This part of IEC 61757 specifies the most important DTS performance parameters and defines the procedures for their determination. In addition to the group of performance parameters, a list of additional parameters has been defined to support the definition of the measurement specifications and their associated test procedures. The definitions of these additional parameters are provided for informational purposes and should be included with the sets of performance parameters. A general test setup is defined in which all parameters can be gathered through a set of tests. The specific tests are described within the clause for each measurement parameter. This general test setup is depicted and described in Clause 4 along with a list of general information that should be documented based upon the specific DTS instrument and test setup used to measure these parameters as per IEC 61757-2-2. Annex A provides a blank performance parameter table which should be used to record the performance parameter values for a given DTS instrument and chosen optical test setup configuration. Annex B provides guidelines for optional determination of point defect effects.
+    Keywords: fibre optic distributed temperature sensing (DTS)
+
+
+    This publication is to be read in conjunction with IEC 61757-1:2012
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61757-2-2:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:83085&cs=13377453FF76193A9B39B514D48C1835D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-SPACE-series,60486&cs=1CFB8061783CA9579A58074BE1313ED8F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TR 61931
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTR-SPACE-61931,60486&cs=11E9EF9FBF44F552D37089D6A8C14D561
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC Guide 99
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-Guide-SPACE-99,60486&cs=16F087D70DA44B0A3D04E3F920E223534
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.99
+    text: Other fibre optic equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61757'
+    partnumber: '2:2'

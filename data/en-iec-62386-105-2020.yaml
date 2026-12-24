@@ -1,0 +1,110 @@
+---
+id: ENIEC623861052020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital addressable lighting interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 105: Particular requirements for control gear and control devices
+    -- Firmware Transfer'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Digital addressable lighting interface - Part 105: Particular requirements
+    for control gear and control devices -- Firmware Transfer'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66677,2317905&cs=13B8891A9CEC3C43E897E7CDA48AF4069
+docidentifier:
+- content: EN IEC 62386-105:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-04-30'
+- type: issued
+  at: '2020-05-22'
+- type: announced
+  at: '2020-07-30'
+- type: published
+  at: '2021-01-30'
+- type: obsoleted
+  at: '2023-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Lighting
+      identifier:
+      - type: number
+        content: '34'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62386-105:2020 applies to control gear and control devices.
+
+    Typically, a bus unit according to IEC 62386 (all parts) contains firmware. There are circumstances where it might be necessary to change the firmware after production or shipping of the product. For example if the bus unit does not operate as intended. In such a case, a firmware update of a bus unit via the interface is beneficial.
+
+    This firmware update process is primarily designed to be a bug fix process, not a feature extension process. Nevertheless the firmware update process can be used for feature extensions. But it is important that the risk of negative effects to the complete system is considered in detail.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62386-105:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:76526&cs=1AAB906EF74EC5278FA051391D971A451
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62386'
+    partnumber: '105'

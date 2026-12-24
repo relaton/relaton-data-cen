@@ -1,0 +1,101 @@
+---
+id: CENTS16157152026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems — DATEX II data exchange specifications
+    for traffic management and information — Part 15: JSON Schema mapping'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems — DATEX II data exchange specifications
+    for traffic management and information — Part 15: JSON Schema mapping'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80916,6259&cs=11E550724B6FB6513EF380BED7D26F888
+docidentifier:
+- content: CEN/TS 16157-15:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-09-21'
+- type: issued
+  at: '2026-09-30'
+- type: announced
+  at: '2026-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a schema mapping using JavaScript Object Notation
+    (JSON) as defined by JSON Schema (draft 2020-12) and subsequent versions. The
+    schema mapping is the derived from the current UML model for DATEX II defined
+    in 16157 Part 1. The schema mapping follows the JSON format defined by the Internet
+    Engineering Task Force (IETF) in RFC 8259.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:80916&cs=100678B610778A01D8A214250886ED082
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16157'
+    partnumber: '15'

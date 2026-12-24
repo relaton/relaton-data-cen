@@ -1,0 +1,191 @@
+---
+id: EN19931142025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Eurocode 3
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design of steel structures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-14: Design assisted by finite element analysis'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Eurocode 3 - Design of steel structures - Part 1-14: Design assisted by
+    finite element analysis'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:66703,6231&cs=1EAEDB0E17E6696B0748C1A313373414A
+docidentifier:
+- content: EN 1993-1-14:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-07-20'
+- type: issued
+  at: '2025-10-08'
+- type: announced
+  at: '2026-01-31'
+- type: published
+  at: '2027-09-30'
+- type: obsoleted
+  at: '2028-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Structural Eurocodes
+      identifier:
+      - type: number
+        content: '250'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    1.1	Scope of prEN 1993-1-14
+    (1) This document gives principles and requirements for the use of numerical methods in the design of steel structures, more specifically for the ultimate limit state (including fatigue) and serviceability limit state verifications. It also gives principles and requirements for the application of advanced finite element (FE) and similar modelling techniques for numerical simulation which also covers safety assessment.
+    (2) This document covers general methodologies such as the finite element method (FEM), finite strip method (FSM) or generalized beam theory (GBT) for modelling, analysis and design of steel structures made of the following members and joint configurations:
+    a)	hot-rolled profiles,
+    b)	cold-formed members and sheeting,
+    c)	welded plated profiles,
+    d)	stainless steel profiles,
+    e)	plate assemblies,
+    f)	shell structures,
+    g)	welded and bolted joints.
+    In addition to the general design rules, specific additional rules can also be found in the relevant standard parts in EN 1993.
+    (3) This document contains harmonized design rules in terms of the application of the numerical modelling methods, development of the numerical models, application of analysis types, result evaluation methods, and determination of the resistance of steel structures for different limit states.
+    1.2	Assumptions
+    (1) This document gives rules intended for engineers who are experienced in the use of FE.
+    (2) It is recognized that structural analysis, based upon the laws of physics, has been successfully researched, developed, historically or currently used for the design and verification of elements or whole structural frames. This remains appropriate for many structural solutions. However, when a more detailed understanding of structural behaviour is required, the methods described in this document can be useful for the professional design.
+    (3) Unless specifically stated, EN 1990, EN 1991 (all parts) and the other relevant parts of EN 1993-1 (all subparts) apply.
+    (4) The design methods given in EN 1993-1-14 are applicable if
+    -	the execution quality is as specified in EN 1090-2 and/or EN 1090-4, and
+    -	the construction materials and products used are as specified in the relevant parts of EN 1993 (all parts), or in the relevant material and product specifications.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1090-2+A1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1090-2%2BA1,66703&cs=18A719ACF9958DC3250216807B0AE7346
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1090-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1090-4,66703&cs=14F70CD4859D10260C8CED8A580211C4B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1991 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1991-SPACE-series,66703&cs=1441C0D9D9B558C594ED4335999B7CC6B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1991-1 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1991-1-SPACE-series,66703&cs=1658CE8148EDA9AC9E6E87DF6C9021A03
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-SPACE-series,66703&cs=1273A9A29DEB71C5A0EF91F9176948794
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-1 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-1-SPACE-series,66703&cs=1015B0939F86F082F4645FBB2AEDF0B5B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-3 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-3-SPACE-series,66703&cs=188C4981B87124C38DFE2885C2D984A19
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-4 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-4-SPACE-series,66703&cs=1BF60A7349DDEB05F3349E78FAF8DA4A4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:66703&cs=1F30F747161B920C4875BE3DEBEC5243E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  - code: 91.080.13
+    text: Steel structures
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '1993'
+    partnumber: '1:14'

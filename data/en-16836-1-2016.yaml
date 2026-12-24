@@ -1,0 +1,120 @@
+---
+id: EN1683612016
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wireless mesh networking for meter data exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Introduction and standardization framework'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters - Wireless mesh networking for meter
+    data exchange - Part 1: Introduction and standardization framework'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:41098,6275&cs=1ACF38984E6A0E7B4DD06D2176F74DE1B
+docidentifier:
+- content: EN 16836-1:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-09-03'
+- type: issued
+  at: '2016-11-16'
+- type: announced
+  at: '2017-02-28'
+- type: published
+  at: '2017-05-31'
+- type: obsoleted
+  at: '2017-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication systems for meters
+      identifier:
+      - type: number
+        content: '294'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard gives the standardization framework of communication
+    systems applicable to the exchange of data from metering devices to other devices
+    within a mesh network.\r\nThis European Standard specifies how to interpret prEN
+    16836-2:2015 and prEN 16836-3:2015 which give a list of references to the ZigBee
+    documents. This series is applicable to communications systems that involve messages
+    and networking between a meter or multiple meters and other devices in a mesh
+    network, such as in home displays (IHDs) and communications hubs. This European
+    Standard allows routing between devices and also allows channel agility to avoid
+    contention with other networks of the same type, or indeed networks of other types
+    operating in the same frequency bands.\r\nThis European Standard is designed to
+    support low power communications for devices such as gas and water meters which
+    can make data from such devices available on the mesh network at any time through
+    a proxy capability within a permanently powered device.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:41098&cs=1BD969AD7683C012FD13C130E76C2D7DA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.10
+    text: Physical layer
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16836'
+    partnumber: '1'

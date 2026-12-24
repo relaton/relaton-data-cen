@@ -1,0 +1,116 @@
+---
+id: ENIEC62343212019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dynamic modules
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-1: Reliability qualification'
+  type: title-main
+- language: en
+  script: Latn
+  content: Test template
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Dynamic modules - Part 2-1: Reliability qualification - Test template'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67218,1258127&cs=1C4721310F8DBC372793E7569DB66C0B8
+docidentifier:
+- content: EN IEC 62343-2-1:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-10-21'
+- type: issued
+  at: '2019-11-29'
+- type: announced
+  at: '2020-01-21'
+- type: published
+  at: '2020-07-21'
+- type: obsoleted
+  at: '2022-10-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic systems and active devices
+      identifier:
+      - type: number
+        content: 86C
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62343-2-1:2019 provides a reliability qualification test template for dynamic modules (DMs). The template describes the reliability qualification test items and provides information on requirements or options. Example test conditions are given for information purposes in Annex A. For reliability qualification purposes, some information about the internal components, parts and interconnections is needed. These internal parts are treated as black boxes. This document gives requirements for the evaluation of DM reliability by combining the reliability of such internal black boxes. The object of this reliability qualification test template is to provide a framework for the reliability qualification tests for DMs. Developers of reliability qualification tests for DMs determine the test conditions for each test item by referring to the examples in Annex A.
+
+    Keywords: dynamic modules (DMs), test requirements for DMs
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62343-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47656&cs=1CA2AB7A88DF3079112B8314EF4C56F92
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62343
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62343,67218&cs=1C15DDD3D60115CBE6D67A524C3D58C5B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.01
+    text: Fibre optic systems in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62343'
+    partnumber: '2'

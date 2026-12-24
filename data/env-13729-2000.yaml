@@ -1,0 +1,126 @@
+---
+id: ENV137292000
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Secure user identification
+  type: title-main
+- language: en
+  script: Latn
+  content: Strong authentication using microprocessor cards
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Secure user identification - Strong authentication
+    using microprocessor cards
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12553,6232&cs=11182597396F8FFBA7FF63D53021E58CB
+docidentifier:
+- content: ENV 13729:2000
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2000-01-07'
+- type: issued
+  at: '2000-07-19'
+- type: announced
+  at: '2000-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Prestandard defines a method for strong authentication of
+    the identity of a user of a health information system where the user is equipped
+    with a microprocessor card. By system is meant primarily a general purpose computer
+    system with hardware ranging from a personal computer (PC) to a mainframe. Dedicated
+    embedded systems with special operating systems are not considered, nor is\r\naccess
+    control to data on a smart card such as a patient data card. However this European
+    Prestandard does not preclude the addition of this functionality to a user card.
+    The main focus of consideration is on users who are the healthcare persons, registered
+    professionals\r\nand other staff using health information. In situations when
+    patients are allowed to use healthcare information systems directly to access
+    their personal data, and secure user identification is needed, this European Prestandard
+    may also be used. This European Prestandard defines a cryptographic authentication
+    procedure using microprocessor cards with digital signature capabilities. This
+    procedure is designed to be usable both within a local system and by a remote
+    system across an unprotected network. This European Prestandard specifies the
+    cryptographic algorithm to be employed and which must be available in the microprocessor
+    card as well as in any authenticating system, remote or local, in the implementation
+    of the defined strong authentication method. This European Prestandard defines
+    the minimum set of physical, electrical and protocol standards that microprocessor
+    cards shall support in order to conform to this standard; it does not define the
+    internal structure of systems that support the use of these cards. This ENV identifies
+    a number of IETF standards that support remote authentication in a way that is
+    compatible with the use of this standard. The method for strong authentication
+    defined in this European Prestandard requires Certification services...(Truncated)"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12553&cs=1A261B2E999C56AFAA083AC4D86F75305
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13729'

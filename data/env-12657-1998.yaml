@@ -1,0 +1,108 @@
+---
+id: ENV126571998
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data description
+  type: title-main
+- language: en
+  script: Latn
+  content: Metadata
+  type: title-part
+- language: en
+  script: Latn
+  content: Geographic information - Data description - Metadata
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:14287,6268&cs=1EA1FEEF01B6D3C024C4AEB481747D742
+docidentifier:
+- content: ENV 12657:1998
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1998-10-09'
+- type: issued
+  at: '1998-10-21'
+- type: announced
+  at: '1999-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European prestandard establishes a conceptual schema for metadata.
+    Metadata can be defined at its simplest as 'data about datasets'. This European
+    prestandard specifies those data which shall be used to describe a geographic
+    dataset. This includes data about the content, representation, extent (both geometric
+    and temporal), spatial reference, quality and administration of a geographic dataset.
+    This European prestandard also identifies those data which are mandatory for describing
+    geographic datasets, the minimum set of metadata.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:14287&cs=14A3988CC0C9111D97EEA0557159B81B4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12657'

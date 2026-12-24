@@ -1,0 +1,151 @@
+---
+id: ENISO180862020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of AC corrosion
+  type: title-main
+- language: en
+  script: Latn
+  content: Protection criteria (ISO 18086:2019)
+  type: title-part
+- language: en
+  script: Latn
+  content: Corrosion of metals and alloys - Determination of AC corrosion - Protection
+    criteria (ISO 18086:2019)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:70628,6200&cs=1DDC9494B1349A67D9807081A0365D8E3
+docidentifier:
+- content: EN ISO 18086:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-12-13'
+- type: issued
+  at: '2020-12-23'
+- type: announced
+  at: '2021-03-31'
+- type: published
+  at: '2021-06-30'
+- type: obsoleted
+  at: '2021-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cathodic protection
+      identifier:
+      - type: number
+        content: '219'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies protection criteria for determining the AC corrosion risk of cathodically protected pipelines.
+    It is applicable to buried cathodically protected pipelines that are influenced by AC traction systems and/or AC power lines.
+    In the presence of AC interference, the protection criteria given in ISO 15589-1 are not sufficient to demonstrate that the steel is being protected against corrosion.
+    This document provides limits, measurement procedures, mitigation measures, and information to deal with long-term AC interference for AC voltages at frequencies between 16,7 Hz and 60 Hz and the evaluation of AC corrosion likelihood.
+    This document deals with the possibility of AC corrosion of metallic pipelines due to AC interferences caused by conductive, inductive or capacitive coupling with AC power systems and the maximum tolerable limits of these interference effects. It takes into account the fact that this is a long-term effect, which occurs during normal operating conditions of the AC power system.
+    This document does not cover the safety issues associated with AC voltages on pipelines. These are covered in national standards and regulations (see, e.g., EN 50443).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 18086:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61627&cs=17FBB7891BF577F869A896FEEBEFBE20F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50443
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50443,70628&cs=117AEB99DBC71233F6F28BEC069751617
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61010-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61010-1,70628&cs=1E8964A61881C54EF419F97D8ADC4F8C5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15589-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-15589-1,70628&cs=123B7858AEA012A9427FAEEBDA95351AA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8044
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8044,70628&cs=1DAE05FEC96EB683D0453289E7D95BBC3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:70628&cs=1AB62BFEA8848BE5209ED8B119FDD3062
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '77.060'
+    text: Corrosion of metals
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18086'

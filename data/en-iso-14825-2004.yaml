@@ -1,0 +1,129 @@
+---
+id: ENISO148252004
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Geographic Data Files (GDF)
+  type: title-main
+- language: en
+  script: Latn
+  content: Overall data specification (ISO 14825:2004)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Geographic Data Files (GDF) - Overall data
+    specification (ISO 14825:2004)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:14091,6259&cs=13A2A818359736543B9958E9540AD5AB3
+docidentifier:
+- content: EN ISO 14825:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-01-16'
+- type: issued
+  at: '2004-02-15'
+- type: announced
+  at: '2004-05-31'
+- type: published
+  at: '2004-08-31'
+- type: obsoleted
+  at: '2004-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 14825:2004 specifies the conceptual and logical data model and the
+    exchange format for geographic data bases for Intelligent Transportation System
+    (ITS) applications. It includes a specification of potential contents of such
+    data bases (features, attributes and relationships), a specification of how these
+    contents shall be represented, and of how relevant information about the database
+    itself can be specified (metadata).\r\nThe focus of this International Standard
+    is on ITS applications and it emphasizes road and road-related information. ITS
+    applications, however, also require information in addition to road and road-related
+    information.\r\nEXAMPLE 1 ITS applications need information about addressing systems
+    in order to specify locations and/or destinations. Consequently, information about
+    the administrative and postal subdivisions of an area is essential.\r\nEXAMPLE
+    2 Map display is an important component of ITS applications. For proper map display,
+    the inclusion of contextual information such as land and water cover is essential.\r\nEXAMPLE
+    3 Point-of-Interest (POI) or service information is a key feature of traveller
+    information. It adds value to end-user ITS applications.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV ISO 14825:1996
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:13993&cs=1B916467F985FD9BCC573A615C4D17502
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14825:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:33678&cs=185766EF7EBF703C74BE1CE54628893ED
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14825'

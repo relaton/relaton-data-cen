@@ -1,0 +1,143 @@
+---
+id: ENIEC61000422025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-2: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrostatic discharge immunity test
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-2: Testing and measurement
+    techniques - Electrostatic discharge immunity test'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73976,1258289&cs=189116AE86ECBF52E5D5D169EE6316482
+docidentifier:
+- content: EN IEC 61000-4-2:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-04-11'
+- type: issued
+  at: '2025-04-25'
+- type: announced
+  at: '2025-10-31'
+- type: published
+  at: '2026-04-30'
+- type: obsoleted
+  at: '2028-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61000-4-2: 2025 relates to the immunity requirements and test methods for electrical and electronic equipment subjected to static electricity discharges from operators directly and from personnel to adjacent objects. It additionally specifies ranges of test levels which relate to different environmental, and installation conditions and establishes test procedures. The objective of this document is to establish a common and reproducible basis for evaluating the performance of electrical and electronic equipment when subjected to electrostatic discharges. In addition, it includes electrostatic discharges which can occur from personnel to objects near the equipment. This document specifies:
+
+    - ideal waveform of the discharge current;
+
+    - range of test levels;
+
+    - test equipment;
+
+    - test setup;
+
+    - test procedure;
+
+    - calibration procedure;
+
+    - measurement uncertainty.
+
+    This document gives specifications for tests performed in laboratories and guidance to post-installation tests. This document is not intended to specify the tests to be applied to particular apparatus or systems. The main aim is to give a general basic reference to all concerned product committees. The product committees remain responsible for the appropriate choice of the tests and the severity level to be applied to their equipment. This document excludes tests intended to evaluate the ESD sensitivity of devices during handling and packaging. It is not intended for use in characterizing the performance of ESD protection circuit IEC Guide 107.
+
+    This document forms Part 4-2 of IEC 61000. It has the status of a basic EMC publication in accordance with IEC Guide 107. This third edition cancels and replaces the second edition published in 2008. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) added a calibration requirement for ESD generators with air discharge tip;
+
+    b) added a normative annex for test setups for particular kind of equipment (see Annex I);
+
+    c) added an informative annex for wearable devices (see Annex J);
+
+    d) added an informative annex on how to select test points and give guidance on how to specify the number of pulses for direct contact discharges (see Annex E);
+
+    e) moved Clause 9 into a new informative annex (see Annex K);
+
+    f) improvement of the current calibration procedure;
+
+    g) improvement of the measurement uncertainty considerations with examples of uncertainty budgets;
+
+    h) because post-installation tests cannot be performed in a controlled environment, this test method has been moved into a new informative Annex G.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50407&cs=1275DDE691939ED35394461DBF3D6BBB3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '4'

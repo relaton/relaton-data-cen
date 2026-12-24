@@ -1,0 +1,157 @@
+---
+id: CLCTS5064122024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fixed Installations for Railway Applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for the validation of simulation tools used for the design
+    of electric traction power supply systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: specific DC urban case'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fixed Installations for Railway Applications - Requirements for the validation
+    of simulation tools used for the design of electric traction power supply systems
+    - Part 2: specific DC urban case'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76620,1257173&cs=1F5C7B915D5858D8910A55D652FEF60E8
+docidentifier:
+- content: CLC/TS 50641-2:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-03-25'
+- type: issued
+  at: '2024-04-19'
+- type: announced
+  at: '2024-09-25'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies requirements for the test and acceptance of simulation
+    tools used for the design of DC electric traction power supply systems for urban
+    rail guided mass transport systems, such as tramways, elevated and underground
+    railways, mountain railways, trolleybus systems, and magnetically levitated systems
+    which use a contact line system. The validation process will be carried out for
+    the 750 V DC voltage, and other voltages can be validated with the cross-acceptance.\r\nThis
+    document focuses on the validation of the core simulation functions comprising
+    the equations and functions which calculate:\r\n-\tthe mechanical movement of
+    trains and\r\n-\tthe load flow of the electrical traction power supply system.\r\nNOTE
+    1\tThis document provides only the requirements for demonstration of the algorithms
+    and calculations of core functions. The use of a validated simulation tool in
+    accordance with this document does not in itself, demonstrate good practice in
+    electric traction power supply system design, neither does it guarantee that the
+    simulation models and data for infrastructure or trains used in the tool are correct
+    for a given application. The choice and application of any models and data, of
+    individual system components, in a design is therefore subject to additional verification
+    processes and not in the scope of this document. Competent development of design
+    models and full understanding of the limits of design tools remain requirements
+    in any system design. This document does not reduce any element of the need for
+    competent designers to lead the design process.\r\nThis document also specifies
+    procedures for the modification of simulation tools, in particular the limits
+    of applicability of acceptance when tools are modified. These procedures focus
+    on determining whether the core functions of the simulation model are modified.\r\nBecause
+    the purpose of this standard deals with the verification of the core functionality,
+    the test case described in this document does not represent an existing network.\r\nNOTE
+    2\tAdditionally, the application of this document ensures that the output data
+    of different simulation tools are consistent and verifiable when they are using
+    the same set of input data as given in this document.\r\nThis document excludes
+    complex models with active components such as controlled rectifiers and inverters.\r\nThis
+    document does not mandate the use of a particular simulation tool in order to
+    validate the design of an electric traction power supply system.\r\nThis document
+    does not deal with validation of simulation tools by measurement.\r\nThe document
+    is not applicable to the validation of simulation tools with respect to:\r\n-\tshort
+    circuit studies;\r\n-\telectrical safety studies (e.g. rail potential);\r\n-\tharmonic
+    studies;\r\n-\tstudies of transient phenomena; and\r\n-\telectromagnetic compatibility
+    studies over a wide frequency spectrum."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50163:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56643&cs=10744D9A090E1F83007549F4C4A5CBEBF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50388-1:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:68103&cs=15966B2860AF535E85921D6AB88112A26
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:76620&cs=1F59E379CB67C3EEACA7CD6E1B80A6CBE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50641'
+    partnumber: '2'

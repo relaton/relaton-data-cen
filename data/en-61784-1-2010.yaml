@@ -1,0 +1,130 @@
+---
+id: EN6178412010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Fieldbus profiles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 1: Fieldbus profiles'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:50694,1257871&cs=1B5B1B3FCC60EA2BE8D77A7B9BDA62C39
+docidentifier:
+- content: EN 61784-1:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-09-01'
+- type: issued
+  at: '2010-10-08'
+- type: announced
+  at: '2010-12-01'
+- type: published
+  at: '2011-06-01'
+- type: obsoleted
+  at: '2013-09-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61784-1:2010(E) defines a set of protocol specific communication profiles
+    based primarily on the IEC 61158 series, to be used in the design of devices involved
+    in communications in factory manufacturing and process control. Each profile selects
+    specifications for the communications protocol stack at a device. It contains
+    a minimal set of required services at the application layer and specification
+    of options in intermediate layers defined through references. If no application
+    layer is included, then a minimal set of required services at the Data-link layer
+    is specified. The appropriate references to the protocol specific types are given
+    in each communication profile family or associated profiles. This third edition
+    cancels and replaces the second edition published in 2007. This edition constitutes
+    a technical revision. The main changes with respect to the previous edition are
+    listed below:  - update of the dated references to the IEC 61158 series, to IEC
+    61784-2, to the IEC 61784-3 series, to the IEC 61784-5 series and to IEC 61918
+    throughout the document;  - update of the titles of the referenced documents and
+    references if needed;  - update of selection tables for CPF 1, CPF 2, CPF 5 and
+    CPF 8.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-1:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55821&cs=19C5C9DB8CE4B9FEDE6FDE080DFC5E07D
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53071&cs=1BAAD9C532788F6C4051820D155F05F85
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61784'
+    partnumber: '1'

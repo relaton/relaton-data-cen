@@ -1,0 +1,131 @@
+---
+id: EN1360642007
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic health record communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Security'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Electronic health record communication - Part 4:
+    Security'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:25997,6232&cs=1F10EFA6378BBE3A320CDB2149AA8158D
+docidentifier:
+- content: EN 13606-4:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-02-10'
+- type: issued
+  at: '2007-03-28'
+- type: announced
+  at: '2007-06-30'
+- type: published
+  at: '2007-09-30'
+- type: obsoleted
+  at: '2007-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of this multipart standard on Electronic Health Record Communication
+    describes a methodology for specifying the privileges necessary to access EHR
+    data. This methodology forms part of the overall EHR communications architecture
+    defined in Part 1 of this standard.\r\nThis standard seeks to address those requirements
+    uniquely pertaining to EHR communications and to represent and communicate EHR-specific
+    information that will inform an access decision. It also refers to general security
+    requirements that apply to EHR communications and points at technical solutions
+    and standards that specify details on services meeting these security needs.\r\nNOTE\tSecurity
+    requirements for EHR systems not related to the communication of EHRs are outside
+    the scope of this standard."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 13606-4:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12592&cs=12C9FA30640554A29F7077D86A4423BDD
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13606-4:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:39214&cs=193A12E70AE9C5CEA39FD3248B88E8D73
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:25997&cs=16862C6477C24612488913D5BD5987452
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13606'
+    partnumber: '4'

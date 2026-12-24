@@ -1,0 +1,145 @@
+---
+id: CENISOTS193212024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cooperative ITS
+  type: title-main
+- language: en
+  script: Latn
+  content: Dictionary of in-vehicle information (IVI) data structures (ISO/TS 19321:2024)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Cooperative ITS - Dictionary of in-vehicle
+    information (IVI) data structures (ISO/TS 19321:2024)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73937,6259&cs=10074EFB9E3D8E47B5DA1BFDA116F2EA3
+docidentifier:
+- content: CEN ISO/TS 19321:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-05-25'
+- type: issued
+  at: '2024-07-17'
+- type: announced
+  at: '2024-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the in-vehicle information (IVI) data structures that are required by different intelligent transport system (ITS) services for exchanging information between ITS stations (ITS-S). A general, extensible data structure is specified, which is split into structures called containers to accommodate current-day information. Transmitted information includes IVI such as contextual speed, road works warnings, vehicle restrictions, lane restrictions, road hazard warnings, location-based services and re-routing. The information in the containers is organized in sub-structures called data frames and data elements, which are described in terms of their content and syntax.
+    The data structures are specified as communications-agnostic. This document does not provide the communication protocols. This document provides scenarios for usage of the data structure, e.g. in case of real time, short-range communications.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 19321:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:68350&cs=195236A5B4DD07CA1DED570CB9EC4BC3D
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 19321
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:82135&cs=12B16CA3F70BF47954CDDF3E1BC272705
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 102894-2 V 2.2.1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-102894-2-SPACE-V-SPACE-2.2.1,73937&cs=111D24D58B54EEB62C66763B9EE04B003
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14823-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14823-1,73937&cs=186533B838CB27623E1D4A86521B65AFF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17573-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17573-3,73937&cs=156F551F8B281389D0946592088519378
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: SAE J 2540/2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:SAE-SPACE-J-SPACE-2540%2F2,73937&cs=1F1D29BDE6AB8F43F1835515D03C87FB4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19321'

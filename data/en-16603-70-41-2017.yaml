@@ -1,0 +1,158 @@
+---
+id: EN1660370412017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Telemetry and telecommand packet utilization
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Telemetry and telecommand packet utilization
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:62760,887985&cs=13670C5CFCC47B3CF47EFB16652CAFE0F
+docidentifier:
+- content: EN 16603-70-41:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-06-30'
+- type: issued
+  at: '2017-10-04'
+- type: announced
+  at: '2018-01-31'
+- type: published
+  at: '2018-04-30'
+- type: obsoleted
+  at: '2018-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "\tThis Standard addresses the utilization of telecommand packets and telemetry
+    packets for the purposes of remote monitoring and control of spacecraft subsystems
+    and payloads.\r\n\tThis Standard does not address mission­specific payload data
+    packets, but the rules contained herein can be extended to suit the requirements
+    of any mission.\r\n\tThis Standard does not address audio and video data as they
+    are not contained within either telecommand or telemetry packets.\r\n\tThis Standard
+    defines a set of services that satisfy all the fundamental operational requirements
+    for spacecraft monitoring and control during spacecraft integration, testing and
+    flight operations, refer to ECSS-E-ST-70-11. It also specifies the structure and
+    contents of the telecommand packets used to transport the requests and the telemetry
+    packets used to transport the reports.\r\n\tThis Standard can be used by any mission,
+    no matter what its domain of application, orbit or ground station coverage characteristics.
+    However, it is not the intention that the PUS should be applied in its entirety
+    to a given mission. The services defined in this Standard cover a wide spectrum
+    of operational scenarios and, for a given mission, only a subset of these services
+    is likely to be appropriate.\r\n\tChoices are made early in the design phase of
+    a new mission resulting in the need to tailor the PUS to suit the requirements
+    of that mission. These choices include:\r\n•\tthe on-board system design and architecture,
+    in terms of the number of on-board application processes, their on-board implementation
+    (e.g. the allocation to on-board processors) and their roles (i.e. which functions
+    or subsystems or payloads they support);\r\n•\twhich PUS services are supported
+    by each application process.\r\n\tEach mission usually documents the results of
+    this design and selection process in a \"Space-to-Ground Interface Control Document\".\r\n\tSome
+    missions implement a centralized architecture with a small number of application
+    processes, whilst others have a highly­distributed architecture within which a
+    correspondingly larger number of application processes are distributed across
+    several on-board processors.\r\n\tThe specification of services in this Standard
+    is adapted to the expectation that different missions require different levels
+    of complexity and capability from a given service. To this end, all services are
+    optional and a given service can be implemented at one of several distinct levels,
+    corresponding to the inclusion of one or more capability sets. The minimum capability
+    set corresponds to the simplest possible level that also remains sensible and
+    coherent. At least this set is included in every implementation of a given service.\r\n\tThe
+    standardized PUS services fulfil the following criteria:\r\n•\tCommonality: each
+    standard service corresponds to a group of capabilities applicable to many missions.\r\n•\tCoherence:
+    the capabilities provided by each standard service are closely related and their
+    scope is unambiguously specified. Each standard service covers all the activities
+    for managing inter­related state information and all activities that use that
+    state information.\r\n•\tSelf-containment: each standard service has minimum and
+    well-defined interactions with other services or on-board functions.\r\n•\tImplementation
+    independence: the standard services neither assume nor exclude a particular spacecraft
+    architecture (hardware or software)."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14776:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:19052&cs=15D0B4B442ECE2AE69B589DCB176E7AC1
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 16603-70-41 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:73104&cs=13B340E60454BEF6F8A0B38B140DFFE6E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:62760&cs=1A2C39C4256B2934EDF5D6DE275AA6422
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16603'
+    partnumber: '70:41'

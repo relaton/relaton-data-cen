@@ -1,0 +1,179 @@
+---
+id: EN611583132014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-13: Data-link layer service definition -- Type 13 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 3-13:
+    Data-link layer service definition -- Type 13 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:59090,1257871&cs=16B3121333D1561ACD6E9F01D99FC0CAD
+docidentifier:
+- content: EN 61158-3-13:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-09-17'
+- type: issued
+  at: '2014-10-17'
+- type: announced
+  at: '2014-12-17'
+- type: published
+  at: '2015-06-17'
+- type: obsoleted
+  at: '2017-09-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61158-3-13:2014 defines the services provided to the Type 13 fieldbus application layer at the boundary between the application and data-link layers of the fieldbus reference model and systems management at the boundary between the data-link layer and systems management of the fieldbus reference model. This second edition cancels and replaces the first edition published in 2007. It constitutes a minor technical revision. The main changes are:
+
+    - addition of a new communication class;
+
+    - corrections and editorial improvements.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-3-13:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56317&cs=1D0D8F317F1A3B8EAE77871BE2C65B292
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-13:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59101&cs=1B13303760DB26BE6CE2DFDAB89CA3A76
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-13:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59121&cs=10414D6C9A3AE3D3BDD9C31568E74CC7F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 768
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-768,59090&cs=1179F89624233431DAF49E456EC472AE7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 791
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-791,59090&cs=163460573A27D993462EDCCBA75D5E1F5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 793
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-793,59090&cs=104CFE5556D5446DA34B2A322D970B4D5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10731,59090&cs=134410660C05B244EC9C0442D9C7D06D8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-1,59090&cs=108181FE4E494748AE76098A67BD5A5DE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-3,59090&cs=11F7B14CDE16FE93F087333E168E495A6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '3:13'

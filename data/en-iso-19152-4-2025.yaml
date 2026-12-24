@@ -1,0 +1,157 @@
+---
+id: ENISO1915242025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Land Administration Domain Model (LADM)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Valuation information (ISO 19152-4:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Land Administration Domain Model (LADM) - Part
+    4: Valuation information (ISO 19152-4:2025)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76362,6268&cs=1DF472BCD89435FFBC33FEB7F5ED3ABC9
+docidentifier:
+- content: EN ISO 19152-4:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-06-22'
+- type: issued
+  at: '2025-07-23'
+- type: announced
+  at: '2025-10-31'
+- type: published
+  at: '2026-01-31'
+- type: obsoleted
+  at: '2026-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document:
+    a)       builds on the models established in ISO 19152-1 and ISO 19152-2 to cover the valuation aspect of the Land Administration Domain Model (LADM);
+    b)       provides an abstract conceptual model covering:
+    1)       values (assessed values, valuation procedures, mass valuation);
+    2)       transaction prices;
+    3)       sales statistics;
+    4)       valuation units (parcel (legal space parcel), building, condominium unit, valuation unit group).
+    c)        provides terminology for the valuation component of land administration/georegulation, based on various national and international systems, that is as simple as possible in order to be useful in practice. The terminology allows a shared description of different formal or informal practices and procedures in various jurisdictions;
+    d)       specifies a content model independent of encoding that can be employed as a basis for local, national and regional profiles for valuation processes; and
+    e)       enables the combining of valuation information from different sources in a coherent manner.
+    NOTE            This document does not interfere with national property valuation-related regulations with potential legal implications.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19152:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:33014&cs=1E79E2AA7AAE4C01EB23E786ED2C5649D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19103
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19103,76362&cs=1012C2288B8EF2CC1D4DA3C4506D65091
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19105
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19105,76362&cs=10D8C701EC4C085641FF3F65B58B96190
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19152-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19152-1,76362&cs=161C84088E19459D5AD05F63FFDC14F16
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19152-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19152-2,76362&cs=16FAA616BCC5420B54800EB9A21380827
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4217,76362&cs=1736BE20C12C5C0E1C07451DEC2D0E0CE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19152'
+    partnumber: '4'

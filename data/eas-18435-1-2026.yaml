@@ -1,0 +1,128 @@
+---
+id: EAS1843512026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quantum Computing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hardware Abstraction Layer
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Descriptions and functional requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Quantum Computing - Hardware Abstraction Layer - Part 1: Descriptions
+    and functional requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:83480,3197951&cs=107161C5FB29F1C92F8B14C04F6224C5E
+docidentifier:
+- content: EAS 18435-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-07-16'
+- type: issued
+  at: '2026-08-12'
+- type: announced
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Quantum Technologies
+      identifier:
+      - type: number
+        content: '22'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document describes the functionalities of the hardware abstraction
+    layer (HAL) for use in the software stack of quantum computers, as described in
+    CEN/CLC/TR 18202:2025 on \"Layer Models for Quantum Computing\" [13]. The present
+    document is focused on a high-level functional description of the HAL while additional
+    details on implementation and interfacing are reserved for other future documents.
+    \r\nThe word \"functional\" means within this context that a precise definition
+    of implementation, interfaces, information flows (via instructions, commands,
+    signals, etc.) and values is out of scope. This document concentrates therefore
+    on general descriptions of what the HAL supports and which properties or quantities
+    need to be considered for future specification. It offers mainly an enumeration
+    of characteristics that are considered as relevant as well as a motivation why
+    they are relevant.\r\nThe Hardware Abstraction Layer aims to inform higher layers
+    with capabilities and limitations supported by the underlying hardware. It hides
+    many implementation-specific details, and provides a more unified interface to
+    higher layers.  This includes instruction translation, resource management, fault
+    tolerant quantum computing, mapping and routing, virtualisation for multi-user
+    environments, and reporting of hardware capabilities.\r\nNot all quantum computers
+    make use of the same paradigm. Annealing quantum computers behave differently
+    from gate-based quantum computers, and therefore their HALs might behave differently
+    as well. The HAL can therefore provide information about the underlying architecture,
+    such as for instance being \"gate-based\", \"annealing\" or \"simulation\". When
+    applicable, the HAL can also select between multiple quantum architectures and
+    even partition a single task into multiple queues to perform calculations in parallel
+    on multiple architectures.\r\nTo speed-up progress, the first version of this
+    document puts a focus on gate-based quantum computers, but that does not exclude
+    functional requirements for other architectures. Details of other architectures
+    are left for future revisions of this document.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:83480&cs=1E4B025008DFCD244ABAB3265B23A3ECB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.080'
+    text: Software
+  - code: 35.240.01
+    text: Application of information technology in general
+  structuredidentifier:
+  - agency:
+    - CEN

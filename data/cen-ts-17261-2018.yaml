@@ -1,0 +1,117 @@
+---
+id: CENTS172612018
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Biometric authentication for critical infrastructure access control
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements and Evaluation
+  type: title-main
+- language: en
+  script: Latn
+  content: Biometric authentication for critical infrastructure access control - Requirements
+    and Evaluation
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:62503,6205&cs=14C51AD1BE82301305BBF14555196B1B1
+docidentifier:
+- content: CEN/TS 17261:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-09-10'
+- type: issued
+  at: '2018-12-12'
+- type: announced
+  at: '2019-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document addresses biometric recognition systems that are used as
+    part of an automated access control system to provide a second and independent
+    authentication factor of the individual using the AACS to access secured areas
+    of critical infrastructure.\r\nThis document:\r\n-\tspecifies requirements for
+    biometric recognition systems to be used as part of an AACS for critical infrastructure,
+    \r\n-\tdescribes a methodology for the evaluation of biometric authentication
+    for AACSs against the specified requirements. \r\nThe requirements and test methods
+    address biometric authentication for AACS that: (i) operate in an internal environment
+    constituting part of a larger site, access to which is restricted and controlled
+    by a separate access control system; and (ii) use biometrics as a second authentication
+    factor to a token or proximity card.\r\nThis document does not consider access
+    by the general public, e.g. passengers in an airport, or visitors to a hospital.\r\nProducts
+    that meet the requirements of this document will comprise (i) a biometric sensor(s)
+    external to the secured area, which reads the biometric characteristics of the
+    user at the point of access; and (ii) a biometric server system performing biometric
+    enrolment, signal processing, storage of biometric references and biometric comparison
+    within a secured area.\r\nThis document does not address AACS or AACS portals
+    (turnstiles) but is only concerned with the biometric components which integrate
+    with the AACS. Other standards address requirements and testing of the non-biometric
+    parts of the AACS.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:62503&cs=151CBC84ABD0D6D9BD4B8EA456F8DE734
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17261'

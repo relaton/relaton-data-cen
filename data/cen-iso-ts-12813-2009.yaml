@@ -1,0 +1,127 @@
+---
+id: CENISOTS128132009
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Compliance check communication for autonomous systems (ISO/TS 12813:2009)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Compliance check communication for autonomous
+    systems (ISO/TS 12813:2009)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:32623,6259&cs=1B84DBE0875B300721F208F8A9A62152A
+docidentifier:
+- content: CEN ISO/TS 12813:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-09-15'
+- type: issued
+  at: '2009-11-15'
+- type: announced
+  at: '2010-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO/TS 12813:2009 defines requirements for short-range communication for
+    the purposes of compliance checking in autonomous electronic fee-collecting (EFC)
+    systems. Compliance checking communication (CCC) takes place between a road vehicle's
+    on-board equipment (OBE) and an outside interrogator (road-side mounted equipment,
+    mobile device or hand‑held unit), and serves to establish whether the data that
+    are delivered by the OBE correctly reflect the road usage of the corresponding
+    vehicle according to the rules of the pertinent toll regime.\r\nThe operator of
+    the compliance checking interrogator is assumed to be part of the toll charging
+    role as defined in ISO 17573. The CCC permits identification of the OBE, vehicle
+    and contract, and verification of whether the driver has fulfilled his obligations
+    and the checking status and performance of the OBE. The CCC reads, but does not
+    write, OBE data. \r\nISO/TS 12813:2009 is applicable to OBE in an autonomous mode
+    of operation; it is not applicable to compliance checking in dedicated short-range
+    communication (DSRC)-based charging systems. It defines data syntax and semantics,
+    but does not define a communication sequence. All the attributes defined herein
+    are required in any OBE claimed to be compliant with ISO/TS 12813:2009, even if
+    some values are set to “not defined” in cases where a certain functionality is
+    not present in an OBE. The interrogator is free to choose which attributes are
+    read, as well as the sequence in which they are read. In order to achieve compatibility
+    with existing systems, the communication makes use of the attributes defined in
+    ISO 14906 wherever possible. \r\nThe CCC is suitable for a range of short‑range
+    communication media. Specific definitions are given for the CEN DSRC specified
+    in EN 15509, as well as for the use of ISO CALM IR, UNI DSRC and ARIB DSRC as
+    alternatives to the CEN DSRC. The attributes and functions defined are for compliance
+    checking by means of the DSRC communication services provided by DSRC layer 7,
+    with the CCC attributes and functions made available to the CCC applications at
+    the road-side equipment (RSE) and OBE. The attributes and functions are defined
+    on the level of ADU (application data units). \r\nTest specifications are not
+    within the scope of ISO/TS 12813:2009. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12813:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40888&cs=1BEC3E51A26648C8828B3D49BEB6BD7DD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12813'

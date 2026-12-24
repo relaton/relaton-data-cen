@@ -1,0 +1,109 @@
+---
+id: ENVISO10303211995
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial automation systems and integration
+  type: title-intro
+- language: en
+  script: Latn
+  content: Product data representation and exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 21: Implementation methods: Clear text encoding of the exchange structure
+    (ISO 10303-21:1994)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial automation systems and integration - Product data representation
+    and exchange - Part 21: Implementation methods: Clear text encoding of the exchange
+    structure (ISO 10303-21:1994)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:15141,6291&cs=130AC44C9ECFA7541127A778D53652190
+docidentifier:
+- content: ENV ISO 10303-21:1995
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1995-08-07'
+- type: issued
+  at: '1995-10-18'
+- type: announced
+  at: '1996-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Advanced automation technologies and their applications
+      identifier:
+      - type: number
+        content: '310'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International standard defines an exchange file format that will be
+    populated with data according to entity definitions defined by an EXPRESS information
+    model. The file format is designed for efficient and effective interchange of
+    data between computer systems. It is not designed for the purpose of general processing
+    by product data applications. it does not support any type of database implementation
+    of an EXPRESS model. There is an ability to introduce user-defined data.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:15141&cs=1E16C0A2F8E9F55C7640C43E5960447CA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '10303'
+    partnumber: '21'

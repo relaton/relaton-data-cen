@@ -1,0 +1,148 @@
+---
+id: ENIEC60749152020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 15: Resistance to soldering temperature for through-hole mounted
+    devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 15:
+    Resistance to soldering temperature for through-hole mounted devices'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69698,3289823&cs=1C42F54D95ECD9C713C8263C5DB55DF9F
+docidentifier:
+- content: EN IEC 60749-15:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-08-18'
+- type: issued
+  at: '2020-09-25'
+- type: announced
+  at: '2020-11-18'
+- type: published
+  at: '2021-05-18'
+- type: obsoleted
+  at: '2023-08-18'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 60749-15:2020 is available as IEC 60749-15:2020 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 60749-15:2020 describes a test used to determine whether encapsulated solid state devices used for through-hole mounting can withstand the effects of the temperature to which they are subjected during soldering of their leads by using wave soldering. In order to establish a standard test procedure for the most reproducible methods, the solder dip method is used because of its more controllable conditions. This procedure determines whether devices are capable of withstanding the soldering temperature encountered in printed wiring board assembly operations, without degrading their electrical characteristics or internal connections. This test is destructive and may be used for qualification, lot acceptance and as a product monitor. The heat is conducted through the leads into the device package from solder heat at the reverse side of the board. This procedure does not simulate wave soldering or reflow heat exposure on the same side of the board as the package body. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - inclusion of new Clause 3, Terms and definitions;
+
+    - clarification of the use of a soldering iron for producing the heating effect;
+
+    - inclusion an option to use accelerated ageing.
+
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-15:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52592&cs=16444CAD410176A150B22E06D37576CF3
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-15:2010/AC:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52543&cs=16FEA64431F33A088C13FF5C4CCBB8547
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-3,69698&cs=15298027D076A19190FC6397A6B7BD1FE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-8,69698&cs=1E2DD4DB695B36E3815D7855FCD8AC83B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60068-2-20
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60068-2-20,69698&cs=1E09034D0713059BA89C60AC078556BA1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60749'
+    partnumber: '15'

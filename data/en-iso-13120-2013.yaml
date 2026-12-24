@@ -1,0 +1,130 @@
+---
+id: ENISO131202013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Syntax to represent the content of healthcare classification systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification Markup Language (ClaML) (ISO 13120:2013)
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Syntax to represent the content of healthcare classification
+    systems - Classification Markup Language (ClaML) (ISO 13120:2013)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:32452,6232&cs=1BAB5E191BDC72070ED80F174DAF0E8DE
+docidentifier:
+- content: EN ISO 13120:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-03-14'
+- type: issued
+  at: '2013-04-03'
+- type: announced
+  at: '2013-07-31'
+- type: published
+  at: '2013-10-31'
+- type: obsoleted
+  at: '2013-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The main purpose of ISO 13120:2013 is to formally represent the content
+    and hierarchical structure of healthcare classification systems in a markup language
+    for the safe exchange and distribution of data and structure between organizations
+    and dissimilar software products.\r\nThe scope of healthcare classifications systems
+    covered in ISO 13120:2013 encompasses terminologies, and is constrained to traditional
+    paper-based systems (like ICD-10) and systems built according to categorial structures
+    and a cross thesaurus (like ICNP). ISO 13120:2013 is intended for representation
+    of healthcare classification systems in which classes have textual definitions,
+    hierarchical ordering, named hierarchical levels (such as \"chapter\", \"section\"),
+    inclusion- and exclusion criteria, and codes. It is not intended to cover any
+    formal representation, either for definition or composition, of concepts, or for
+    specification of classification rules. Systems with such formal specifications
+    can at best be partially represented using ISO 13120:2013, and are hence out of
+    scope.\r\nISO 13120:2013 is not intended to:\r\nprovide a normative syntax on
+    how a healthcare classification system is to be constructed; \r\ndefine link types
+    between elements in a healthcare classification system; this is left to the developers
+    of healthcare classification systems; \r\nprovide a representation for direct
+    viewing or printing. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14463:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:26971&cs=119DBB44E1DBEB349B7D35CDDDB40DA85
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13120:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61341&cs=15F3DDCD5BEDAE903D64BB85DE7069F84
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13120'

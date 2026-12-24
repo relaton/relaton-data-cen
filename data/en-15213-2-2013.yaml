@@ -1,0 +1,145 @@
+---
+id: EN1521322013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: After-theft systems for the recovery of stolen vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Common status message elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - After-theft systems for the recovery of
+    stolen vehicles - Part 2: Common status message elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38489,6259&cs=17E7FE77071F57A20A2310CD16B8B1919
+docidentifier:
+- content: EN 15213-2:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-04-26'
+- type: issued
+  at: '2013-06-12'
+- type: announced
+  at: '2013-09-30'
+- type: published
+  at: '2013-12-31'
+- type: obsoleted
+  at: '2013-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies the basic structure of the message elements,
+    or items of information, that are put together to form the common message sets
+    used in exchanging information in an After Theft System for Vehicle Recovery.\r\nParts
+    3, 4 and 5 of EN 15213 define the content of these messages. The design is such
+    that all currently identified information can be included in an unambiguous format,
+    while allowing for additional items to be included should they either be required
+    in the future or become available in the future.\r\nThese message elements can
+    also be referenced in a unique manner and described in plain language for transmission
+    by voice, fax or e-mail. Similarly the data can be encoded in XML language for
+    electronic transmission.\r\nStandards for Automatic Vehicle Identification (AVI)
+    and Automatic Equipment Identification (AEI) are being developed by CEN/TC 278/WG
+    12 in parallel with EN ISO 14814. This ATSVR standard does not prejudice that
+    work and does not seek to establish parameters for future AVI/AEI standards. DSRC
+    and AVI standards are seen as the basic technology blocks for types of short-range
+    ATSVR systems.\r\nThis part of EN 15213 aims to identify the main elements and
+    illustrate the data concepts and way forward.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15213-2:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14049&cs=14BBB58858BAF32B61586B1BFBFCB418C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15213-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:38486&cs=1C6B8143099D47381CF026A2D31EFC32F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 3166-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-3166-1,38489&cs=11CFB3EF27878A99DF4992C1D921C95D4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:38489&cs=1F6A0A776E7B60E57DE273F7F173B13E6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15213'
+    partnumber: '2'

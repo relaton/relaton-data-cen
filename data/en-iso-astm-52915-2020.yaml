@@ -1,0 +1,105 @@
+---
+id: ENISOASTM529152020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for additive manufacturing file format (AMF) Version 1.2
+    (ISO/ASTM 52915:2020)
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for additive manufacturing file format (AMF) Version 1.2
+    (ISO/ASTM 52915:2020)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:65818,1961493&cs=1E61DAFC56134DB44C573D6B713F6E0A3
+docidentifier:
+- content: EN ISO/ASTM 52915:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-03-18'
+- type: issued
+  at: '2020-04-15'
+- type: announced
+  at: '2020-07-31'
+- type: published
+  at: '2020-10-31'
+- type: obsoleted
+  at: '2020-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Additive Manufacturing
+      identifier:
+      - type: number
+        content: '438'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document provides the specification for the Additive Manufacturing File Format (AMF), an interchange format to address the current and future needs of additive manufacturing technology.
+    This document specifies the requirements for the preparation, display and transmission for the AMF. When prepared in a structured electronic format, strict adherence to an extensible markup language (XML)[1] schema supports standards-compliant interoperability.
+    NOTE       A W3C XML schema definition (XSD) for the AMF is available from ISO from http://standards.iso.org/iso/52915 and from ASTM from www.astm.org/MEETINGS/images/amf.xsd. An implementation guide for such an XML schema is provided in Annex A.
+    It is recognized that there is additional information relevant to the final part that is not covered by the current version of this document. Suggested future features are listed in Annex B.
+    This document does not specify any explicit mechanisms for ensuring data integrity, electronic signatures and encryptions.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/ASTM 52915:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:62696&cs=1301ACE8AB17D5833912F262680AFDD37
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '52915'

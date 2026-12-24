@@ -1,0 +1,136 @@
+---
+id: CLCTR5054212014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Driver's cab train display controller (TDC)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General architecture'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Driver''s cab train display controller (TDC) -
+    Part 1: General architecture'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42098,1257173&cs=18D46E8E2B134B31EA57325B9E3CE7492
+docidentifier:
+- content: CLC/TR 50542-1:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-06-30'
+- type: issued
+  at: '2014-10-17'
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "In accordance with the ERTMS/ETCS specifications, Subset 121, UIC 612
+    leaflet, ERA ERTMS-015560 3.3.0 document, EN 50126 and EN 61375 series requirements,
+    this Technical Report describes the Train Display System (TDS) in the driver’s
+    cab, and the link between the TDS/TDC and some of its interfaces \r\nThe scope
+    of the Train Display System (TDS) thus includes:\r\na) Functions, except functions
+    defined in the ETCS Subset 121. These functions describe exchanges between TDC
+    and the connected display systems;\r\nb) Performance allocation (RAMS included
+    as per EN 50126): for each function defined in item a), defining the performances
+    needed and the degraded modes recovering;\r\nc) Needs for certification: description
+    of special requirements to avoid ETCS recertification after other display system
+    modification;\r\nd) Train Display Controller (TDC):\r\n•\tRedundancy management;\r\n•\tArchitecture;\r\n\r\ne)
+    For each system connected (except those defined in ETCS Subset 121): the Functional
+    Interface Specification (FIS).\r\nThis Technical Report excludes the following
+    items:\r\n•\tCommunication protocols (e.g. EN 61375 series);\r\n•\tErgonomic aspects;\r\n•\tInterface
+    with ETCS (Subset 121);\r\n•\tTrain functions;\r\n•\tGSMR EIRENE functions;\r\n•\tUse
+    of the displays as terminals for maintenance purpose.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 50542:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45751&cs=1807BE32992296F8400512F61E78E285E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 50542-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64911&cs=112D6A506DF9E32D5349556C7C2397E41
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:42098&cs=1CED15C9A64AF7CF5FFD1AF6BC3783341
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50542'
+    partnumber: '1'

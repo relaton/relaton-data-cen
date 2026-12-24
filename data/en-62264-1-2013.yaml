@@ -1,0 +1,170 @@
+---
+id: EN6226412013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Enterprise-control system integration
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Models and terminology'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Enterprise-control system integration - Part 1: Models and terminology'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:48334,1257871&cs=1995FD21D5CBED68FC3003E5545697C7E
+docidentifier:
+- content: EN 62264-1:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-06-26'
+- type: issued
+  at: '2013-09-27'
+- type: announced
+  at: '2013-09-26'
+- type: published
+  at: '2014-03-26'
+- type: obsoleted
+  at: '2016-06-26'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62264-1:2013 describes the manufacturing operations management domain
+    (Level 3) and its activities, and the interface content and associated transactions
+    within Level 3 and between Level 3 and Level 4. This description enables integration
+    between the manufacturing operations and control domain (Levels 3, 2, 1) and the
+    enterprise domain (Level 4). Its goals are to increase uniformity and consistency
+    of interface terminology and reduce the risk, cost, and errors associated with
+    implementing these interfaces. IEC 62264-1 can be used to reduce the effort associated
+    with implementing new product offerings. This second edition cancels and replaces
+    the first edition published in 2003. It constitutes a technical revision and includes
+    the following significant technical changes with respect to the previous edition:  -
+    the functional hierarchy in 5.2 was extended using the definitions from IEC 62264-3;  -
+    the equipment hierarchy in 5.3 was extended using the definitions from IEC 62264-3;  -
+    a physical asset equipment model was added in 5.3;  - the generic model of manufacturing
+    operations management categories in Clause 7 was added using information from
+    IEC 62264-3;  - the formal UML models that were in Clause 7 were moved to IEC
+    62264-2 and the remaining data definitions are now in Clause 8;  - the capacity
+    and capability model in Clause 8 was extended;  - new Annexes A and B were moved
+    from IEC 62264-3;  - Subclause 5.5 on the decision hierarchy was removed and a
+    reference added to ISO 15704;  - Annex C, D, E were moved to a Technical Report;  -
+    Annex F was removed.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62264-1:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45017&cs=14402D4C61B99A430AC678C1FEFE4C324
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61512-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61512-1,48334&cs=18C5BCC57BD45573CA03EA60999E849C9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62264-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62264-2,48334&cs=12A735AE749D5B5EB22E1691C8D7BD334
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62264-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62264-3,48334&cs=1C2731D8FEDBA0DC1F1D00EEA0866ED4E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62264-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62264-5,48334&cs=1609C0E37D10D3D96B1575021915A800C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15704
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-15704,48334&cs=1F39C1F4301C6A08D2174B55D5F9DE6A5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19501
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19501,48334&cs=1E203BE7FB638CBDA5400D22209662DD5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62264'
+    partnumber: '1'

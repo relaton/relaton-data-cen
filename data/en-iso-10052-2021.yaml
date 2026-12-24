@@ -1,0 +1,141 @@
+---
+id: ENISO100522021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Field measurements of airborne and impact sound insulation and of service
+    equipment sound
+  type: title-main
+- language: en
+  script: Latn
+  content: Survey method (ISO 10052:2021)
+  type: title-part
+- language: en
+  script: Latn
+  content: Acoustics - Field measurements of airborne and impact sound insulation
+    and of service equipment sound - Survey method (ISO 10052:2021)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67842,6108&cs=1E8B15BBC1DBEAC625E7CE9ED116B2DB3
+docidentifier:
+- content: EN ISO 10052:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-07-05'
+- type: issued
+  at: '2021-07-21'
+- type: announced
+  at: '2021-10-31'
+- type: published
+  at: '2022-01-31'
+- type: obsoleted
+  at: '2022-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Acoustic properties of building elements and of buildings
+      identifier:
+      - type: number
+        content: '126'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies field survey methods for measuring
+    a) airborne sound insulation between rooms,
+    b) impact sound insulation of floors,
+    c) airborne sound insulation of façades, and
+    d) sound pressure levels in rooms caused by service equipment.
+    The methods described in this document are applicable for measurements in rooms of dwellings or in rooms of comparable size with a maximum of 150 m3.
+    For airborne sound insulation, impact sound insulation and façade sound insulation the method gives values which are (octave band) frequency dependent. They can be converted into a single number characterising the acoustical performances by application of ISO 717-1 and ISO 717-2. For heavy/soft impact sound insulation, the results also are given as A-weighted maximum impact sound pressure level. For service equipment sound the results are given directly in A - or C -weighted sound pressure levels.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10052:2004/A1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:34063&cs=1BEC6F812CA72AA1DD6AF781D23EA5174
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10052:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:3842&cs=1D0CA0EEFA990B2E12C84553AAF4F1E36
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61260
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61260,67842&cs=1205A05C24DAF0E6BE9FAD551884038EC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61672-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61672-1,67842&cs=13C6DDA8D69FA057EFB2A7684C61E61FB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: 91.120.20
+    text: Acoustics in building. Sound insulation
+  - code: 91.140.01
+    text: Installations in buildings in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '10052'

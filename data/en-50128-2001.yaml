@@ -1,0 +1,140 @@
+---
+id: EN501282001
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication, signalling and processing systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Software for railway control and protection systems
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Communication, signalling and processing systems
+    - Software for railway control and protection systems
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:45071,1257173&cs=1A27C9195919F139819B2ED3C2B73B44F
+docidentifier:
+- content: EN 50128:2001
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2000-11-01'
+- type: issued
+  at: '2001-03-16'
+- type: announced
+  at: '2001-05-01'
+- type: published
+  at: '2001-11-01'
+- type: obsoleted
+  at: '2003-11-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tThis European Standard specifies procedures and technical requirements
+    for the development of programmable electronic systems for use in railway control
+    and protection applications.  It is aimed at use in any area where there are safety
+    implications.  These may range from the very critical, such as safety signalling
+    to the non-critical, such as management information systems.  These systems may
+    be implemented using dedicated microprocessors, programmable logic controllers,
+    multiprocessor distributed systems, larger scale central processor systems or
+    other architectures.\r\n1.2\tThis European Standard is applicable exclusively
+    to software and the interaction between software and the system of which it is
+    part.\r\n1.3\tSoftware safety integrity levels above zero are for use in systems
+    in which the consequences of failure could include loss of life.  Economic or
+    environmental considerations, however, may also justify the use of higher software
+    safety integrity levels.\r\n1.4\tThis European Standard applies to all software
+    used in development and implementation of railway control and protection systems
+    including:\r\napplication programming;\r\noperating systems;\r\nsupport tools;\r\nfirmware.\r\nApplication
+    programming comprises high level programming, low level programming and special
+    purpose programming (for example: Programmable Logic Controller ladder logic).\r\n1.5\tThe
+    use of standard, commercially available software and tools is also addressed in
+    this European Standard.\r\n1.6\tThis European Standard also addresses the requirements
+    for systems configured by application data.\r\n1.7\tThis European Standard is
+    not intended to address commercial issues.  These should be addressed as an essential
+    part of any contractual agreement.  All the clauses of this European Standard
+    will need careful consideration in any commercial situation.\r\n1.8\tThis European
+    Standard is not intended to be retrospective.  It therefore applies primarily
+    to new developments and only applies in its entirety to existing systems if these
+    are subjected to major modifications.  For minor changes, only clause 16 applies.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50128:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43626&cs=1E6B6E02B120EFCC88F43B01A890188DE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:45071&cs=13F3CE5EB0717138F4D9384D16EC6145C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50128'

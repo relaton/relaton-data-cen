@@ -1,0 +1,117 @@
+---
+id: ENV1360622000
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic healthcare record communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Domain term list'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Electronic healthcare record communication - Part
+    2: Domain term list'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12580,6232&cs=18A662797A55EBEBBDD720A3F4FD93634
+docidentifier:
+- content: ENV 13606-2:2000
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1999-07-29'
+- type: issued
+  at: '2000-05-24'
+- type: announced
+  at: '2000-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Prestandard specifies a set of mechanisms for a unambiguous
+    characterization of four constructs - complexes, statements, details within statements,
+    links between record components - structuring clinical information within Electronic
+    Health Care Records (EHCR). These mechanisms do not force a particular organization
+    of a record system and the use of particular terminological systems to represent
+    the content of record components.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13606-2:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:26090&cs=1B39598096078138340ECE1A31CD95F7B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12580&cs=192F4571CD50D36173715A77B8D86C0EC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13606'
+    partnumber: '2'

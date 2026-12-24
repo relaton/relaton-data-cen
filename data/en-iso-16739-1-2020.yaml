@@ -1,0 +1,129 @@
+---
+id: ENISO1673912020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industry Foundation Classes (IFC) for data sharing in the construction
+    and facility management industries
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Data schema (ISO 16739-1:2018)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industry Foundation Classes (IFC) for data sharing in the construction
+    and facility management industries - Part 1: Data schema (ISO 16739-1:2018)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69380,1991542&cs=1F3F8F315DA34DB4A512A8884C002E852
+docidentifier:
+- content: EN ISO 16739-1:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-11-11'
+- type: issued
+  at: '2020-02-19'
+- type: announced
+  at: '2020-05-31'
+- type: published
+  at: '2020-08-31'
+- type: obsoleted
+  at: '2020-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Information Modelling (BIM)
+      identifier:
+      - type: number
+        content: '442'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    The Industry Foundation Classes, IFC, are an open international standard for Building Information Model (BIM) data that are exchanged and shared among software applications used by the various participants in the construction or facility management industry sector. The standard includes definitions that cover data required for buildings over their life cycle. This release, and upcoming releases, extend the scope to include data definitions for infrastructure assets over their life cycle as well.
+    The Industry Foundation Classes specify a data schema and an exchange file format structure. The data schema is defined in
+    - EXPRESS data specification language, defined in ISO 10303-11,
+    - XML Schema definition language (XSD), defined in XML Schema W3C Recommendation,
+    whereas the EXPRESS schema definition is the source and the XML schema definition is generated from the EXPRESS schema according to the mapping rules defined in ISO 10303-28. The exchange file formats for exchanging and sharing data according to the conceptual schema are
+    - Clear text encoding of the exchange structure, defined in ISO 10303-21,
+    - Extensible Markup Language (XML), defined in XML W3C Recommendation.
+    Alternative exchange file formats may be used if they conform to the data schemas.
+    ISO 16739-1:2018 of IFC consists of the data schemas, represented as an EXPRESS schema and an XML schema, and reference data, represented as definitions of property and quantity names, and formal and informative descriptions.
+    A subset of the data schema and referenced data is referred to as a Model View Definition (MVD). A particular MVD is defined to support one or many recognized workflows in the construction and facility management industry sector. Each workflow identifies data exchange requirements for software applications. Conforming software applications need to identity the model view definition they conform to.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16739:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:62045&cs=1424FEACFEB022B3995F7C180BB04CDA2
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16739-1:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:75742&cs=17BBB9949C1F081B2A08C6D292C931A07
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:69380&cs=1A76B079628CEB06D420BEBEC1EE384A2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16739'
+    partnumber: '1'

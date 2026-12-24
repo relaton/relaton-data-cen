@@ -1,0 +1,131 @@
+---
+id: ENIEC60749242026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 24: Accelerated moisture resistance -- Unbiased HAST'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 24:
+    Accelerated moisture resistance -- Unbiased HAST'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:80399,3289823&cs=1F8BA1AF315BC9E6308415522291F7926
+docidentifier:
+- content: EN IEC 60749-24:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-01'
+- type: issued
+  at: '2026-01-16'
+- type: announced
+  at: '2026-07-31'
+- type: published
+  at: '2027-01-31'
+- type: obsoleted
+  at: '2029-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60749-24:2025 specifies unbiased highly accelerated stress testing (HAST). HAST is performed for the purpose of evaluating the reliability of non-hermetically packaged solid-state devices in humid environments. It is a highly accelerated test which employs temperature and humidity under non-condensing conditions to accelerate the penetration of moisture through the external protective material (encapsulant or seal) or along the interface between the external protective material and the metallic conductors which pass through it. Bias is not applied in this test to ensure that the failure mechanisms potentially overshadowed by bias can be uncovered (e.g. galvanic corrosion).
+
+    This test is used to identify failure mechanisms internal to the package and is destructive.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) rearrangement of clauses to reposition requirements;
+
+    b) addition of two notes to the post-test electrical procedures.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-24:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42808&cs=16CB33C3D8A3D5ABB0887AC5AFC2581FA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-33
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-33,80399&cs=1F1357C24B5D5AC6867F6967CF11E6BCB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60749-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60749-5,80399&cs=1A1635565C5BEA4A462FA0A8D16049058
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60749'
+    partnumber: '24'

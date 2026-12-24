@@ -1,0 +1,119 @@
+---
+id: ENISOIEC270172021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of practice for information security controls based on ISO/IEC 27002
+    for cloud services (ISO/IEC 27017:2015)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Code of practice for information
+    security controls based on ISO/IEC 27002 for cloud services (ISO/IEC 27017:2015)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69308,2307986&cs=1CF4DD58773C258FB4BE61EFF089D93C5
+docidentifier:
+- content: EN ISO/IEC 27017:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-12-20'
+- type: issued
+  at: '2021-01-20'
+- type: announced
+  at: '2021-04-30'
+- type: published
+  at: '2021-07-31'
+- type: obsoleted
+  at: '2021-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO/IEC 27017:2015 gives guidelines for information security controls
+    applicable to the provision and use of cloud services by providing: \n- additional
+    implementation guidance for relevant controls specified in ISO/IEC 27002; \n-
+    additional controls with implementation guidance that specifically relate to cloud
+    services. \nThis Recommendation | International Standard provides controls and
+    implementation guidance for both cloud service providers and cloud service customers."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27017:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:79926&cs=191DD6DB7751998C2B3A6A40EA8B392D7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:69308&cs=190594BBACC632DCC28930678E4BC08F8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '27017'

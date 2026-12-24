@@ -1,0 +1,142 @@
+---
+id: ENISO191162025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Positioning services (ISO 19116:2025)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Positioning services (ISO 19116:2025)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78421,6268&cs=1AE0AE9BB65A3EA719EE41B1E878397A9
+docidentifier:
+- content: EN ISO 19116:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-03-15'
+- type: issued
+  at: '2025-04-16'
+- type: announced
+  at: '2025-07-31'
+- type: published
+  at: '2025-10-31'
+- type: obsoleted
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the data structure and content of an interface that permits communication between position-providing device(s) and position-using device(s) enabling the position-using device(s) to obtain and unambiguously interpret position information and determine, based on a measure of the degree of reliability, whether the resulting position information meets the requirements of the intended use.
+    A standardized interface for positioning allows the integration of reliable position information obtained from non-specific positioning technologies and is useful in various location-focused information applications, such as surveying, navigation, intelligent transportation systems (ITS) and location-based services (LBS).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19116:2019/A1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:72556&cs=15999F24EC69684A0DA7F8A4628DB6033
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19116:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:63011&cs=1AA0AC4CE7FB0F5B78940EEE00950A528
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19103
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19103,78421&cs=1ACDA3C05347EC55687925D78FC9788F0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19111
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19111,78421&cs=1D029CCFF8AD64848705BA0C48AD83698
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19115-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19115-1,78421&cs=1F7EAEFBC6875F609D43E5C3542BA5A38
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19157-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19157-1,78421&cs=1DCBC96F5A4582C841CA275990578B39A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19116'

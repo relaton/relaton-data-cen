@@ -1,0 +1,189 @@
+---
+id: ENIEC619681002022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application integration at electric utilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: System interfaces for distribution management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 100: IEC Implementation profiles for application integration'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application integration at electric utilities - System interfaces for
+    distribution management - Part 100: IEC Implementation profiles for application
+    integration'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73450,1258723&cs=14D5A10F7EE1B427E5928D117638538AC
+docidentifier:
+- content: EN IEC 61968-100:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-03-23'
+- type: issued
+  at: '2022-04-01'
+- type: announced
+  at: '2022-06-23'
+- type: published
+  at: '2022-12-23'
+- type: obsoleted
+  at: '2025-03-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1 General\r\nThis International Standard is Part 100 of IEC 61968. It
+    defines how messages may be exchanged between co-operating systems in order to
+    facilitate the transfer of application-specific data. Such application-specific
+    data include but are not limited to the message payloads defined in IEC 61968
+    (Parts 3-9 and Part 13), IEC 61970 and IEC 62325.\r\n1.2 About This International
+    Standard\r\nThis International Standard provides normative definitions for:\r\n-
+    a set of message archetypes (clause 5);\r\n- a set of message exchange patterns
+    that both sending and receiving systems are expected to implement (clause 6);\r\n-
+    the exact format of the messages that are to be transmitted over the various integration
+    technologies including a precise description of the information that each message
+    must contain (clause 7);\r\n- a set of constraints and conventions to which applications
+    must adhere in order to facilitate message exchange using IEC 61968-100 (clause
+    8);\r\n-  the details of how IEC 61968-100 messages should be implemented using
+    various underlying transport mechanisms (clause 9).\r\n1.3 What is not covered
+    by this International Standard\r\nSecurity considerations lie outside the scope
+    of IEC 61968-100. This document defers to the IEC 62351 series for definitions
+    and practices relating to the secure transmission of messages.\r\n1.4 Future Considerations\r\n1.4.1
+    Choice of Encoding Mechanisms \r\nIEC 61968-100:2021 prescribes XML as the normative
+    encoding mechanism for all messages defined by this International Standard. \r\nFuture
+    editions of IEC 61968-100 may specify additional normative encoding methods including
+    support for IEC 62361-104. The latter defines encodings to facilitate the exchange
+    of information in the form of JSON documents whose semantics are defined by the
+    IEC CIM and whose syntax is defined by an IETF JSON schema.\r\n1.4.2 Choice of
+    Web Service Technologies\r\nIEC 61968-100:2021 provides normative definitions
+    for the use of SOAP Web Services (clause 9.2) and Java Messaging Service (clause
+    9.3) for the transport of messages.\r\nFuture editions of IEC 61968-100 may specify
+    additional normative web service technologies such as REST."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-100:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:41936&cs=14E9D5F99A9EFA6B541B4D2B39375C551
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-11:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56319&cs=12450DD097E8037022C738D5F83692EE2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-9:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:45030&cs=1103A753A26FA062D1624ABD08795BE54
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-552:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61199&cs=1DD1B6E9F105731C7B20B1D54206C10FD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61970-301:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:69441&cs=1EAB63841B6A5641E66018A9C13C6877D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62325-301:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63837&cs=1BB1A332488DB11A381C23DB1EE9301FB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 1952
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-1952,73450&cs=19BE73D3FA4AA7971565D996146E2D311
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 4648
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-4648,73450&cs=1CBE72FCC6CD7DDCF98B23D000D13B392
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61968'
+    partnumber: '100'

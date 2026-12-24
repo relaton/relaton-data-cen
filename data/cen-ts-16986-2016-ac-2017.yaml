@@ -1,0 +1,124 @@
+---
+id: CENTS169862016AC2017
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic Fee Collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperable application profiles for information exchange between Service
+    Provision and Toll Charging
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic Fee Collection - Interoperable application profiles for information
+    exchange between Service Provision and Toll Charging
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:64416,6259&cs=11353232A1DA9E6A478C8C0BF2C7F5CC8
+docidentifier:
+- content: CEN/TS 16986:2016/AC:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+  at: '2017-04-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification defines an application interface definition
+    by selecting suitable options from the base standard EN ISO 12855:2015. Furthermore,
+    it defines transfer mechanisms and supporting functions to ensure the interoperability
+    between TCs and TSPs.\r\nThis Technical Specification covers:\r\n-\texchange of
+    information between the central equipment associated with the two roles service
+    provision and toll charging, e.g.:\r\n-\tcharging related data (exception lists,
+    toll declarations, billing details, payment claims);\r\n-\tadministrative data
+    (trust objects, EFC context data, contact details for enforcement, etc.);\r\n-\tconfirmation
+    data.\r\n-\ttransfer mechanisms and supporting functions;\r\n-\tsemantics of data
+    elements;\r\n-\timplementation conformance statement proforma (Annex A), as a
+    basis for assessment of conformity to this Technical Specification;\r\n-\tan Interoperability
+    statement proforma (Annex B), as a basis for assessment of transactional intereoperability
+    of two technical implementations;\r\n-\ta web service definition (Annex C) for
+    the use of web services as communication technology.\r\nThe implementation of
+    the underlying back office systems and their business processes is not covered.
+    Therefore, outside of the scope is in particular:\r\n-\tdetails on how to achieve
+    security using the authenticator data elements of the base standards;\r\n-\thow
+    to operate compliance checking and the enforcement process;\r\n-\tcommercial aspects;\r\n-\tdefinition
+    of non-functional features such as performance indicators like accuracy, availability
+    and reporting requirements.\r\nThis Technical Specification further provides an
+    assessment of support of the EETS (Annex D) and an explanation how to read the
+    unified modelling language (UML) diagrams (Annex E) that are used in this document."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16986:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:73634&cs=1684A50901601577E7D7AEA2C337465A2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:64416&cs=177D797827152F1320699588B503062B0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16986'

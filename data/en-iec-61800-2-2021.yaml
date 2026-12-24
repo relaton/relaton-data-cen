@@ -1,0 +1,364 @@
+---
+id: ENIEC6180022021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adjustable speed electrical power drive systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: General requirements -- Rating specifications for adjustable speed
+    AC power drive systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Adjustable speed electrical power drive systems - Part 2: General requirements
+    -- Rating specifications for adjustable speed AC power drive systems'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66458,1258337&cs=1926A54E8D87D09264DB657D5E826607A
+docidentifier:
+- content: EN IEC 61800-2:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-04-07'
+- type: issued
+  at: '2021-04-09'
+- type: announced
+  at: '2021-07-07'
+- type: published
+  at: '2022-01-07'
+- type: obsoleted
+  at: '2024-04-07'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power electronics
+      identifier:
+      - type: number
+        content: 22X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61800-2:2015 applies to adjustable speed electric a.c. power drive
+    systems, which include semiconductor power conversion and the means for their
+    control, protection, monitoring, measurement and the a.c. motors. It applies to
+    adjustable speed electric power drive systems intended to feed a.c. motors from
+    a BDM connected to line-to-line voltages up to and including 1 kV a.c. 50 Hz or
+    60 Hz and/or voltages up to and including 1,5 kV d.c. input side.\n\nNOTE 1 Adjustable
+    speed electric a.c. power drive systems intended to feed a.c. motors, and with
+    rated converter input voltages above 1 000 V a.c. are covered by IEC 61800-4.\n
+    \nNOTE 2 Adjustable speed electric d.c. power drive systems intended to feed d.c.
+    motors are covered by IEC 61800-1.\n\nNOTE 3 For adjustable speed electric a.c.
+    power drive systems having series-connected electronic power converter sections,
+    the line-to-line voltage is the sum of the series connected input voltages.\n\nTraction
+    applications and electric vehicles are excluded from the scope of this standard.
+    IEC 61800-2:2015 is intended to define the following aspects of an a.c. power
+    drive system (PDS):\n\n- principal parts of the PDS;\n\n- ratings and performance;\n\n-
+    specifications for the environment in which the PDS is intended to be installed
+    and operated;\n\n- other specifications which might be applicable when specifying
+    a complete PDS.\n\nThis standard provides minimum requirements, which may be used
+    for the development of a specification between customer and manufacturer. This
+    edition includes the following significant technical changes with respect to the
+    previous edition.\n\na) Clause 1 (Scope) has been updated,\n\nb) Clause 2 (Normative
+    references) has been updated,\n\nc) Clause 3 (Definitions) has been updated including
+    fundamental definitions to be used across the IEC 61800 series of standards,\n\nd)
+    Clause 4 has been updated with respect to:\n\n1) description of the basic topology
+    for BDM/CDM/PDS (4.2);\n\n2) ratings and performance (4.3 and 4.4);\n\n3) reference
+    to applicable standards within the IEC 61800 series with respect to EMC (IEC 61800-3),
+    Electrical safety (IEC 61800-5-1), Functional safety (IEC 61800-5-2), Load duty
+    aspects (IEC TR 61800-6), Communication profiles (IEC 61800-7 series) and Power
+    interface voltage (IEC TS 61800-8) to avoid conflicting requirements (4.5, 4.6,
+    4.7, 4.10, 4.11, 4.12);\n\n4) update of requirement for ECO design (4.8);\n\n5)
+    update of requirement for environmental evaluation (4.9);\n\n6) implementation
+    of requirement for explosive atmosphere (4.13).\n\ne) Clause 5 has been updated
+    with test requirement in order to provide a clear link between design requirement
+    and test requirement.\n\nf) Clause 6 has been updated to harmonize the marking
+    and documentation requirement within the IEC 61800 series.\n\ng) Existing Annexes
+    A to G have been deleted and replaced with new Annexes A to C.\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-2:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53608&cs=166A9A39C92D12C1D3E82904C492EAADC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 61800-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTR-SPACE-61800-6,66458&cs=1147CA365C942A22B867690EC8B1074FE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60038
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60038,66458&cs=1A698CAAA3E9570A3022C2EA3CAFD1BAC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-SPACE-series,66458&cs=1DAEB3963F2629E40BBEB3CE3922F25E7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-27:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51868&cs=1FABC4B5E60988A78A831F1A06D4744B7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60076 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60076-SPACE-series,66458&cs=1F35DAEBC108984884EF3B07D41426FDB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60146-1-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60146-1-1,66458&cs=170C9582A6E754E5CD37995B725E39A82
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-5-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61800-5-1,66458&cs=1045A60BD650FE14007AA169B7F9DB890
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-5-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60188&cs=1DF2DCCEE4F21901247EB87673E1FB599
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-7 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61800-7-SPACE-series,66458&cs=1D601BA540101240DB4F1B9F11730C6B1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-7-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61800-7-1,66458&cs=1CDCDDA44538EBA62A60575D5CAF82499
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-9-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61800-9-1,66458&cs=1732C7F4450BF12DD11B6AC16E358D9F0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-9-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61800-9-2,66458&cs=142D1605C89BEAA0C58BF69B71D4350DE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60076-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60076-11,66458&cs=105B3C91D2F7F5286341920DBA7E2857A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60721-3-0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60721-3-0,66458&cs=19E3FCEF47BC4FFB53338BD4B792C1324
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61800-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61800-3,66458&cs=11F50D5FAE0179886BAB08397F9433FDC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN 60034 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FprEN-SPACE-60034-SPACE-series,66458&cs=109F577836EF643544C6E906596DEE9FC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-112
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-112,66458&cs=1B72A9F4EAD63ED6060670A85DD54BAB3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-114
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-114,66458&cs=1FC448568F9711955A6A2FD68A8C5B673
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-151
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-151,66458&cs=1706C4DAE1A39A17D6C6F6A7E43E1060F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-161
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-161,66458&cs=1E4F68B11AD2EC88C311940842EA3E447
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-192
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-192,66458&cs=115038E6D8CCB8927CD392129DFF2A023
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-441
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-441,66458&cs=163FA45327E71C19805673B19982FCCCC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-442
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-442,66458&cs=1F31BA0B80B8F0E3A9D4BED08F23745F4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-551
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-551,66458&cs=1B6E37B83AB63D245BD017759B69EAF08
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-601
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-601,66458&cs=145A806B275AB1A0ADA23097C7D61033D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60079
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60079,66458&cs=1958C92D23135A36AC42A3DE1A91F12CA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TR 60146-1-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTR-SPACE-60146-1-2,66458&cs=1DE05026CE05ACB4921D5FB7D95D8ACEB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61800-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61800-8,66458&cs=16A4694E39D988F11CDB80F669187D1E1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.160.30
+    text: Motors
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61800'
+    partnumber: '2'

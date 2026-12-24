@@ -1,0 +1,132 @@
+---
+id: EN1763222024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building information modelling (BIM)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Semantic modelling and linking (SML)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Domain-specific modelling patterns'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Building information modelling (BIM) - Semantic modelling and linking
+    (SML) - Part 2: Domain-specific modelling patterns'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76161,1991542&cs=1B0A6446605E58F86448FC444451828C8
+docidentifier:
+- content: EN 17632-2:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-09-09'
+- type: issued
+  at: '2024-11-13'
+- type: announced
+  at: '2025-02-28'
+- type: published
+  at: '2025-05-31'
+- type: obsoleted
+  at: '2025-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Information Modelling (BIM)
+      identifier:
+      - type: number
+        content: '442'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document (part 2) provides extended standard semantic modelling patterns for (at least) the following domain-specific asset aspects:
+    -	support for distinction between two subtypes of physical objects: spatial regions and real ("tangible") objects; the latter being discrete or continuous ("bulk matter");
+    -	support for the materialization of physical objects, adding generic chemistry aspects directly relevant for the built environment dealing with materials like concrete, steel, wood and asphalt;
+    -	support for the interaction between objects including connections, interfaces and ports. Interactions being defined as activities where material, information, energy or forces are transferred;
+    -	support for the definition of unstructured, human-interpretable, requirements, coming from appointing party needs, laws and regulations or sector recommendations;
+    -	support for implicit groups having no explicit members (to model situations like "all main girders of some steel bridge");
+    -	support for the explicit modelling of measurements reusing the existing W3C SOSA ontology (as a lightweight but self-contained SSN core ontology);
+    -	support for spatial geometry (location/shape) reusing OGC GeoSPARQL (GML/WKT) and the WGS84_pos ontology (GPS).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17632-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-17632-1,76161&cs=133025C8CE57A5055FABE35017785D2EE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6707-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-6707-1,76161&cs=1E0A10BF374B5B1FB44FC7DC0AC5508F4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:76161&cs=140A33569F55B03561FD76DAD2F62390C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.010.01
+    text: Construction industry in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17632'
+    partnumber: '2'

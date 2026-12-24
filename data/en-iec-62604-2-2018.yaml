@@ -1,0 +1,141 @@
+---
+id: ENIEC6260422018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface acoustic wave (SAW) and bulk acoustic wave (BAW) duplexers of assessed
+    quality
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Guidelines for the use'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Surface acoustic wave (SAW) and bulk acoustic wave (BAW) duplexers of
+    assessed quality - Part 2: Guidelines for the use'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63448,1258061&cs=12DC1D81EB9BFD537FF260F717E08B055
+docidentifier:
+- content: EN IEC 62604-2:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-01-03'
+- type: issued
+  at: '2018-03-09'
+- type: announced
+  at: '2018-04-03'
+- type: published
+  at: '2018-10-03'
+- type: obsoleted
+  at: '2021-01-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Piezoelectric and dielectric devices for frequency control and selection
+      identifier:
+      - type: number
+        content: '49'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 62604 concerns duplexers which can separate receiving
+    signals from transmitting signals and are key components for two-way radio communications,
+    and which are generally used in mobile phone systems compliant with CDMA systems
+    such as N-CDMA\r\nin second generation mobile telecommunication systems (2G),
+    W-CDMA / UMTS (3G) or LTE (4G). While in 2G systems mainly dielectric duplexers
+    have been used, the ongoing miniaturization in 3G and 4G mobile communication
+    systems promoted the development and application of acoustic wave duplexers due
+    to their small size, light weight and good electrical performance. While standard
+    surface acoustic wave (SAW) duplexers have been employed for applications with
+    moderate requirements regarding the steepness of individual filters, applications
+    with narrow duplex gap (e.g. Bands 2, 3, 8, 25), i.e. the frequency gap between
+    receiving and transmitting bands, require the application of temperature-compensated
+    (TC) SAW or bulk acoustic wave (BAW) technology, because of their better temperature
+    characteristics and resonator Q-factors.\r\nIt is neither the aim of these guidelines
+    to explain theory, nor to attempt to cover all the eventualities which may arise
+    in practical circumstances. These guidelines draw attention to some of the more
+    fundamental questions, which should be considered by the user before he places
+    an order for SAW and BAW duplexers for a new application. Such a procedure will
+    be the user’s insurance against unsatisfactory performance. Because SAW and BAW
+    duplexers have very similar performance for the usage, it is useful and convenient
+    for users that both duplexers are described in one standard.\r\nStandard specifications,
+    such as those of IEC, of which these guidelines form a part, and national specifications
+    or detail specifications issued by manufacturers will define the available combinations
+    of centre frequency, pass bandwidth and insertion attenuation for each\r\nsort
+    of transmitting and receiving filters and the isolation level between transmitter
+    and receiver ports, etc. These specifications are compiled to include a wide range
+    of SAW and BAW duplexers with standardized performances. It cannot be over-emphasized
+    that the user should, wherever possible, select his duplexers from these specifications,
+    when available, even if it may lead to making small modifications to his circuit
+    to enable the use of standard duplexers. This applies particularly to the selection
+    of the nominal frequency band. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62604-2:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55196&cs=1828FFDCC514479F68D55FAE0CD1F2C32
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62604-2:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:72718&cs=1C75869FA9DC15079F2CC6B73E21DBEA4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62604'
+    partnumber: '2'

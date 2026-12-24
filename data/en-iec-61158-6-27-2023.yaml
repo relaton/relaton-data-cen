@@ -1,0 +1,224 @@
+---
+id: ENIEC611586272023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Fieldbus Specifications Part 6-27: Application layer protocol specification'
+  type: title-main
+- language: en
+  script: Latn
+  content: Type 27 elements
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus Specifications Part 6-27:
+    Application layer protocol specification - Type 27 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74171,1257871&cs=1672E83F0B3EF418BAFDC616050E6EBFE
+docidentifier:
+- content: EN IEC 61158-6-27:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-04-20'
+- type: issued
+  at: '2023-04-21'
+- type: announced
+  at: '2023-07-20'
+- type: published
+  at: '2024-01-20'
+- type: obsoleted
+  at: '2026-04-20'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1 General\r\nThe fieldbus application layer (FAL) provides user programs
+    with a means to access the fieldbus communication environment. In this respect,
+    the FAL can be viewed as a \"window between corresponding application programs.\"\r\nThis
+    part of IEC 61158 provides common elements for basic time-critical and non-time-critical
+    messaging communications between application programs in an automation environment
+    and material specific to Type 27 fieldbus. The term \"time-critical\" is used
+    to represent the presence of a time-window, within which one or more specified
+    actions are required to be completed with some defined level of certainty. Failure
+    to complete specified actions within the time window risks failure of the applications
+    requesting the actions, with attendant risk to equipment, plant and possibly human
+    life.\r\nThis International Standard defines in an abstract way the externally
+    visible service provided by the different Types of fieldbus Application Layer
+    in terms of\r\na) an abstract model for defining application resources (objects)
+    capable of being manipulated by users via the use of the FAL service,\r\nb) the
+    primitive actions and events of the service,\r\nc) the parameters associated with
+    each primitive action and event, and the form which they take, and \r\nd) the
+    interrelationship between these actions and events, and their valid sequences.\r\nThe
+    purpose of this International Standard is to define the services provided to\r\na)
+    the FAL user at the boundary between the user and the Application Layer of the
+    Fieldbus Reference Model, and\r\nb) Systems Management at the boundary between
+    the Application Layer and Systems Management of the Fieldbus Reference Model.\r\nThis
+    International Standard specifies the structure and services of the IEC fieldbus
+    Application Layer, in conformance with the OSI Basic Reference Model (ISO/IEC
+    7498-1) and the OSI Application Layer Structure (ISO/IEC 9545).\r\nFAL services
+    and protocols are provided by FAL application-entities (AE) contained within the
+    application processes. The FAL AE is composed of a set of object-oriented Application
+    Service Elements (ASEs) and a Layer Management Entity (LME) that manages the AE.
+    The ASEs provide communication services that operate on a set of related application
+    process object (APO) classes. One of the FAL ASEs is a management ASE that provides
+    a common set of services for the management of the instances of FAL classes.\r\nAlthough
+    these services specify, from the perspective of applications, how request and
+    responses are issued and delivered, they do not include a specification of what
+    the requesting and responding applications are to do with them. That is, the behavioral
+    aspects of the applications are not specified; only a definition of what requests
+    and responses they can send/receive is specified. This permits greater flexibility
+    to the 289 FAL users in standardizing such object behavior. In addition to these
+    services, some supporting services are also defined in this International Standard
+    to provide access to the FAL to control certain aspects of its operation.\r\n1.2
+    Specifications\r\n[...]\r\n1.3 Conformance\r\n[...]"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-5-27:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:75755&cs=1156DD1C720BCD9EEF64C263AEF6B0A53
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE Std 802.1AB
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-Std-SPACE-802.1AB,74171&cs=126709142035E50B353AAA6F0F1342009
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE Std 802.1AS
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-Std-SPACE-802.1AS,74171&cs=19C4E09A570C508F88D72ABDCFB3AAD49
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE Std 802.1D
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-Std-SPACE-802.1D,74171&cs=148228C697BF4E0232F82805D34937403
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE Std 802.1Q
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-Std-SPACE-802.1Q,74171&cs=13CB996F9CAB35186A8F0C948EBA83FBE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10731,74171&cs=1B8D614EEC50B37387AA50B10CCA55186
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-646,74171&cs=120C723E08AE86FC506C0DAF2E82ABF39
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-1,74171&cs=156F884D99F496750970F1EDCE6AB9954
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9545
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9545,74171&cs=1BFD6A913F22A3C2CD08CEDE5AFC62704
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9899
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9899,74171&cs=19D44E32865217BF70E58D46CB175FA0F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC/IEEE 8802-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC%2FIEEE-SPACE-8802-3,74171&cs=100647F29B0F1D997957918B9D0C2040F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '6'

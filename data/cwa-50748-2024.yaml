@@ -1,0 +1,105 @@
+---
+id: CWA507482024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protocol for CBRN sensor connectivity
+  type: title-main
+- language: en
+  script: Latn
+  content: Protocol for CBRN sensor connectivity
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:79799,3428490&cs=1CFAE538F09EFA20FC28319D4BE541411
+docidentifier:
+- content: CWA 50748:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-06-13'
+- type: issued
+  at: '2024-07-05'
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Open protocol for CBRN sensor connectivity
+      identifier:
+      - type: number
+        content: NEST
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines requirements for an open global system, that accepts
+    any kind of detection subsystems. It will include sensor connection, data transmission,
+    data management and compatibility requirements.\r\nISO/IEC/IECEE 21451-2:2010
+    applies to the connection and communication between smart transducer interfaces
+    and a network capable of application processor, but it does not cover the communication
+    via I²C. This CWA is specially developed for the communication via I²C.\r\nThis
+    CWA lays the foundations:\r\n-\tfor the hardware-specific requirements for connecting
+    CBRN sensors to a specially developed central communication unit, and\r\n-\tfor
+    the digital communication flow between the sensors and this unit.\r\nThe intended
+    users of this document are designers, manufacturers, integrators, and service
+    providers from private and public companies.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:79799&cs=139B36830CEB0D7CB4C8AD1A654A59172
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.300'
+    text: Protection against dangerous goods
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50748'

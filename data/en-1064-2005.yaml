@@ -1,0 +1,126 @@
+---
+id: EN10642005
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standard communication protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: Computer-assisted electrocardiography
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Standard communication protocol - Computer-assisted
+    electrocardiography
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12626,6232&cs=198AF984A292F30C3A95E02C57A84B685
+docidentifier:
+- content: EN 1064:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-12-17'
+- type: issued
+  at: '2005-02-16'
+- type: announced
+  at: '2005-05-31'
+- type: published
+  at: '2005-08-31'
+- type: obsoleted
+  at: '2005-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the common conventions required for the cart-to-host
+    as well as cart-to-cart interchange of specific patient data (demographic, recording...),
+    ECG signal data, ECG measurement and ECG interpretation results.\r\nThis document
+    specifies the content and structure of the information which is to be interchanged
+    between digital ECG carts and computer ECG management systems, as well as other
+    computer systems where ECG data can be stored.\r\n\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 1064:1993
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12547&cs=1D49F0B51A2ACA19B223E0778038A42C8
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1064:2005+A1:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:28170&cs=12F57EFFFC9854E44DDE86DF1779EE681
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12626&cs=1D6C81A1151F59CCDF3E172217ECB6DE7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '1064'

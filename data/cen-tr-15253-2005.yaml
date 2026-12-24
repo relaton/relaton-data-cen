@@ -1,0 +1,119 @@
+---
+id: CENTR152532005
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Quality of service requirements for health information interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Quality of service requirements for health information
+    interchange
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12627,6232&cs=16619116BBD87404531B5750D45E3467C
+docidentifier:
+- content: CEN/TR 15253:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-11-13'
+- type: issued
+  at: '2005-12-07'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document is concerned with QoS as it applies to interactions between
+    components of distributed healthcare IT systems.  The scope is not limited to
+    network infrastructures; it includes the QoS requirements of information storage
+    and processing IT systems.  The related areas of security and financial cost considerations
+    are not within the primary scope of the document, although they are considered
+    briefly.  \r\nOf course, an informatics system with a high QoS does not guarantee
+    a high standard of healthcare in terms of clinical outcomes or patient care.  The
+    quality of healthcare delivered to patients (the ultimate \"users\") depends upon
+    a number of external factors such as the experience and competence of the healthcare
+    professional(s) or institution(s) involved.  Potential QoS characteristics for
+    the total healthcare delivery process such as mortality rate, clinical outcome,
+    etc. are therefore not within the scope of this report.\r\nThe report contains
+    no provisions to avoid the incorporation of bad or dangerous practice into healthcare
+    IT systems.  It is possible to circumvent good clinical practice with technical
+    solutions which may cause bad practice.  This vital issue is not covered by this
+    report.  To take an example scenario:\r\nA patient consults a doctor, who takes
+    a blood sample and arranges to see the patient again in two weeks.\r\na)\tA \"good\"
+    practice doctor sees and reviews the blood test result as soon as it comes back
+    from the laboratory and then files it if no action is required.\r\nb)\tA \"bad\"
+    practice doctor sees and reviews the blood test results only when he reviews the
+    patient's case on the patient's next visit.  This case is not defensible if the
+    patient has a preventable adverse event and takes legal action (source: MPS Casebook
+    Summer 1997).  \r\nThe healthcare information system put into the medical practice
+    in electronic form could build-in either practice (a) or practice (b).  This report
+    does not consider the clinical quality assurance mechanism fo"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12627&cs=1EA7ED15595C1C2121BEB13ADF7E2D2DB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15253'

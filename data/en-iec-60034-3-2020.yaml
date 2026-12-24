@@ -1,0 +1,161 @@
+---
+id: ENIEC6003432020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Specific requirements for synchronous generators driven by steam
+    turbines or combustion gas turbines and for synchronous compensators'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 3: Specific requirements for synchronous
+    generators driven by steam turbines or combustion gas turbines and for synchronous
+    compensators'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:64594,1257145&cs=14E98F50B628440B90FB1A21A24061CEF
+docidentifier:
+- content: EN IEC 60034-3:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-06-30'
+- type: issued
+  at: '2020-07-24'
+- type: announced
+  at: '2020-09-30'
+- type: published
+  at: '2021-03-30'
+- type: obsoleted
+  at: '2023-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Rotating machinery
+      identifier:
+      - type: number
+        content: '2'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60034-3:2020 applies to large three-phase synchronous generators, having rated outputs of 10 MVA and above driven by steam turbines or combustion gas turbines. Also included are synchronous Mvar compensators of the same output range connected to a grid for the purpose of exchanging reactive power. This document supplements basic requirements for rotating machines given in IEC 60034-1.
+
+    This seventh edition cancels and replaces the sixth edition published in 2007. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - title modified;
+
+    - scope extended to synchronous compensators;
+
+    - rotor overcurrent requirements added;
+
+    - impact of stator harmonics on rotor unbalanced load capability introduced;
+
+    - synchronisation requirements added;
+
+    - adjustments of temperatures or temperature rise revised for gas turbine applications;
+
+    - requirements for auxiliaries updated.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-3:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43709&cs=18518D63B66944B784E77775008284AD2
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 60034-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:83089&cs=1169FE09743C61508EB204239F7F5BD95
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60085
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60085,64594&cs=17E57D71327590C10EDE770C75160D680
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60034-4-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60034-4-1,64594&cs=190ACCB3EF2A49E63FAFB96D1D9C37DDB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60045-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60045-1,64594&cs=19655ECFB30931537068C8CE75F4A8C39
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60079 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60079-SPACE-series,64594&cs=1D5B4053042596FA48D135CDD2E5C8D0F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60034'
+    partnumber: '3'

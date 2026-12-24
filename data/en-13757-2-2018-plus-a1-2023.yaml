@@ -1,0 +1,128 @@
+---
+id: EN1375722018A12023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Wired M-Bus communication'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters - Part 2: Wired M-Bus communication'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78750,6275&cs=14CF245E96F98654EE0BFD68DE4C3B56F
+docidentifier:
+- content: EN 13757-2:2018+A1:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-10-22'
+- type: issued
+  at: '2023-12-20'
+- type: announced
+  at: '2024-03-31'
+- type: published
+  at: '2024-06-30'
+- type: obsoleted
+  at: '2024-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication systems for meters
+      identifier:
+      - type: number
+        content: '294'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This draft European standard is applicable to the physical and link layer
+    parameters of baseband communication over twisted pair (M Bus) for meter communication
+    systems. It is especially applicable to thermal energy meters, heat cost allocators,
+    water meters and gas meters.\r\nNOTE \tIt is usable also for other meters (like
+    electricity meters) and for sensors and actuators. For generic descriptions concerning
+    communication systems for meters and remote reading of meters see EN 13757-1."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-2:2018/FprA1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:74544&cs=158ED65B2FA4AEBCD65906006E068B5CB
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-2:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61821&cs=16804B04DBDDC0D7FFC85BF08FB360FC5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:78750&cs=12DA758629AC8EC5E020F9553C159E791
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.10
+    text: Physical layer
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13757'
+    partnumber: '2'

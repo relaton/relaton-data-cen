@@ -1,0 +1,237 @@
+---
+id: ENIEC611585102023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-10: Application layer service definition -- Type 10 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 5-10:
+    Application layer service definition -- Type 10 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77863,1257871&cs=1C949E7E57F1945346EDD0E999FEF2D7B
+docidentifier:
+- content: EN IEC 61158-5-10:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-04-28'
+- type: issued
+  at: '2023-05-12'
+- type: announced
+  at: '2023-07-28'
+- type: published
+  at: '2024-01-28'
+- type: obsoleted
+  at: '2026-04-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61158-5-10:2023 provides common elements for basic time-critical and
+    non-time-critical messaging communications between application programs in an
+    automation environment and material specific to Type 10 fieldbus. The term "time-critical"
+    is used to represent the presence of a time-window, within which one or more specified
+    actions are required to be completed with some defined level of certainty. Failure
+    to complete specified actions within the time window risks failure of the applications
+    requesting the actions, with attendant risk to equipment, plant and possibly human
+    life.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-5-10:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69559&cs=16E976C6CC7743AC5DE5749E73860156C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61131-3:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43683&cs=1F4966FB721437C609CAEDD2BDC90F891
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-7-203:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48229&cs=14C01D6EDAA7379D421DD831762EE9B8C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74173&cs=1F5A800F8B505FEFE57435C98F79D7343
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72141&cs=146025C3534624FEB15889C7F7EBDF411
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-6-10:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77839&cs=1DBE8978B19F66EBB229A8AA5BA1D99FE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-3-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61784-3-3,77863&cs=1B3DC1F5AC27759B9D42B8DF42C10CC70
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62439-2:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:69740&cs=16A2E2C8721EC6C0EF8D02827F10CBEB1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10646,77863&cs=162CDF4E1B661E0FB6CD8EEA8D1F9E0D5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10731,77863&cs=127FCC6DBC744122C22AF8FE48BEE295D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-1,77863&cs=11912FB322CC99FEB655969567BAD47D0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8822
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8822,77863&cs=1364768E42B01CDBA24933DF62E021B83
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-1,77863&cs=1B64C0E49438A227B76B3F9841E503123
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9545
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9545,77863&cs=173EDBC64C6C5EAD4E571AB5E1A0ADA85
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9834-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9834-8,77863&cs=1BB7B3ABB23394734CAE34B9231BBC51D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: The Open Group - Publication C706
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:The-SPACE-Open-SPACE-Group-SPACE---SPACE-Publication-SPACE-C706,77863&cs=14A5A6F8D65BC1883933A0B5B14CEFF0B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '5'

@@ -1,0 +1,113 @@
+---
+id: CENTR1693152017
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic invoicing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Guidelines on the use of sector or country extensions in conjunction
+    with EN 16931-1, methodology to be applied in the real environment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic invoicing - Part 5: Guidelines on the use of sector or country
+    extensions in conjunction with EN 16931-1, methodology to be applied in the real
+    environment'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:60606,1883209&cs=152DF5A52F122C046B1D7AF31C9AC81CA
+docidentifier:
+- content: CEN/TR 16931-5:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-05-14'
+- type: issued
+  at: '2017-07-05'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronic Invoicing
+      identifier:
+      - type: number
+        content: '434'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Report describes how trading partners may extend the core
+    invoice model and the related business rules and code lists, in order to support
+    business cases that are specific to their trading environment, while at the same
+    time maintaining semantic interoperability with the core invoice model.\r\nThis
+    Technical Report does not define a methodology for creation of core invoice usage
+    specification, nor does it describe the detailed process of syntax binding."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16931-5:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:79823&cs=1C0E7837F62A71CC645B02DBCEDEF0DA5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:60606&cs=186719D10BC988C9EA55E4928D29DD046
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16931'
+    partnumber: '5'

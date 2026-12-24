@@ -1,0 +1,132 @@
+---
+id: ENISO78872011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Examination and determination of colour (ISO 7887:2011)
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality - Examination and determination of colour (ISO 7887:2011)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:29946,6211&cs=140624E1F072B98A469F34F22C272980E
+docidentifier:
+- content: EN ISO 7887:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-12-14'
+- type: issued
+  at: '2011-12-15'
+- type: announced
+  at: '2012-03-31'
+- type: published
+  at: '2012-06-30'
+- type: obsoleted
+  at: '2012-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Water analysis
+      identifier:
+      - type: number
+        content: '230'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 7887:2011 specifies four different methods, designated A to D, for the examination of colour.
+    The previously most employed method for assessment of water colour in water treatment plants, limnological surveys, etc. was based on the hexachloroplatinate scale. Methods C and D are harmonized with this traditional procedure.
+    Method A involves examination of apparent colour by visually observing a water sample in a bottle. This gives only preliminary information, for example for use in field work. Only the apparent colour can be reported.
+    Method B involves determination of the true colour of a water sample using optical apparatus and is applicable to raw and potable water and to industrial water of low colour. A subclause on interferences is included.
+    Method C involves determination of the true colour of a water sample using optical apparatus for comparison with hexachloroplatinate concentration at wavelength, λ = 410 nm. A subclause on interferences is included.
+    Method D involves determination of colour by visual comparison with hexachloroplatinate standard solutions and can be applied to raw and drinking water. A subclause on interferences is included.
+    Methods A and B are appropriate if the colour hue of the sample differs from the hue of the matching solution.
+    When stating the result, the procedure used (methods A to D) is also recorded.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 7887:1994
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:10982&cs=12AD9B425A4289C7313B938C43D6AD860
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10523
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10523,29946&cs=18788C15FBF0D36E1E0C65F03C84AC98D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3696
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3696,29946&cs=10BE8D2CE46640023336C426EF96B5BCF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 5667-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-5667-3,29946&cs=1D2C77B67DBC8DE2AE2D1B0E50AF1ACB7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '7887'

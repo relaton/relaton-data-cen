@@ -1,0 +1,145 @@
+---
+id: EN61158522014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-2: Application layer service definition -- Type 2 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 5-2:
+    Application layer service definition -- Type 2 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:44408,1257871&cs=1CCCC9BF742B2C3C93004E9440E302904
+docidentifier:
+- content: EN 61158-5-2:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-09-22'
+- type: issued
+  at: '2014-10-10'
+- type: announced
+  at: '2014-12-22'
+- type: published
+  at: '2015-06-22'
+- type: obsoleted
+  at: '2017-09-22'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61158-5-2:2014 defines the services provided to the FAL user at the boundary between the user and the application layer of the fieldbus reference model, and Systems Management at the boundary between the application layer and Systems Management of the fieldbus reference model. This standard specifies the structure and services of the Type 2 fieldbus application layer, in conformance with the OSI Basic Reference Model (ISO/IEC 7498-1) and the OSI application layer structure (ISO/IEC 9545). This third edition cancels and replaces the second edition published in 2010 and constitutes a technical revision. The main changes are:
+
+    - Updates of definitions used by the Time Sync ASE;
+
+    - Corrections to numbering of services in 6.2;
+
+    - Addition of "member" and object specific services in 6.2.1.2.1, 6.2.1.2.3, 6.2.1.3.1, 6.2.1.3.20 to 6.2.1.3.23, 6.2.1.3.28, and 6.5;
+
+    - Updates of Identity ASE in 6.2.1.2.2;
+
+    - Updates of Assembly ASE in 6.2.1.2.3;
+
+    - Updates of Message Router ASE in 6.2.1.2.4;
+
+    - Updates of Time Sync ASE in 6.2.1.2.6;
+
+    - Updates of FAL service status codes in 6.2.1.3.3;
+
+    - Miscellaneous clarifications of FAL services in 6.2.1.3.4 to 6.2.1.3.19;
+
+    - Updates of Connection Manager ASE in 6.2.2;
+
+    - Updates of Connection ASE in 6.2.3;
+
+    - Removal of obsolete transport classes 4 to 6 in 6.3.1, 6.3.3 and 6.4;
+
+    - Miscellaneous editorial corrections.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-2:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:54422&cs=111BB1553817374EE39C5189332F46E89
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-5-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69556&cs=1014B1628742D9EFDF3C475ABE87163AA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '5:2'

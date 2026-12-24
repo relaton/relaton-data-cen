@@ -1,0 +1,124 @@
+---
+id: EN6118872017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Printed boards and printed board assemblies
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design and use
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Electronic component zero orientation for CAD library construction'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Printed boards and printed board assemblies - Design and use - Part 7:
+    Electronic component zero orientation for CAD library construction'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63180,1258109&cs=1B1AE5D09E9B898DCCB5DC24EDBD025A7
+docidentifier:
+- content: EN 61188-7:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-05-15'
+- type: issued
+  at: '2017-06-30'
+- type: announced
+  at: '2017-08-15'
+- type: published
+  at: '2018-02-15'
+- type: obsoleted
+  at: '2020-05-15'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronics assembly technology
+      identifier:
+      - type: number
+        content: '91'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 61188-7:2017(E) establishes a consistent technique for the description of electronic component orientation, and their land pattern geometries. This facilitates and encourages a common data capture and transfer methodology amongst and between global trading partners.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a)   Figure 1 has been corrected;
+
+    b)   the term “rectangle” has generally been replaced by “polygon”;
+
+    c)   level B has been indicated as preferred level for new libraries.
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61188-7:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46987&cs=104D1733967EC44DFB95E4EAC9A2166ED
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61188-5 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61188-5-SPACE-series,63180&cs=18693B5E85C0DB0C15586C1F0C32A1ECE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61188'
+    partnumber: '7'

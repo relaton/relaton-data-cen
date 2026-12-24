@@ -1,0 +1,133 @@
+---
+id: ENISO1711712023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terminological resources
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Characteristics (ISO 17117-1:2018)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Terminological resources - Part 1: Characteristics
+    (ISO 17117-1:2018)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:70627,6232&cs=1BD0767B92213E7546348FC500BA43285
+docidentifier:
+- content: EN ISO 17117-1:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-07-16'
+- type: issued
+  at: '2023-07-19'
+- type: announced
+  at: '2023-10-31'
+- type: published
+  at: '2024-01-31'
+- type: obsoleted
+  at: '2024-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 17117-1:2018 defines universal and specialized characteristics of health terminological resources that make them fit for the purposes required of various applications. It refers only to terminological resources that are primarily designed to be used for clinical concept representation or to those parts of other terminological resources designed to be used for clinical concept representation.
+    ISO 17117-1:2018 helps users to assess whether a terminology has the characteristics or provides the functions that will support their specified requirements. The focus of this document is to define characteristics and functions of terminological resources in healthcare that can be used to identify different types of them for categorization purposes. Clauses 4 and 5 support categorization according to the characteristics and functions of the terminological resources rather than the name.
+    NOTE       Categorization of healthcare terminological systems according to the name of the system might not be helpful and has caused confusion in the past.
+    The target groups for this document are:
+    a)    organizations wishing to select terminological systems for use in healthcare information systems;
+    b)    developers of terminological systems;
+    c)    developers of terminology standards;
+    d)    those undertaking independent evaluations/academic reviews of terminological resources;
+    e)    terminology Registration Authorities.
+    ISO 17117-1:2018 contains general characteristics and criteria with which systems can be evaluated.
+    The following considerations are outside the scope of this document.
+    -      Evaluations of terminological resources.
+    -      Health service requirements for terminological resources and evaluation criteria based on the characteristics and functions.
+    -      The nature and quality of mappings between different terminologies. It is unlikely that a single terminology will meet all the terminology requirements of a healthcare organization: some terminology providers produce mappings to administrative or statistical classifications such as the International Classification of Diseases (ICD). The presence of such maps would be a consideration in the evaluation of the terminology.
+    -      The nature and quality of mappings between different versions of the same terminology. To support data migration and historical retrieval, terminology providers can provide maps between versions of their terminology. The presence of such maps would be a consideration in the evaluation of the terminology.
+    -      Terminology server requirements and techniques and tools for terminology developers.
+    -      Characteristics for computational biology terminology. Progress in medical science and in terminology science will necessitate updating of this document in due course.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17117-1:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:79111&cs=1B13FE2D7B87F387B726BCA77F0AFCA34
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:70627&cs=16211A4E4A88163679E3BA271A8221A25
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '01.020'
+    text: Terminology (principles and coordination)
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17117'
+    partnumber: '1'

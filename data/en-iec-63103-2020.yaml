@@ -1,0 +1,117 @@
+---
+id: ENIEC631032020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lighting equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Non-active mode power measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Lighting equipment - Non-active mode power measurement
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65968,2317905&cs=15CFE0DE6E4946E132520682F70DCB78D
+docidentifier:
+- content: EN IEC 63103:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-08-26'
+- type: issued
+  at: '2020-09-11'
+- type: announced
+  at: '2020-11-26'
+- type: published
+  at: '2021-05-26'
+- type: obsoleted
+  at: '2023-08-26'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Lighting
+      identifier:
+      - type: number
+        content: '34'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63103:2020(E) specifies methods of measurement of electrical power consumption in non-active mode(s), as applicable for electrical lighting equipment. This includes electrical lighting equipment incorporating non-illumination components.
+
+    This document specifies neither performance requirements nor limits on power consumption.
+
+    This document applies to lighting equipment connected to a supply voltage up to 1 500 V DC or up to 1 000 V AC.
+
+    This document is intended to be referenced by lighting equipment product standards for the measurement of non-active mode power consumption. Details for the non-active mode power consumption measurement and data presentation are specified in the product standards.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62504
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62504,65968&cs=14B693EE6E73CADB06EC98B86E2A7F3AC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-845
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-845,65968&cs=1359CDA9C80C946A07DB8D0FE9E400295
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.140.01
+    text: Lamps in general
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63103'

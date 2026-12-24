@@ -1,0 +1,457 @@
+---
+id: EN17762025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas infrastructure
+  type: title-intro
+- language: en
+  script: Latn
+  content: Gas measuring systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Functional requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: Gas infrastructure - Gas measuring systems - Functional requirements
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77126,6215&cs=1242751F819C097591386D8FEE260C409
+docidentifier:
+- content: EN 1776:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-12-01'
+- type: issued
+  at: '2025-12-17'
+- type: announced
+  at: '2026-03-31'
+- type: published
+  at: '2026-06-30'
+- type: obsoleted
+  at: '2026-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Gas infrastructure
+      identifier:
+      - type: number
+        content: '234'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies functional requirements for the design, construction,
+    testing, commissioning/decommissioning, operation, maintenance and, where appropriate,
+    calibration, together with suitable documented provisions for all new gas measuring
+    systems and any major changes of existing systems.\r\nThis document also specifies
+    accuracy classes of measuring systems and thresholds applicable to these classes.
+    Demonstration of compliance is achieved through the selection, installation and
+    operation of appropriate measurement instruments, together with suitable documented
+    provisions for calculations. Examples of demonstration of compliance are provided
+    for each accuracy class; however, they are not prescriptive solutions.\r\nThis
+    document is applicable for gases of the 2nd family as classified in EN 437. It
+    is also applicable for treated non-conventional combustible gases complying with
+    EN 437 and for which a detailed technical evaluation of the functional requirements
+    (such as injected biomethane) is performed ensuring there are no other constituents
+    or properties of the gases that can affect the metrological and physical integrity
+    of the measuring systems. This version mentions technical topics to consider when
+    hydrogen and natural gas / hydrogen blends flow through the measuring systems.
+    Blends with a hydrogen content between 20mol% and 98 mol% are not considered by
+    this standard. This document applies to hydrogen with a purity as specified in
+    CEN/TS 17977 for rededicated natural gas systems. \r\nThis document can also be
+    used as a guideline for measuring systems for other gases e.g. gaseous CO2 for
+    CCUS.\r\nThis document does not apply to for raw or sour gases.\r\nThis document
+    does not apply to for gas measurement in CNG filling stations.\r\nThis document
+    gives guidelines when designing, installing and operating gas meters with additional
+    functionalities (smart gas meters).\r\nCommunication protocols and interfaces
+    for gas meters and remote reading of gas meters are outside the scope of this
+    document and are covered by the appropriate parts of the EN 13757 series. which
+    provide a number of protocols for meter communications. Supervisory control and
+    data acquisition protocols (SCADA) are also not covered by this document.\r\nUnless
+    otherwise specified all pressures used in this document are gauge pressures.\r\nFor
+    associated pressure regulating systems the requirements of EN 12186 and/or EN
+    12279 apply.\r\nFor requirements on design, housing, lay-out, materials for components,
+    construction, ventilation, venting and overall safety of gas measuring systems
+    within the scope of this document, the EN 15001 series, EN 12186, EN 12279 and/or
+    EN 1775 apply additionally, where relevant."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1776:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38699&cs=13470EBE5D56A33F8712DA6DAF621BCF9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12186
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12186,77126&cs=1A0EB86CA729E878385F57D84496EFE4E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12279
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12279,77126&cs=1F197A2E3F5908F9A8C114E14C5600616
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12327
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12327,77126&cs=1D9A2398A3BCAD7AC96E1E4320BFBECBA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12405 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12405-SPACE-series,77126&cs=14C0A551B150095BCAFE5E6C6223B6719
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15001-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-15001-1,77126&cs=13154CBC056C14BFCF3A45CF0740B776D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15001-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-15001-2,77126&cs=10EAAE06E9037BA8B5A85DB249DA3C59F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1594
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1594,77126&cs=16CAF65B19EA637B1A922328AD2379986
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16314
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16314,77126&cs=1B0CC910A7A35768DDD87899834E6433D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1775
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1775,77126&cs=14873FE55874C8F75A3EA1F4923AA5ED1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-1 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-1-SPACE-series,77126&cs=1C121835C03B344275ACD7F3C206379C8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-2-SPACE-series,77126&cs=124EF941A2BB410D886CF25CF78AF8460
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-3-SPACE-series,77126&cs=14064ABE75E641195BDCFFAFD809D7E31
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-SPACE-series,77126&cs=1CEFFE6DA396107233DE79FFAE8343154
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-5 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-5-SPACE-series,77126&cs=1A9471F53079867C6C49EAE2B3D4D8272
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-6 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-6-SPACE-series,77126&cs=160DAEC300974CCB0F28103F5902DDDE6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60079-10-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60079-10-1,77126&cs=14CE14CB306B70AFB82AC45FC6EC23FCE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60079-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60079-14,77126&cs=14A2BCCDCAB020DD10A02AFA041DD2073
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60079-17
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60079-17,77126&cs=1FF587C9430FB2D55C39C29CB0C8AF12E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10715
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-10715,77126&cs=134554D9BE1C34A9B0A057E08E3762FDF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10723
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-10723,77126&cs=106E6050F468856497255BB697338B358
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12213-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-12213-1,77126&cs=1B9BB18DD8D49F0D3A129AF33B0B3DE41
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12213-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-12213-2,77126&cs=1AD944FD67A39C3D9784C1E3483D04724
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15970
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-15970,77126&cs=151F1AD5646DCB7FC7A24535E054CC229
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 20765-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-20765-1,77126&cs=10E23604AA00F1F1A63A46D1B2446B48A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 20765-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-20765-2,77126&cs=1EAAF2279A5524AC7FF0AEC8F57DDAD98
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 20765-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-20765-5,77126&cs=1217020A95D043CF9932B274426D600F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 5167-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-5167-1,77126&cs=1E74C28952A002393B2B067E7969FB27D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 5167-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-5167-2,77126&cs=1A545150562211D4C84912A20CCCE3D14
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6141
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-6141,77126&cs=15BC7D49781AEF1E7BBB89DB808A2009A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6142-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-6142-1,77126&cs=19BE3D3A4513E9567696BC6F6E8D42480
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6143
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-6143,77126&cs=129EEF9508236DF471F6ED3D42E4E1D82
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6975
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-6975,77126&cs=1F0C689A301D2F3BAA1EC255DE4C92832
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 80079-36
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-80079-36,77126&cs=15D69E4C0302C4C92769A323FF5F7687C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10790
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10790,77126&cs=1E32BCEE38D58180C987DD4459A1D19B4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 2186
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-2186,77126&cs=1AFD9D50925EA2C2D05F1E28E8DD2F9CC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC Guide 98-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-Guide-SPACE-98-1,77126&cs=1E8646E7C36AB72E11C3F17A2147E916D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC Guide 98-3 Supplement 1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-Guide-SPACE-98-3-SPACE-Supplement-SPACE-1,77126&cs=1F400F2F6AAAA2432061F2673E70AD3DA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC Guide 98-3 Supplement 2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-Guide-SPACE-98-3-SPACE-Supplement-SPACE-2,77126&cs=17DCA21C1C13EA3B6AA92369BF268161B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC Guide 98-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-Guide-SPACE-98-4,77126&cs=1549F0018BB8E132956F6C9A2B43E509B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:77126&cs=1C2053B756E9708CC4C466C07A0E730E2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 75.180.30
+    text: Volumetric equipment and measurements
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '1776'

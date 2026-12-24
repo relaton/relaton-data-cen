@@ -1,0 +1,136 @@
+---
+id: ENIEC61290442018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical amplifiers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-4: Gain transient parameters -- Single channel optical amplifiers
+    with gain control'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical amplifiers - Test methods - Part 4-4: Gain transient parameters
+    -- Single channel optical amplifiers with gain control'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:64961,1258121&cs=180E9FD524615E2A9C9C5C2132CF0336E
+docidentifier:
+- content: EN IEC 61290-4-4:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-07-03'
+- type: issued
+  at: '2018-09-28'
+- type: announced
+  at: '2018-10-03'
+- type: published
+  at: '2019-04-03'
+- type: obsoleted
+  at: '2021-07-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optics
+      identifier:
+      - type: number
+        content: '86'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61290-4-4:2018 applies to optical amplifiers (OAs) and optically amplified elementary sub-systems. More specifically, it applies to OAs using active fibres (optical fibre amplifiers, OFAs) containing rare-earth dopants, such as erbium doped fibre amplifiers (EDFAs), presently commercially available, as indicated in IEC 61291-1. This document provides the general background for optical amplifier gain transients and their measurements and indicates those IEC standard test methods for accurate and reliable measurements of the following transient parameters:
+
+    a) optical input power increase/decrease transient gain overshoot and transient net gain overshoot;
+
+    b) optical input power increase/decrease transient gain undershoot and transient net gain undershoot;
+
+    c) optical input power increase/decrease gain offset;
+
+    d) optical input power increase/decrease transient gain response constant (settling time).
+
+    These parameters have been included to provide a complete description of the transient behaviour of gain controlled OA. The parameters defined here are applicable if the amplifier is an OFA or an alternative type of OA.
+
+    Keywords: optical amplifiers (OAs) gain transients
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61291-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61291-1,64961&cs=17C46B14B6D8AD01A2899BE8025E59D52
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-731,64961&cs=15A58E8A180100F918D0C12238C19919A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TR 61931
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTR-SPACE-61931,64961&cs=1BA8EE9201DF518B5A16F1DDC90D3AE05
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61290'
+    partnumber: '4'

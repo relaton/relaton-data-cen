@@ -1,0 +1,132 @@
+---
+id: EN61784332010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-3: Functional safety fieldbuses -- Additional specifications for
+    CPF 3'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 3-3: Functional safety
+    fieldbuses -- Additional specifications for CPF 3'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:46049,1257871&cs=1CC6813ABCB0F370F9C0C5C7228A5960C
+docidentifier:
+- content: EN 61784-3-3:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-07-01'
+- type: issued
+  at: '2010-08-13'
+- type: announced
+  at: '2010-10-01'
+- type: published
+  at: '2011-04-01'
+- type: obsoleted
+  at: '2013-07-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61784-3-3:2010(E) specifies a safety communication layer (services
+    and protocol) based on CPF 3 of IEC 61784-1, IEC 61784-2 (CP 3/1, CP 3/2, CP 3/4,
+    CP 3/5 and CP 3/6) and IEC 61158 Types 3 and 10. It identifies the principles
+    for functional safety communications defined in IEC 61784-3 that are relevant
+    for this safety communication layer. This second edition cancels and replaces
+    the first edition published in 2007. This edition constitutes a technical revision.
+    The main changes with respect to the previous edition are:  - updates in relation
+    with changes in IEC 61784-3;  - introduction of a secondary watchdog timer (F_WD_Time_2)
+    to cover the use cases ''configuration-in-run'', or ''maintenance of fault tolerance
+    systems'', or both (7.1.3, 7.2.3, 7.2.6, 8.1.1, 8.1.4, 8.1.6.2);  - missing GSDL
+    definitions conveyed from other approved documents (8.3.2.1);  - missing CRC signature
+    calculation for a GSD conveyed from other approved documents (8.3.3.3);  - constraints
+    for the parameter value assignment of the primary watchdog timer ''F_WD_Time''
+    (9.3.3);  - identification of the safety parameterization state of an F-Device
+    or F-Module via field IM4 (signature) within the I&M functions (9.6.2);  - updated
+    documents in bibliography.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3-3:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42648&cs=17614DB6CC4837DC2F899D1EEC27ACE84
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3-3:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66056&cs=1D00D2F8C8E946D6E23B496CF81C5F27C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61784'
+    partnumber: '3:3'

@@ -1,0 +1,114 @@
+---
+id: ENISO10360102021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Acceptance and reverification tests for coordinate measuring systems (CMS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Laser trackers (ISO 10360-10:2021)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS) - Acceptance and reverification
+    tests for coordinate measuring systems (CMS) - Part 10: Laser trackers (ISO 10360-10:2021)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68468,6271&cs=1719D1835B0F3DD2A3E74A8A1F6C7E93F
+docidentifier:
+- content: EN ISO 10360-10:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-08-21'
+- type: issued
+  at: '2021-09-15'
+- type: announced
+  at: '2021-12-31'
+- type: published
+  at: '2022-03-31'
+- type: obsoleted
+  at: '2022-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Dimensional and geometrical product specification and verification
+      identifier:
+      - type: number
+        content: '290'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the acceptance tests for verifying the performance of a laser tracker by measuring calibrated test lengths, according to the specifications of the manufacturer. It also specifies the reverification tests that enable the user to periodically reverify the performance of the laser tracker. The acceptance and reverification tests given in this document are applicable to laser trackers utilizing a retroreflector, or a retroreflector in combination with a stylus or optical distance sensor, as a probing system. Laser trackers that use interferometric measurement (IFM), absolute distance measurement (ADM) or both can be verified using this document. This document can also be used to specify and verify the relevant performance tests of other spherical coordinate measurement systems that use cooperative targets, such as “laser radar” systems.
+    NOTE       Systems which do not track the target, such as laser radar systems, will not be tested for probing performance.
+    This document does not explicitly apply to measuring systems that do not use a spherical coordinate system. However, interested parties can apply this document to such systems by mutual agreement.
+    This document specifies:
+    —    performance requirements that can be assigned by the manufacturer or the user of the laser tracker;
+    —    the manner of execution of the acceptance and reverification tests to demonstrate the stated requirements;
+    —    rules for proving comformity;
+    —    applications for which the acceptance and reverification tests can be used.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10360-10:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:36018&cs=1A00EA25D2F1643F7263FB368C99C3913
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '10360'
+    partnumber: '10'

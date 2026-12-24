@@ -1,0 +1,190 @@
+---
+id: ENIEC618512312026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric vehicle conductive charging system
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 23-1: DC electric vehicle supply equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: Automated connection device
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electric vehicle conductive charging system - Part 23-1: DC electric vehicle
+    supply equipment - Automated connection device'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:64601,1258145&cs=12FEB5ED0CEFCA3000D736E0B9D0A267F
+docidentifier:
+- content: EN IEC 61851-23-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-07-23'
+- type: issued
+  at: '2026-08-14'
+- type: announced
+  at: '2027-02-28'
+- type: published
+  at: '2027-08-31'
+- type: obsoleted
+  at: '2029-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical systems for electric road vehicles
+      identifier:
+      - type: number
+        content: 69X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of the IEC 61851 series, together with [IEC 61851-1 Ed. 3] and
+    [IEC 61851-23 Ed 2.0]1, gives the requirements for DC electric vehicle charging
+    stations with an Automated connection device (ACD) for conductive connection to
+    the vehicle, with a rated supply voltage up to 1 000 V AC or up to 1 500 V DC
+    and a rated output voltage up to 1 500 V DC.\r\nNOTE 1 This standard includes
+    information on EV for conductive connection, but limited to the necessary content
+    for describing the power and signalling interface.\r\nThis part specifies the
+    DC charging systems with an Automated connection device based on\r\n- system A
+    described in Annex AA of [IEC 61851-23 Ed 2.0].\r\n- system B described in Annex
+    BB of [IEC 61851-23 Ed 2.0].\r\n- system C described in Annex CC of [IEC 61851-23
+    Ed 2.0].\r\nEMC requirements for DC EV charging stations are defined in [IEC 61851-21-2
+    Ed. 1 CDV].\r\nThis standard provides the general requirements for the control
+    communication between a DC EV charging station and an EV. The requirements for
+    digital communication between DC EV charging station and electric vehicle for
+    control of DC charging are defined in [ISO15118-20 DIS] and [IEC 61851-24 Ed 2.0
+    CD].\r\nThis part only applies to Automatic couplers of category 2: using an electro-mechanical
+    interface defined by [EN50696] for Systems described in Annex CC and Annex KK.
+    System A, B are under consideration.\r\nThis part does not apply for Automatic
+    coupler of category 1: using a vehicle coupler defined by IEC 62196-2 or IEC 62196-3.\r\nThis
+    standard does not cover all safety aspects related to maintenance.\r\nNon-regulated
+    DC EV supply equipment is not covered by this edition"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61496 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61496-SPACE-series,64601&cs=18E4F6CC86CE00B9AB1F72F23414AF9A0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61643-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61643-11,64601&cs=1FBE41F045F2BC1EF1EE64192B6745F20
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61643-21
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61643-21,64601&cs=1E09920CDD70D195062E6EC5C2DE17759
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61851-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53160&cs=13E3BD29F31C54BDCD4C3E28C8DFAECCB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61851-23:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63680&cs=15BC0FFD0C0AC0270F92BD3F4ECE6AD0F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61851-24:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63679&cs=137AEF76EB636AACA4E5BBADCED4E3B5B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62368-1:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74334&cs=19086ABB57EBFD512B7AFDB08F6675F6C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-4-41:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60900&cs=1F76B604F1261890AD3B3BD8237F37F46
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60529
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60529,64601&cs=1CF125B984CD02BD4F15DE665881DA07C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61851'
+    partnumber: '23'

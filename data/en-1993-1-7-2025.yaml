@@ -1,0 +1,251 @@
+---
+id: EN1993172025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Eurocode 3
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design of steel structures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-7: Plate assemblies with elements under transverse loads'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Eurocode 3 - Design of steel structures - Part 1-7: Plate assemblies with
+    elements under transverse loads'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68464,6231&cs=1B92D9E386EB38E9EF8AC4D49620AC09A
+docidentifier:
+- content: EN 1993-1-7:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-12-29'
+- type: issued
+  at: '2025-03-05'
+- type: announced
+  at: '2025-06-30'
+- type: published
+  at: '2027-09-30'
+- type: obsoleted
+  at: '2028-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Structural Eurocodes
+      identifier:
+      - type: number
+        content: '250'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tScope of prEN 1993-1-7\r\n(1) prEN 1993-1-7 provides rules for the
+    structural design of assemblies of unstiffened and stiffened steel plates whose
+    elements are under predominantly distributed transverse loads.\r\n(2) prEN 1993-1-7
+    is applicable to containment structures such as silos, tanks, digesters and lock
+    gates, where the external actions chiefly act transversely on their individual
+    plates or panels. Where a plate or panel under bending is additionally subject
+    to membrane forces that have a significant effect on the resistance, this document
+    covers assessment of the resistance through its computational analysis procedures.\r\n(3)
+    prEN 1993-1-7 is applicable to structures with rectangular, trapezoidal or triangular
+    component plate segments, each with one axis of symmetry.\r\n(4) prEN 1993-1-7
+    does not apply to plates or panels where the dominant structural resistance requirement
+    relates to membrane forces in the plates (for these, see EN 1993-1-5).\r\n(5)
+    prEN 1993-1-7 does not apply to plates or panels whose curvature (out of flatness)
+    exceeds that defined in 1.1 (14). For such curved plates, see EN 1993-1-6.\r\n(6)
+    prEN 1993-1-7 does not apply to circular or annular plates. For such plates, see
+    EN 1993 1-6.\r\n(7) \tprEN 1993-1-7 does not apply to cold-formed sheeting. For
+    such plates, see EN 1993-1-3.\r\n(8) This document is only concerned with the
+    requirements for design of plates and plate assemblies against the ultimate limit
+    states of:\r\n-\tplastic failure;\r\n-\tcyclic plasticity;\r\n-\tbuckling;\r\n-\tfatigue.\r\n(9)
+    Overall equilibrium of the structure (sliding, uplifting, or overturning) is not
+    included in this document. Special considerations for specific applications are
+    available in the relevant applications parts of EN 1993.\r\n(10) The rules in
+    this document refer to plate assemblies that are fabricated using unstiffened
+    or stiffened plates or panels. The document is also applicable to the design of
+    individual plates or panels that are predominantly subject to actions transverse
+    to the plane of each plate. Both frictional actions on the plate surface and forces
+    imposed by adjacent components of the plate assembly also induce in-plane actions
+    in each plate.\r\n(11) This document gives algebraic rules and guidance to account
+    for bending with small membrane forces in the individual plates or panels. Where
+    an unstiffened or stiffened plates or panels is subject to significant magnitudes
+    of both bending and in-plane forces, the computational analysis procedures of
+    this document apply.\r\n(12) Where no application part defines a different range,
+    this document applies to structures within the following limits:\r\n-\tdesign
+    metal temperatures within the range −50 °C to +100 °C;\r\n-\tthe geometry of individual
+    plate segments is limited to rectangular, triangular and trapezoidal shapes with
+    b/t greater than 20, or b1/t greater than 20, as appropriate (see Figure 3.2);\r\n-\tSingle
+    plate elements are treated as flat where the deviation from flatness e0 meets
+    the condition   (see Figure 9.1). Where this criterion is not met, it is appropriate
+    to treat the plate as a shell panel (see EN 1993-1-6).\r\n1.2\tAssumptions\r\n(1)
+    Unless specifically stated, the provisions of EN 1990, EN 1991 (all parts) and
+    EN 1993 (all parts) apply.\r\n(2) The design methods given in prEN 1993-1-7 are
+    applicable if:\r\n-\tthe execution quality is as specified in EN 1090 2, and\r\n-\tthe
+    construction materials and products used are as specified in the relevant parts
+    of EN 1993 (all parts), or in the relevant material and product specifications.\r\n(3)
+    The provisions in this document apply to materials that satisfy the brittle fracture
+    provisions given in EN 1993-1-4 and EN 1993-1-10.\r\n(4) In this document, it
+    is assumed that wind loading, seismic actions and bulk solids flow can, in general,
+    be treated as quasi-static actions.\r\n..."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-1-7:2007/AC:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:32655&cs=1CB38D67BBDAF4F974D6BB333122267CF
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-1-7:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12484&cs=1483DA58DC57ADA7EECC65A74760DCA4C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1090-2+A1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1090-2%2BA1,68464&cs=18C22812F27FE93B6CDE9A16A63F423ED
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1090-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1090-4,68464&cs=139D737DD5EF88781A8802118392010BA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1990
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1990,68464&cs=177492852539441CC2DD3133B722A135E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1991 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1991-SPACE-series,68464&cs=15AC196909B53A1C58FA4C6426BB433B6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1991-1 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1991-1-SPACE-series,68464&cs=1135E56EE2FDBA3A13FEFCF9A59012DE8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-SPACE-series,68464&cs=184E4EDF2EB01BB0D38B0E99C3C630480
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-1 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-1-SPACE-series,68464&cs=1F01C99C2B49605E20B9F68201041F6BA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-3 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-3-SPACE-series,68464&cs=1CF4763EF6490AD413A63918766518899
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-4 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-4-SPACE-series,68464&cs=1B3F4034ED6AD20801DF6662B492CB37C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8930
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8930,68464&cs=16A8B6785901024230B44387D329D086B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:68464&cs=122D4939A85903AF20B31BA226AB342BB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  - code: 91.080.13
+    text: Steel structures
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '1993'
+    partnumber: '1:7'

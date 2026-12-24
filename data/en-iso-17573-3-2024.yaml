@@ -1,0 +1,376 @@
+---
+id: ENISO1757332024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: System architecture for vehicle-related tolling
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Data dictionary (ISO 17573-3:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic fee collection - System architecture for vehicle-related tolling
+    - Part 3: Data dictionary (ISO 17573-3:2024)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78999,6259&cs=1B444C5981D96722F67479823827E0AA6
+docidentifier:
+- content: EN ISO 17573-3:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-12-12'
+- type: issued
+  at: '2024-12-18'
+- type: announced
+  at: '2025-03-31'
+- type: published
+  at: '2025-06-30'
+- type: obsoleted
+  at: '2025-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the syntax and semantics of data objects in the field of electronic fee collection (EFC). The definitions of data types and assignment of semantics are provided in accordance with the abstract syntax notation one (ASN.1) technique, as specified in ISO/IEC 8824-1. This document defines:
+    —     ASN.1 (data) types within the field of EFC;
+    —     ASN.1 (data) types of a more general use that are used more specifically in standards related to EFC.
+    This document does not seek to define ASN.1 (data) types that are primarily related to other fields that operate in conjunction with EFC, such as cooperative intelligent transport systems (C-ITS), the financial sector, etc.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17573-3:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:76063&cs=1CECE730E387090955B3BBDDA0E40A6BC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CNS 11643
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CNS-SPACE-11643,78999&cs=1B22F239D0FC9EA46644EBC4AA7DB6250
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: GB/T 2312
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:GB%2FT-SPACE-2312,78999&cs=17096EDBC6DCE07F8D87B526286E99462
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 1489-07
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-1489-07,78999&cs=132D5EA70F3E85EC211CD06E8F5692F1C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2319-04
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2319-04,78999&cs=160F57F11C1E5271D1AA71DE447C1F991
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IS 13194
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IS-SPACE-13194,78999&cs=12D7875CA747648900081A2AB74D55877
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1176
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-1176,78999&cs=1DB7254029B2A34D1BA594CDB7A6FC244
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3166-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3166-1,78999&cs=10680C63F080B9F15176BFE5130FAD756
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4217,78999&cs=1B3C32782305384EF006269B207774DAB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 612
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-612,78999&cs=14586E39DEC3C4974B9CDC2D86FDBF0C6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10646,78999&cs=117D93716F90952775F607EC9845C2AC1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-646,78999&cs=1E6F549491CF20F5B79EFA2A43BBAD23B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7812-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7812-1,78999&cs=1ECB9F75B0BC209ADE27DFC2A3132C5AE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7812-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7812-2,78999&cs=180FBB9D16A7DF1B84928C3D15D131174
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-1,78999&cs=1CC02A97D1D7E3049D8645B56DEC7A896
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-10,78999&cs=1247427C908350F4354FC89254285DE71
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-11,78999&cs=1CE85229F621F5D54C53CEC845875C4A7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-13
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-13,78999&cs=1630FBF76AC505F5D5B3861020668F6C3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-14,78999&cs=18C7E8A9B3018B4FA1440F76F4957C81E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-15
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-15,78999&cs=121086895425A1DB21864629D433659EA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-16
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-16,78999&cs=1506CAB9110DCC7D9E5CA387823D28F98
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-2,78999&cs=18B2A7458994EC991EFC54B5471FC96CD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-3,78999&cs=1CE1D10C005CB3C96CA5A2D1B8AE7CCEB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-4,78999&cs=13DE1B12889EE70F7A2331016352AF9A7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-5,78999&cs=115CCA9DADEC0740B5649194DE8EBDD55
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-6,78999&cs=12C46D995554295F853A129576F20A442
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-7,78999&cs=160A9DA2E8E9A5429664325C97DF77664
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-8,78999&cs=19F2000174124AFDBCDF5EFD5BB82C081
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-9,78999&cs=17010E005F44DEBB1488F39D311EBCAE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 17573-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-17573-2,78999&cs=1B218200803E8816661CE249A5CDAC126
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: JIS X 0213
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:JIS-SPACE-X-SPACE-0213,78999&cs=1635C7CF17FD335A89A9C50A3A38F0678
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: KS X 1001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:KS-SPACE-X-SPACE-1001,78999&cs=1917A7BEB412C9E1380E59D9542AC69BA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: TCVN 5712
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:TCVN-SPACE-5712,78999&cs=14DAD3AC6A2308F5A78E80D7EEE223CC9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: TIS 620-2533
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:TIS-SPACE-620-2533,78999&cs=12B5328D9077F23571FBFFEF552F8AA38
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17573'
+    partnumber: '3'

@@ -1,0 +1,162 @@
+---
+id: ENIEC6090492020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Classification of solar simulator characteristics'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Photovoltaic devices - Part 9: Classification of solar simulator characteristics'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68803,1258463&cs=1AAFB588FAD65663553154CEE6F0D4994
+docidentifier:
+- content: EN IEC 60904-9:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-10-23'
+- type: issued
+  at: '2020-11-06'
+- type: announced
+  at: '2021-01-23'
+- type: published
+  at: '2021-07-23'
+- type: obsoleted
+  at: '2023-10-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Solar photovoltaic energy systems
+      identifier:
+      - type: number
+        content: '82'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60904-9:2020 is applicable for solar simulators used in PV test and calibration laboratories and in manufacturing lines of solar cells and PV modules. This document define classifications of solar simulators for use in indoor measurements of terrestrial photovoltaic devices. Solar simulators are classified as A+, A, B or C based on criteria of spectral distribution match, irradiance non-uniformity in the test plane and temporal instability of irradiance. This document provides the required methodologies for determining the classification of solar simulators in each of the categories. A solar simulator which does not meet the minimum requirements of class C cannot be classified according to this document. This document is used in combination with IEC TR 60904-14, which deals with best practice recommendations for production line measurements of single-junction PV module maximum power output and reporting at standard test conditions.
+
+
+
+    This third edition cancels and replaces the second edition issued in 2007. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - Changed title;
+
+    - Added spectral match classification in an extended wavelength range;
+
+    - Introduction of new A+ class;
+
+    - Definition of additional parameters for spectral irradiance evaluation;
+
+    - Added apparatus sections for spectral irradiance measurement and spatial uniformity measurement;
+
+    - Revised procedure for spectral match classification (minimum 4 measurement locations);
+
+    - Revised measurement procedure for spatial uniformity of irradiance;
+
+    - Added informative Annex for sensitivity analysis of spectral mismatch error related to solar simulator spectral irradiance.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60904-9:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52446&cs=1A1FDFE94CD3691D009B46F6BBF57ED47
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 60904-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:84456&cs=140D104CE7C550E49CAD92B1DBC594F0D
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 60904-9-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:74993&cs=1F25AA256692581BCF28E190A47E145B8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60904-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60904-1,68803&cs=1C92986E03D1C4EA346B5E4AB165658DC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60904-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60904-3,68803&cs=1085B82F31BDC548AB076C062E149421F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61836
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61836,68803&cs=1ECC08B484E7F76DA488CC64A777C39DE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60904'
+    partnumber: '9'

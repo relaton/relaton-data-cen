@@ -1,0 +1,131 @@
+---
+id: ENIEC6203732025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Passive RF and microwave devices, intermodulation level measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Measurement of passive intermodulation in coaxial connectors'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Passive RF and microwave devices, intermodulation level measurement -
+    Part 3: Measurement of passive intermodulation in coaxial connectors'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77725,1257241&cs=19D3ACB3393469DD8AD7DB630838BC41D
+docidentifier:
+- content: EN IEC 62037-3:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-04-24'
+- type: issued
+  at: '2025-05-02'
+- type: announced
+  at: '2025-11-30'
+- type: published
+  at: '2026-05-31'
+- type: obsoleted
+  at: '2028-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication cables
+      identifier:
+      - type: number
+        content: 46X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62037-3:2025 defines the impact test on coaxial connectors to evaluate their robustness against weak connections and particles inside the connector, as independently as possible from the effects of cable passive intermodulation (PIM). For other connectors (e.g. panel mounted connectors), the cable can be replaced by an adequate transmission line (e.g. airline, stripline). In order to evaluate the effects of mechanical stresses on the connectors, a series of impacts is applied to the connectors while measuring the PIM.
+
+    This third edition cancels and replaces the second edition published in 2021. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) impact test requirements for multi-channel connectors added;
+
+    b) method for calculating impact energy added for connector shapes other than round;
+
+    c) revised test considerations for achieving maximum PIM in reverse (reflected) PIM measurements;
+
+    d) added clarification that PIM tests reports shall include the maximum PIM value measured.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62037-3:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:71239&cs=109A2077B3C9B65718A9F2FB7DB6B792A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62037-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62037-4,77725&cs=11062FC7E05C41C13F9FA3DF3A586C522
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62037-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:71240&cs=19994841392EFE56E0A3C4C41B42708C8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62037'
+    partnumber: '3'

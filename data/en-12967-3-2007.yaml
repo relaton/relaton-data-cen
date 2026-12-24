@@ -1,0 +1,145 @@
+---
+id: EN1296732007
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Computational viewpoint'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Service architecture - Part 3: Computational viewpoint'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:27410,6232&cs=1B7A5A04AFE1F19E7B72DC41A8B266A1E
+docidentifier:
+- content: EN 12967-3:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-09-16'
+- type: issued
+  at: '2007-10-24'
+- type: announced
+  at: '2008-01-31'
+- type: published
+  at: '2008-04-30'
+- type: obsoleted
+  at: '2008-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "HISA specifies fundamental requirements for 'information infrastructure'
+    and healthcare specific middleware services. \r\nThis part of the standard specifies
+    the fundamental characteristics of the computational model to be implemented by
+    a specific architectural layer of the information system (i.e. the middleware)
+    to provide a comprehensive and integrated interface to the common enterprise information
+    and to support the fundamental business processes of the healthcare organisation,
+    as defined in the document “Health Informatics – Service Architecture - Part 1:
+    Enterprise Viewpoint”. The computational model is specified without any –explicit
+    or implicit- assumption about the physical technologies, tools or solutions to
+    be adopted for its physical implementation in the various target scenarios. The
+    specification is nevertheless formal, complete and non-ambiguous enough to allow
+    implementers to derive an efficient design of the system in the specific technological
+    environment that will be selected for the physical implementation.\r\nThe computational
+    model provides the basis for ensuring consistency between different engineering
+    and technology specifications (including programming languages and communication
+    mechanisms) since they must be consistent with the same computational object model.
+    This consistency allows open inter-working and portability of components in the
+    resulting implementation.\r\nThis specification does not aim at representing a
+    fixed, complete, specification of all possible interfaces that may be necessary
+    for any requirement of any healthcare enterprise. It specifies only a set of characteristics
+    –in terms of overall organisation and individual computational objects, identified
+    as fundamental and common to all healthcare organisations, and that are satisfied
+    by the computational model implemented by the middleware.\r\nPreserving consistency
+    with the provisions of this standard, physical implementations shall allow extensions
+    to the standard computational m"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12967-1:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12508&cs=1C3FE2894C2F44C53A41C5BA09BF4A41B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12967-3:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:35362&cs=1C6E16B63623EBDAD3C4DC4BDCFD680A8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:27410&cs=14F39F0002B5B72C90376CEDC5DFEF234
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12967'
+    partnumber: '3'

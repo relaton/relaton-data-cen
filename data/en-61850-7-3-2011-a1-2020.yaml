@@ -1,0 +1,114 @@
+---
+id: EN61850732011A12020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-3: Basic communication structure'
+  type: title-main
+- language: en
+  script: Latn
+  content: Common data classes
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems for power utility automation - Part
+    7-3: Basic communication structure - Common data classes'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62622,1258723&cs=1ED1C5F1C722D3A6914EA7E5998081FF0
+docidentifier:
+- content: EN 61850-7-3:2011/A1:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-03-16'
+- type: issued
+  at: '2020-03-27'
+- type: announced
+  at: '2020-06-16'
+- type: published
+  at: '2020-12-16'
+- type: obsoleted
+  at: '2023-03-16'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: " "
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60255-151:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54504&cs=1819632DE6465DC6150451C801810CD31
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62351-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62351-6,62622&cs=152F1E68F371BDFA522B08F0102EAA5A4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61850'
+    partnumber: '7:3'

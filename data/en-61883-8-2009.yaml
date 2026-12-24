@@ -1,0 +1,113 @@
+---
+id: EN6188382009
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Consumer audio/video equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Transmission of ITU-R BT.601 style digital video data'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Consumer audio/video equipment - Digital interface - Part 8: Transmission
+    of ITU-R BT.601 style digital video data'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:52596,1258737&cs=12F106D6359225DB7F3FFFC7A153FD3A6
+docidentifier:
+- content: EN 61883-8:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-12-01'
+- type: issued
+  at: '2009-01-22'
+- type: announced
+  at: '2009-03-01'
+- type: published
+  at: '2009-09-01'
+- type: obsoleted
+  at: '2011-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61883-8:2008(E) specifies a protocol for the transport of uncompressed
+    or compressed video data in the 4:2:2 format of recommendation ITU-R BT.601 (including
+    compatible extensions to this format for the higher and lower resolutions of other
+    commonly used video resolutions) over high performance serial bus, as specified
+    by IEEE Std 1394-1995 as amended by IEEE Std 1394a-2000 and IEEE Std 1394b-2002
+    (collectively IEEE 1394). The data formats for the encapsulation of video data
+    are compatible with those specified by IEC 61883-1. Associated audio data, if
+    any, should be formatted as specified by IEC 61883-6.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61883-1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46502&cs=1438422C53DB557E66EAD3CD77171F9C9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61883'
+    partnumber: '8'

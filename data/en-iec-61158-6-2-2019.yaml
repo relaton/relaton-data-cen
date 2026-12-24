@@ -1,0 +1,159 @@
+---
+id: ENIEC61158622019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6-2: Application layer protocol specification -- Type 2 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 6-2:
+    Application layer protocol specification -- Type 2 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:70050,1257871&cs=10DA4C06A1C385E2B11F54348D0DEE34B
+docidentifier:
+- content: EN IEC 61158-6-2:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-07-25'
+- type: issued
+  at: '2019-08-23'
+- type: announced
+  at: '2019-10-25'
+- type: published
+  at: '2020-04-25'
+- type: obsoleted
+  at: '2022-07-25'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61158-6-2:2019 provides common elements for basic time-critical and non-time-critical messaging communications between application programs in an automation environment and material specific to Type 2 fieldbus. The term “time-critical” is used to represent the presence of a time-window, within which one or more specified actions are required to be completed with some defined level of certainty. Failure to complete specified actions within the time window risks failure of the applications requesting the actions, with attendant risk to equipment, plant and possibly human life.
+
+    This International Standard specifies interactions between remote applications and defines the externally visible behavior provided by the Type 2 fieldbus application layer. The purpose of this document is to define the protocol provided to
+
+    a) define the wire-representation of the service primitives defined in this document, and
+
+    b) define the externally visible behavior associated with their transfer. This document specifies the protocol of the Type 2 fieldbus application layer, in conformance with the OSI Basic Reference Model (ISO/IEC 7498-1) and the OSI application layer structure (ISO/IEC 9545).
+
+    This fourth edition includes the following significant technical changes with respect to the previous edition:
+
+    - clarifications of response PDU formats in case of failure in 4.1.5;
+
+    - clarifications of connection request priority definition and handling in 4.1.6.5 and 4.1.6.6;
+
+    - clarification of connection remaining path in 4.1.6.12;
+
+    - extensions of general syntax in 4.1.8.1;
+
+    - extensions and clarifications of Identity object PDUs in 4.1.8.2;
+
+    - updates of Assembly object PDUs in 4.1.8.4;
+
+    - extensions and clarification of Time sync object PDUs in 4.1.8.6;
+
+    - updates of Parameter object PDUs in 4.1.8.7;
+
+    - extensions of Connection Manager object PDUs in 4.1.8.8;
+
+    - clarifications of Connection object PDUs in 4.1.8.9;
+
+    - extensions and clarifications of message and connection paths in 4.1.9;
+
+    - updates of object and service class codes in 4.1.10 and error codes in 4.1.11;
+
+    - updates of data types in 4.2.4, 5.1.3 and 5.2.3;
+
+    - updates of the encapsulation abstract syntax in 4.3;
+
+    - updates to the DLL mapping protocol machine 2 in Clause 11;
+
+    - miscellaneous editorial corrections.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50454&cs=123001432D98E12703F864B762F446B18
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-6-2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:77840&cs=10478E53BC2CFBC41E4572F8B8534A9D2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '6'

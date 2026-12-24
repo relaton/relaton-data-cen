@@ -1,0 +1,135 @@
+---
+id: ENISO1809012026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiological protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Characteristics of reference pulsed radiation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Photon radiation (ISO 18090-1:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radiological protection - Characteristics of reference pulsed radiation
+    - Part 1: Photon radiation (ISO 18090-1:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78708,1222800&cs=142249E6800DFA5A9197FE9B5A20ACA61
+docidentifier:
+- content: EN ISO 18090-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-05-30'
+- type: issued
+  at: '2026-06-03'
+- type: announced
+  at: '2026-09-30'
+- type: published
+  at: '2026-12-31'
+- type: obsoleted
+  at: '2026-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Nuclear energy, nuclear technologies, and radiological protection
+      identifier:
+      - type: number
+        content: '430'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document is directly applicable to pulsed X-radiation with pulse duration of 0,1 ms up to 10 s. This range covers the whole range used in medical diagnostics at the time of publication. Some specifications can also be applicable for much shorter pulses; one example is the air kerma of one pulse. Such a pulse can be produced, e.g. by X-ray flash units or high-intensity femtosecond-lasers. Other specifications are not applicable for much shorter pulses; one example is the time-dependent behaviour of the air kerma rate. This cannot be measurable for technical reasons as no suitable instrument is available, e.g. for pulses produced by a femtosecond-laser.
+    This document specifies the characteristics of reference pulsed radiation for calibrating and testing radiation protection dosemeters and dose rate meters with respect to their response to pulsed radiation. At this point, it is only concerned with the characteristics of single pulses. Single pulses are the most difficult for dosemeters to measure. Determining the dose for repeated pulses is easier, but still more difficult than for continuous radiation, i.e. the performance of the dosemeters when measuring repeated pulses lies between these extremes. The radiation characteristics includes the following:
+
+    time-dependent behaviour of the air kerma rate of the pulse;
+    time-dependent behaviour of the X-ray tube high voltage during the pulse;
+    uniformity of the air kerma rate within a cross-sectional area of the radiation beam;
+    air kerma of one radiation pulse;
+    air kerma rate of the radiation pulse;
+    repetition frequency.
+
+    This document does not define new radiation qualities but uses those radiation qualities specified in existing ISO and IEC standards. Instead, this document gives the link between the parameters for pulsed radiation and the parameters for continuous radiation specifying the radiation qualities. It does not specify specific values or series of values for the pulsed radiation field but specifies only those limits for the relevant pulsed radiation parameters that are required for calibrating dosemeters and dose rate meters and for determining their response depending on the said parameters.
+    The pulse parameters with respect to the phantom-related quantities were determined using conversion coefficients according to ISO 4037 (all parts). This is possible as the radiation qualities specified in existing ISO and IEC standards are used.
+    A given reference pulsed X-ray facility is characterized by the parameter ranges over which the full specifications and requirements according to this document are met. Therefore, not all reference pulsed X-ray facilities can produce pulses covering the same parameter ranges.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 18090-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:68940&cs=1DAE5B35FAD1AFE803645E0C471208F30
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61267
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61267,78708&cs=12F4DD62BF7A5E1038FC97F6E86777E03
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4037-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4037-1,78708&cs=17DEFF47EB73EB93637C1D288D9440F97
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18090'
+    partnumber: '1'

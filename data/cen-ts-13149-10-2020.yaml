@@ -1,0 +1,123 @@
+---
+id: CENTS13149102020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Road vehicle scheduling and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Location service'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Road vehicle scheduling and control systems - Part
+    10: Location service'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68513,6259&cs=10C6CD007CFC09C3AF559A24692271C33
+docidentifier:
+- content: CEN/TS 13149-10:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-12-08'
+- type: issued
+  at: '2020-05-06'
+- type: announced
+  at: '2020-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The CEN 13149 series of products concerns on-board data communication
+    systems on public transport vehicles. This series provides for data services that
+    enable open and managed sharing of relevant information.\r\nThis document, being
+    Part 10 of the series, specifies a location publication, enabling all on-vehicle
+    services to share a common understanding of the location and orientation of the
+    vehicle, based on inputs taken from global navigational satellite systems (GNSS)
+    such as GPS and Galileo. It covers:\r\n-\tthe functional scope, i.e. which data
+    the service provides, why, when and how often;\r\n-\tthe transport protocol, i.e.
+    how the data are transmitted;\r\n-\tthe service publication, i.e. how the service
+    can be found by other modules or applications;\r\n-\tthe structure of the data,
+    i.e. how the data are structured and how the data elements are named.\r\nThis
+    document implements the service framework described in CEN/TS 13149 7."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 13149-7:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:68512&cs=151507B5FDC92E71AEA8A0779989447A8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:68513&cs=15A08BCBF1F848179A00C34691BFC3414
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13149'
+    partnumber: '10'

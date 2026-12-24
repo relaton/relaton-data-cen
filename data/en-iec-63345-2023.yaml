@@ -1,0 +1,132 @@
+---
+id: ENIEC633452023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy efficiency systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Simple external consumer display
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy efficiency systems - Simple external consumer display
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74332,1258281&cs=149B5E79728A61AA85420201052B0A4FE
+docidentifier:
+- content: EN IEC 63345:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-10-25'
+- type: issued
+  at: '2023-10-27'
+- type: announced
+  at: '2024-01-25'
+- type: published
+  at: '2024-07-25'
+- type: obsoleted
+  at: '2026-10-25'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Home and Building Electronic Systems (HBES)
+      identifier:
+      - type: number
+        content: '205'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63345:2023 specifies a data model to abstract the metering world towards
+    a simple external consumer display. The data model, as described by means of functional
+    blocks contained in this document, lays down the format of metering data accessible
+    by a simple external consumer display. This data interface would be typically
+    part of the meter communication functions and be accessed by a simple external
+    consumer display via the H1 interface of CEN/CLC/ETSI TR 50572 between the display
+    and the meter communication functions.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50491-11:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42730&cs=14B2D300D21B4BC6C669DB5B583F94183
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50491-11:2015/A1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69044&cs=1B70A0F3EA27338F21B207DA78B5A968F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4217,74332&cs=1BFD385D9A399E22E1D4FEE183C48A32A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-1,74332&cs=1171A3C706BDF357810691B9ACA035653
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.015'
+    text: Energy efficiency. Energy conservation in general
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63345'

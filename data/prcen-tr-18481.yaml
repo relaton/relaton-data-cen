@@ -1,0 +1,107 @@
+---
+id: prCENTR18481
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Insurance data interoperability — Use cases and guidance for exposing EN
+    18356-1 insurance data through agentic AI systems as the Model Context Protocol
+    (MCP)
+  type: title-main
+- language: en
+  script: Latn
+  content: Insurance data interoperability — Use cases and guidance for exposing EN
+    18356-1 insurance data through agentic AI systems as the Model Context Protocol
+    (MCP)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:84795,2066522&cs=1DBA8E0C096AD6DBA3F42EA9A0CDB6616
+docidentifier:
+- content: prCEN/TR 18481
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Digital information Interchange in the Financial Industry
+      identifier:
+      - type: number
+        content: '445'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Report specifies a collection of representative use cases
+    and guidance for exposing insurance contract, policy and related data — modelled
+    according to prEN 18356-1 — to AI systems (e.g. large language model-based assistants
+    and agents) via the Model Context Protocol (MCP) or comparable AI-tool-integration
+    mechanisms.\r\n\r\nThe scope includes:\r\n\r\n- A description of the relationship
+    between the prEN 18356-1 data model/API schemas and MCP tool concepts (tools,
+    input schema, output data, resources).\r\n- A common use case template comprising:
+    business description/context, actors involved (e.g. insurer, intermediary, third-party
+    provider, customer), input data, output data, required/mandatory data fields,
+    applicable business rules, and security/consent-related aspects.\r\n- A selection
+    of concrete, illustrative use cases based on the insurance product lines covered
+    by prEN 18356-1 (e.g. motor, property, liability, personal accident, legal expenses,
+    travel, financial loss, life and pension insurance), including but not limited
+    to:\r\n  - Retrieval of customer and contract/policy information (search, listing,
+    filtering by type, status or validity period).\r\n  - Retrieval of aggregated/statistical
+    portfolio information.\r\n  - Illustrative guidance on further action-oriented
+    use cases (e.g. quotation requests, contract change requests) at a conceptual
+    level.\r\n- Example MCP tool definitions (name, description, input schema) referencing
+    prEN 18356-1 data elements, together with sample request/response data, to illustrate
+    how AI systems can be guided to select and invoke the correct tool.\r\n- Guidance
+    on naming conventions, tool descriptions and disambiguation practices that support
+    reliable tool selection by AI systems.\r\n- Considerations on versioning, backward
+    compatibility and the relationship between semantically stable core data objects
+    (as defined in EN pr18356-1) and more volatile technical implementation details.\r\n\r\nOut
+    of scope:\r\n\r\n- Definition of a new normative API or data model (this remains
+    the role of EN pr18356-1 and any related CEN/TC 445 deliverables).\r\n- Standardisation
+    of the Model Context Protocol itself, or of any specific AI/LLM technology, vendor
+    product or programming language/framework.\r\n- Detailed security architecture
+    or authentication protocol specifications (reference to existing standards/guidance
+    only).\r\n"
+status:
+  stage:
+    content: Under Drafting
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

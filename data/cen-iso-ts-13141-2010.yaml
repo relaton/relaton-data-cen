@@ -1,0 +1,112 @@
+---
+id: CENISOTS131412010
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Localisation augmentation communication for autonomous systems (ISO/TS
+    13141:2010)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Localisation augmentation communication for
+    autonomous systems (ISO/TS 13141:2010)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:32126,6259&cs=193E7455B51CA4420E65ECAE58D5892D6
+docidentifier:
+- content: CEN ISO/TS 13141:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-01-23'
+- type: issued
+  at: '2010-02-15'
+- type: announced
+  at: '2010-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO/TS 13141:2010 establishes requirements for short-range communication
+    for the purposes of augmenting the localisation in autonomous electronic fee collection
+    (EFC) systems. Localisation augmentation serves to inform OBE about geographical
+    location and the identification of a charge object. ISO/TS 13141:2010 specifies
+    the provision of location and heading information and security means to protect
+    from the manipulation of the OBE with false road-side equipment (RSE). \r\nThe
+    localisation augmentation communication takes place between an OBE in a vehicle
+    and fixed road-side equipment. ISO/TS 13141:2010 is applicable to OBE in an autonomous
+    mode of operation. \r\nISO/TS 13141:2010 defines attributes and functions for
+    the purpose of localisation augmentation, by making use of the DSRC communication
+    services provided by DSRC Layer 7, and makes these LAC attributes and functions
+    available to the LAC applications at the RSE and the OBE. Attributes and functions
+    are defined on the level of Application Data Units."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13141:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40889&cs=1DAAA7C7181AA2E328DB20BB80DE88360
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13141'

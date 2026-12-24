@@ -1,0 +1,109 @@
+---
+id: CWA183852026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: SAREF4TESS Ontology Requirements Specification
+  type: title-main
+- language: en
+  script: Latn
+  content: SAREF4TESS Ontology Requirements Specification
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:82522,3666832&cs=1EB32DAAEE0C9B7D6B1D31F0FFBAC2A3B
+docidentifier:
+- content: CWA 18385:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-06-06'
+- type: issued
+  at: '2026-05-27'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Thermal Energy Storage (TES) Systems
+      identifier:
+      - type: number
+        content: TES
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This CWA defines a semantic framework for modelling, integrating, and
+    optimizing Thermal Energy Storage (TES) systems within modern energy ecosystems.
+    It supports data harmonization and semantic interoperability between TES components
+    and energy management systems.\r\nThis CWA addresses small to medium-scale TES
+    systems, as applied in building and district-level energy systems. Larger TES
+    installations are outside the main scope, although the semantic framework may
+    be extended in the future. Industrial process heat applications are excluded from
+    the current scope and identified as future work.\r\nNOTE\tThe document provides
+    a state-of-the-art description aligned with the scope of the HYSTORE Horizon Europe
+    project, focusing on the “All-in-One Solution” for latent TES and zeolite-water
+    sorption for TCM TES. This represents a specific initial use case and may not
+    fully cover other PCM and TCM based TES systems. Therefore, the ontology is designed
+    to be extensible, providing future expansion of its abstraction level and domain
+    of application.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:82522&cs=12ECFB1B77EEF1E05AE51B86A3B34918B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: '27.015'
+    text: Energy efficiency. Energy conservation in general
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18385'

@@ -1,0 +1,143 @@
+---
+id: ENIEC6196842019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application integration at electric utilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: System interfaces for distribution management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Interfaces for records and asset management'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application integration at electric utilities - System interfaces for
+    distribution management - Part 4: Interfaces for records and asset management'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65791,1258723&cs=10D78405E3A04DAC41BB78F8958C56063
+docidentifier:
+- content: EN IEC 61968-4:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-04-12'
+- type: issued
+  at: '2019-04-19'
+- type: announced
+  at: '2019-07-12'
+- type: published
+  at: '2020-01-12'
+- type: obsoleted
+  at: '2022-04-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 61968 specifies the information content of a set of message
+    types that can be used to support many of the business functions related to records
+    and asset management. Typical uses of the message types defined in this document
+    include network extension planning, copying feeder or other network data between
+    systems, network or diagram edits and asset inspection. Message types defined
+    in other parts of IEC 61968 may also be relevant to these use cases.\r"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-4:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:49282&cs=1E9BD631DC9A5B82717C314B6A2945CD8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-6:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55109&cs=130A346FD219202D2BC61CDFBDF442DB7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-9:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:45030&cs=1103A753A26FA062D1624ABD08795BE54
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62361-100:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54502&cs=1F0780A4F364978CF37ADEC2D9B9AF917
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 61968-11:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63983&cs=1DEA5AB7804985DD1E2E446DD2904FFB9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61968'
+    partnumber: '4'

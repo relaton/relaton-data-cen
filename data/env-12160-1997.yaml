@@ -1,0 +1,107 @@
+---
+id: ENV121601997
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data description
+  type: title-main
+- language: en
+  script: Latn
+  content: Spatial schema
+  type: title-part
+- language: en
+  script: Latn
+  content: Geographic information - Data description - Spatial schema
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:14285,6268&cs=1D67730F26FBA391B922899203C8532D1
+docidentifier:
+- content: ENV 12160:1997
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1997-09-13'
+- type: issued
+  at: '1997-11-19'
+- type: announced
+  at: '1998-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Prestandard establishes principles for describing spatial
+    schemas which can be part of application schemas. These schemas can be used for
+    defining, structuring, querying, updating, encoding, transforming and transferring
+    geographic data. The spatial schemas specify the constructs for the representation
+    of geometry and topology of geographic objects. The constructs are defined in
+    spatial schemas according to requirements from the applications.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:14285&cs=1F53A3E36DD5E8C9BD38B4A9C85D3487D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12160'

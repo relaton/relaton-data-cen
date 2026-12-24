@@ -1,0 +1,127 @@
+---
+id: ENISO191562023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Observations, measurements and samples (ISO 19156:2023)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Observations, measurements and samples (ISO 19156:2023)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67733,6268&cs=194DDF09340DE4A52AB9FF8E502F2F2A3
+docidentifier:
+- content: EN ISO 19156:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-08-22'
+- type: issued
+  at: '2023-05-10'
+- type: announced
+  at: '2023-08-31'
+- type: published
+  at: '2023-11-30'
+- type: obsoleted
+  at: '2023-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines a conceptual schema for observations, for features involved in the observation process, and for features involved in sampling when making observations. These provide models for the exchange of information describing observation acts and their results, both within and between different scientific and technical communities.
+    Observations commonly involve sampling of an ultimate feature-of-interest. This document defines a common set of sample types according to their spatial, material (for ex situ observations) or statistical nature. The schema includes relationships between sample features (sub-sampling, derived samples).
+    This document concerns only externally visible interfaces and places no restriction on the underlying implementations other than what is needed to satisfy the interface specifications in the actual situation.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19156:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:37056&cs=1A68FE5A9B2A00AA2112455D8C28AEB53
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19103
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19103,67733&cs=18355A2B4CEBEFA7CAA693FD1AE3D061E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19107
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19107,67733&cs=1E1799AB3C0F301EE94B31A53B91ED634
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19108
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19108,67733&cs=1F5A45B875A63334DD615E5FB5D9036AE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19156'

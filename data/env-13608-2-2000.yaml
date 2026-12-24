@@ -1,0 +1,119 @@
+---
+id: ENV1360822000
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security for healthcare communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Secure data objects'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Security for healthcare communication - Part 2: Secure
+    data objects'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12630,6232&cs=18053DB4BB550D0834BB85A3113D7AC29
+docidentifier:
+- content: ENV 13608-2:2000
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1999-07-29'
+- type: issued
+  at: '2000-05-24'
+- type: announced
+  at: '2000-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Pre-standard defines a standard way of securing healthcare
+    objects. The objects are secured in such a way that they can be transported over
+    open, unsecured networks, or stored in open unsecured repositories. An application
+    is able to decide whether to apply any combination of encryption and digital signature
+    to an object. In general this European Pre-standard does not consider the contents
+    of the objects, but can be applied to any octet string. This European Pre-standard
+    is based on existing security standards. This European Pre-standard does not consider
+    how the actual security is applied to the objects.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 13608-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:25999&cs=1A4C30179AD56814DCB6779DCBCD29CBE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12630&cs=1112F39FC422671AAD97B7708586D38B4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.040'
+    text: Information coding
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13608'
+    partnumber: '2'

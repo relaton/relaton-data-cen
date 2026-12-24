@@ -1,0 +1,229 @@
+---
+id: ENIEC6113192022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Programmable controllers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Single-drop digital communication interface for small sensors
+    and actuators (SDCI)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Programmable controllers - Part 9: Single-drop digital communication interface
+    for small sensors and actuators (SDCI)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73695,1257871&cs=1C2DB800B0F45C78B4207C886AD076F91
+docidentifier:
+- content: EN IEC 61131-9:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-07-04'
+- type: issued
+  at: '2022-07-22'
+- type: announced
+  at: '2022-10-04'
+- type: published
+  at: '2023-04-04'
+- type: obsoleted
+  at: '2025-07-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 61131 specifies a single-drop digital communication interface
+    technology for small sensors and actuators SDCI (commonly known as IO-LinkTM2),
+    which extends the traditional digital input and digital output interfaces as defined
+    in IEC 61131-2 towards a point-to-point communication link. This technology enables
+    the transfer of parameters to Devices and the delivery of diagnostic information
+    from the Devices to the automation system.\r\nThis technology is mainly intended
+    for use with simple sensors and actuators in factory automation, which include
+    small and cost-effective microcontrollers.\r\nThis part specifies the SDCI communication
+    services and protocol (physical layer, data link layer and application layer in
+    accordance with the ISO/OSI reference model) for both SDCI Masters and Devices.\r\nThis
+    part also includes EMC test requirements.\r\nThis part does not cover communication
+    interfaces or systems incorporating multiple point or multiple drop linkages,
+    or integration of SDCI into higher level systems such as fieldbuses."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61131-9:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52371&cs=1991A7CFD940082EFFBE496B0C58AD27B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-2,73695&cs=16B228FE6BA572C3C744C5E07BDFA6FD4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-4,73695&cs=1807ED572B4F038F0A4B9FF15B112029D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-5,73695&cs=1DB7934922C86EAB32E65116C75794D8B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-6,73695&cs=1CBD0C4C4583039197A6ED975F5F6CDBD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61076-2-101
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61076-2-101,73695&cs=16CD332A6237DC1C569B975DD4B27F481
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61131-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61131-1,73695&cs=11DF28103DB6854A75A0FBD067A17E097
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-5-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60947-5-2,73695&cs=1DBB84482A02C76AE30A377A521BEAFC2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61000-4-11,73695&cs=1C854055678836B6B973D8CD5EF9C2C80
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61000-4-3,73695&cs=172E5C5C65C512D27C3CCF3888AC6661A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-6-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61000-6-2,73695&cs=1B903E806BDD7EBFE8AD58D60B58AA0DC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-6-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61000-6-4,73695&cs=109D44FED69A402F0A0B373AE066FE6AC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61010-2-201
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61010-2-201,73695&cs=105F48987309CBF5DF9DC38D172B50303
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61131-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61131-2,73695&cs=1EB301C9BFD0B7C8F85EB9F812E425D68
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60664:201X
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60664-COLON-201X,73695&cs=1650B9745BBA867263B2E5133BE8963E1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61131'
+    partnumber: '9'

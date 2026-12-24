@@ -1,0 +1,122 @@
+---
+id: ENISO11073206012016
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Personal health device communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 20601: Application profile -- Optimized exchange protocol (ISO/IEEE
+    11073-20601:2016, including Cor 1:2016)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Personal health device communication - Part 20601:
+    Application profile -- Optimized exchange protocol (ISO/IEEE 11073-20601:2016,
+    including Cor 1:2016)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:58609,6232&cs=1D5ACCF26FF197184E149D3F5D8BFF388
+docidentifier:
+- content: EN ISO 11073-20601:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-02-21'
+- type: issued
+  at: '2016-08-10'
+- type: announced
+  at: '2016-11-30'
+- type: published
+  at: '2017-02-28'
+- type: obsoleted
+  at: '2017-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Within the context of the ISO/IEEE 11073 family of standards for device
+    communication, this standard defines a common framework for making an abstract
+    model of personal health data available in  transport-independent transfer syntax
+    required to establish logical connections between systems and to provide presentation
+    capabilities and services needed to perform communication tasks. The protocol
+    is optimized to personal health usage requirements and leverages commonly used
+    methods and tools wherever possible.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11073-20601:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:33771&cs=1488120DFDE31BB10B7982B45A66983AC
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEEE 11073-20601:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:75847&cs=17305A3B2109D750428A0D3F19EB28D18
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11073'
+    partnumber: '20601'

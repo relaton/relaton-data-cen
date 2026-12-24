@@ -1,0 +1,109 @@
+---
+id: EN6185062004
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems in substations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Configuration description language for communication in electrical
+    substations related to IEDs'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems in substations - Part 6: Configuration
+    description language for communication in electrical substations related to IEDs'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:54874,1258723&cs=13434F8B54ADE474DF518C758AE72BDC7
+docidentifier:
+- content: EN 61850-6:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-05-01'
+- type: issued
+  at: '2004-05-27'
+- type: announced
+  at: '2004-08-01'
+- type: published
+  at: '2005-02-01'
+- type: obsoleted
+  at: '2007-05-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies a file format for describing communication related IED (Intelligent
+    Electronic Device) configurations and IED parameters, communication system configurations,
+    switchyard (function) structures, and the relations between them. The purpose
+    is to exchange IED capability descriptions, and SA system descriptions between
+    IED engineering tools and the system engineering tool(s) of different manufacturers
+    in a compatible way. Is to be used together with EN 61850-5 and the EN 61850-7
+    series.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-6:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46174&cs=121E1B7238C364B4C18C0A15C2EA09C11
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61850'
+    partnumber: '6'

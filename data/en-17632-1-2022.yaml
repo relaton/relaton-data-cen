@@ -1,0 +1,142 @@
+---
+id: EN1763212022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building information modelling (BIM)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Semantic modelling and linking (SML)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Generic modelling patterns'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Building information modelling (BIM) - Semantic modelling and linking
+    (SML) - Part 1: Generic modelling patterns'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67839,1991542&cs=19462FC523AA8535F1821092EF388A90D
+docidentifier:
+- content: EN 17632-1:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-09-12'
+- type: issued
+  at: '2022-12-07'
+- type: announced
+  at: '2023-03-31'
+- type: published
+  at: '2023-06-30'
+- type: obsoleted
+  at: '2023-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Information Modelling (BIM)
+      identifier:
+      - type: number
+        content: '442'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document addresses syntactic and semantic interoperability for information
+    describing assets going through their life cycle in the built environment. It
+    assumes the underlying technical interoperability provided already by the Internet/World
+    Wide Web (WWW) technology-stack. The syntactic aspects relate to the Linked Data
+    (LD)/Semantic Web (SW) formats and the SPARQL direct access method provided. The
+    semantic aspects relate to the LD/SW-based information models in the form of thesauri
+    and ontologies giving meaning to the information.\r\nThe following information
+    architecture (Figure 1) applies.\r\nThis document specifies:\r\n- a conceptual
+    \"L1: Information language\" with four RDF-based language bindings being SKOS,
+    RDFS, OWL and SHACL, including:\r\n- a choice of 'linked data'/RDF-based formats
+    (to be used for all modelling and language levels); and\r\n- a generic Top Level
+    Information Model of a total \"M1: Information model\", here \"an upper ontology\",
+    including:\r\n- a set of generic information modelling patterns for identification,
+    annotation, enumeration datatypes, complex quality/quantity modelling, decomposition
+    and grouping.\r\nThis modelling approach for information models and information
+    sets is relevant within the built environment from multiple perspectives such
+    as:\r\n- Building information modelling (BIM);\r\n- Geographical information systems
+    (GIS);\r\n- Systems engineering (SE);\r\n- Monitoring & control (M&C); and\r\n-
+    Electronic document management (EDM).\r\nAnnex E discusses in an informative way
+    how the information models and sets relevant for these different worlds can be
+    linked together using LD/SW technology.\r\nThis document does not specify a full
+    meta-'information model', sometimes referred to as a 'Knowledge Model (KM)'. EN
+    ISO 12006-3 provides such an often used model for the built environment. In Annex
+    D, Subclause D.3 it is shown how this existing model can be made compliant to
+    this document. The only direct support for this meta level comes in the form of
+    the possibility to define 'types' (enumeration types or concept types) and 'objectifications'
+    as metaconcepts.\r\nThis document does not specify a meta-'information language'
+    since this is already provided by the concrete RDF-based language bindings (being
+    RDFS).\r\nThe scope of this document in general excludes the following:\r\n- Business
+    process modelling;\r\n- Software implementation aspects;\r\n- Information packaging
+    and transportation/transaction aspects already handled by ISO TC59/SC13 Information
+    container for linked document delivery (ICDD) ([13]) respectively various information
+    delivery manual (IDM) / information exchange requirements (EIR)-related initiatives;
+    and\r\n- Domain-specific (here: 'built environment'-specific) content modelling
+    in the form of concepts, attributes and relations at end-user level (the actual
+    ontologies themselves) beyond a generic top level information model ('upper ontology')
+    and modelling and linking patterns."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:67839&cs=11A7E5E01401BDBCB29381E84FCB9C30C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17632'
+    partnumber: '1'

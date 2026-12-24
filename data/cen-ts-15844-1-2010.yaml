@@ -1,0 +1,149 @@
+---
+id: CENTS1584412010
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal services
+  type: title-intro
+- language: en
+  script: Latn
+  content: ID-tagging of letter mail items
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: ID-tag structure, message and binary'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Postal services - ID-tagging of letter mail items - Part 1: ID-tag structure,
+    message and binary'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:29288,6301&cs=18315B01B8867DE5E989D67E0AB8C0412
+docidentifier:
+- content: CEN/TS 15844-1:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-12-01'
+- type: issued
+  at: '2010-12-22'
+- type: announced
+  at: '2011-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification  ) defines the information content, structure
+    and possible printed representations of the S18 ID-tag  ). This is an identifier
+    for individual mail items which:\r\n\tis globally unique;\r\n\tcan be applied
+    to any item which is not already ID-tagged by any postal administration (or other
+    issuer) which previously processed the item;\r\nNOTE 1\tThe S18 ID-tag provides
+    a standard means of ID-tagging which can be applied on a world-wide basis, allowing
+    inter-administration mail items to be encoded without risk of disruption of the
+    automated system of the delivery post. It may be applied to any size of item.\r\n\tcan
+    be read, with a high degree of reliability, by any postal handling organisation
+    possessing appropriate equipment.\r\nNOTE 2\tID-tags are encoded on items using
+    a bar code symbology. As with any other form of bar code, poor quality printing,
+    ink smudging, damage to the item, etc., can result in read errors. The S18 ID-tag
+    encoding specifications incorporate an error protection mechanism to allow detection
+    and correction of a large proportion of such errors.\r\nThe S18 ID-tag defined
+    in this Technical Specification may be placed on items so that, in subsequent
+    processing, individual items can be recognised and associated with computer-based
+    information relating to the item concerned.\r\nNOTE 3\tItems need not be ID-tagged
+    if this is not required for processing purposes, though it is anticipated that
+    the use made of ID-tagging will increase. Examples of ID-tag applications are
+    given in Clause 7.\r\nWhilst being generally applicable to domestic mail, the
+    specification has been designed to allow the encoding of cross-border mail and
+    to support its application in the automated processing of such mail.\r\nNOTE 4\tUPU
+    regulations prevent the encoding of information on the bottom 15 mm strip on the
+    front of international letter mail. (...)"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: UPU
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:UPU,29288&cs=12E1A84781CC9C9A4E6ED0AA4E2AAAE16
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: UPU S 19
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:UPU-SPACE-S-SPACE-19,29288&cs=16B97929EC0822426169BCC79BFC4022A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: UPU S 31
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:UPU-SPACE-S-SPACE-31,29288&cs=10144B877FB23BE0856DFD194F3E2EE18
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:29288&cs=14B536E6AB7A912A647E40759BFEC5EC5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.240'
+    text: Postal services
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15844'
+    partnumber: '1'

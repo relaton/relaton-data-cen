@@ -1,0 +1,145 @@
+---
+id: ENISO1481912021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Traffic and travel information messages via traffic message coding
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Coding protocol for Radio Data System -- Traffic Message Channel
+    (RDS-TMC) using ALERT-C (ISO 14819-1:2021)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - Traffic and travel information messages
+    via traffic message coding - Part 1: Coding protocol for Radio Data System --
+    Traffic Message Channel (RDS-TMC) using ALERT-C (ISO 14819-1:2021)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68229,6259&cs=188071D99497B986F81C1CF4E5B7ADBAE
+docidentifier:
+- content: EN ISO 14819-1:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-30'
+- type: issued
+  at: '2021-03-31'
+- type: announced
+  at: '2021-06-30'
+- type: published
+  at: '2021-09-30'
+- type: obsoleted
+  at: '2021-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The ALERT-C protocol is designed to provide mostly event-oriented road
+    end-user information messages. \nThis document specifies the messages which are
+    presented to the user in accordance with a set of general requirements. It defines
+    the message structure and content and its presentation to the end-user.\nThe message
+    management component of this document describes the message management functions
+    of RDS-TMC. The ALERT-C protocol distinguishes between user messages and system
+    messages. User messages are those potentially made known to the end-user, as defined
+    in Clause 5. System messages are of use only to the RDS-TMC terminal, for message
+    management purposes.\nRDS-TMC information comprises both ?system information'
+    and ?user messages'. System information relates to the TMC service and details
+    the parameters that the terminal needs to be able to find, identify and decode
+    the TMC information. System information is transmitted in type 3A groups and in
+    type 8A groups.\nUser messages contain the details of the traffic events; these
+    may use one or more type 8A groups. Most messages may be transmitted using a single
+    type 8A group, however messages with more detail (e.g. diversion advice) may use
+    up to a total of five, type 8A groups.\nThe transmission component of this document
+    conveys the messages over-air. The ALERT-C protocol, used by RDS-TMC, has the
+    fundamental approach of aiming to code most messages entirely within a single
+    RDS group.\nThe ALERT-C Event List, which contains all event descriptions, is
+    described in ISO 14819‑2."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14819-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:36540&cs=13D9630D868B3F33BB16C6241803DD1C2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62106 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-62106-SPACE-series,68229&cs=15C3537EA774B01B647C336274DDD17AA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4217,68229&cs=106C3588ADE838982ADEF818009B4EACA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14819'
+    partnumber: '1'

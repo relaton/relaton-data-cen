@@ -1,0 +1,162 @@
+---
+id: ENIEC618282021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ultrasonics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Transducers
+  type: title-main
+- language: en
+  script: Latn
+  content: Definitions and measurement methods regarding focusing for the transmitted
+    fields
+  type: title-part
+- language: en
+  script: Latn
+  content: Ultrasonics - Transducers - Definitions and measurement methods regarding
+    focusing for the transmitted fields
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65869,1258101&cs=1A851FC5AC3DCF1DE0053FAF20F36E345
+docidentifier:
+- content: EN IEC 61828:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-01-19'
+- type: issued
+  at: '2021-02-05'
+- type: announced
+  at: '2021-04-19'
+- type: published
+  at: '2021-10-19'
+- type: obsoleted
+  at: '2024-01-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Ultrasonics
+      identifier:
+      - type: number
+        content: '87'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61828:2020
+
+    - provides definitions for the transmitted field characteristics of focusing and nonfocusing transducers for applications in medical ultrasound;
+
+    - relates these definitions to theoretical descriptions, design, and measurement of the transmitted fields of focusing transducers;
+
+    - gives measurement methods for obtaining defined field characteristics of focusing and nonfocusing transducers;
+
+    - specifies beam axis alignment methods appropriate for focusing and nonfocusing transducers.
+
+    IEC 61828:2021 relates to focusing ultrasonic transducers operating in the frequency range appropriate to medical ultrasound (0,5 MHz to 40 MHz) for both therapeutic and diagnostic applications. It shows how the characteristics of the transmitted field of transducers can be described from the point of view of design, as well as measured by someone with no prior knowledge of the construction details of a particular device. The transmitted ultrasound field for a specified excitation is measured by a hydrophone in either a standard test medium (for example, water) or in a given medium. This document applies only to media where the field behaviour is essentially like that in a fluid (i.e. where the influence of shear waves and elastic anisotropy is small), including soft tissues and tissue-mimicking gels. Any aspects of the field that affect their theoretical description or are important in design are also included. These definitions would have use in scientific communications, system design and description of the performance and safety of systems using these devices.
+
+    IEC 61828:2021 incorporates definitions from other related standards where possible, and supplies more specific terminology, both for defining focusing characteristics and for providing a basis for measurement of these characteristics.
+
+
+
+    IEC 61828:2021 cancels and replaces the first edition published in 2001. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) Clause 6 on Measurement procedures has been replaced by Clause 6: "Acoustic field measurement: equipment" and Clause 7: "Measurement procedure" and related definitions.
+
+    b) Reorganization of definitions and measurement section to accommodate specific sets of measurements for focusing, nonlinearity, beam axis alignment, beam area, beam maximum, numerical projection, plane wave, high intensity therapeutic ultrasound, multiple sources, spatial impulse response and compound plane waves. Clause 3 has been moved to Annex B.
+
+    c) The normative references have been updated and the Bibliography has been expanded from 8 to 40 references.
+
+    d) Twelve figures have been updated and seven new figures (B.1, B.3, B.7, B.10, B.11, B.12, B.13, B.14) have been added to facilitate measurements and be consistent with measurement terminology.
+
+    e) New measurements have been added for time delays, arrays, plane waves and spatial impulse response.
+
+    f) Annex A has been expanded to provide general guidance on pulsed waves, system responses, focusing gains and minimum beamwidth estimation.
+
+    g) New annexes have been added:
+    • Annex B (informative) Rationale for focusing and nonfocusing definitions
+
+    • Annex E (informative) Uncertainties;
+
+    • Annex F (informative) Transducer and hydrophone positioning systems;
+
+    •
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61828:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51737&cs=1DE1F1ACF3FDF6D487FAAC3BAC8880523
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61161
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61161,65869&cs=1183DA8A97D11344413E07D1D0C6D751F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62555
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62555,65869&cs=10CAA10B59EBCF8C74A4AC5AF0EFFE7F2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61828'

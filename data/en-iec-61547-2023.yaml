@@ -1,0 +1,181 @@
+---
+id: ENIEC615472023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Equipment for general lighting purposes
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC immunity requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Equipment for general lighting purposes - EMC immunity requirements
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66319,2317905&cs=1693B74DE6D1CDE1E6763BFC9E30259B9
+docidentifier:
+- content: EN IEC 61547:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-03-08'
+- type: issued
+  at: '2023-04-07'
+- type: announced
+  at: '2023-06-08'
+- type: published
+  at: '2023-12-08'
+- type: obsoleted
+  at: '2026-03-08'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Lighting
+      identifier:
+      - type: number
+        content: '34'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 61547:2020 is available as IEC 61547:2020 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 61547:2020 which deals with electromagnetic immunity requirements, applies to lighting equipment which is within the scope of IEC technical committee 34, including apparatus such as lamps, luminaires, and modules. This third edition cancels and replaces the second edition, published in 2009. This edition constitutes a technical revision This edition includes the following significant technical changes with respect to the previous edition:
+
+    - extension of scope with end-user replaceable modules and the combination of end-user replaceable module and independent auxiliary;
+
+    - clarification of module testing in a host system;
+
+    - increased ESD and surge test levels for road and street lighting equipment;
+
+    - the introduction of ESD testing under normal operation and handling conditions;
+
+    - removal of line to ground surge test for self-ballasted lamps ≤ 25 W.
+
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61547:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:49117&cs=1EBD43E4B586AEB34BD15D958528A2C57
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN IEC 61547:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:79648&cs=173B7891821C84BD7FF2CC6CE156174EB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50407&cs=1275DDE691939ED35394461DBF3D6BBB3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-4:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56570&cs=105D3F8A4486BA99BBEA2FF9005A950F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56414&cs=13E8D47F318FF390A8668AB8CB5FBF563
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-8:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48510&cs=150A43F858FA2C7DF19E09263613FA550
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 55015:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62706&cs=1BCF01D987C00527EECAC68FE9232E2C5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-161
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-161,66319&cs=1E1BB9BC5AA31732E482B3A52DBC66037
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-845
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-845,66319&cs=1F246BE5D0425D8411D67822E12813585
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.140.01
+    text: Lamps in general
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61547'

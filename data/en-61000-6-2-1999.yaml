@@ -1,0 +1,132 @@
+---
+id: EN61000621999
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6-2: Generic standards'
+  type: title-main
+- language: en
+  script: Latn
+  content: Immunity for industrial environments
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 6-2: Generic standards - Immunity
+    for industrial environments'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:47411,1258289&cs=12B2ECF5E840B98C9914A89C5FA9F0CFC
+docidentifier:
+- content: EN 61000-6-2:1999
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1999-04-01'
+- type: issued
+  at: '1999-04-02'
+- type: announced
+  at: '1999-07-01'
+- type: published
+  at: '2000-01-01'
+- type: obsoleted
+  at: '2002-04-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Applies to electrical and electronic apparatus intended for use in industrial
+    environments, for which no dedicated product or product-family immunity standard
+    exists. Immunity requirements in the frequency range 0 Hz to 400 GHz are covered,
+    in relation to continuous and transient, conducted and radiated disturbances,
+    including electrostatic discharges. Test requirements are specified for each port
+    considered. Apparatus intended to be used in industrial locations are characterized
+    by the existence of one or more of the following: - a power network exists powered
+    by a high or medium voltage power transformer dedicated for the supply of an installation
+    feeding manufacturing or similar plant; - industrial, scientific and medical (ISM)
+    apparatus; - heavy inductive or capacitive loads are frequently switched; - currents
+    and associated magnetic fields are high.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50082-2:1995
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:54682&cs=1C725E1F0104BE372AF6339B8FB27A4CE
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50082-2:1995/corrigendum Mar. 1995
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58051&cs=19D5C41FA97851210B6EF9C6DB788344B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-6-2:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46137&cs=1BD8B544B981054CD3A0EBA3E88D2CFB9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '6:2'

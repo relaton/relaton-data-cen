@@ -1,0 +1,202 @@
+---
+id: ENIEC6254162020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC Unified Architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Mappings'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC Unified Architecture - Part 6: Mappings'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67642,1257871&cs=100BE9CC466D18428CF608D8F23C60AFA
+docidentifier:
+- content: EN IEC 62541-6:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-08-17'
+- type: issued
+  at: '2020-09-04'
+- type: announced
+  at: '2020-11-17'
+- type: published
+  at: '2021-05-17'
+- type: obsoleted
+  at: '2023-08-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62541-6:2020 is available as IEC 62541-6:2020 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 62541-6:2020 specifies the OPC Unified Architecture (OPC UA) mapping between the security model described in IEC TR 62541-2, the abstract service definitions specified in IEC 62541-4, the data structures defined in IEC 62541-5 and the physical network protocols that can be used to implement the OPC UA specification. This third edition cancels and replaces the second edition published in 2015. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) Encodings:
+
+    • added JSON encoding for PubSub (non-reversible);
+
+    • added JSON encoding for Client/Server (reversible);
+
+    • added support for optional fields in structures;
+
+    • added support for Unions.
+
+    b) Transport mappings:
+
+    • added WebSocket secure connection – WSS;
+
+    • added support for reverse connectivity;
+
+    • added support for session-less service invocation in HTTPS.
+
+    c) Deprecated Transport (missing support on most platforms):
+
+    • SOAP/HTTP with WS-SecureConversation (all encodings).
+
+    d) Added mapping for JSON Web Token.
+
+    e) Added support for Unions to NodeSet Schema.
+
+    f) Added batch operations to add/delete nodes to/from NodeSet Schema.
+
+    g) Added support for multi-dimensional arrays outside of Variants.
+
+    h) Added binary representation for Decimal data types.
+
+    i) Added mapping for an OAuth2 Authorization Framework.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-6:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55394&cs=1E921BB53430D3A3D4CE3B8E1FEE882DF
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-6:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:77436&cs=14127C2A501AB136B8FE47479203BAE1E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 62541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTR-SPACE-62541-1,67642&cs=1790BC416C20A703E12330660CD1555F4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 62541-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTR-SPACE-62541-2,67642&cs=1E68881C8BF624F64DE60BAAB4CBEAD2B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-12,67642&cs=1AB1248AC8FD85D3046942CCDB15DBE48
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-3,67642&cs=1DBF9D8FE841F505E5E757DF0A6807458
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,67642&cs=101D3B0B0E91DAC2CBF07AA4B6A0C5408
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-5,67642&cs=13C6C3A5776DA934A8CCDFEB3585C8222
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-7,67642&cs=12429B85DD85F5B391D5357E2440EC4FB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '6'

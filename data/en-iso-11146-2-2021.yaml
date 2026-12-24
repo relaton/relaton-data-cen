@@ -1,0 +1,126 @@
+---
+id: ENISO1114622021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lasers and laser-related equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods for laser beam widths, divergence angles and beam propagation
+    ratios
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: General astigmatic beams (ISO 11146-2:2021)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Lasers and laser-related equipment - Test methods for laser beam widths,
+    divergence angles and beam propagation ratios - Part 2: General astigmatic beams
+    (ISO 11146-2:2021)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68927,6105&cs=193C66BBE46B29340C0D8BE8F080055E9
+docidentifier:
+- content: EN ISO 11146-2:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-07-04'
+- type: issued
+  at: '2021-07-21'
+- type: announced
+  at: '2021-10-31'
+- type: published
+  at: '2022-01-31'
+- type: obsoleted
+  at: '2022-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Lasers and photonics
+      identifier:
+      - type: number
+        content: '123'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies methods for measuring beam widths (diameter), divergence angles and beam propagation ratios of laser beams. This document is applicable to general astigmatic beams or unknown types of beams. For stigmatic and simple astigmatic beams, ISO 11146‑1 is applicable.
+    Within this document, the description of laser beams is accomplished by means of the second order moments of the Wigner distribution rather than physical quantities such as beam widths and divergence angles. However, these physical quantities are closely related to the second order moments of the Wigner distribution. In ISO/TR 11146‑3, formulae are given to calculate all relevant physical quantities from the measured second order moments.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11146-2:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:3641&cs=13922E164A3932659A07D0F44BFE3742B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11145
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11145,68927&cs=1632F0A407CA88E3E3DC5DBF320D7C93B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11146-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11146-1,68927&cs=1CC6B9F6D1C19731CC3448F521469420B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11146'
+    partnumber: '2'

@@ -1,0 +1,191 @@
+---
+id: ENIEC6072810122023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 101-2: Performance requirements for signals delivered at the system
+    outlet in operation with all-digital channels load'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 101-2: Performance requirements for signals delivered at the system outlet
+    in operation with all-digital channels load'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73744,1258287&cs=1585195904450D8947459B5A08E43ABAB
+docidentifier:
+- content: EN IEC 60728-101-2:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-07-12'
+- type: issued
+  at: '2023-07-28'
+- type: announced
+  at: '2023-10-12'
+- type: published
+  at: '2024-04-12'
+- type: obsoleted
+  at: '2026-07-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cable networks for television signals, sound signals and interactive
+          services
+      identifier:
+      - type: number
+        content: '209'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 60728-101-2:2023 provides the minimum performance requirements to
+    be fulfilled in operation at the system outlet or terminal input and describes
+    the summation criteria for the impairments present in the received signals and
+    those produced by the CATV/MATV/SMATV cable network, including individual receiving
+    systems.\n\nIn a building divided into apartment blocks, the signals received
+    by the antennas are distributed by the MATV/SMATV cable network up to the home
+    network interface (HNI); the television signals are then distributed (inside the
+    home) by home networks (HN) of various types up to the system outlet or terminal
+    input. The cable network can support two-way operation, from the system outlet
+    (or terminal input) towards the headend.\n\nThe home network can use coaxial cables,
+    balanced pair cables, fibre optic cables (glass or plastic) and also wireless
+    links inside a room (or a small number of adjacent rooms) to replace wired cords.\n\nThis
+    part of IEC 60728 is limited to downstream TV broadcast signals received from
+    antennas and is applicable to cable networks intended for television signals,
+    sound signals and interactive services operating between about 5 MHz and 3 300
+    MHz. The frequency range is extended to 6 000 MHz for home distribution techniques
+    that replace wired cords with a wireless two-way communication inside a room (or
+    a small number of adjacent rooms) that uses the 5 GHz to 6 GHz frequency band.\n\nThe
+    main sections of a general CATV/MATV/SMATV system, indicating the parts of the
+    IEC 60728-101 series documents where the relevant performance requirements are
+    indicated.\n\n- The requirements for the signals received at the headend are given
+    in IEC 60728-101:2016, Clause 6.\n\n- The requirements for the CATV/MATV/SMATV
+    cable network, assuming an unimpaired input signal at the input of the headend,
+    up to the system outlet are given in IEC 60728‑101:2016, Clause 5.\n\n- The requirements
+    for the CATV/MATV/SMATV cable network up to the home network interface (HNI) are
+    given in IEC 60728-101:2016, Clause 7, assuming an unimpaired input signal at
+    the input of the headend.\n\n- The specific requirements from HNI to the system
+    outlet or terminal input are given in IEC 60728-101-1:2023, Clause 5, assuming
+    an unimpaired input signal at the HNI.\n\n- The requirements at the system outlet
+    in operation are given in Clause 6 of this document.\n\nThe expression \"in operation\"
+    means that the received signals, with their impairments, are applied to the headend
+    input of the CATV/MATV/SMATV cable network. The requirements at the system outlet
+    \"in operation\" are derived, therefore, by summing the impairments of the various
+    cascaded parts of the system and of the input signal.\n\nWhen a change of signal
+    format from digital to digital (e.g. from QPSK to QAM) (e.g. as in ETSI EN 300
+    473) or from digital to analogue (e.g. from DVB-S/S2 to AM-VSB or DVB-T/T2 to
+    AM-VSB) is made at the headend, the summation of the impairments that produce
+    a relaxation of requirements at system outlet does not apply. Such a case will
+    be the equivalence of unimpaired signals applied at the headend input. Therefore,
+    the requirements at system outlet given in IEC 60728‑1 apply.\n\nThis document
+    also provides references for the basic methods of measurement of the operational
+    characteristics of the downstream cable network in order to assess its performance.\n\nAll
+    requirements refer to the performance limits to be achieved in operation at any
+    system outlet when terminated in a resistance equal to the nominal load impedance
+    of the system, unless otherwise specified. Where system outlets are not "
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-101:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59581&cs=1470084A9164D02ADF2ADE9AC9E4A3790
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60966-2-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60966-2-4,73744&cs=16B5351FAEBEA0BEC82CD692F16943AB2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60966-2-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60966-2-5,73744&cs=127BBA0CD4FF1B001030D865E02DFA891
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60966-2-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60966-2-6,73744&cs=114344AB0CA8C729DCBB72DA050799E6B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60728-101-1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:73743&cs=1E26FCE74C9738F9A927DC8E9EA068FFE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60728-3:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63042&cs=12BEB5173A7D6F947A1B30D857078C0A8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60728'
+    partnumber: '101'

@@ -1,0 +1,225 @@
+---
+id: ENIEC61326322018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical equipment for measurement, control and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-2: Immunity requirements for safety-related systems and for equipment
+    intended to perform safety-related functions (functional safety) -- Industrial
+    applications with specified electromagnetic environment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical equipment for measurement, control and laboratory use - EMC
+    requirements - Part 3-2: Immunity requirements for safety-related systems and
+    for equipment intended to perform safety-related functions (functional safety)
+    -- Industrial applications with specified electromagnetic environment'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61943,1257871&cs=1ED54BE73FCD64145274841C2DFF6754F
+docidentifier:
+- content: EN IEC 61326-3-2:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-08-22'
+- type: issued
+  at: '2018-11-30'
+- type: announced
+  at: '2019-02-28'
+- type: published
+  at: '2019-05-30'
+- type: obsoleted
+  at: '2021-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 61326 covers all equipment within the scope of IEC 61326-1,
+    but is limited to\r\nsystems and equipment for industrial applications within
+    a specified electromagnetic\r\nenvironment and intended to perform safety functions
+    as defined in IEC 61508 with SIL 1-3.\r\nThe electromagnetic environments encompassed
+    by this product family standard are\r\nindustrial, both indoor and outdoor, and
+    based on the requirements of the process industry,\r\nspecifically chemical/petrochemical/pharmaceutical
+    manufacturing plants using the mitigation\r\nmeasures given in Annex C. The difference
+    between the electromagnetic environment\r\ncovered by this document compared to
+    the general industrial environment (see IEC 61326-3-\r\n1) is due to the mitigation
+    measures employed against electromagnetic phenomena leading to\r\na specified
+    electromagnetic environment with test values that have been proven in practice.\r\nThe
+    environment of industrial application with a specified electromagnetic environment\r\ntypically
+    includes the following characteristics:\r\n– industrial area with limited access;\r\n–
+    limited use of mobile transmitters;\r\n– dedicated cables for power supply and
+    control, signal or communication lines;\r\n– separation between power supply and
+    control, signal or communication cables;\r\n– factory building mostly consisting
+    of metal construction;\r\n– overvoltage/lightning protection by appropriate measures
+    (for example, metal construction\r\nof the building or use of protection devices);\r\n-
+    pipe heating systems driven by AC main power;\r\n- no high-voltage substation
+    close to sensitive areas;\r\n- presence of CISPR 11 Group 2 ISM equipment using
+    ISM frequencies only with low power;\r\n- competent staff;\r\n- periodical maintenance
+    of equipment and systems;\r\n- mounting and installation guidelines for equipment
+    and systems.\r\nEquipment and systems considered as \"proven-in-use\" according
+    to IEC 61508 or \"prior use\"\r\naccording to IEC 61511 are excluded from the
+    scope of this document.\r\nFire alarm systems and security alarm systems intended
+    for protection of buildings are\r\nexcluded from the scope of this document."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61326-3-2:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50620&cs=17F7558123C09B028339EBC91C46B3383
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-16:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59917&cs=12EF69C51D80B0567E0E2156EE7C7A29E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-29:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55651&cs=1895FB1041BCC0E81CFC16740724980FB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50407&cs=1275DDE691939ED35394461DBF3D6BBB3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-34:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:45622&cs=125FD641CAE6C7D85D23B15FBE547966D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-34:2007/A1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55775&cs=1ED0AC6345F53AF81A8F110347ACE6B5E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-4:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56570&cs=105D3F8A4486BA99BBEA2FF9005A950F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56414&cs=13E8D47F318FF390A8668AB8CB5FBF563
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-8:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48510&cs=150A43F858FA2C7DF19E09263613FA550
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61326-3-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61942&cs=19C174E753930873E0804CEE9AF24213D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47376&cs=121CC5F913A852F73F7EB066AAF28BAB6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-161
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-161,61943&cs=12DA85AAFF770563592B1E714F6B007E0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61326'
+    partnumber: '3'

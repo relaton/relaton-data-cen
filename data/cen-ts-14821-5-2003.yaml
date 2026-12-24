@@ -1,0 +1,123 @@
+---
+id: CENTS1482152003
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Traffic and Travel Information (TTI)
+  type: title-intro
+- language: en
+  script: Latn
+  content: TTI messages via cellular networks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Internal services'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Traffic and Travel Information (TTI) - TTI messages via cellular networks
+    - Part 5: Internal services'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:14087,6259&cs=15B4F9E7D8E77FC98F66962F0B68194B7
+docidentifier:
+- content: CEN/TS 14821-5:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2001-05-10'
+- type: issued
+  at: '2003-05-07'
+- type: announced
+  at: '2003-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This CEN/TS defines the specific interfaces and functionality of traffic
+    telematics (TT) services based on the use of cellular networks. Device manufacturers
+    are enabled to develop terminal equipment compatible to services based on this
+    technical specification. This will allow for interoperability of different terminal
+    equipment and service providers which allows competition between service providers
+    and terminal manufacturers. Furthermore it sets the scene for international availability
+    of these services.\r\nThis technical specification specifies\r\n-\tTT-specific
+    interfaces between terminal and service centre. This especially incorporates the
+    message sets of the application data protocols and the service-independent communication
+    handling (including conditional access and transport protocols).\r\n-\tFunctionality,
+    procedures and requirements of basic terminal components as well as their interaction
+    with the service centre. This especially comprises conditional access and security
+    mechanisms.\r\n-\tService Specifications, which are essential to ensure consistent
+    behaviour of terminal and service centre.\r\nThe services incorporated within
+    this issue comprise:\r\n-\tbreakdown and emergency services\r\n-\tinteractive
+    traffic information services\r\n-\tbroadcast traffic information services\r\n-\tnavigation
+    services (route assistance, route advice, homing) \r\n-\toperator services\r\n-\tgeneral
+    information services\r\n-\tfloating car data collection\r\nIt is envisaged that
+    future research and development will lead to improvements on the services listed
+    above as well as to the creation of new services. Nevertheless this technical
+    specification provides the framework for seamless integration of new features
+    and services into the existing architecture."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:14087&cs=168BC7931E35D60B281E24899520C0652
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14821'
+    partnumber: '5'

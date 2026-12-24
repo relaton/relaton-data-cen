@@ -1,0 +1,315 @@
+---
+id: EN171842024A12026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: eSafety
+  type: title-main
+- language: en
+  script: Latn
+  content: eCall High level application protocols (HLAP) using IP Multimedia Subsystem
+    (IMS) over packet switched networks
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - eSafety - eCall High level application
+    protocols (HLAP) using IP Multimedia Subsystem (IMS) over packet switched networks
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:83297,6259&cs=106E469BEABF8EC287D4580B424BDD279
+docidentifier:
+- content: EN 17184:2024+A1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-29'
+- type: issued
+  at: '2026-02-25'
+- type: announced
+  at: '2026-05-31'
+- type: published
+  at: '2026-08-31'
+- type: obsoleted
+  at: '2026-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    In respect of pan European eCall (operating requirements defined in EN 16072), this document defines
+    the high level application protocols, procedures and processes required to provide the eCall service via
+    a packet switched wireless communications network using IMS (IP Multimedia Subsystem) and
+    wireless access (such as LTE, NR and their successors).
+    This document assumes support of eCall using IMS over packet switched networks by an IVS and a
+    PSAP and further assumes that all PLMNs available to an IVS at the time an eCall or test eCall is
+    initiated are packet switched networks. Support of eCall where eCall using IMS over packet switched
+    networks is not supported by an IVS or PSAP is out of scope of this document.
+    At some moment in time packet switched networks will be the only Public Land Mobile Networks
+    (PLMN) available. However as long as GSM/UMTS PLMNs are available (Teleservice 12/TS12)
+    ETSI TS 122 003 will remain operational. Both the use of such PLMNs and the logic behind choosing the
+    appropriate network in a hybrid situation (where both packet-switched and circuit-switched networks
+    are available) are out of scope of this document.
+    NOTE 1 The objective of implementing the pan-European in-vehicle emergency call system (eCall) is to
+    automate the notification of a traffic accident, wherever in Europe, with the same technical standards and the same quality of services objectives by using a PLMN (such as ETSI prime medium) which supports the European harmonized 112/E112 emergency number (TS12 ETSI TS 122 003 or IMS packet switched network) and to provide a means of manually triggering the notification of an emergency incident.
+    NOTE 2 HLAP requirements for third party services supporting eCall can be found in EN 16102.
+    This document makes reference to those provisions but does not duplicate them.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17184:2024/prA1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:82657&cs=19120A33CE9F9A2921CC14F18C1B73151
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17184:2024/AC:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:82922&cs=18193A7DDA4CCD61FF6D37F636B8DBBE5
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17184:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:77131&cs=1D394998B18FAA010AA360653A2B845C5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15722:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:67105&cs=12AD9D669B6352C0905D3E7B8892B3B24
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16062
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16062,83297&cs=13A4F53F83236687831AD9F289487327D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16072:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:78465&cs=1C0B2CDCD3E81E23F5F16C566CB112AC3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17905
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-17905,83297&cs=10DEAD9FFD5C04A472730894571D811AE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 122003 V 19.0.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-122003-SPACE-V-SPACE-19.0.0,83297&cs=17F53C3B6109A8EF1C5C213FAD15E6C71
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 122011 V 19.6.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-122011-SPACE-V-SPACE-19.6.0,83297&cs=1BB49C6ADC84F6D6AA0D97273F1DB0EA0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 122071 V 19.0.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-122071-SPACE-V-SPACE-19.0.0,83297&cs=1BD6BB266A17BE3E63DABA26F77F89987
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 122101 V 19.2.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-122101-SPACE-V-SPACE-19.2.0,83297&cs=1405CF65F4CBD8AD173C4DEA8A9ACEA4F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 123122 V 19.5.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-123122-SPACE-V-SPACE-19.5.0,83297&cs=197A7A252065A69C9F15ADF13D61293C3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 123167 V 19.1.1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-123167-SPACE-V-SPACE-19.1.1,83297&cs=133168B9F0803A24418323DE136742D28
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 123216 V 19.0.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-123216-SPACE-V-SPACE-19.0.0,83297&cs=11836CE8B1FCC97D8A1B76E8F72799EC2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 123401 V 19.5.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-123401-SPACE-V-SPACE-19.5.0,83297&cs=1519A88F8E7CB889F93B89ED3C720D73E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 123501 V 19.6.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-123501-SPACE-V-SPACE-19.6.0,83297&cs=1EA7645E4ED45BE7D63A92878879513D5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 124229 V 19.5.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-124229-SPACE-V-SPACE-19.5.0,83297&cs=1D6277E5A9C9D5840927BD8F56DA99B3D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 124301 V 19.5.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-124301-SPACE-V-SPACE-19.5.0,83297&cs=147032A629A2E597C5228F6E40F095E96
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 124501 V 19.5.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-124501-SPACE-V-SPACE-19.5.0,83297&cs=1A5E0D4D85612E7A2722C3EF3C219C5FA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 131102 V 19.4.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-131102-SPACE-V-SPACE-19.4.0,83297&cs=1D9CFBAF9959F56C1D3219D6E95D5AD7A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 133203 V 19.1.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-133203-SPACE-V-SPACE-19.1.0,83297&cs=101327FD9FCEA9430E5D847E98FA532AD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 136331 V 19.1.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-136331-SPACE-V-SPACE-19.1.0,83297&cs=17A02C6DA464E685A02EF9A1E77205953
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 138331 V 19.1.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-138331-SPACE-V-SPACE-19.1.0,83297&cs=1CE305F2CB4511CF96EA40B82CFF82BF0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 8147
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-8147,83297&cs=1E39BCEF6A72ABFDFA7C8C05F5D75125B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:83297&cs=1FE160F5C5F4E207DC1C385BFFAAC55D1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17184'

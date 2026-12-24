@@ -1,0 +1,97 @@
+---
+id: prCENTS18476
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Barcode ticketing specification for public transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Barcode ticketing specification for public transport
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:84750,6259&cs=15EEA63E5B86F1F6A9A300C58E66CAEDA
+docidentifier:
+- content: prCEN/TS 18476
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This new work item aims at standardizing multi-modal ticketing with modular
+    barcodes on smartphones and on paper tickets for mobility services.\r\nThe TS
+    will be developed based on the business needs that should be described through
+    uses cases and will take into account existing specifications from other organisations
+    (ERA/UIC) and existing national (and local) barcode specifications for public
+    transport, with the mid-term ambition to create a EN standard.\r\nSpecifications
+    will address digital usages with modular barcodes on smartphones and the layout
+    for electronically issued paper tickets. \r\nThis work can look at future convergence
+    with NFC and Check-In Check-Out / Be-In Be-Out use-cases.\r\n\r\nThe scope of
+    work will address the following key areas for representing a barcode ticket:\r\n•\tthe
+    “container” layout: the dataset / datasets defining the contracts (incl. encoding
+    used) : structured barcode data contents.\r\n•\thow the container is secured/sealed
+    : security elements, including digital signatures with encrypted seals and decryption
+    keys (including for issuer – online or counter - and ticket control), anti-cloning
+    mechanisms as key cryptography, based on an appropriate and certified security
+    infrastructure\r\n•\tthe public key exchange mechanisms\r\n•\thow to comply with
+    the privacy rules and GDPR requirements\r\n\r\nThe work will also include :\r\n•\tModularity
+    to allow the combination of interoperable and local barcode data coding between
+    transport modes\r\n•\tThe possibility to feed data exchange mechanisms for ticket-check
+    and annotation of additional information to a ticket\r\n\r\nSpecifications developed
+    in relation to 2D barcodes shall refer to ISO/IEC 24778 (AZTEC) and/or ISO/IEC
+    18004 (QR code) and shall ensure interoperability and backward compatibility with
+    ISO/IEC 15438 (PDF417) for some specific use-cases.\r\n\r\nThe work will not include
+    :\r\n-\tPersonal modes of operation\r\n"
+status:
+  stage:
+    content: Under Drafting
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

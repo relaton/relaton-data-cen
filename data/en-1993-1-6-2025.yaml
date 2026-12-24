@@ -1,0 +1,253 @@
+---
+id: EN1993162025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Eurocode 3
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design of steel structures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-6: Strength and stability of shell structures'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Eurocode 3 - Design of steel structures - Part 1-6: Strength and stability
+    of shell structures'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68463,6231&cs=168AE4F92628CA01D2B324DC0BEE1104B
+docidentifier:
+- content: EN 1993-1-6:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-12-29'
+- type: issued
+  at: '2025-05-28'
+- type: announced
+  at: '2025-08-31'
+- type: published
+  at: '2027-09-30'
+- type: obsoleted
+  at: '2028-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Structural Eurocodes
+      identifier:
+      - type: number
+        content: '250'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1 Scope \n(1) EN 1993-1-6 provides rules for the structural design of
+    plated steel structures that have the form of a shell of revolution (axisymmetric
+    shell).\n(2) This document is applicable to unstiffened fabricated axisymmetric
+    shells formed from isotropic rolled plates using both algebraic and computational
+    procedures, and to stiffened axisymmetric shells with different wall constructions
+    using computational procedures. It also applies to associated circular or annular
+    plates and to beam section rings and stringer stiffeners where they form part
+    of the complete shell structure. The general computational procedures are applicable
+    to all shell forms. \n(3) This document does not apply to manufactured shells
+    or to shell panels or to elliptical shell forms, except that its computational
+    procedures are applicable to all shell structures. This document does not apply
+    to structures under seismic or other dynamic loading. It does not cover the aspects
+    of leakage of stored liquids or solids.\n(4) Cylindrical and conical panels are
+    not explicitly covered by this document. However, the provisions of 9.8 can be
+    used provided that appropriate boundary conditions are taken into account.  \n(5)
+    This document defines the characteristic and design values of the resistance of
+    the structure.\n(6) This document is concerned with the requirements for design
+    against the ultimate limit states of:\n—\tplastic failure; \n—\tcyclic plasticity;
+    \n—\tbuckling;\n—\tfatigue. \n(7) Overall equilibrium of the structure (sliding,
+    uplifting, overturning) is not included in this document. Special considerations
+    for specific applications are included in the relevant application parts of EN
+    1993. \n(8) Detailed formulae for the simple calculation of unstiffened cylinders,
+    cones and spherical domes are given in the Annexes.\n(9) Provisions for simple
+    calculations on specific stiffened shell types are given in EN 1993-4-1. \n(10)
+    This document is intended for application to steel shell structures. Where no
+    standard exists for shell structures made of other metals, including high strength
+    steels, the provisions of this document are applicable provided the appropriate
+    material properties of the metal are taken into account.\n(11) The provisions
+    of this document are intended to be applied within the temperature ranges defined
+    in the relevant EN 1993 application parts. \n(12) Where no application part defines
+    a different range, this document applies to structures within the following limits:\n—\tdesign
+    metal temperatures lie within the range −50 °C to +100 °C, except when using the
+    special provisions given in 5.1;\n—\tradius to thickness ratios (r/t) within the
+    range 50 to 2 000; \n—\tmanufactured circular hollow sections according to EN
+    10210 and EN 10219 are outside the scope of this document and are covered by EN
+    1993-1-1. However, if no other provisions are available, the rules of this document
+    are useful for manufactured circular hollow sections. In particular, this document
+    is applicable to the design of manufactured piles (see EN 1993-5) provided the
+    imperfections and tolerance requirements of EN 1993-5 are adopted in place of
+    those specified in this document, and where no other standard covers the specific
+    pile geometry.\nNOTE 1\tExperimental and theoretical data relating to manufactured
+    circular hollow sections were not considered when this document was drafted. The
+    application of this document to such structures therefore remains the responsibility
+    of the user.  \nNOTE 2\tThe stress design rules of this document can be rather
+    conservative if applied to some geometries and loading conditions for relatively
+    thick-walled shells. \nNOTE 3\tThinner shells than r/t = 2 000 can be treated
+    using these provisions but the provisions have not been verified for such thin
+    shells.\nNOTE 4\tThe maximum temperature is restricted so that the influence of
+    creep can be ignored where high temperature creep effects are not covered by the
+    relevant application part. \n[...]"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-1-6:2007/AC:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:32651&cs=16CB34823CFC10714690E4D3ECF034572
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-1-6:2007/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:62445&cs=1AF6ADB078556C32EB58E02F8E12DD191
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-1-6:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12483&cs=14CAD79FF6348A97FF4634F7EEF72BE3A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1090-2+A1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1090-2%2BA1,68463&cs=1A43634FA5D9B88DC679CDEF6D76ED948
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1990
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1990,68463&cs=146F13638D6893905632C9284E01CB079
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1991 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1991-SPACE-series,68463&cs=10EFDF3962324E18AB44C15F7B3B61C00
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1991-1 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1991-1-SPACE-series,68463&cs=17CA1BBC33AE23F311730A515E0811635
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-SPACE-series,68463&cs=1296624E640729299290EA64FA76EE74F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-1 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-1-SPACE-series,68463&cs=1DFD35EFBEDBF92178A1CCAC4F88C6492
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-3 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-3-SPACE-series,68463&cs=1C45B4AFE19C9CD6112FADD67DBCEE903
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-4 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-4-SPACE-series,68463&cs=15159BB290D82547FAA08396FA7B2328E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8930
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8930,68463&cs=11BFAD2FB264BE3E8855CBA525456D3DD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:68463&cs=1E35F600F07F3B4F3A82CA93546958394
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  - code: 91.080.13
+    text: Steel structures
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '1993'
+    partnumber: '1:6'

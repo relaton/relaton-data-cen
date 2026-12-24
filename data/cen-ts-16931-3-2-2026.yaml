@@ -1,0 +1,129 @@
+---
+id: CENTS16931322026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic invoicing – Part 3-2 Syntax binding of EN 16931-1 to ISO/IEC
+    19845 (UBL) invoice and credit note
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic invoicing – Part 3-2 Syntax binding of EN 16931-1 to ISO/IEC
+    19845 (UBL) invoice and credit note
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:83248,1883209&cs=130C204544192214F1969D464502A5B9A
+docidentifier:
+- content: CEN/TS 16931-3-2:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-06-15'
+- type: issued
+  at: '2026-07-29'
+- type: announced
+  at: '2026-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronic Invoicing
+      identifier:
+      - type: number
+        content: '434'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This CEN Technical Specification (TS) contains the mapping between the
+    semantic data model of an electronic invoice (EN 16931-1) and the UBL syntax.
+    For each element in the semantic model (including sub-elements or supplementary
+    components such as Code List identifiers) it is defined which element in the syntax
+    is to be used to contain its information contents. Any mismatches between semantics,
+    format, cardinality or structure are indicated. Any rules to be followed when
+    using the specific syntax are stated informally \nin this TS. If later versions
+    of UBL support the semantics more accurately, this is indicated. For earlier versions
+    (from UBL 2.1 onwards) also a solution is presented.\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16931-3-2:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:66718&cs=105374932C2C8FA4C0198CC18BDC8614E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN/TS 16931-3-2 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:85235&cs=1C243AAE40710B4CCD23894A984D72B4A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16931-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16931-1,83248&cs=1A31589E09F408EA6E85E2069412C6153
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:83248&cs=19325BCAE72E8D1E816FC371295FB1497
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16931'
+    partnumber: '3:2'

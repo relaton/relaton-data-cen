@@ -1,0 +1,110 @@
+---
+id: ENISO61432025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas analysis
+  type: title-intro
+- language: en
+  script: Latn
+  content: Comparison methods for determining and checking the composition of calibration
+    gas mixtures (ISO 6143:2025)
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas analysis - Comparison methods for determining and checking the composition
+    of calibration gas mixtures (ISO 6143:2025)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76595,6219&cs=170AE9CFEC89B90635852EFF8F503DF6C
+docidentifier:
+- content: EN ISO 6143:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-06-03'
+- type: issued
+  at: '2025-06-18'
+- type: announced
+  at: '2025-09-30'
+- type: published
+  at: '2025-12-31'
+- type: obsoleted
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Test gases, test pressures, appliance categories and gas appliance
+          types
+      identifier:
+      - type: number
+        content: '238'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies methods for:
+    —    determining the composition of a calibration gas mixture by comparison with appropriate reference gas mixtures;
+    —    calculating the uncertainty of the composition of a calibration gas mixture in relation to the known uncertainty of the composition of the reference gas mixtures with which it was compared;
+    —    checking the composition attributed to a calibration gas mixture by comparison with appropriate reference gas mixtures;
+    —    consistency testing and outlier search in suites of calibration gas mixtures of closely related composition.
+    NOTE 1    In principle, the method described in this document is also applicable to the analysis of (largely) unknown samples instead of prospective calibration gas mixtures (i.e. gas mixtures which are intended for use as calibration gas mixtures). Such applications, however, need appropriate care and consideration of additional uncertainty components, for example, concerning the effect of matrix differences between the reference gases used for calibration and the analysed sample.
+    NOTE 2    Comparison methods based on one- and two-point calibration are described in ISO 12963.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6143:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:25707&cs=147C96A8FC1E716CDBF2EDA92EEFB492E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '6143'

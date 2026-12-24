@@ -1,0 +1,130 @@
+---
+id: ENISO1675752025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data structures for electronic product catalogues for building services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Product catalogue exchange format (ISO 16757-5:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Data structures for electronic product catalogues for building services
+    - Part 5: Product catalogue exchange format (ISO 16757-5:2025)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76535,1991542&cs=1CF6EB524ADB6F62C8AC706D74D84C7C9
+docidentifier:
+- content: EN ISO 16757-5:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-09-29'
+- type: issued
+  at: '2025-10-15'
+- type: announced
+  at: '2026-01-31'
+- type: published
+  at: '2026-04-30'
+- type: obsoleted
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Information Modelling (BIM)
+      identifier:
+      - type: number
+        content: '442'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document describes how product catalogue data for building services products is exchanged by means of ISO 16739-1 (Industry Foundation Classes, IFC) and EN 17549-2 from manufacturers to designers of building services systems.
+    This document specifies how the product catalogue structures and content are set up using the definitions stored in a data dictionary.
+    In scope of this document are:
+    —     processes for the provision and exchange of product catalogues;
+    —     rules for the geometrical representation of products;
+    —     representation of products, product classes, ports, in/outlets, components and accessories by using IFC;
+    —     representation of properties in IFC and the use of IFC constraints for the representation of product variants;
+    —     representation of parametric geometry and the generation of IFC geometries for selected variants;
+    —     calculation of article number.
+    The resulting product catalogue can be used by designers to select the desired products and integrate them into their model of the building services system.
+    The expected audience of this document are software providers for the built environment sector and professionals working in the sector who create product catalogues or use product catalogues by means of software tools.
+    Not in scope of this document is the representation of properties in data dictionaries. The use of data dictionaries is described in ISO 16757-4.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16757-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-16757-1,76535&cs=16BBEFD5878575CC1EBD4671EFAB04085
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16757-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-16757-4,76535&cs=1DE039D810F9346B2ADA4708B5D029FDF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6707-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-6707-1,76535&cs=165BBB9BBB539A519C4EDAFA5004F4F99
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.010.01
+    text: Construction industry in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16757'
+    partnumber: '5'

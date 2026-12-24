@@ -1,0 +1,122 @@
+---
+id: CENTS179012023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital Information Interchange in the Insurance Industry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic Premium Invoice
+  type: title-main
+- language: en
+  script: Latn
+  content: Mapping to Electronic Invoice EN 16931-1:2017
+  type: title-part
+- language: en
+  script: Latn
+  content: Digital Information Interchange in the Insurance Industry - Electronic
+    Premium Invoice - Mapping to Electronic Invoice EN 16931-1:2017
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:75496,2066522&cs=18904FA3BA94A1C4302272A2BFA3CC557
+docidentifier:
+- content: CEN/TS 17901:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-11-27'
+- type: issued
+  at: '2023-12-20'
+- type: announced
+  at: '2024-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Digital information Interchange in the Financial Industry
+      identifier:
+      - type: number
+        content: '445'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines the standardized mapping of the specific requirements
+    of an insurance premium invoice to the generic electronic invoice described in
+    EN 16931-1. This mapping meets the requirements of an electronic premium invoice
+    to ensure legal (including fiscal) compliance as well as business and technical
+    demands of the insurance industry.\r\nPremium invoices can be issued by different
+    organizations of the insurance industry to commercial clients or consumers. This
+    document includes premium invoices issued by insurance companies as well as insurance
+    intermediaries.\r\nThis document does not deal with data protection matters in
+    premium invoices. \r\nNOTE\tGeneral Data Protection Regulation, EU Regulation
+    2016/679 can include requirements on personal data.\r\nPremium invoices are regularly
+    not subject to VAT but to special taxes. In particular, the requirements resulting
+    from insurance tax regulations are considered. Requirements for other taxes are
+    also incorporated.\r\nThe rules defined in EN 16931-1 do not support invoices
+    with amounts not subject to VAT together with additional amounts which are subject
+    to VAT. Therefore, this document also does not support premium invoices which
+    invoice other goods and services which are subject to VAT invoiced together with
+    premium amounts.\r\nOut of the scope of this document are accounting transactions
+    between insurance companies and insurance intermediaries which may contain premium
+    invoice data, but regularly consist of other data (e.g. commissions) which are
+    not part of a regular invoice.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:75496&cs=12687FBF435B98BFB52D8D7D1E36B43F4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17901'

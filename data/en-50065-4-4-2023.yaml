@@ -1,0 +1,167 @@
+---
+id: EN50065442023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-4: Low voltage decoupling filter'
+  type: title-main
+- language: en
+  script: Latn
+  content: Impedance filter
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz - Part 4-4: Low voltage decoupling filter - Impedance filter'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69660,2798242&cs=110F270F0902CFFE0DAEC9809165CB5DF
+docidentifier:
+- content: EN 50065-4-4:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-10-03'
+- type: issued
+  at: '2023-03-24'
+- type: announced
+  at: '2023-06-24'
+- type: published
+  at: '2023-09-24'
+- type: obsoleted
+  at: '2026-03-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Mains communicating systems
+      identifier:
+      - type: number
+        content: '219'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document applies to impedance filters in a mains communication system,
+    intended for utility networks or household and similar fixed installation including
+    residential, commercial and light industrial buildings.\r\nThese filters are used
+    to set a suitable impedance, in the nominal frequency range of the mains signalling
+    system, at any point of the low voltage mains network where a low impedance equipment
+    is connected, as shown in Figure 1, in order to allow reliable operation of the
+    mains signalling system.\r\nImpedance filters can be used either in utility or
+    consumer networks. They can also be used in conjunction with incoming filters
+    and segmentation filters.\r\n\r\n[Figure 1 - The application of impedance filters]"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-4-4:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42689&cs=1F1E74CD883ED2B9FF6CFC48AD0F8742A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-2-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50065-2-1,69660&cs=12603B4FF3B1C321FCC4DD3455DCF5014
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-2-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50065-2-2,69660&cs=1BF6C39620E310065B78FC815812CBBB8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-2-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50065-2-3,69660&cs=1BA44BA09BCB42A0B98605120F74A8326
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-4-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50065-4-2,69660&cs=1D2F73D67D38F4328814262974057D9A0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-4-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50065-4-7,69660&cs=14869EAE70E715089856F299EF66D82CE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:69660&cs=101E24E7DCB995B79DA12D79FFBE2F05A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.160'
+    text: Electric filters
+  - code: 33.040.30
+    text: Switching and signalling systems
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50065'
+    partnumber: '4:4'

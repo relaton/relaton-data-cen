@@ -1,0 +1,94 @@
+---
+id: prENISOASTM52970
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Additive manufacturing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data
+  type: title-main
+- language: en
+  script: Latn
+  content: Capturing and structure for PBF-LB/M machine data (ISO/ASTM DIS 52970:2026)
+  type: title-part
+- language: en
+  script: Latn
+  content: Additive manufacturing - Data - Capturing and structure for PBF-LB/M machine
+    data (ISO/ASTM DIS 52970:2026)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80739,1961493&cs=1052EE797DB4B34513CD62C0D8F5C846D
+docidentifier:
+- content: prEN ISO/ASTM 52970
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Additive Manufacturing
+      identifier:
+      - type: number
+        content: '438'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the uniform structure of the machine log file for PBF-LB/M machine operations, aimed at facilitating further processing.
+
+    It is confined to the data provided by a PBF-LB/M machine during or after the production process. Data from additional monitoring systems like Melt Pool Monitoring or thermographic cameras is excluded. The primary considerations applicable to machine log capturing, provision via Internet of Things (IoT) interfaces, and structure are described. Furthermore, the minimum necessary machine data and a standard structure for the output are given.
+
+    This document is intended for users and providers of additive manufacturing systems, Quality Assurance (QA), and associated software systems. It is applicable wherever PBF-LB/M processes are used.
+
+    While specific details directly relate to PBF-LB/M, generalized machine log requirements can be related to any AM process.
+status:
+  stage:
+    content: Under Enquiry
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '52970'

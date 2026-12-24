@@ -1,0 +1,162 @@
+---
+id: EN1769012023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Components for BAC control loop
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sensors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Room temperature sensors'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Components for BAC control loop - Sensors - Part 1: Room temperature sensors'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:74516,6228&cs=10E7AA37C97297AC9EFD88D30DDE9A6A5
+docidentifier:
+- content: EN 17690-1:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-10-01'
+- type: issued
+  at: '2023-11-08'
+- type: announced
+  at: '2024-02-29'
+- type: published
+  at: '2024-05-31'
+- type: obsoleted
+  at: '2024-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies requirements and test methods for room temperature
+    sensors used to control the room temperature.\r\nThis document is applicable to
+    wall mounted and flush mounted room temperature sensors.\r\nThe following aspects
+    are not covered by this document:\r\n-\tpendulum temperature sensors;\r\n-\tceiling
+    mounted temperature sensor;\r\n-\textract air temperature sensors.\r\nNOTE\tThe
+    measured value available at the output of the sensor is influenced by the place
+    where the sensor device is located and factors such as air velocity, wall temperature,
+    self/waste heating of the device and the air temperature. The perceived temperature,
+    which is important for the well-being of a person, depends among other factors
+    on air temperature, temperature of the surrounding walls and air flow rate as
+    indicated in EN ISO 7730.\r\nThe temperature sensor element can be combined with
+    other sensors in one device. This document only deals with the room temperature
+    sensing of this devices. Other sensors are not covered except of their influence
+    on the room temperature sensing (e.g. self-heating).\r\nThis document specifies
+    sensor characteristics contributing to the determination of the control accuracy
+    of individual zone controller according to EN 15500 1."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 215
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-215,74516&cs=167A24532E506238B8E82F2967F35842A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60529,74516&cs=1286238B125AE1694EDC8805BBD9ADCA3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60730-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60730-1,74516&cs=190FC0A7472591A04B3582375E16BCC09
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60721-3-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60721-3-2,74516&cs=1A87492E728962AAD12E3E0CDE3A6EED0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60721-3-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60721-3-3,74516&cs=1CFC6AAB67F4294D328949B0D33C2531E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:74516&cs=10A195D098ED373CC2F828AF620589DF5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.200.20
+    text: Temperature-measuring instruments
+  - code: 91.140.10
+    text: Central heating systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17690'
+    partnumber: '1'

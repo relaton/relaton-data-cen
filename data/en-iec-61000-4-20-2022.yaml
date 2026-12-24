@@ -1,0 +1,153 @@
+---
+id: ENIEC610004202022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-20: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission and immunity testing in transverse electromagnetic (TEM) waveguides
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-20: Testing and measurement
+    techniques - Emission and immunity testing in transverse electromagnetic (TEM)
+    waveguides'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63707,1258289&cs=14A42EA576FF6D6D5ABE0B1D15DA9AB7F
+docidentifier:
+- content: EN IEC 61000-4-20:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-03-25'
+- type: issued
+  at: '2022-04-01'
+- type: announced
+  at: '2022-06-25'
+- type: published
+  at: '2022-12-25'
+- type: obsoleted
+  at: '2025-03-25'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 61000-4-20:2022 focuses on emission and immunity test methods for electrical and electronic equipment using various types of transverse electromagnetic (TEM) waveguides. These types include open structures (for example striplines and electromagnetic pulse simulators) and closed structures (for example TEM cells). These structures can be further classified as one-port, two-port, or multi-port TEM waveguides. The frequency range depends on the specific testing requirements and the specific TEM waveguide type. The object of this document is to describe
+
+    	TEM waveguide characteristics, including typical frequency ranges and equipment-under-test (EUT) size limitations;
+    	TEM waveguide validation methods for electromagnetic compatibility (EMC) tests;
+    	the EUT (i.e. EUT cabinet and cabling) definition;
+    	test set-ups, procedures, and requirements for radiated emission measurements in TEM waveguides; and
+    	test set-ups, procedures, and requirements for radiated immunity testing in TEM waveguides.
+
+    NOTE Test methods are defined in this document to measure the effects of electromagnetic radiation on equipment and the electromagnetic emissions from the equipment concerned. The simulation and measurement of electromagnetic radiation is not adequately exact for the quantitative determination of effects for all end-use installations. The test methods defined are structured for a primary objective of establishing adequate reproducibility of results at various test facilities for qualitative analysis of effects.
+
+    This document does not intend to specify the tests to be applied to any particular apparatus or system(s). The main intention of this document is to provide a general basic reference for all interested product committees of the IEC. For radiated emission measurements, product committees select emission limits and measurement methods in consultation with CISPR standards. For radiated immunity testing, product committees remain responsible for the appropriate choice of immunity tests and immunity test limits to be applied to equipment within their scope. This document describes test methods that are separate from those of IEC 61000‑4‑3.
+
+    This third edition cancels and replaces the second edition published in 2010. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    	provide information on the testing of large EUTs (including cables);
+    	apply the work on measurement uncertainties by adapting the work completed in CISPR and TC 77 (for emissions and immunity);
+    	update the validation procedure for the test volume regarding field uniformity and TEM mode verification;
+    	provide information concerning two-port and four-port TEM waveguides;
+    	add a new informative annex (Annex I) dealing with transient TEM waveguide characterization; and
+    	add information dealing with dielectric test stands for EUTs.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-20:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43095&cs=15B5871526A2512696C19E83E8EB9C333
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 55016-1-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-55016-1-1,63707&cs=1958A0ECB9C34A5703219411D5415FD95
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 55016-1-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-55016-1-4,63707&cs=1A9F1182763BD360493B96C3BA81A1AC1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-161
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-161,63707&cs=15870878E7B2E97851FBCEFD289FEAFDE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.10
+    text: Emission
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '4'

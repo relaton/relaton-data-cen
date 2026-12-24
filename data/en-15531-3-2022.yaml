@@ -1,0 +1,159 @@
+---
+id: EN1553132022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service interface for real-time information relating to public transport
+    operations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Functional service interfaces'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Service interface for real-time information relating
+    to public transport operations - Part 3: Functional service interfaces'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:71756,6259&cs=1894E6CEBFB890E9B3D7D7CDF73BB808E
+docidentifier:
+- content: EN 15531-3:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-06-13'
+- type: issued
+  at: '2022-08-03'
+- type: announced
+  at: '2022-11-30'
+- type: published
+  at: '2023-02-28'
+- type: obsoleted
+  at: '2023-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "There are many potential ways for passenger transport operations centres
+    to interact. The approach taken by SIRI is for an open-ended set of standard data
+    structures, carried over a communications channel constructed using one of a small
+    number of specific options.\r\nPart 2 of this document specifies the communications
+    channel. This Part 3 section specifies a number of functional modules, based on
+    the ‘use cases’ identified in Annex B to Part 1:\r\n-\tProduction Timetable (PT):
+    this service enables the provision of information on the planned progress of vehicles
+    operating a specific service, identified by the vehicle time of arrival and departure
+    at specific stops on a planned route for a particular Operational Day.\r\n-\tEstimated
+    Timetable (ET): this service enables the provision of information on the actual
+    progress of Vehicle Journeys operating specific service lines, detailing expected
+    arrival and departure times at specific stops on a planned route. There will be
+    recorded data for stops which have been passed, and predicted data for stops not
+    yet passed. In addition the Estimated Timetable service allows Vehicle Journeys
+    to be cancelled, added or changed.\r\n-\tStop Timetable (ST): this service provides
+    a stop-centric view of timetabled vehicle arrivals and departures at a designated
+    stop. It can be used to reduce the amount of information that needs to be transmitted
+    in real-time to stops and displays, as reference data for a Stop Monitoring Service;
+    and provides a data feed of the static timetables.\r\n-\tStop Monitoring (SM):
+    this service provides a stop-centric view of vehicle arrivals and departures at
+    a designated stop. It can be used by displays and other presentation services
+    to provide departure board and other presentations of timetable and real-time
+    journey information both at stops and at a distance.\r\n-\tVehicle Monitoring
+    (VM): this service enables the provision of information on the current location
+    and status of a set of vehicles. It provides all the current relevant information
+    from one AVMS relating to all vehicles fulfilling a set of selection criteria.\r\n-\tConnection
+    Timetable (CT): this service may be used to provide information about the scheduled
+    arrivals of a feeder vehicle to the operator of a connecting distributor service.
+    The distributor operator can then plan how to guarantee the connection, either
+    with the expected vehicle or a different vehicle.\r\n-\tConnection Monitoring
+    (CM): this service is used to provide information about the expected arrival of
+    a feeder vehicle to the operator of a connecting distributor service. The distributor
+    operator can then manage the service to guarantee the connection, based on actual
+    vehicle running.\r\n-\tGeneral Message (GM): the SIRI \"General Message\" service
+    is used to exchange informative messages between identified individuals in free
+    or an arbitrary structured format. It enables messages to be sent and to be revoked.
+    Messages are assigned validity periods in addition to the actual content."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15531-3:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38718&cs=1DFFBDA0E9BDCCFECB7304EA04F3AE0AA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15531-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-15531-1,71756&cs=1FF7C7C99EA73276B6E6DFAA3A2F4595A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:71756&cs=1C01BB1B78D42F595B53042EFD527175F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15531'
+    partnumber: '3'

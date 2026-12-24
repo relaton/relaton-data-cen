@@ -1,0 +1,110 @@
+---
+id: EN624242009
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Representation of process control engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requests in P&I diagrams and data exchange between P&ID tools and PCE-CAE
+    tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Representation of process control engineering - Requests in P&I diagrams
+    and data exchange between P&ID tools and PCE-CAE tools
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55624,1257871&cs=1A1CD0C88101B78875DFCD687BAC58176
+docidentifier:
+- content: EN 62424:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-07-01'
+- type: issued
+  at: '2009-08-27'
+- type: announced
+  at: '2009-10-01'
+- type: published
+  at: '2010-04-01'
+- type: obsoleted
+  at: '2012-07-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62424:2008(E) specifies how process control engineering requests are
+    represented in a P&ID for automatic transferring data between P&ID and PCE tool
+    and to avoid misinterpretation of graphical P&ID symbols for PCE. It also defines
+    the exchange of process control engineering request relevant data between a process
+    control engineering tool and a P&ID tool by means of a data transfer language
+    (called CAEX). These provisions apply to the export/import applications of such
+    tools.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62424:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55426&cs=15CA2AB42224EA137904AC08DB536FC85
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62424'

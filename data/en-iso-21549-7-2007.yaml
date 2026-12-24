@@ -1,0 +1,116 @@
+---
+id: ENISO2154972007
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Patient healthcard data
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Medication data (ISO 21549-7:2007)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Patient healthcard data - Part 7: Medication data
+    (ISO 21549-7:2007)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:22076,6232&cs=1204528143EBA792E4F1724CB3488CD20
+docidentifier:
+- content: EN ISO 21549-7:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-06-02'
+- type: issued
+  at: '2007-06-15'
+- type: announced
+  at: '2007-09-30'
+- type: published
+  at: '2007-12-31'
+- type: obsoleted
+  at: '2007-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 21549-7:2007 describes and defines the medication data objects used
+    within or referenced by patient held health data cards using UML, plain text and
+    Abstract Syntax Notation (ASN.1).\r\nISO 21549-7:2007 is applicable to situations
+    in which such data are recorded on or transported by patient healthcards compliant
+    with the physical dimensions of ID-1 cards defined by ISO 7810.\r\nISO 21549-7:2007
+    specifies the basic structure of the data contained within the medication data
+    object, but does not specify or mandate particular data-sets for storage on devices.\r\nThe
+    purpose of ISO 21549-7:2007 is for cards to provide information to other health
+    professionals and to the patient or its non-professional care giver.\r\nIt may
+    also be used to carry a new prescription from the prescriber to the dispenser/pharmacy
+    in the design of its sets."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 21549-7:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:39913&cs=1CF4308F5CD11728B3F60632D45EB5445
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '21549'
+    partnumber: '7'

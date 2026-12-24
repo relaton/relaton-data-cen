@@ -1,0 +1,149 @@
+---
+id: ENISO2453442010
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automatic vehicle and equipment identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic Registration Identification (ERI) for vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Secure communications using asymmetrical techniques (ISO 24534-4:2010)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Automatic vehicle and equipment identification - Electronic Registration
+    Identification (ERI) for vehicles - Part 4: Secure communications using asymmetrical
+    techniques (ISO 24534-4:2010)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:31242,6259&cs=133555309053A683980A779F0F231EC55
+docidentifier:
+- content: EN ISO 24534-4:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-06-16'
+- type: issued
+  at: '2010-07-15'
+- type: announced
+  at: '2010-10-31'
+- type: published
+  at: '2011-01-31'
+- type: obsoleted
+  at: '2011-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 24534-4:2010 provides requirements for electronic registration identification (ERI) that are based on an identifier assigned to a vehicle (e.g. for recognition by national authorities) suitable to be used for:
+
+    electronic identification of local and foreign vehicles by national authorities;
+    vehicle manufacturing, in-life maintenance and end-of-life identification (vehicle life cycle management);
+    adaptation of vehicle data (e.g. for international resales);
+    safety-related purposes;
+    crime reduction;
+    commercial services.
+
+    It adheres to privacy and data protection regulations.
+    ISO 24534-4:2010 specifies the interfaces for a secure exchange of data between an ERT and an ERI reader or ERI writer in or outside the vehicle using asymmetric encryption techniques.
+    ISO 24534-4:2010 includes:
+
+    the application layer interface between an ERT and an onboard ERI reader or writer;
+    the application layer interface between the onboard ERI equipment and external ERI readers and writers;
+    security issues related to the communication with the ERT.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 24534-4:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:24877&cs=10D2F52519A078FAB1AF5393C15B1D7EA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 14443 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-14443-SPACE-series,31242&cs=1ACF37736FBA1A2CB161C3CC7695050BA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-SPACE-series,31242&cs=139305B2035F0DCB09285D937BF10116B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-2,31242&cs=1BB262F638D1BF993A1D06E09FB1FD1E0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '24534'
+    partnumber: '4'

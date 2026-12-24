@@ -1,0 +1,147 @@
+---
+id: CWA177932021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test method for determination of the essential work of fracture of thin
+    ductile metallic sheets
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for determination of the essential work of fracture of thin
+    ductile metallic sheets
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73360,2860658&cs=19BE60C1A1903FAF1B05B8986F2A1F7C9
+docidentifier:
+- content: CWA 17793:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-05-31'
+- type: issued
+  at: '2021-08-18'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Innovative testing in support of the sheet metal forming industry
+      identifier:
+      - type: number
+        content: FORMPLANET
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This CWA describes the procedure for the evaluation of the plane stress
+    fracture toughness of thin ductile metallic sheets by means of the EWF methodology.
+    The document provides the guidelines for specimen preparation, testing and data
+    post-processing as well as the limitations of the method.\r\nNOTE 1\tThe test
+    method proposed in this document is intended to relatively thin metallic sheet
+    materials presenting plane stress conditions, which do not fulfil the thickness
+    requirements described in ISO 12135:2016. It is important noting that toughness
+    values obtained by the present method are thickness-dependent. Therefore, they
+    cannot be considered as an intrinsic material property but a geometry-independent
+    constant for a specific sheet thickness.\r\nNOTE 2\tThe recommended specimen is
+    the Double Edge Notched Tension (DENT) because of its symmetry and minimal specimen
+    rotation and buckling during the test. The specimens are notched, fatigue pre-cracked
+    and tested up to fracture at a constant displacement rate. Alternatively, a mechanical
+    notching process is described for obtaining sharp-notched DENT specimens. Investigations
+    have shown that EWF results obtained with specimens prepared by means of this
+    mechanical notching process are equivalent to those obtained with fatigue pre-cracked
+    specimens for a range of AHSS. Further analysis is required to confirm the reliability
+    of this procedure for specimen preparation in other materials of lower strength.\r\nNOTE
+    3\tThe method requires testing multiple specimens with the same geometry but different
+    crack lengths. From the test, two characteristic parameters are obtained; the
+    specific essential work of fracture, we, and the non-essential plastic work, wp,
+    multiplied by a shape geometry factor β. we is independent of in-plane dimensions
+    and represents the plane stress fracture toughness of thin ductile sheet materials.
+    Since it is obtained from an average of energy values for the complete fracture,
+    it is considered an overall resistance value to stable crack extension, i.e. it
+    contains energetics contributions from crack initiation and propagation resistance.
+    It is also possible determining a single initiation toughness value, wei, which
+    represents the material resistance to crack growth initiation. The parameter βwp
+    depends upon specimen dimensions and, therefore, it is not a material constant.\r\nNOTE
+    4\tResistance to stable crack extension can be also expressed in terms of a critical
+    crack opening displacement (δc). An empirical relationship between we, δc and
+    flow properties is established.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ASTM E 1820b
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ASTM-SPACE-E-SPACE-1820b,73360&cs=168B3DD7DF5C2954B9BFC39F41787A971
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ASTM E 399a
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ASTM-SPACE-E-SPACE-399a,73360&cs=1C097F07A77A4BE07A15BB0447D63111A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 22889
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-22889,73360&cs=13784F36BA08E3F869AC3191F521C6349
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:73360&cs=15C0BB6E2B00167FA863915667705C855
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17793'

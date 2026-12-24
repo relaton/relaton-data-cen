@@ -1,0 +1,187 @@
+---
+id: EN169862024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperable application profiles for information exchange between service
+    provision and toll charging
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Interoperable application profiles for information
+    exchange between service provision and toll charging
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73634,6259&cs=18BAD09AABA36262F876D0BADF52D96B9
+docidentifier:
+- content: EN 16986:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-06-17'
+- type: issued
+  at: '2024-07-24'
+- type: announced
+  at: '2024-10-31'
+- type: published
+  at: '2025-01-31'
+- type: obsoleted
+  at: '2025-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines an application interface definition by selecting suitable options from the base standard EN ISO 12855:2021. Furthermore, it defines transfer mechanisms and supporting functions to ensure the interoperability between Toll Chargers and Toll Service Providers.
+    This document covers:
+    —	exchange of information between the central equipment associated with the two roles service provision and toll charging, e.g.:
+    o	charging related data (exception lists, toll declarations, billing details, payment claims);
+    o	administrative data (trust objects, EFC context data, contact details for enforcement, etc.);
+    o	confirmation data.
+    —	transfer mechanisms and supporting functions;
+    —	semantics of data elements;
+    —	restrictions on parameters and their values
+    —	implementation conformance statement proforma, in an Annex, as a basis for assessment of conformity to this document;
+    —	an Interoperability statement proforma, in an Annex, as a basis for assessment of transactional interoperability of two technical implementations;
+    —	a web service definition, in an Annex, for the use of web services as communication technology.
+    The implementation of the underlying back office systems and their business processes is not covered.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16986:2016/AC:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:64416&cs=1A92CE1F2D2A2FC3A06D3F11E5D8F6B6C
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16986:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:39826&cs=1DE1D47907A341098DFD7665A29BF86DD
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 16986
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:80574&cs=1F50BAFE6EC556B3B3897344ED56EA8AF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12813:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:73928&cs=150E5F3AE39143DB495AADC0B9EA47F55
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13141:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:73929&cs=1271CD365790DC2AC14F10A78F7B42E3F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14906:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:73930&cs=1E86DD527C9B33B1DB81CC29C100BEA72
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4217,73634&cs=1C13DF091A952A541075265B6BF12BA7D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 959
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-959,73634&cs=18A36CB31B5A77DEDFE5A9DA5C8F6DC08
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C WSDL 1.1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-WSDL-SPACE-1.1,73634&cs=1D9BF3928C35D9B19E0965FAB352FD132
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:73634&cs=1B2325088F243D3F3733AA8CA42063E39
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16986'

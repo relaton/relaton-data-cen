@@ -1,0 +1,168 @@
+---
+id: EN5012152017A12019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Emission and immunity of fixed power supply installations and
+    apparatus'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Electromagnetic compatibility - Part 5: Emission
+    and immunity of fixed power supply installations and apparatus'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67152,1257173&cs=19D4CB1645F9AC33182ED8BDBB89BDF60
+docidentifier:
+- content: EN 50121-5:2017/A1:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-10-30'
+- type: issued
+  at: '2019-04-05'
+- type: announced
+  at: '2019-07-05'
+- type: published
+  at: '2019-10-05'
+- type: obsoleted
+  at: '2020-02-06'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard applies to emission and immunity aspects of EMC
+    for electrical and electronic apparatus and systems intended for use in railway
+    fixed installations for power supply. This includes the power feed to the apparatus,
+    the apparatus itself with its protective control circuits, trackside items such
+    as switching stations, power autotransformers, booster transformers, substation
+    power switchgear and power switchgear to other longitudinal and local supplies.\r\nFilters
+    operating at railway system voltage (for example, for harmonic suppression or
+    power factor correction) are not included in this standard since each site has
+    special requirements. Filters would normally have separate enclosures with separate
+    rules for access. If electromagnetic limits are required, these will appear in
+    the specification for the equipment.\r\nIf a port is intended to transmit or receive
+    for the purpose of radio communication (intentional radiators, e.g. transponder
+    systems), then the radiated emission requirement in this standard are not intended
+    to be applicable to the intentional transmission from a radio-transmitter as defined
+    by the ITU.\r\nThe frequency range considered is from DC to 400 GHz. No measurements
+    need to be performed at frequencies where no requirement is specified.\r\nEmission
+    and immunity limits are given for items of apparatus which are situated:\r\na)
+    within the boundary of a substation which delivers electric power to a railway;\r\nb)
+    beside the track for the purpose of controlling or regulating the railway power
+    supply, including power factor correction;\r\nc) along the track for the purpose
+    of supplying electrical power to the railway other than by means of the conductors
+    used for contact current collection, and associated return conductors. Included
+    are high voltage feeder systems within the boundary of the railway which supply
+    substations at which the voltage is reduced to the railway system voltage;\r\nd)
+    beside the track for controlling or regulating electric power supplies to ancillary
+    railway uses. This category includes power supplies to marshalling yards, maintenance
+    depots and stations;\r\ne) various other non-traction power supplies from railway
+    sources which are shared with railway traction.\r\nThe immunity levels given in
+    this standard apply for:\r\n- vital equipment such as protection devices;\r\n-
+    equipment having connections to the traction power conductors;\r\n- apparatus
+    inside the 3 m zone;\r\n- ports of apparatus inside the 10 m zone with connection
+    inside the 3 m zone;\r\n- ports of apparatus inside the 10 m zone with cable length
+    > 30 m.\r\nApparatus and systems which are in an environment which can be described
+    as residential, commercial or light industry, even when placed within the physical
+    boundary of the railway substation, shall comply with EN 61000-6-1:2007 for immunity
+    and EN 61000-6-3:2007 for emission requirements.\r\nExcluded from the immunity
+    requirements of this standard is power supply apparatus which is intrinsically
+    immune to the tests defined in Tables 1 to 6.\r\nNOTE An example is an 18 MVA
+    230 kV to 25 kV power supply transformer.\r\nThese specific provisions are to
+    be used in conjunction with the general provisions in EN 50121-1.\r\nThis part
+    of the standard covers requirements for both apparatus and fixed installations.
+    The sections for fixed installations are not relevant for CE marking."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-5:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:79751&cs=16E3889CB6CEA7FB28E406F785092F972
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN 50121-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:73239&cs=196ED8DF8254FD5BABD8399107A1CB0D8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:67152&cs=1F4A49C23D7977BEB974EB70BC1C694B4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50121'
+    partnumber: '5'

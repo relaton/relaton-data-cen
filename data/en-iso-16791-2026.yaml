@@ -1,0 +1,120 @@
+---
+id: ENISO167912026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for international machine-readable coding of medicinal product
+    package identifiers (ISO 16791:2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Requirements for international machine-readable coding
+    of medicinal product package identifiers (ISO 16791:2026)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80232,6232&cs=1146DE949C2D3EE3E02E7F7E726FD9488
+docidentifier:
+- content: EN ISO 16791:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-03-27'
+- type: issued
+  at: '2026-04-01'
+- type: announced
+  at: '2026-07-31'
+- type: published
+  at: '2026-10-31'
+- type: obsoleted
+  at: '2026-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document provides requirements on identification and labelling of medicinal products from the point of manufacturing of packaged medicinal product to the point of dispensing the product.
+    This document outlines commonly accepted international practices for automatic identification and data capture (AIDC) barcoding solutions for applications and applies to manufacturers, distributors, healthcare facilities and all parties involved in labelling and distribution of packaged medicinal products. These users can, however, consider the coding interoperability requirements for other AIDC technologies, e.g. radio frequency identification (RFID); that technology is not addressed in this document except as for information.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 16791:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:66626&cs=14217FEA6B50700007AD4F2E19E1DA75A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11615
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11615,80232&cs=13CAF94152B0B161EE4F360E4121EAF19
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 19256
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-19256,80232&cs=1279155CA7F70ACF48F5F358E26127E30
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16791'

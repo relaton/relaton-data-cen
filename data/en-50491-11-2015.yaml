@@ -1,0 +1,130 @@
+---
+id: EN50491112015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General requirements for Home and Building Electronic Systems (HBES) and
+    Building Automation and Control Systems (BACS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: Smart Metering -- Application Specifications -- Simple External
+    Consumer Display'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'General requirements for Home and Building Electronic Systems (HBES) and
+    Building Automation and Control Systems (BACS) - Part 11: Smart Metering -- Application
+    Specifications -- Simple External Consumer Display'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42730,1258281&cs=1DBCE1CFA12AD94711DE3D7CC55F86104
+docidentifier:
+- content: EN 50491-11:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-05-04'
+- type: issued
+  at: '2015-06-05'
+- type: announced
+  at: '2015-11-04'
+- type: published
+  at: '2016-05-04'
+- type: obsoleted
+  at: '2018-05-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Home and Building Electronic Systems (HBES)
+      identifier:
+      - type: number
+        content: '205'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies a data model to abstract the metering
+    world towards a simple external consumer display. The data model, as described
+    by means of functional blocks contained in this European Standard, lays down the
+    format of metering data accessible by a simple external consumer display. This
+    data interface would be typically part of the meter communication functions and
+    be accessed by a simple external consumer display via the H1 interface of the
+    CEN/CLC/ETSI TR 50572 between the display and the meter communication functions.
+    \r\nThe data interface specified in this document may also be accessed by the
+    LNAP or NNAP through the C or M interface, after which the data could be accessed
+    by HBES devices through the H2 and H3 interface.\r\nIn other words, in this way
+    the same data model can be used both on the H1 as well as the H2 and H3 interface.
+    \r\nThe document specifies neither the communication mechanisms used on the data
+    interface, nor the applied data privacy and security mechanisms nor the ergonomics
+    of the simple external consumer displays, where national regulations may apply.
+    \r\nThe document does also not specify the communication protocol used between
+    the meters and the meter communication functions. However, it takes into account
+    the existing European standards like the EN 13757 series (in particular EN 13757-3:2013
+    and its Annex O) and the EN 62056 series for the definition of the data model."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63345:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:74332&cs=160E0B8A069C3B1A00931BD08B250005F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:42730&cs=17A828169D3359201ED3F6D06D9617BA3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50491'
+    partnumber: '11'

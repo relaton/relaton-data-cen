@@ -1,0 +1,137 @@
+---
+id: ENISO123812019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Explicit time-related expressions for healthcare-specific problems (ISO
+    12381:2019)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Explicit time-related expressions for healthcare-specific
+    problems (ISO 12381:2019)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:66099,6232&cs=1EE83BF4EDB3E1EA89541BD62CE99B30A
+docidentifier:
+- content: EN ISO 12381:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-03-02'
+- type: issued
+  at: '2019-09-11'
+- type: announced
+  at: '2019-12-31'
+- type: published
+  at: '2020-03-31'
+- type: obsoleted
+  at: '2020-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies a set of representational primitives and semantic relations needed for an unambiguous representation of explicit time-related expressions in health informatics. This document does not introduce or force a specific ontology of time, nor does it force the use of a fixed representation scheme for such an ontology. Rather this document provides a set of principles for syntactic and semantic representation that allow the comparability of specific ontologies on time, and the exchange of time-related information that is expressed explicitly.
+    This document applies to both the representation of actual phenomena occurring in the real world (e.g. registrations in medical records) and to the description of concepts (e.g. medical knowledge bases).
+    This document is applicable to
+    a)    developers of medical information systems where there might be a need for explicit time-related concepts for internal organization (e.g. temporal data bases, temporal reasoning systems),
+    b)    information modellers or knowledge engineers building models for the systems mentioned in a),
+    c)    experts involved in the development of semantic standards on precise subdomains in health care where time-related information needs to be covered, (e.g. in the study of pathochronology, i.e. the discipline dealing with the time course of specific diseases), and
+    d)    developers of interchange formats for messages in which time-related information is embedded.
+    This document is not intended to be used directly for
+    —          representing what is true in time,
+    —          reasoning about time, or
+    —          representation of metrological time.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12381:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12611&cs=19F0F1539E6FB042D6EE63EF12EE079FA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 80000-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-80000-3,66099&cs=1D45B2CD658022FCE57D93BB6D374B877
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8601-1,66099&cs=15D345031F07F0F9F164214C0042F001A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8601-2,66099&cs=11C1D130C95F272388BF9413DACB53C6E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12381'

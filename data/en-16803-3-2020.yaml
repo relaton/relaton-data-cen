@@ -1,0 +1,147 @@
+---
+id: EN1680332020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space
+  type: title-intro
+- language: en
+  script: Latn
+  content: Use of GNSS-based positioning for road Intelligent Transport Systems (ITS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Assessment of security performances of GNSS-based positioning
+    terminals'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Space - Use of GNSS-based positioning for road Intelligent Transport Systems
+    (ITS) - Part 3: Assessment of security performances of GNSS-based positioning
+    terminals'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:40533,887985&cs=136474638C0FA7414E2A0ECF5C989F07D
+docidentifier:
+- content: EN 16803-3:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-06-15'
+- type: issued
+  at: '2020-09-23'
+- type: announced
+  at: '2020-12-31'
+- type: published
+  at: '2021-03-31'
+- type: obsoleted
+  at: '2021-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document shall be considered as a complementary standard to EN 16803-2
+    that is intended to assessment of the performances of a GBPT placed in real-life
+    or simulated road environments. This document is instead specifically targeting
+    security attacks such as interferences, jamming, meaconing or spoofing. This document
+    cannot be applied independently from EN 16803-2 that describes in details the
+    general methodology of the assessment procedure.\r\nThis document provides normative
+    information necessary to replay in the lab standardized scenarios specifically
+    dedicated to security tests applied to GNSS.\r\nDepending on the case (jamming
+    or spoofing), these scenarios are composed of data sets combining either real
+    life recorded SIS and jamming signals or simulated SIS and spoofing signals. The
+    reason for that will be explained in Clause 6.\r\nAlthough a high-level categorization
+    of GNSS attacks is given in Annex A, a comprehensive and detailed categorization
+    of possible GNSS attacks is out of the scope of this document.\r\nIt is not the
+    aim of this EN to standardize the record procedure neither to define the specific
+    requirements for the generation of the attack scenarios. The record procedure
+    itself and its quality framework for accredited GNSS-specialized laboratories
+    (Lab-A), with the detailed definition of standardized attack scenarios, will be
+    totally and precisely described in EN 16803-4 (under preparation). The list of
+    attack scenarios will have to be regularly updated considering the evolution of
+    GNSS technologies, emerging threats, and countermeasures.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16803-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16803-1,40533&cs=1C24AE497321842FA04F42004C63CD519
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16803-2:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:40532&cs=1CEE4F7F82CF9DDA60CD59B2D39E2D71C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:40533&cs=1ED133E894A6758003FCBB63B3D214676
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16803'
+    partnumber: '3'

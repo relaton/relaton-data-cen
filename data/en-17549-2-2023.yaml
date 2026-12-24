@@ -1,0 +1,136 @@
+---
+id: EN1754922023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building information modelling
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information structure based on EN ISO 16739 1 to exchange data templates
+    and data sheets for construction objects
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Configurable construction objects and requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Building information modelling - Information structure based on EN ISO
+    16739 1 to exchange data templates and data sheets for construction objects -
+    Part 2: Configurable construction objects and requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:70742,1991542&cs=1DB28233F047937A5BAF0865F21042508
+docidentifier:
+- content: EN 17549-2:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-02-27'
+- type: issued
+  at: '2023-05-03'
+- type: announced
+  at: '2023-08-31'
+- type: published
+  at: '2023-11-30'
+- type: obsoleted
+  at: '2023-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Information Modelling (BIM)
+      identifier:
+      - type: number
+        content: '442'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    The digital transformation of the construction industry includes also the digital transformation of the supply chaine of construction products. With EN ISO 16739-1 exists an open language to design, transfer and maintain construction models. The construction models (e.g. of a building) contain a digital twin of real-life products. The data of these products should be transported in a digital format on the way from the factory to the building owner.
+    This product data should be expressed also in an easy and open way. The creators of product data files should be able to do this manually or automatically, as they like it. The users of product data should be able to use it to:
+
+    •	Express their requirements related to products
+    •	Describe configurable products
+    •	Import product data easily in the BIM models at any stage of the project (design, construction, operation)
+    •	Export product data easily from the BIM models at any stage of the project (design, construction, operation)
+
+    These scenarios fit in the business models of manufacturers, planners, construction companies and facility managers.
+    The working group 4 of CEN-TC442 has published proposals for creating new work items in the sector of CEN regarding the storage and the transport of product data in the sector of building information modelling (BIM):
+
+    EN ISO 16739-1:2018: Industry Foundation Classes (IFC) for data sharing in the construction and facility management industries- Part 1: Data schema
+
+    EN ISO 12006-3: Building construction – Organization of information about construction works – Part 3: Framework for object-oriented information
+
+    prEN ISO 23386: Building information modelling and other digital processes used in Construction – Methodology to describe, author and maintain properties in interconnected dictionaries
+
+    prEN ISO 23387: Data templates for construction works entities, Part 1:  Objects, collections, and relationships defining the general structure of data templates
+
+    This standard defines a format to negotiate product data templates, express requirements and describe configurable products and therefore fills the missing link between the product data sources (e.g. catalogs) from the manufacturers and the BIM models of the designers, builders, and owners.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12006-3:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:66644&cs=1068F7A06358AE16A2C7F56B76163FD3E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:70742&cs=1894522976E0F173E2B3819ABDFFEE1C6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17549'
+    partnumber: '2'

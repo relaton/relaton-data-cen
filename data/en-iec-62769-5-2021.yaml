@@ -1,0 +1,122 @@
+---
+id: ENIEC6276952021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field Device Integration (FDI)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Information Model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field Device Integration (FDI) - Part 5: Information Model'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66966,1257871&cs=19972CA7E2B4997A2E444066D6AB143D8
+docidentifier:
+- content: EN IEC 62769-5:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-03-12'
+- type: issued
+  at: '2021-03-19'
+- type: announced
+  at: '2021-06-12'
+- type: published
+  at: '2021-12-12'
+- type: obsoleted
+  at: '2024-03-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 62769 defines the FDI Information Model. One of the main
+    tasks of the Information Model is to reflect the topology of the automation system.
+    Therefore, it represents the devices of the automation system as well as the connecting
+    communication networks including their properties, relationships, and the operations
+    that can be performed on them. The types in the AddressSpace of the FDI Server
+    constitute a catalogue, which is built from FDI Packages.\r\nThe fundamental types
+    for the FDI Information Model are well defined in OPC UA for Devices (IEC 62541-100).
+    The FDI Information Model specifies extensions for a few special cases and otherwise
+    explains how these types are used and how the contents are built from elements
+    of DevicePackages.\r\nThe overall FDI architecture is illustrated in Figure 1.
+    The architectural components that are within the scope of this document have been
+    highlighted in this illustration.\r\n\r\n[Figure 1 - FDI architecture diagram]"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62769-5:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51657&cs=1D5546B6245DF7CBF0AF8341D1B979C7D
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-5:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:75025&cs=1B6EA63E10BAA58C4033364EB496DEAF2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62769'
+    partnumber: '5'

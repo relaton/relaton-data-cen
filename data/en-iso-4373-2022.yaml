@@ -1,0 +1,127 @@
+---
+id: ENISO43732022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydrometry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Water level measuring devices (ISO 4373:2022)
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydrometry - Water level measuring devices (ISO 4373:2022)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69316,6299&cs=10383A821398F134CBE5FCD6F99C74836
+docidentifier:
+- content: EN ISO 4373:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-03-13'
+- type: issued
+  at: '2022-04-20'
+- type: announced
+  at: '2022-07-31'
+- type: published
+  at: '2022-10-31'
+- type: obsoleted
+  at: '2022-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Hydrometry
+      identifier:
+      - type: number
+        content: '318'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the functional requirements of instrumentation for measuring the level of water surface (stage), primarily for the purpose of determining flow rates.
+    This document is supplemented by Annex A, which provides guidance on the types of automatic water level measurement devices currently available and the measurement uncertainty associated with them. The manually operated measuring devices are described in Annex B.
+    This document is applicable to both contact and non-contact methods of measurement. The non-contact methods are not in direct material contact with the water surface but measure the height of the water level with ultrasonic or electromagnetic waves.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 4373:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:23395&cs=139B2AE6CC7ABFF4BA3CF5A47496A8835
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60079-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60079-10,69316&cs=16C07C0A79EE40823E5FDD37DFC0F7605
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60529
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60529,69316&cs=106C81159F7B587540BF83E6855C0FC26
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 772
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-772,69316&cs=16C1D8DBBA5DC3D198F588D8A65C25355
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.120.20
+    text: Flow in open channels
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '4373'

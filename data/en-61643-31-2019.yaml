@@ -1,0 +1,123 @@
+---
+id: EN61643312019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage surge protective devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 31: Requirements and test methods for SPDs for photovoltaic installations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage surge protective devices - Part 31: Requirements and test
+    methods for SPDs for photovoltaic installations'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62425,1258617&cs=196BCB1550BE17FBB31D43F0AB4FAC8DF
+docidentifier:
+- content: EN 61643-31:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-02-14'
+- type: issued
+  at: '2019-05-03'
+- type: announced
+  at: '2019-08-03'
+- type: published
+  at: '2019-11-03'
+- type: obsoleted
+  at: '2022-05-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Low voltage surge protective devices
+      identifier:
+      - type: number
+        content: 37A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61643-31:2018 is applicable to Surge Protective Devices (SPDs), intended for surge protection against indirect and direct effects of lightning or other transient overvoltages. These devices are designed to be connected to the DC side of photovoltaic installations rated up to 1 500 V DC. These devices contain at least one non-linear component and are intended to limit surge voltages and divert surge currents. Performance characteristics, safety requirements, standard methods for testing and ratings are established.  SPDs complying with this standard are exclusively dedicated to be installed on the DC side of photovoltaic generators and the DC side of inverters. SPDs for PV systems with energy storage (e.g. batteries, capacitor banks) are not covered. SPDs with separate input and output terminals that contain specific series impedance between these terminal(s) (so called two-port SPDs according to IEC 61643-11:2011) are not covered. SPDs compliant with this standard are designed to be permanently connected where connection and disconnection of fixed SPDs can only be done using a tool. This standard does not apply to portable SPDs
+
+    Keywords: photovoltaic installations,  lightning or other transient overvoltages
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50539-11:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58228&cs=1AD454F981FD29894270E7813F6432A69
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50539-11:2013/A1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57264&cs=1D30AC76D9FFB5959AD7E8AB109ABD27B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61643-31:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:82820&cs=1FFA42F798C47F84D3CE12EA7F9E70244
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.240'
+    text: Power transmission and distribution networks
+  - code: 29.240.10
+    text: Substations. Surge arresters
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61643'
+    partnumber: '31'

@@ -1,0 +1,149 @@
+---
+id: EN1660350042014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Space data links
+  type: title-main
+- language: en
+  script: Latn
+  content: Telecommand protocols, synchronization and channel coding
+  type: title-part
+- language: en
+  script: Latn
+  content: Space engineering - Space data links - Telecommand protocols, synchronization
+    and channel coding
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:40196,887985&cs=13B2B9F415A1BFDE94EF2FA9C1F84D6F4
+docidentifier:
+- content: EN 16603-50-04:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-04-25'
+- type: issued
+  at: '2014-09-24'
+- type: announced
+  at: '2014-12-31'
+- type: published
+  at: '2015-03-31'
+- type: obsoleted
+  at: '2015-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Standard specifies the data structures and protocols for a telecommand
+    space data link and the procedure for physical layer operation. \r\nUsually, the
+    source of data on a telecommand space data link is located on the ground and the
+    receiver is located in space. However, the Standard may also be used for space-to-space
+    telecommand data links.\r\nFurther provisions and guidance on the application
+    of this standard can be found, respectively, in the following documents:\r\n-\tThe
+    higher level standard ECSS-E-ST-50 'Communications', which defines the principle
+    characteristics of communication protocols and related services for all communication
+    layers relevant for space communication (physical- to application-layer), and
+    their basic relationship to each other. \r\n-\tThe handbook ECSS-E-HB-50 'Communications
+    guidelines', which provides information about specific implementation characteristics
+    of these protocols in order to support the choice of a certain communications
+    profile for the specific requirements of a space mission. \r\nUsers of this present
+    standard are invited to consult these documents before taking decisions on the
+    implementation of the present one.\r\nThis standard may be tailored for the specific
+    characteristics and constraints of a space project in conformance with ECSS-S-ST-00.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-50-26:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:73118&cs=16F769C47C82E1D4E39881996CDE8C031
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-50-25:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:73117&cs=10770D80EF83AAF444C1F34070B52FFF2
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-50-24:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:73116&cs=11DC1234F17ECB682C8862CE9F6ECC4F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:40196&cs=133C87574DD5800B87D1682B4DF291BEB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  - code: '49.090'
+    text: On-board equipment and instruments
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16603'
+    partnumber: '50:04'

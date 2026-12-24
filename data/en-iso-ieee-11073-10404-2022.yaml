@@ -1,0 +1,117 @@
+---
+id: ENISOIEEE11073104042022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Device interoperability
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10404: Personal health device communication -- Device specialization
+    -- Pulse oximeter (ISO/IEEE 11073-10404:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Device interoperability - Part 10404: Personal health
+    device communication -- Device specialization -- Pulse oximeter (ISO/IEEE 11073-10404:2022)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:75843,6232&cs=1B545D2AC7AF7B3789FAC9A4265186E10
+docidentifier:
+- content: EN ISO/IEEE 11073-10404:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-12-04'
+- type: issued
+  at: '2022-12-21'
+- type: announced
+  at: '2023-03-31'
+- type: published
+  at: '2023-06-30'
+- type: obsoleted
+  at: '2023-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Within the context of the ISO/IEEE 11073 family of standards for device
+    communication, this document establishes a normative definition of communication
+    between personal telehealth pulse oximetry devices and compute engines (e.g.,
+    cell phones, personal computers, personal health appliances, set top boxes) in
+    a manner that enables plug-and-play interoperability. It leverages appropriate
+    portions of existing standards including ISO/IEEE 11073 terminology, information
+    models, application profile standards, and transport standards. It specifies the
+    use of specific term codes, formats, and behaviors in telehealth environments
+    restricting optionality in base frameworks in favor of interoperability. This
+    document defines a common core of communication functionality for personal telehealth
+    pulse oximeters.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11073-10404:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:33764&cs=1DB8A17083C1697D6F9C32BDAB88F6DDE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11073'
+    partnumber: '10404'

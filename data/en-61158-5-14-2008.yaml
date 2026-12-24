@@ -1,0 +1,129 @@
+---
+id: EN611585142008
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-14: Application layer service definition -- Type 14 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 5-14:
+    Application layer service definition -- Type 14 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:54155,1257871&cs=136093C90D09D560AB27E3E251325987A
+docidentifier:
+- content: EN 61158-5-14:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-02-01'
+- type: issued
+  at: '2008-03-14'
+- type: announced
+  at: '2008-05-01'
+- type: published
+  at: '2008-11-01'
+- type: obsoleted
+  at: '2011-02-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: It provides user programs with a means to access the fieldbus communication
+    environment. In this respect, the FAL can be viewed as a 'window between corresponding
+    application programs.' This standard provides common elements for basic time-critical
+    and non-time-critical messaging communications between application programs in
+    an automation environment and material specific to Type 14 fieldbus. The term
+    'time-critical' is used to represent the presence of a time-window, within which
+    one or more specified actions are required to be completed with some defined level
+    of certainty. Failure to complete specified actions within the time window risks
+    failure of the applications requesting the actions, with attendant risk to equipment,
+    plant and possibly human life. It includes the following significant changes with
+    respect to the previous edition deletion of the former Type 6 fieldbus, and the
+    placeholder for a Type 5 fieldbus data-link layer, for lack of market relevance;
+    addition of new types of fieldbuses; division of this part into multiple parts
+    numbered.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47036&cs=1F1E7DDDA0BC2EF5AAE5C11A00032E22D
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-14:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44668&cs=1FD5F1BDD9A1C71BE4A74925D24CF1092
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '5:14'

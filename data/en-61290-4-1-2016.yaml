@@ -1,0 +1,128 @@
+---
+id: EN61290412016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical amplifiers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-1: Gain transient parameters -- Two-wavelength method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical amplifiers - Test methods - Part 4-1: Gain transient parameters
+    -- Two-wavelength method'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61307,1258127&cs=14B1A8929610B3E14BC77AE3ECEC837F9
+docidentifier:
+- content: EN 61290-4-1:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-10-31'
+- type: issued
+  at: '2016-12-23'
+- type: announced
+  at: '2017-01-31'
+- type: published
+  at: '2017-07-31'
+- type: obsoleted
+  at: '2019-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic systems and active devices
+      identifier:
+      - type: number
+        content: 86C
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 61290-4-1:2016 applies to optical amplifiers (OAs) using active fibres (optical fibre amplifiers (OFAs)) containing rare-earth dopants including erbium-doped fibre amplifiers (EDFAs) and optically amplified elementary sub-systems. These amplifiers are commercially available and widely deployed in service provider networks. The object of document is to provide the general background for OFA transients and related parameters, and to describe a standard test method for accurate and reliable measurement of the following transient parameters:
+
+    - channel addition or removal transient gain overshoot and transient net gain overshoot;
+
+    - channel addition or removal transient gain undershoot and transient net gain undershoot;
+
+    - channel addition or removal gain offset;
+
+    - channel addition or removal transient gain response time constant (settling time). This second edition cancels and replaces the first edition published in 2011. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - extended the applicability from only EDFAs to all OFAs;
+
+    - updated definitions for consistency with other documents in the IEC 61290-4 series.
+    Keywords: optical amplifiers (OAs), optical fibre amplifiers (OFAs), rare-earth dopants, erbium-doped fibre amplifiers
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61290-4-1:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42273&cs=1AB4B519EADAE6AA6A20453D83215553D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61291-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61291-1,61307&cs=11045FAAC27420AAD03C48F08184CC9EC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61290'
+    partnumber: '4:1'

@@ -1,0 +1,120 @@
+---
+id: ENISO1720142025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Noise from shooting ranges
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Calculation of projectile sound (ISO 17201-4:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Acoustics - Noise from shooting ranges - Part 4: Calculation of projectile
+    sound (ISO 17201-4:2025)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76006,6192&cs=1D57E7497C0AD172E74F6A1B0562C9652
+docidentifier:
+- content: EN ISO 17201-4:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-07-11'
+- type: issued
+  at: '2025-08-06'
+- type: announced
+  at: '2025-11-30'
+- type: published
+  at: '2026-02-28'
+- type: obsoleted
+  at: '2026-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Acoustics
+      identifier:
+      - type: number
+        content: '211'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies computational methods for determining the acoustical source level of projectile sound and its one-third octave band spectrum, expressed as the sound exposure level for nominal mid-band frequencies from 12,5 Hz to 10 kHz. It also specifies a method on how to use this source level to calculate the sound exposure level at a receiver position.
+    Results obtained with this document can be used as a basis for assessment of projectile sound from shooting ranges. Additionally, the data can be used to determine sound emission or immission from different types of ammunition and weapons. The prediction methods are applicable to outdoor conditions and straight projectile trajectories. Two computational methods are given to determine the acoustical source level: one for streamlined projectile shapes and one for non-streamlined shapes, such as pellets.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17201-4:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:9809&cs=1D86CE323FE405F5E079992176ADA2475
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 80000-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-80000-8,76006&cs=1C8877D04FB653B2C9B926A663475572A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: '95.020'
+    text: Military in general
+  - code: 97.220.10
+    text: Sports facilities
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17201'
+    partnumber: '4'

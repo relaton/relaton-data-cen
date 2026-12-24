@@ -1,0 +1,147 @@
+---
+id: EN1660350132014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interface and communication protocol for MIL-STD-1553B data bus onboard
+    spacecraft
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Interface and communication protocol for MIL-STD-1553B
+    data bus onboard spacecraft
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:40204,887985&cs=19EC937A9C593FDA7EF73266C785093CF
+docidentifier:
+- content: EN 16603-50-13:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-03-01'
+- type: issued
+  at: '2014-09-10'
+- type: announced
+  at: '2014-12-31'
+- type: published
+  at: '2015-03-31'
+- type: obsoleted
+  at: '2015-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "Using standard communication protocols for spacecraft communication links
+    can provide interface compatibility between communication devices and components.
+    Thus, it can improve the design and development process as well as integration
+    and test activities at all levels,\rand provide the potential of reusability across
+    projects.\rThe aim of this space engineering standard is to define the interface
+    services and to specify their corresponding bus protocol elements for spacecraft
+    using the MIL-STD-1553B data bus. It also aims at defining requirements for harmonisation
+    of physical interface and usage of \rthe MIL-STD-1553B data link layer features.\rAnother
+    goal of this standard is to facilitate the bus profiling task by proposing a message
+    scheduling scheme to the mission system architects. Such framework helps to homogenise
+    the allocation and control of communication resources across a single project
+    or spacecraft mission.\rThe scope of this standard is as follows:\r•\tIt details
+    the usage of the MIL-STD-1553B.\r•\tIt covers the communication protocols, services
+    and functions needed for exchange of information over MIL-STD-1553B data bus.\r•\tIt
+    is limited to necessary and sufficient requirements to ensure compatibility for
+    communication through MIL-STD-1553B data bus for communication devices onboard
+    a spacecraft and across projects.\r•\tIt covers a wide spectrum of mission needs.\r•\tIt
+    does not modify requirements that are under the scope of MIL-STD-1553B.\r•\tIt
+    covers recommendation for verification and test of communication devices communicating
+    through a MIL-STD-1553 data bus.\rThis Standard provides a comprehensive set of
+    requirements for all communication devices and components onboard a spacecraft,
+    which\rare connected to a single (redundant) data bus according to MIL-STD-1553B.\rAlthough
+    the standard focuses on the specification of single-bus architecture, questions
+    related to multiple-bus-architectures or the use of repeaters for separable busses
+    (for launchers) are also addressed.\rThis Standard aims at specifying requirements
+    that are technically feasible, correct, consistent and compliant with the needs
+    and overall technological approach and industrial policies of the participating
+    Agencies and Industry. \rThis standard may be tailored for the specific characteristic
+    and constrains of a space project in conformance with ECSS-S-ST-00.\r\r"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16601-00-01
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16601-00-01,40204&cs=12B08F51F8DE1C49F52DC56A74F43B775
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: MIL-STD-1553
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:MIL-STD-1553,40204&cs=17CC5E5E628E8A9EAC8A2E90FF5766DFA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:40204&cs=1CB32D0766CA92C4BA79E34477542F2F4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16603'
+    partnumber: '50:13'

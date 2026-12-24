@@ -1,0 +1,126 @@
+---
+id: EN6254172015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Profiles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 7: Profiles'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:47512,1257871&cs=1A0254B6779ED4B59FAF34B39F8006187
+docidentifier:
+- content: EN 62541-7:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-04-29'
+- type: issued
+  at: '2015-05-15'
+- type: announced
+  at: '2015-07-29'
+- type: published
+  at: '2016-01-29'
+- type: obsoleted
+  at: '2018-04-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62541-7:2015 describes the OPC Unified Architecture (OPC UA) Profiles. The Profiles in this document are used to segregate features with regard to testing of OPC UA products and the nature of the testing (tool based or lab based). This includes the testing performed by the OPC Foundation provided OPC UA CTT (a self-test tool) and by the OPC Foundation provided Independent certification test labs. It is also defining functionality that can only be tested in an a lab and defining the grouping of functionality that is to be used when testing OPC UA products either in a lab or using automated tools. This second edition cancels and replaces the first edition published in 2012 and constitutes a technical revision. It includes the following changes:
+
+    - Added a large number of new Facets to cover additional functional areas of OPC UA. Most significantly:
+
+    - Facets for Historical Access;
+
+    - Facets for Aggregates;
+
+    - Facets for HTTPs;
+
+    - New Security Facets;
+
+    - New User Token Facet that supports anonymous access;
+
+    - Best Practice Facets as well as New Security Policy for asymmetric key length > 2048.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-7:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44352&cs=1370CF1D052E6039136B7A4FA59B79F71
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-7:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67652&cs=1D98B77BFCA8362A0317994322BCF0585
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '7'

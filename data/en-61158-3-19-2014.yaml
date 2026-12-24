@@ -1,0 +1,129 @@
+---
+id: EN611583192014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-19: Data-link layer service definition -- Type 19 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 3-19:
+    Data-link layer service definition -- Type 19 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:59092,1257871&cs=1DBA5D161866E3BE29CADD4162D4AC4E6
+docidentifier:
+- content: EN 61158-3-19:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-09-17'
+- type: issued
+  at: '2014-10-17'
+- type: announced
+  at: '2014-12-17'
+- type: published
+  at: '2015-06-17'
+- type: obsoleted
+  at: '2017-09-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61158-3-19:2014 defines the services provided to the Type 19 fieldbus application layer at the boundary between the application and data-link layers of the fieldbus reference model and systems management at the boundary between the data-link layer and systems management of the fieldbus reference model. This third edition cancels and replaces the second edition published in 2010. It constitutes a technical revision. The main changes are:
+
+    - introducing connections based on a producer-consumer model;
+
+    - introducing additional mechanisms to realize features such as timestamping and oversampling;
+
+    - improving the hotplug and redundancy features;
+
+    - improving the phase switching and the error handling;
+
+    - editorial improvements.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-3-19:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43880&cs=147EBA2F87B51B0F7ECA1ED88DF9AA0FE
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-3-19:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69576&cs=1095233EA3F837F202F23CCDAF71DDA96
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '3:19'

@@ -1,0 +1,119 @@
+---
+id: ENISO131632019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Lead-210
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method using liquid scintillation counting (ISO 13163:2013)
+  type: title-part
+- language: en
+  script: Latn
+  content: Water quality - Lead-210 - Test method using liquid scintillation counting
+    (ISO 13163:2013)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67976,6211&cs=1E2B8912FD985B93498058A0DE9377974
+docidentifier:
+- content: EN ISO 13163:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-04-08'
+- type: issued
+  at: '2019-06-05'
+- type: announced
+  at: '2019-09-30'
+- type: published
+  at: '2019-12-31'
+- type: obsoleted
+  at: '2019-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Water analysis
+      identifier:
+      - type: number
+        content: '230'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 13163 specifies the determination of lead-210 (210Pb) activity concentration in samples of all types of water using liquid scintillation counting (LSC). For raw and drinking water, the sample should be degassed in order to minimize the ingrowth of 210Pb from radon-222 (222Rn).
+    Using currently available liquid scintillation counters, this test method can measure the 210Pb activity concentrations in the range of less than 20 mBq⋅l-1 to 50 mBq⋅l-1. These values can be achieved with a counting time between 180 min and 720 min for a sample volume from 0,5 l to 1,5 l.
+    Higher 210Pb activity concentrations can be measured by either diluting the sample or using smaller sample aliquots or both.
+    It is the laboratory's responsibility to ensure the suitability of this test method for the water samples tested.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13163:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:71941&cs=1E0F6F47DA42756810918907F63E234E4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:67976&cs=18CDA58A91FF176EA02362686D04FD65C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13163'

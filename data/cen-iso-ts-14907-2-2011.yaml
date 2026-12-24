@@ -1,0 +1,131 @@
+---
+id: CENISOTS1490722011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test procedures for user and fixed equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Conformance test for the onboard unit application interface (ISO/TS
+    14907-2:2011)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic fee collection - Test procedures for user and fixed equipment
+    - Part 2: Conformance test for the onboard unit application interface (ISO/TS
+    14907-2:2011)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:35838,6259&cs=1B7A736663761AD7E85B65FF8117BE7EA
+docidentifier:
+- content: CEN ISO/TS 14907-2:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-10-31'
+- type: issued
+  at: '2011-11-01'
+- type: announced
+  at: '2012-02-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO/TS 14907-2:2011 describes tests that verify on-board unit (OBU) conformance
+    of implementations of functions and data structures, as defined in the implementation
+    conformance statement based on ISO 14906:2011, for electronic fee collection (EFC)
+    applications. After the tests of isolated data items and functions, an example
+    is given for testing of a complete EFC transaction.\r\nISO/TS 14907-2:2011 comprises
+    definitions of OBU conformance assessment tests of\r\nbasic dedicated short-range
+    communication (DSRC) L7 functionality, \r\nEFC application functions, \r\nEFC
+    attributes (i.e. EFC application information), \r\nthe addressing procedures of
+    EFC attributes and (hardware) components [e.g. integrated circuit cards (ICC)
+    and man-machine interfaces (MMI)], \r\nthe EFC transaction model, which defines
+    the common elements and steps of any EFC transaction, and \r\nthe behaviour of
+    the interface so as to support interoperability on an EFC-DSRC application interface
+    level. \r\nIt also defines tests that\r\nassess OBU capabilities, \r\nassess OBU
+    behaviour, \r\nserve as a guide for OBU conformance evaluation and type approval,
+    \r\nachieve comparability between the results of the corresponding tests applied
+    in different places at different times, and \r\nfacilitate communications between
+    parties. \r\nIt is outside the scope of ISO/TS 14907-2:2011 to define tests that
+    assess\r\nperformance, \r\nrobustness, and \r\nreliability of an implementation. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 14907-2:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14057&cs=184E5B35E2666E480B4591F07EC17F0F3
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 14907-2:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61358&cs=1469401ED286939BBA6158EE201CF9755
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14907'
+    partnumber: '2'

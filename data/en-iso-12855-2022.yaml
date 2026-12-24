@@ -1,0 +1,129 @@
+---
+id: ENISO128552022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information exchange between service provision and toll charging (ISO 12855:2022)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Information exchange between service provision
+    and toll charging (ISO 12855:2022)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69165,6259&cs=15CA335A69321DA368497B6149287595A
+docidentifier:
+- content: EN ISO 12855:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-02-22'
+- type: issued
+  at: '2022-05-04'
+- type: announced
+  at: '2022-08-31'
+- type: published
+  at: '2022-11-30'
+- type: obsoleted
+  at: '2022-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies:
+    —    the interfaces between electronic fee collection (EFC) back-office systems for vehicle-related transport services, e.g. road user charging, parking and access control;
+    —    an exchange of information between the back end system of the two roles of service provision and toll charging, e.g.:
+    —    charging-related data (toll declarations, billing details),
+    —    administrative data, and
+    —    confirmation data;
+    —    transfer mechanisms and supporting functions;
+    —    information objects, data syntax and semantics.
+    This document is applicable for any vehicle-related toll service and any technology used for charging.
+    The data types and associated coding related to the data elements described in Clause 6 are defined in Annex A, using the abstract syntax notation one (ASN.1) according to ISO/IEC 8824‑1.
+    This document specifies basic protocol mechanisms over which implementations can specify and perform complex transfers (transactions).
+    This document does not specify, amongst others:
+    —    any communication between toll charger (TC) or toll service provider (TSP) with any other involved party;
+    —    any communication between elements of the TC and the TSP that is not part of the back-office communication;
+    —    interfaces for EFC systems for public transport;
+    —    any complex transfers (transactions), i.e. sequences of inter-related application data units (ADUs) that can possibly involve several application protocol data unit (APDU) exchanges;
+    —    processes regarding payments and exchanges of fiscal, commercial or legal accounting documents; and
+    —    definitions of service communication channels, protocols and service primitives to transfer the APDUs.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12855:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40393&cs=12CBB0A7779A6867126A12D8392419EFA
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12855:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:78998&cs=1C301F66C85BE6C119A427365345AE03F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12855'

@@ -1,0 +1,113 @@
+---
+id: EN550172011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of measurement of the suppression characteristics of passive EMC
+    filtering devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement of the suppression characteristics of passive EMC
+    filtering devices
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:48988,1258289&cs=1DB74DB335E3D1A1FA4D924360A0956F2
+docidentifier:
+- content: EN 55017:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-07-15'
+- type: issued
+  at: '2011-09-30'
+- type: announced
+  at: '2011-10-15'
+- type: published
+  at: '2012-04-15'
+- type: obsoleted
+  at: '2014-07-15'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: CISPR 17:2011 specifies methods to measure the radio interference suppression
+    characteristics of passive EMC filtering devices used in power and signal lines,
+    and in other circuits. The defined methods may also be applied to combinations
+    of over-voltage protection devices and EMC filtering devices. The measurement
+    method covers the frequency range from 9 kHz to several GHz depending on the device
+    and test circuit. The standard describes procedures for laboratory tests (type
+    tests) as well as factory tests. The suppression characteristics of EMC filters
+    and components used for the suppression of EM disturbances, are a function of
+    numerous variables such as impedance of the circuits to which they connect, operating
+    voltage and current, and ambient temperature. This standard specifies uniform
+    test methods that will enable comparison of filtering and suppression characteristics
+    determined by test laboratories or specified by manufacturers. Measurement procedures
+    are provided for unbiased and bias conditions. Measurements under bias conditions
+    are performed to determine potential non-linear behaviour of the EMC filtering
+    devices such as saturation effects in inductors with magnetic cores. This testing
+    serves to show the usability in a specific application (such as frequency converters
+    that produce high amplitudes of common mode pulse current and thus may drive inductors
+    into saturation). Measurement under bias conditions may be omitted if the non-linear
+    behaviour can be determined by other methods (e.g. separate saturation measurement
+    of the inductors used). The first edition of CISPR 17 (1981) prescribed the measurement
+    methods of insertion loss mainly for power-line filters. Today, however, many
+    types of sophisticated EMC filters and suppression components can be found in
+    various electronic devices. Those filters need to be characterized using standardized
+    measurement methods. New methods for measurement of impedance and S-parameters
+    for such EMI devices are included in this second edition.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '55017'

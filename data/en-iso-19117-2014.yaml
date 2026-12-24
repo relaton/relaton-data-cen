@@ -1,0 +1,113 @@
+---
+id: ENISO191172014
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Portrayal (ISO 19117:2012)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Portrayal (ISO 19117:2012)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:34349,6268&cs=1A58DAE0BD9B34E1273231CF48747D6BF
+docidentifier:
+- content: EN ISO 19117:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-03-13'
+- type: issued
+  at: '2014-03-26'
+- type: announced
+  at: '2014-06-30'
+- type: published
+  at: '2014-09-30'
+- type: obsoleted
+  at: '2014-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 19117:2012 specifies a conceptual schema for describing symbols, portrayal
+    functions that map geospatial features to symbols, and the collection of symbols
+    and portrayal functions into portrayal catalogues. This conceptual schema can
+    be used in the design of portrayal systems. It allows feature data to be separate
+    from portrayal data, permitting data to be portrayed in a dataset independent
+    manner.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19117:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:26159&cs=1ABDE7A74F15F217847CABDA3744BD906
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:34349&cs=1EC1C807AB0D2EEFBDFB232C3F442E51E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19117'

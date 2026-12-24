@@ -1,0 +1,139 @@
+---
+id: ENIEC62148212021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic active components and devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Package and interface standards
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 21: Design guidelines of electrical interface of PIC packages using
+    silicon fine-pitch ball grid array (S-FBGA) and silicon fine-pitch land grid array
+    (S-FLGA)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic active components and devices - Package and interface standards
+    - Part 21: Design guidelines of electrical interface of PIC packages using silicon
+    fine-pitch ball grid array (S-FBGA) and silicon fine-pitch land grid array (S-FLGA)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71812,1258127&cs=1A33E282892040E73D8C97F493204C93D
+docidentifier:
+- content: EN IEC 62148-21:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-05-27'
+- type: issued
+  at: '2021-06-04'
+- type: announced
+  at: '2021-08-27'
+- type: published
+  at: '2022-02-27'
+- type: obsoleted
+  at: '2024-05-27'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic systems and active devices
+      identifier:
+      - type: number
+        content: 86C
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62148-21:2021 is available as IEC 62148-21:2021 RLV which contains
+    the International Standard and its Redline version, showing all changes of the
+    technical content compared to the previous edition.IEC 62148-21: 2021 covers the
+    design guidelines of the electrical interface for photonic integrated circuit
+    (PIC) packages using silicon fine-pitch ball grid array (S-FBGA) and silicon fine-pitch
+    land grid array (S-FLGA). In this document, the electrical interface for the S-FBGA
+    package is informative. The purpose of this document is to specify adequately
+    the electrical interface of PIC packages composed of optical transmitters and
+    receivers that enable mechanical and electrical interchangeability of PIC packages.
+    This second edition cancels and replaces the first edition published in 2019.
+    This edition constitutes a technical revision. This edition includes the following
+    significant technical change with respect to the previous edition: specification
+    of an electric guard band area around the optical terminal area, so as to allow
+    applications with electric signals at higher symbol rates (e.g. 50 Gbaud and 100
+    Gbaud).'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62148-21:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:65444&cs=11716FDD6AA445E8B30448610A0FFFB9A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-731,71812&cs=1932F29B64DDFD29ABA9FA2266E18A0ED
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TR 61931
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTR-SPACE-61931,71812&cs=1078B6A94C14610A7835AD4DE834BC322
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62148'
+    partnumber: '21'

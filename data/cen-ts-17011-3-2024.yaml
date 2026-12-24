@@ -1,0 +1,151 @@
+---
+id: CENTS1701132024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic Public Procurement
+  type: title-intro
+- language: en
+  script: Latn
+  content: Architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Customisation Guideline'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic Public Procurement - Architecture - Part 3: Customisation Guideline'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77676,1976650&cs=1F5EF692A8FD108EA23DA263F3263C551
+docidentifier:
+- content: CEN/TS 17011-3:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-09-16'
+- type: issued
+  at: '2024-12-18'
+- type: announced
+  at: '2025-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronic Public Procurement
+      identifier:
+      - type: number
+        content: '440'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document describes:
+    -	the rationale for building customisation supporting business cases that are specific to their business environment while maintaining organisational and semantic interoperability with the TC 440 specifications;
+    -	the difference between Usage specification and Extension specification;
+    -	a methodology on how to define customisations on:
+    -	BII Transaction specification,
+    -	Business rules,
+    -	Code lists;
+    -	how to claim compliance or conformance to a customisation of a TC 440 specification;
+    -	the connection to the eProcurement Ontology project.
+    This specification does not describe the detailed process of building an extension.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17015 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-17015-SPACE-series,77676&cs=16182448C4625E0316EF80DD9899B3AFE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17015-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-17015-2,77676&cs=189B207910FB0D8191045735FAF349A1A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17016 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-17016-SPACE-series,77676&cs=1D184043D6576A95BA0FC7820506B2CE2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17016-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-17016-2,77676&cs=1E5873086BC6B3A9DDF892D296863D855
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 17017-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:prEN-SPACE-17017-2,77676&cs=162AF8FD39FA190FDF6DD29D21D04CD23
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:77676&cs=16DE0801930BFB4A3B809C285509047DC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17011'
+    partnumber: '3'

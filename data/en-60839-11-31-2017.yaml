@@ -1,0 +1,300 @@
+---
+id: EN6083911312017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm and electronic security systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 11-31: Electronic access control systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Core interoperability protocol based on Web services
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm and electronic security systems - Part 11-31: Electronic access
+    control systems - Core interoperability protocol based on Web services'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61121,1257171&cs=1A746E147FC11E16FF65B2AD61D5819AB
+docidentifier:
+- content: EN 60839-11-31:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-12-29'
+- type: issued
+  at: '2017-03-17'
+- type: announced
+  at: '2017-03-29'
+- type: published
+  at: '2017-09-29'
+- type: obsoleted
+  at: '2019-12-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Alarm systems
+      identifier:
+      - type: number
+        content: '79'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 60839-11-31:2016 defines procedures for communication between network clients and devices. This series of interoperability standards makes it possible to build an alarm and electronic security system with clients and devices from different manufacturers using common and well defined interfaces. The functions defined in this document covers discovery, device management and event framework. Supplementary dedicated services are defined in separate documents. The management and control interfaces defined in this document are described as Web services. This document also contains full XML schema and Web Service Description Language (WSDL) definitions. In order to offer full plug-and-play interoperability, this document defines procedures for device discovery. The device discovery mechanisms in this document are based on the WS-Discovery specification with extensions.
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62676-2-3:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51564&cs=126DC7CE872DEC9FAF96F90CAA448F7DD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE 1003.1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-1003.1,61121&cs=1FDB54AE815A160309C586132F82D6BF2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE 802.11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-802.11,61121&cs=12BECD85032DEA681A4EBFC7822D90E43
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE 802.1X
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-802.1X,61121&cs=17909F19525DE5B2066C63C8DCD29B91D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2131
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2131,61121&cs=15FC06FA90278659737253A3C164EAA60
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2136
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2136,61121&cs=16294FAD8E814C2F92D00D17D8FB2C878
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2246
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2246,61121&cs=1F0952556BF03E5C8867A5A20C0562395
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2617
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2617,61121&cs=1C6B2AD6A5ED8A6DA842A8CBA9B04FB9F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2986
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2986,61121&cs=16D4655D9C7E684A40891AB9662697F4C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 3268
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-3268,61121&cs=1C2DDFFEEE22E4330CB41009A3306BB74
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 3315
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-3315,61121&cs=159AF005BC5C2B5354913414AF862AF85
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 3927
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-3927,61121&cs=1C507D9F380E408E0A66DF690F8FC50DC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4122
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4122,61121&cs=1436DB1682B0477DED7EADE38E6949429
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4514
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4514,61121&cs=10009CC41F882F1C42222C87FFF07423E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4702
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4702,61121&cs=1EB8F5F991255B76787D7907DBE060DF6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4862
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4862,61121&cs=1B17E11231F7E273FE72B3E7E10C3DDF3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 952
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-952,61121&cs=1E9B005BB559C0F969E18C8CB2EB6F99D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-2,61121&cs=15137050C936E521B27488FE102033841
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-3,61121&cs=1738E84A64D06E3A06F49F77CC07CDB59
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-4,61121&cs=12C6805F802F848E1820CF4579218DA56
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-1,61121&cs=125C333386101887CFE266614737543E9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 4861
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-4861,61121&cs=1C93F071C56A53BD3F50CFAE45745BC0A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C SOAP Part 1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-SOAP-SPACE-Part-SPACE-1,61121&cs=148C178C71BC06E669726650C686260CC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C SOAP-MTOM
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-SOAP-MTOM,61121&cs=154CB2F64B07B39C8783DB657902F8821
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C WS-Adressing
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-WS-Adressing,61121&cs=17DE34BBAE59A0BFEECF504F79C4D2C5A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60839'
+    partnumber: '11:31'

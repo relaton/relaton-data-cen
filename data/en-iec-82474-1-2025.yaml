@@ -1,0 +1,164 @@
+---
+id: ENIEC8247412025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Material declaration
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Material declaration - Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74659,1258637&cs=1CE5B0D235699C2CCA05926AFF1950E0B
+docidentifier:
+- content: EN IEC 82474-1:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-06-27'
+- type: issued
+  at: '2025-07-04'
+- type: announced
+  at: '2026-01-31'
+- type: published
+  at: '2026-07-31'
+- type: obsoleted
+  at: '2028-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Environment
+      identifier:
+      - type: number
+        content: 111X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 82474-1:2025 specifies the requirements and guidance for the content, format and exchange relating to material declarations for products.
+
+    The main intended use of this document is to provide data up and down the supply chain that:
+
+    - allows organizations to assess products against material and substance requirements,
+
+    - allows organizations to assess process chemical substances used in manufacturing and other stages of the product life,
+
+    - allows organizations to use this information in their activities related to environmentally conscious design process and across all product life cycle stages,
+
+    - allows organisations to obtain information about material efficiency and circularity of their products.
+
+    This document specifies mandatory declaration requirements and also provides optional declaration requirements.
+
+    This document does not suggest any specific software solution to capture material declaration data in the supply chain. However, it provides a data format used to transfer information within the supply chain. Organizations can determine the most appropriate method to capture material declaration data without compromising data utility and quality. This document is intended to allow declaration based on engineering judgement, responder (supplier) material declarations, and/or sampling and testing.
+
+    This document has the status of a horizontal publication in accordance with IEC Guide 123.
+
+    This edition includes the following technical changes with respect to IEC 62474:2018 (edition 2):
+
+    a) Definitions were sharpened to fulfil needs from sectors other than electrical and electronic products and systems and new terms have been added that support new topics introduced such as webservice methods, material efficiency and circularity, and new reference list types.
+
+    b) A new subclause (4.6) covering process chemical declaration was included. This subclause covers requirements related to the information required about process chemical substances, the applicable processes where they are used, and the respective product life cycle phase(s).
+
+    c) A new clause (8) covering web services on material declaration was included. This clause covers requirements related to topics such as machine-machine communication, authentication service, and data representation.
+
+    d) Requirements and guidance for the development of reference lists such as query list (QL), and application/exemption lists (AL/EL) were included.
+
+    This document has been given the status of a horizontal document in accordance with ISO/IEC Directives, Part 1. It is published as a double logo standard,
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/ISO 82474 SDB
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FISO-SPACE-82474-SPACE-SDB,74659&cs=1CCE4A2A9C6FA2F234178CD2715FD879A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: OASIS v. 1.2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:OASIS-SPACE-v.-SPACE-1.2,74659&cs=1272CE84D2355ACB265F6D584909936B0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C XML
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-XML,74659&cs=1891F747DAD70021F70803BA620321017
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C webservice
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-webservice,74659&cs=174740EA1ECFAE026F06DCCAB4B5E8381
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: WSDL
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:WSDL,74659&cs=1E6C158A92D5399FD40011FE0EA55F206
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  - code: 13.020.01
+    text: Environment and environmental protection in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '82474'
+    partnumber: '1'

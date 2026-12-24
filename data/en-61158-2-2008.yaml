@@ -1,0 +1,135 @@
+---
+id: EN6115822008
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Physical layer specification and service definition'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 2:
+    Physical layer specification and service definition'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:54523,1257871&cs=11BD5009FF1472989CD94FEA19AE662E0
+docidentifier:
+- content: EN 61158-2:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-02-01'
+- type: issued
+  at: '2008-02-20'
+- type: announced
+  at: '2008-05-01'
+- type: published
+  at: '2008-11-01'
+- type: obsoleted
+  at: '2011-02-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: It specifies the requirements for fieldbus component parts. It also specifies
+    the media and network configuration requirements necessary to ensure agreed levels
+    of data integrity before data-link Layer error checking and interoperability between
+    devices at the physical layer. The fieldbus physical layer conforms to layer 1
+    of the OSI 7-layer model as defined by ISO 7498 with the exception that, for some
+    types, frame delimiters are in the physical layer while for other types they are
+    in the data-link Layer. It includes the following significant technical changes
+    with respect to the previous edition deletion of the former Type 6 fieldbus for
+    lack of market relevance; addition of new fieldbus types; generalization of the
+    seldom-used Type 1 radio to a more useful form.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-2:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47522&cs=16AE4B26C1F2341D395DFA1C23C050C63
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61491:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48639&cs=1FC24B35D6F3F5466E8BFE1AC25631F27
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46887&cs=14F589F6705FEB6915F6237251423309B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '2'

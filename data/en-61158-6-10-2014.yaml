@@ -1,0 +1,159 @@
+---
+id: EN611586102014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6-10: Application layer protocol specification -- Type 10 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 6-10:
+    Application layer protocol specification -- Type 10 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:59134,1257871&cs=120FD8CF46AACFFEE4109FDE8D2581A9A
+docidentifier:
+- content: EN 61158-6-10:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-09-23'
+- type: issued
+  at: '2014-10-24'
+- type: announced
+  at: '2014-12-23'
+- type: published
+  at: '2015-06-23'
+- type: obsoleted
+  at: '2017-09-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61158-6-10:2014 defines the protocol provided to define the wire-representation of the service primitives defined in IEC 61158-5-10, and define the externally visible behavior associated with their transfer. This standard specifies the protocol of the Type 10 fieldbus application layer, in conformance with the OSI Basic Reference Model (ISO/IEC 7498-1) and the OSI application layer structure (ISO/IEC 9545). This third edition cancels and replaces the second edition published in 2010 and constitutes a technical revision. The main changes are:
+
+    - Change from MRP integration to MRP reference;
+
+    - Integration of dynamic frame packing;
+
+    - Integration of peer to peer fragmentation;
+
+    - Integration of fast forwarding;
+
+    - Integration of shared RT_CLASS_3 ARs;
+
+    - Integration of vendor specific blocks for the connect;
+
+    - Integration of generic POF diagnosis;
+
+    - Integration of autoconfiguration;
+
+    - Integration of seamless media redundancy MRPD;
+
+    - Integration of the System redundancy basic functionality;
+
+    - Integration of the Configure in run basic functionality;
+
+    - Integration of multiple interface support;
+
+    - Integration of port statistic for error tracking;
+
+    - Integration of controller to controller communication basic functionality;
+
+    - Optimization of RT_CLASS_3 startup and forwarding;
+
+    - Optimization of isochronuos startup;
+
+    - Optimization of the startup time from power down;
+
+    - Removal of MRRT;
+
+    - Removal of distributed automation;
+
+    - Update of the LLDP-EXT-MIB.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-10:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50908&cs=1D891441AB40D7FA09527218ACF9D33F6
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-6-10:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64475&cs=124691C483755B0F7282A066883141E0D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '6:10'

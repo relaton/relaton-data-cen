@@ -1,0 +1,167 @@
+---
+id: ENISO131622021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Carbon 14
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method using liquid scintillation counting (ISO 13162:2021)
+  type: title-part
+- language: en
+  script: Latn
+  content: Water quality - Carbon 14 - Test method using liquid scintillation counting
+    (ISO 13162:2021)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67238,6211&cs=1E7ECE78610EF8198A2C273735AD2BD2A
+docidentifier:
+- content: EN ISO 13162:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-05-13'
+- type: issued
+  at: '2021-06-16'
+- type: announced
+  at: '2021-09-30'
+- type: published
+  at: '2021-12-31'
+- type: obsoleted
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Water analysis
+      identifier:
+      - type: number
+        content: '230'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies a method for the measurement of 14C activity concentration in all types of water samples by liquid scintillation counting (LSC) either directly on the test sample or following a chemical separation.
+    The method is applicable to test samples of supply/drinking water, rainwater, surface and ground water, marine water, as well as cooling water, industrial water, domestic, and industrial wastewater.
+    The detection limit depends on the sample volume, the instrument used, the sample counting time, the background count rate, the detection efficiency and the chemical recovery. The method described in this document, using currently available liquid scintillation counters and suitable technical conditions, has a detection limit as low as 1 Bq∙l−1, which is lower than the WHO criteria for safe consumption of drinking water (100 Bq·l-1). 14C activity concentrations can be measured up to 106 Bq∙l-1 without any sample dilution.
+    It is the user’s responsibility to ensure the validity of this test method for the water samples tested.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13162:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41076&cs=1C9C9058BB16C954D38145EE402801110
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11929-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11929-1,67238&cs=1F906949AC45D26F8EC9182495A63FDDB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19361
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19361,67238&cs=1E35F0C74315323D5E942C5E69072EAF7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 5667-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-5667-1,67238&cs=177B9D02AC296053FDF2BE7992E6EC00A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 5667-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-5667-10,67238&cs=1E766888C163CFCCA8E61C09DFAA67E3A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 5667-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-5667-3,67238&cs=1DB1B5F97402F11336709829511312D71
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 80000-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-80000-10,67238&cs=1A38EB5D91AB5EA11076C11B99FA28ADD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 17025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-17025,67238&cs=1E665612B74C42B413FC83F9DAEE9E35A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13162'

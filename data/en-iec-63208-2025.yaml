@@ -1,0 +1,220 @@
+---
+id: ENIEC632082025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear and their assemblies
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear and their assemblies - Security
+    requirements
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:79511,1929966&cs=12ECFDFD483EC7F3477A2BB78D317DE3A
+docidentifier:
+- content: EN IEC 63208:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-09-26'
+- type: issued
+  at: '2025-10-03'
+- type: announced
+  at: '2026-04-30'
+- type: published
+  at: '2026-10-31'
+- type: obsoleted
+  at: '2028-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Switchgear and controlgear and their assemblies for low voltage
+      identifier:
+      - type: number
+        content: '121'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63208:2025 This document applies to the main functions of switchgear and controlgear and their assemblies, called equipment, in the context of operational technology (OT 3.1.34). It is applicable to equipment with wired or wireless data communication means and their physical accessibility, within their limits of environmental conditions. It is intended to achieve the appropriate physical and cybersecurity mitigation against vulnerabilities to security threats.
+
+    This document provides requirements on the appropriate:
+
+    – security risk assessment to be developed including the attack levels, the typical threats, the impact assessment and the relationship with safety;
+
+    – levels of exposure of the communication interface and the determination of the equipment security level;
+
+    – assessment of the exposure level of the communication interfaces;
+
+    – assignment of the required security measures for the equipment;
+
+    – countermeasures for the physical access and the environment derived from ISO/IEC 27001;
+
+    – countermeasures referring to IEC 62443-4-2 with their criteria of applicability;
+
+    – user instructions for installation, operation and maintenance;
+
+    – conformance verification and testing, and – security protection profiles by family of equipment (Annex E to Annex I).
+
+    In particular, it focuses on potential vulnerabilities to threats resulting in:
+
+    – unintended operation, which can lead to hazardous situations;
+
+    – unavailability of the protective functions (overcurrent, earth fault, etc.);
+
+    – other degradation of main function.
+
+    It also provides guidance on the cybersecurity management with the:
+
+    – roles and responsibilities (Table 4);
+
+    – typical architectures (Annex A);
+
+    – use cases (Annex B);
+
+    – development methods (Annex C);
+
+    – recommendations to be provided to users and for integration into an assembly (Annex D);
+
+    – bridging references to cybersecurity management systems (Annex K).
+
+    This document does not cover security requirements for:
+
+    – information technology (IT);
+
+    – industrial automation and control systems (IACS), engineering workstations and their software applications;
+
+    – critical infrastructure or energy management systems;
+
+    – network device (communication network switch or virtual private network terminator), or
+
+    – data confidentiality other than for critical security parameters;
+
+    – design lifecycle management. For this aspect, see IEC 62443-4-1, ISO/IEC 27001 or other security lifecycle management standards.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/IEC TS 62443-6-2:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:81375&cs=1BFD09CC57EB6B3C583C579AF2237E319
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63872&cs=172EB29A4220201D359CF5C861D8F3544
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61439-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61954&cs=1418F60B2E1B2EB5A25C7D272EF764FEB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-3-2:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:65827&cs=1D5D2E77357368D8B7B77E84F29C77C23
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-4-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62564&cs=19A1D0F795E9265807E392D1BE1CFC606
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-4-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64827&cs=1CBBEB92FEB430CDF210D9CE7DC6D5FD1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27001:2023/A1:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:79605&cs=1E1BC240E788BE8BFACF8B63D827AB986
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27005:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77898&cs=1730DC4BEFE1118A68D0F4F9608E1B497
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-7-729
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:HD-SPACE-60364-7-729,79511&cs=1075846C02ADCD28F23DCC57174BD16B9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63208'

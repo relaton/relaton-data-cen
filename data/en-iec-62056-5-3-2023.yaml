@@ -1,0 +1,257 @@
+---
+id: ENIEC62056532023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS®/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-3: DLMS®/COSEM application layer'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS®/COSEM suite - Part 5-3:
+    DLMS®/COSEM application layer'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74451,1257151&cs=1A13AF461E7A00DE910F8E9188B2B007A
+docidentifier:
+- content: EN IEC 62056-5-3:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-11-02'
+- type: issued
+  at: '2023-11-03'
+- type: announced
+  at: '2024-02-02'
+- type: published
+  at: '2024-08-02'
+- type: obsoleted
+  at: '2026-11-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 62056 specifies the DLMS®/COSEM application layer in
+    terms of structure, services and protocols for DLMS®/COSEM clients and servers,
+    and defines rules to specify the DLMS®/COSEM communication profiles.\r\nIt defines
+    services for establishing and releasing application associations, and data communication
+    services for accessing the methods and attributes of COSEM interface objects,
+    defined in IEC 62056-6-2:2021 using either logical name (LN) or short name (SN)
+    referencing.\r\nAnnex A (normative) defines how to use the COSEM application layer
+    in various communication profiles. It specifies how various communication profiles
+    can be constructed for exchanging data with metering equipment using the COSEM
+    interface model, and what are the necessary elements to specify in each communication
+    profile. The actual, media-specific communication profiles are specified in separate
+    parts of the IEC 62056 series.\r\nAnnex B (normative) specifies the SMS short
+    wrapper.\r\nAnnex C (normative) specifies the gateway protocol.\r\nAnnex D, Annex
+    E and Annex F (informative) include encoding examples for APDUs.\r\nAnnex G (normative)
+    provides NSA Suite B elliptic curves and domain parameters.\r\nAnnex H (informative)
+    provides an example of an End entity signature certificate using P-256 signed
+    with P-256.\r\nAnnex I (normative) specifies the use of key agreement schemes
+    in DLMS®/COSEM.\r\nAnnex J (informative) provides examples of exchanging protected
+    xDLMS APDUs between a third party and a server.\r\nAnnex K (informative) lists
+    the main technical changes in this edition of the standard."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-5-3:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:61937&cs=11276C87F0E390A0C34A70E3F03DB9A59
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62056-5-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:81941&cs=1C1D5960836344098EDA288D90A4329BA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61334-4-41:1996
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:45950&cs=15AE2427A547E192B53C2CD3002077DB4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61334-6:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44389&cs=13E44DEAF006836D56FCF6592AB5DF353
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-7-3:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61938&cs=109B69564F073A2BDE98F9710FC4B4B74
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-7-6:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53046&cs=1AFF79A020C455ACB39497125E9DCE71A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-8-3:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46856&cs=14EC0C0AF5B3CFBA2BF1D7B7F84B3F4F6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-9-7:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42646&cs=11D727C1888FB83E8230F72EFBCA79F61
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62056-6-2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74449&cs=107B85C57ECA6625F80F2A2FF41921C1B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62056-8-12:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:75856&cs=1408828BECFD92CF8EC6DF7344E52F802
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: NSA2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:NSA2,74451&cs=1238A6684EEAB8255F2BE417D3F831519
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: NSA3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:NSA3,74451&cs=18825F6263DCC841E9A74560C3E4FCE16
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 3394
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-3394,74451&cs=1A6DAF33A1224E2BF1CA9A7A9789CCB29
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 4106
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-4106,74451&cs=1D0BDECCABD19685245489E161FA72898
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 4108
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-4108,74451&cs=19A048F884D9F2AE689914B6FCF9AD19D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 5280
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-5280,74451&cs=14E68F414D85219C96380BC2751319E42
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62056-8-11:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:75819&cs=189A3CE6971EEC95E8F2DFD13BF19D5F0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  - code: '35.110'
+    text: Networking
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62056'
+    partnumber: '5'

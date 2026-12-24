@@ -1,0 +1,124 @@
+---
+id: ENISO1511882019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vehicle to grid communication interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Physical layer and data link layer requirements for wireless communication
+    (ISO 15118-8:2018)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Vehicle to grid communication interface - Part 8: Physical
+    layer and data link layer requirements for wireless communication (ISO 15118-8:2018)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:66347,6282&cs=11E8E13BEEADAEA31EB97A98F3B06E74C
+docidentifier:
+- content: EN ISO 15118-8:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-12-28'
+- type: issued
+  at: '2019-02-13'
+- type: announced
+  at: '2019-05-31'
+- type: published
+  at: '2019-08-31'
+- type: obsoleted
+  at: '2019-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Road vehicles
+      identifier:
+      - type: number
+        content: '301'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 15118-8:2018 specifies the requirements of the physical and data link
+    layer of a wireless High Level Communication (HLC) between Electric Vehicles (EV)
+    and the Electric Vehicle Supply Equipment (EVSE). The wireless communication technology
+    is used as an alternative to the wired communication technology as defined in
+    ISO 15118‑3.\r\nIt covers the overall information exchange between all actors
+    involved in the electrical energy exchange. ISO 15118 (all parts) are applicable
+    for conductive charging as well as Wireless Power Transfer (WPT).\r\nFor conductive
+    charging, only EVSEs compliant with \"IEC 61851‑1 modes 3 and 4\" and supporting
+    HLC are covered by this document. For WPT, charging sites according to IEC 61980
+    (all parts) and vehicles according to ISO/PAS 19363 are covered by this document."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15118-8:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:71367&cs=1C803FF6A7E2ED6F93BC678D95DACE098
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:66347&cs=167A448BECF40BCF50BE6ED6657B3D779
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15118'
+    partnumber: '8'

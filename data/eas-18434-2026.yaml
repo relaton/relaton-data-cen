@@ -1,0 +1,108 @@
+---
+id: EAS184342026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quantum Computing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Roadmap for Post-Processing Software in Space
+  type: title-main
+- language: en
+  script: Latn
+  content: Quantum Computing - Roadmap for Post-Processing Software in Space
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:83479,3197951&cs=12429A39BC649EA8A1E018C767A61CA8E
+docidentifier:
+- content: EAS 18434:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-07-16'
+- type: issued
+  at: '2026-08-12'
+- type: announced
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Quantum Technologies
+      identifier:
+      - type: number
+        content: '22'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document provides insights into post-processing software (PPSW) in
+    space with the aim of coordinating standardization efforts.\r\nFor this purpose,
+    the state of the art in PPSW development for space-based QKD systems, along with
+    past experiences and best practices, is analyzed, and the general architecture
+    of the PPSW is described for both space and ground segments.\r\nFurthermore, the
+    functional blocks for the PPSW, the information flow, and the corresponding interfaces
+    for standardization and their hardware components are identified. A mapping of
+    hardware to software components for standardization needs is provided. The distillation
+    of secure keys and the creation of entanglement are addressed, though the latter
+    is treated as more prospective due to current technological limitations.\r\nFinally,
+    a critical review of the components and interfaces is carried out to propose a
+    standardization plan and priorities for PPSW in space-based QKD systems."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:83479&cs=1C5C5A8C3430A56147C31B5A3FAC694F4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.080'
+    text: Software
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN

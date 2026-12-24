@@ -1,0 +1,180 @@
+---
+id: CENTS1679422019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication between contactless readers and fare media
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Test plan for ISO/IEC 14443'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Communication between contactless readers and fare
+    media - Part 2: Test plan for ISO/IEC 14443'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:66332,6259&cs=13F7E402296F0FC24732CDBF3599AFF54
+docidentifier:
+- content: CEN/TS 16794-2:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-06-17'
+- type: issued
+  at: '2019-10-23'
+- type: announced
+  at: '2020-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document comes as a complement to the technical requirements expressed
+    in CEN/TS 16794 1, for ensuring contactless communication interoperability between
+    Public Transport (PT) devices or between PT devices compliant to CEN/TS 16794-1
+    and NFC mobiles devices compliant to NFC Forum specifications.\r\nThis document
+    lists all the test conditions to be performed on a PT reader or a PT object in
+    order to ensure that all the requirements specified in CEN/TS 16794 1 are met
+    for the PT device under test.\r\nThis document applies to PT devices only:\r\n-\tPT
+    readers which are contactless fare management system terminals acting as a PCD
+    contactless reader based on the ISO/IEC 14443 series;\r\n-\tPT objects which are
+    contactless fare media acting as a PICC contactless object based on the ISO/IEC
+    14443 series.\r\nThis document applies solely to the contactless communication
+    layers described in Parts 1 to 4 of the ISO/IEC 14443 series. Application-to-application
+    exchanges executed once contactless communication has been established at RF level
+    fall outside the scope of this document. However, a test application will be used
+    so as to make end-to-end transactions during tests on the RF communication layer.\r\nThis
+    document does not duplicate the contents of the ISO/IEC 14443 series or ISO/IEC
+    DIS 10373-6 standard. It makes reference to the ISO/IEC DIS 10373 6 applicable
+    test methods, specifies the test conditions to be used and describes the additional
+    specific test conditions that may be run.\r\nThe list of test conditions applicable
+    to the PT device under test will be conditioned by the Information Conformance
+    Statement (ICS) declaration made by the device manufacturer. For each test case,
+    the test conditions are clearly specified in order to determine the pertinence
+    to run or not the test case in accordance with the device capabilities or in accordance
+    with the device manufacturer’s choice.\r\nIn order to facilitate the test report
+    issuance, a test report template is included in Annex A of this document.\r\nAlthough
+    this document aims at becoming the primary basis for certification of contactless
+    communication protocol applicable to PT readers and PT objects, it does not describe
+    any certification or qualification processes as such processes should be defined
+    between local or global transit industry stakeholders."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16794-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61271&cs=19AF9D308D2A61D2E5F8B137B22B120BB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16794-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-16794-1,66332&cs=1B8B7870FA1849008EE829BBA90AB929C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10373-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10373-6,66332&cs=1F5FDDB94AFBDD44150792923A534B54E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 14443-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-14443-2,66332&cs=1DDCF5A281D6F43F876DB64BFE0BF4451
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15693-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-15693-2,66332&cs=121486584D20C1D5732D28518FDAFEC5B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 18092
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-18092,66332&cs=15A1FE13B94BC82E67D092C6771E27538
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:66332&cs=17BD030EFD34C359495B7B044099F57A5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16794'
+    partnumber: '2'

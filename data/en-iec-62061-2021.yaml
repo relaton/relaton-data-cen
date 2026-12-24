@@ -1,0 +1,215 @@
+---
+id: ENIEC620612021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Functional safety of safety-related control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery - Functional safety of safety-related control systems
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:64505,1257239&cs=10787976B9A3CA7D33F37ED13E9FD576D
+docidentifier:
+- content: EN IEC 62061:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-04-26'
+- type: issued
+  at: '2021-07-23'
+- type: announced
+  at: '2021-07-26'
+- type: published
+  at: '2022-01-26'
+- type: obsoleted
+  at: '2024-04-26'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: 'Safety of machinery: electrotechnical aspects'
+      identifier:
+      - type: number
+        content: 44X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This International Standard specifies requirements and makes recommendations
+    for the design, integration and validation of safety-related control systems (SCS)
+    for machines. It is applicable to control systems used, either singly or in combination,
+    to carry out safety functions on machines that are not portable by hand while
+    working, including a group of machines working together in a co-ordinated manner.\r\nThis
+    document is a machinery sector specific standard within the framework of IEC 61508
+    (all parts).\r\nThe design of complex programmable electronic subsystems or subsystem
+    elements is not within the scope of this document. This is in the scope of IEC
+    61508 or standards linked to it; see Figure 1.\r\nNOTE 1 Elements such as systems
+    on chip or microcontroller boards are considered complex programmable electronic
+    subsystems.\r\nThe main body of this sector standard specifies general requirements
+    for the design, and verification of a safety-related control system intended to
+    be used in high/continuous demand mode.\r\nThis document:\r\n- is concerned only
+    with functional safety requirements intended to reduce the risk of hazardous situations;\r\n-
+    is restricted to risks arising directly from the hazards of the machine itself
+    or from a group of machines working together in a co-ordinated manner;\r\nNOTE
+    2 Requirements to mitigate risks arising from other hazards are provided in relevant
+    sector standards.\r\nFor example, where a machine(s) is part of a process activity,
+    additional information is available in IEC 61511.\r\nThis document does not cover\r\n-
+    electrical hazards arising from the electrical control equipment itself (e.g.
+    electric shock - see IEC 60204-1);\r\n- other safety requirements necessary at
+    the machine level such as safeguarding;\r\n- specific measures for security aspects
+    - see IEC TR 63074.\r\nThis document is not intended to limit or inhibit technological
+    advancement.\r\nFigure 1 illustrates the scope of this document.\r\n[Figure 1]"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62061:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56795&cs=1506BC95F6982A92730494EA3E9336909
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62061:2005/A1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44161&cs=1C4F917DCFD06AAE23C62DC310253C4A9
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62061:2005/A2:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58972&cs=163B14BB99EC22C923E616C7C2C88AC68
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62061:2005/corrigendum Feb. 2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48009&cs=195471D09651C84F19608C054C075F845
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60204-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:58483&cs=1A01D70B99D4C94081F2D7DB15F6AA1CA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-1-2:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59652&cs=17F82DEE0EFB9A5870DFBCB38B4F09F3D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61508-SPACE-series,64505&cs=1BF5BE1911119A959C5A9F1941803595E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47376&cs=121CC5F913A852F73F7EB066AAF28BAB6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-3:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54787&cs=1EF8FA2A55C5A81A8A5FDBBE16C542D16
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12100:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:32299&cs=15316C815FB428BE617D55468BF254769
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13849 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-13849-SPACE-series,64505&cs=159DBFD44493B7DC833CD8EC43AC58BF9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13849-2:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:32684&cs=1FEAA37DB7673F6682D8729C50B114DCC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 25.040.99
+    text: Other industrial automation systems
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62061'

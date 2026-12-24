@@ -1,0 +1,120 @@
+---
+id: ENISOCIE1166462022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Colorimetry
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: CIEDE2000 colour-difference formula (ISO/CIE 11664-6:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Colorimetry - Part 6: CIEDE2000 colour-difference formula (ISO/CIE 11664-6:2022)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73597,6121&cs=111C30833FF1B64F8A8E27789585F09F5
+docidentifier:
+- content: EN ISO/CIE 11664-6:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-08-13'
+- type: issued
+  at: '2022-09-21'
+- type: announced
+  at: '2022-12-31'
+- type: published
+  at: '2023-03-31'
+- type: obsoleted
+  at: '2023-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Paints and varnishes
+      identifier:
+      - type: number
+        content: '139'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the method of calculating colour differences according to the CIEDE2000 formula.
+    This document is applicable to input values of CIELAB L*, a*, b* coordinates calculated according to ISO/CIE 11664-4. It can be used for the specification of the colour difference between two colour stimuli perceived as belonging to reflecting or transmitting objects. This includes displays if they are being used to simulate reflecting or transmitting objects and if the tristimulus values representing the stimuli are appropriately normalized.
+    This document does not apply to colour stimuli perceived as belonging to areas that appear to be emitting light as primary light sources or that appear to be specularly reflecting such light.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11664-6:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:59778&cs=1FE5D8FFD36ED96F73B13F7F433476C95
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CIE S 017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CIE-SPACE-S-SPACE-017,73597&cs=13DA2C771318B24078BAE15704077B703
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/CIE 11664-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FCIE-SPACE-11664-4,73597&cs=1C06504924DB1CCD7CB703E617874B311
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11664'
+    partnumber: '6'

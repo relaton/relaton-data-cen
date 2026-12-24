@@ -1,0 +1,135 @@
+---
+id: CENTS1553132007
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service interface for real-time information relating to public transport
+    operations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Functional service interfaces'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Service interface for real-time information relating
+    to public transport operations - Part 3: Functional service interfaces'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:27132,6259&cs=135610095F16C3B55A0D816B97FBD3D9F
+docidentifier:
+- content: CEN/TS 15531-3:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-10-23'
+- type: issued
+  at: '2007-07-04'
+- type: announced
+  at: '2007-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "There are many potential ways for passenger transport operations centres
+    to interact. The approach taken by SIRI is for an open-ended set of standard data
+    structures, carried over a communications channel constructed using one of a small
+    number of specific options.\r\nPart 2 of this Technical Specification specifies
+    the communications channel. This section specifies a number of functional modules,
+    based on the ‘use cases’ identified in Annex B to Part 1:\r\n- Production Timetable
+    (PT): this service enables the provision of information on the planned progress
+    of vehicles operating a specific service, identified by the vehicle time of arrival
+    and departure at specific stops on a planned route for a particular Operational
+    Day.\r\n- Estimated Timetable (ET): this service enables the provision of information
+    on the actual progress of Vehicle Journeys operating specific service Lines, detailing
+    expected arrival and departure times at specific stops on a planned route. There
+    will be recorded data for stops which have been passed, and predicted data for
+    stops not yet passed. In addition the Estimated Timetable service allows Vehicle
+    Journeys to be cancelled, added or changed.\r\n-Stop Timetable (ST): this service
+    provides a stop-centric view of timetabled vehicle arrivals and departures at
+    a designated stop. It can be used to reduce the amount of information that needs
+    to be transmitted in real-time to stops and displays, as reference data for a
+    Stop Monitoring Service; and provides a data feed of the static timetables.\r\n-
+    Stop Monitoring (SM): this service provides a stop-centric view of vehicle arrivals
+    and departures at a designated stop. It can be used by displays and other presentation
+    services to provide departure board and other presentations of timetable and real-time
+    journey information both at stops and at a distance.\r\n- Vehicle Monitoring (VM):
+    this service enables the provision of information on the current location and
+    status of a set of vehicles."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15531-3:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38718&cs=1DFFBDA0E9BDCCFECB7304EA04F3AE0AA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:27132&cs=1A43FADB629209C90282F6DDDF2F80D7C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15531'
+    partnumber: '3'

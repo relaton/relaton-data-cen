@@ -1,0 +1,134 @@
+---
+id: EN93000042013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: LOTAR
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Long Term Archiving and Retrieval of digital technical product documentation
+    such as 3D, CAD and PDM data -- Part 004: Description methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - LOTAR - Long Term Archiving and Retrieval of digital
+    technical product documentation such as 3D, CAD and PDM data -- Part 004: Description
+    methods'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38972,6378&cs=1B96A0F1AE38AF519A17613981D30E792
+docidentifier:
+- content: EN 9300-004:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-11-24'
+- type: issued
+  at: '2013-01-30'
+- type: announced
+  at: '2013-04-30'
+- type: published
+  at: '2013-07-31'
+- type: obsoleted
+  at: '2013-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard presents methods which are divided into four main
+    categories:\r\n1)\tscope and scenario description;\r\n2)\tprocess description;\r\n3)\tdata;\r\n4)\tsystem
+    architecture.\r\nFor scope and scenario description, the modelling methods are
+    based on Unified Modelling Language (UML) Use Case diagrams. The process descriptions
+    are done using Simplified Activity diagrams. Data modules are described by Express
+    G diagrams. Rules and constraints are described via Express-Where-Rules. Further
+    descriptions, for example, for a data dictionary, are based on tabular forms.
+    \r\nTo support the development of a system architecture, the modelling method
+    of UML Package diagrams is used.\r\n\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ASD prEN 9300-007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ASD-SPACE-prEN-SPACE-9300-007,38972&cs=128483B73E905FCC55BB0C19111F3C91C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10303-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10303-11,38972&cs=1DA54C69D1F141F247D8EA619F3D21ACA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:38972&cs=17555E88FED6A5ED9A7C3D1DB28973467
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '9300'
+    partnumber: '004'

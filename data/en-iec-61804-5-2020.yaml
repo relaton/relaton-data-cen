@@ -1,0 +1,159 @@
+---
+id: ENIEC6180452020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Devices and intergration in enterprise systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Function blocks (FB) for process control and electronic device description
+    language (EDDL)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: EDDL Builtin library'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Devices and intergration in enterprise systems - Function blocks (FB)
+    for process control and electronic device description language (EDDL) - Part 5:
+    EDDL Builtin library'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68238,1257871&cs=168FC1C6945C1260F5552A706B64F28A5
+docidentifier:
+- content: EN IEC 61804-5:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-29'
+- type: issued
+  at: '2020-08-28'
+- type: announced
+  at: '2020-10-29'
+- type: published
+  at: '2021-04-29'
+- type: obsoleted
+  at: '2023-07-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61804-5:2020 specifies the EDDL builtin library and provides the profiles of the various fieldbuses.
+
+    This second edition cancels and replaces the first edition published in 2015. This edition constitutes a technical revision.
+
+    This edition was developed by merging material from multiple variants of existing EDDL specifications including those from FieldComm Group (Foundation™ Fieldbus , HART® ), PROFIBUS™ Nutzerorganisation e.V. (PNO), and ISA100_Wireless™ Compliance Institute (ISA100 WCI). As a result, the formatting and numbering of this edition may be different from any of the individual specifications from which this edition was derived.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    • Communication profiles ISA100 and GPE were added.
+
+    • The following builtins have been deprecated:
+
+    – ABORT_ON_NO_DEVICE
+
+    – IGNORE_NO_DEVICE
+
+    – RETRY_ON_NO_DEVICE
+
+    – XMTR_ABORT_ON_NO_DEVICE
+
+    – XMTR_IGNORE_NO_DEVICE
+
+    – XMTR_RETRY_ON_NO_DEVICE
+
+    – get_status_code_string
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61804-5:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45943&cs=1F5410E3CEBAFDE7026FB90E7F5F87E87
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61804-3:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:68236&cs=10391B35B8C01E5A5D24EF6FF61E9E6AA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE 754
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-754,68238&cs=1131F6E0DF47D204684899BDED57E7D97
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9899
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9899,68238&cs=1DAF7BC9515FBC523D5456B3C7040ED67
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61804'
+    partnumber: '5'

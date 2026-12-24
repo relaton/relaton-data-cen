@@ -1,0 +1,116 @@
+---
+id: ENISO1912332023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Schema for coverage geometry and functions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Processing fundamentals (ISO 19123-3:2023, Corrected version 2023-11)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Schema for coverage geometry and functions -
+    Part 3: Processing fundamentals (ISO 19123-3:2023, Corrected version 2023-11)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:75257,6268&cs=1FA0B7EACC45FC26CA074AB07F53E607A
+docidentifier:
+- content: EN ISO 19123-3:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-05-20'
+- type: issued
+  at: '2023-07-05'
+- type: announced
+  at: '2023-10-31'
+- type: published
+  at: '2024-01-31'
+- type: obsoleted
+  at: '2024-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines a coverage processing language for server-side extraction, filtering, processing, analytics, and fusion of multi-dimensional geospatial coverages representing, for example, spatio-temporal sensor, image, simulation, or statistics datacubes. Services implementing this language provide access to original or derived sets of coverage information, in forms that are useful for client-side consumption.
+    This document relies on the ISO 19123-1 abstract coverage model. In this edition, regular and irregular multi-dimensional grids are supported for axes that can carry spatial, temporal or any other semantics. Future editions will additionally support further axis types as well as further coverage types from ISO 19123-1, specifically, point clouds and meshes.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19111
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19111,75257&cs=1BCA3558781FAAF4A67BEE2A7A778ABF9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19123-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19123-1,75257&cs=1C62BB78D14DBDDC1E1CD70AE66946247
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19123'
+    partnumber: '3'

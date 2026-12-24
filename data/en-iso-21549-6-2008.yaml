@@ -1,0 +1,114 @@
+---
+id: ENISO2154962008
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Patient healthcard data
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Administrative data (ISO 21549-6:2008)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Patient healthcard data - Part 6: Administrative
+    data (ISO 21549-6:2008)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:26093,6232&cs=1E200D1266EEB1394E486CA498347B81B
+docidentifier:
+- content: EN ISO 21549-6:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-03-14'
+- type: issued
+  at: '2008-04-15'
+- type: announced
+  at: '2008-07-31'
+- type: published
+  at: '2008-10-31'
+- type: obsoleted
+  at: '2008-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 21549-6:2008 is applicable to situations in which administrative data are recorded on or transported by patient healthcards compliant with the physical dimensions of ID-1 cards defined by ISO/IEC 7810.
+    ISO 21549-6:2008 specifies the basic structure of the data contained within the data object administrative data, but does not specify or mandate particular data sets for storage on devices.
+    The detailed functions and mechanisms of the following services are not within the scope of this ISO 21549-6:2008, although its structures can accommodate suitable data objects elsewhere specified:
+
+    the encoding of free text data;
+    security functions and related services that are likely to be specified by users for data cards depending on their specific application, e.g. confidentiality protection, data integrity protection, and authentication of persons and devices related to these functions;
+    access control services that may depend on active use of some data card classes such as microprocessor cards;
+    the initialization and issuing process, which begins the operating lifetime of an individual data card, and by which the data card is prepared for the data to be subsequently communicated to it according to this part of ISO 21549.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 21549-6 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:79102&cs=13BB1512AD2FC04BFF7E145D02E23D14B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '21549'
+    partnumber: '6'

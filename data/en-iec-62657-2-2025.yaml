@@ -1,0 +1,165 @@
+---
+id: ENIEC6265722025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Coexistence of wireless systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Coexistence management'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial networks - Coexistence of wireless systems - Part 2: Coexistence
+    management'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77665,1257871&cs=1F59A6FB847CA8C2FC80ABD4977438812
+docidentifier:
+- content: EN IEC 62657-2:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-03-21'
+- type: issued
+  at: '2025-04-04'
+- type: announced
+  at: '2025-10-31'
+- type: published
+  at: '2026-04-30'
+- type: obsoleted
+  at: '2028-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62657-2:2025 specifies:
+
+    – the fundamental assumptions, concepts, parameters, and procedures for wireless communication coexistence;
+
+    – specifies coexistence parameters and how they are used in an application requiring wireless coexistence;
+
+    – provides guidelines, requirements, and best practices for wireless communication's availability and performance in an industrial automation plant; it covers the life‑cycle of wireless communication coexistence;
+
+    – helps the work of all persons involved with the relevant responsibilities to cope with the critical aspects at each phase of life-cycle of the wireless communication coexistence management in an industrial automation plant. Life-cycle aspects include: planning, design, installation, implementation, operation, maintenance, administration and training;
+
+    – provides a common point of reference for wireless communication coexistence for industrial automation sites as a homogeneous guideline to help the users assess and gauge their plant efforts;
+
+    – deals with the operational aspects of wireless communication coexistence regarding both the static human/tool-organization and the dynamic network self-organization.
+
+    This document provides a major contribution to national and regional regulations by supporting to fulfil the requirements using coexistence management.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) alignment of some definitions and specifications of coexistence parameters in order to facilitate their future inclusion in the IEC Common Data Dictionary (IEC CDD) maintained by the IEC;
+
+    b) alignment of some definitions and specifications to be consistent with the new IEC 62657-3 and IEC 62657-4;
+
+    c) edition 3 of this document was published in June 2022. Some comments were made in the last development stages of this document asking for explanations on how the parts of the IEC 62657 series were structured and how they were related to each other. Resolution of these comments was deferred until a next edition, which means this edition.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62657-2:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:71796&cs=1E03EDA9D9D2F64F68AA0E7D8661D86F5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62657-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61532&cs=1D0588025FB0ED366F3C5C8E2FC0790F6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-2 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62443-2-SPACE-series,77665&cs=1F14DA38047944B85310ED56345C83CB2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62657-3:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:70381&cs=13E540AC387E99D80163C65B8724F7B22
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62657-4:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77664&cs=1B8335C589699FB0308102DB087C5E95C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '33.040'
+    text: Telecommunication systems
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62657'
+    partnumber: '2'

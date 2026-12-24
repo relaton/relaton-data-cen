@@ -1,0 +1,136 @@
+---
+id: EN6087068022014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6-802: Telecontrol protocols compatible with ISO standards and ITU-T
+    recommendations'
+  type: title-main
+- language: en
+  script: Latn
+  content: TASE.2 Object models
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Telecontrol equipment and systems - Part 6-802: Telecontrol protocols
+    compatible with ISO standards and ITU-T recommendations - TASE.2 Object models'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:54414,1258723&cs=178FB0B25961F6BB14677EA909BA5668E
+docidentifier:
+- content: EN 60870-6-802:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-08-19'
+- type: issued
+  at: '2014-10-03'
+- type: announced
+  at: '2014-11-19'
+- type: published
+  at: '2015-05-19'
+- type: obsoleted
+  at: '2017-08-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60870-6-802:2014 specifies a method of exchanging time-critical control centre data through wide-area and local-area networks using a full ISO compliant protocol stack. It contains provisions for supporting both centralized and distributed architectures. The standard includes the exchange of real-time data indications, control operations, time series data, scheduling and accounting information, remote program control and event notification. This new edition includes the following significant technical changes with respect to the previous edition:
+
+    - certain objects have been changed from informative to normative;
+
+    - certain TASE.2 conformance blocks have been made out of scope.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60870-6-802:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:54242&cs=1D111E589DF908373954701EFC514D7E8
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60870-6-802:2002/A1:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:54216&cs=1757912D1E9211F03D01EA2932C9A6788
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60870-5-101:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43173&cs=165711DCF8434732D8049DFABF1A4DF09
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60870-6-503:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44399&cs=1BC6E7D5192AFA67AE417AEA8BB8D9F7F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60870'
+    partnumber: 6:802

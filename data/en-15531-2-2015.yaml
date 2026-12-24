@@ -1,0 +1,168 @@
+---
+id: EN1553122015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service interface for real-time information relating to public transport
+    operations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Communications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Service interface for real-time information relating
+    to public transport operations - Part 2: Communications'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38717,6259&cs=1B27DED8F84A6371CD1F7356788A42F8F
+docidentifier:
+- content: EN 15531-2:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-06-20'
+- type: issued
+  at: '2015-08-26'
+- type: announced
+  at: '2015-11-30'
+- type: published
+  at: '2016-02-29'
+- type: obsoleted
+  at: '2016-02-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "SIRI uses a consistent set of general communication protocols to exchange
+    information between client and server. The same pattern of message exchange may
+    be used to implement different specific functional interfaces as sets of concrete
+    message content types.\r\nTwo well-known specific patterns of client server interaction
+    are used for data exchange in SIRI: Request/Response and Publish/Subscribe.\r\n—\tRequest/Response
+    allows for the ad hoc exchange of data on demand from the client.\r\n—\tPublish/Subscribe
+    allows for the repeated asynchronous push of notifications and data to distribute
+    events and Situations detected by a Real-time Service.\r\nThe use of the Publish/Subscribe
+    pattern of interaction follows that described in the Publish-Subscribe Notification
+    for Web Services (WS-PubSub) specification, and as far as possible, SIRI uses
+    the same separation of concerns and common terminology for publish/subscribe concepts
+    and interfaces as used in WS-PubSub. WS-PubSub breaks down the server part of
+    the Publish/Subscribe pattern into a number of separate named roles and interfaces
+    (for example, Subscriber, Publisher, Notification Producer, and Notification Consumer):
+    in an actual SIRI implementation, certain of these distinct interfaces may be
+    combined and provided by a single entity. Although SIRI is not currently implemented
+    as a full WS-PubSub web service, the use of a WS-PubSub architecture makes this
+    straightforward to do in future.\r\nPublish/Subscribe will not normally be used
+    to support large numbers of end user devices.\r\nFor the delivery of data in responses
+    (to both requests and subscriptions), SIRI supports two common patterns of message
+    exchange, as realised in existent national systems:\r\n—\tA one step ‘Direct Delivery’,
+    as per the classic client-server paradigm, and normal WS-PubSub publish subscribe
+    usage; and;\r\n—\tA two-step ‘Fetched Delivery’ which elaborates the delivery
+    of messages into a sequence of successive messages pairs to first notify the client,
+    and then to send the data when the client is ready. Fetched Delivery is a stateful
+    pattern in its own right.\r\nEach delivery pattern allows different trade-offs
+    for implementation efficiency to be made as appropriate for different target environments.\r\nA
+    SIRI implementation may support either or both delivery methods; in order to make
+    the most efficient use of the available computational and communication resources.
+    The delivery method may either be preconfigured and static for a given implementation,
+    or each request or subscription may indicate the delivery method required by the
+    client dynamically as part of the request policy, and the server may refuse a
+    request if it does not support that method, giving an appropriate error code.\r\nThe
+    Interaction patterns and the Delivery patterns are independent aspects of the
+    SIRI protocol and may be used in any combination in different implementations.\r\nFor
+    a given SIRI Functional Service type (Connection Monitoring, Stop Monitoring etc.),
+    the message payload content is the same regardless of whether information is exchanged
+    with a Request/Response or Publish/Subscribe pattern, or whether it is returned
+    by Direct or Fetched Delivery.\r\nThe SIRI Publish/Subscribe Protocol prescribes
+    particular mediation behaviour for reducing the number of notifications and the
+    amount of network traffic arising from subscriptions.\r\nThe mediation groups
+    the various subscriptions from a subscriber into one or more Subscriber Channels,
+    and is able to manage notifications and updates for the aggregate.\r\nOnly partial
+    updates to the data set since the last delivery for the subscription need to be
+    sent.\r\nThe SIRI Communication protocols are designed to fail gracefully. Considerations
+    for resilience and recovery are covered below."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15531-2:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:27131&cs=1FD4C33FB1921471B4964736629359371
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15531-2:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:71754&cs=1F13C955C63606AA7D9A643B4862781ED
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:38717&cs=11FFC3E2837D8A41129A77594E9B14128
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15531'
+    partnumber: '2'

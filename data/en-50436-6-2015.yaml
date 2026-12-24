@@ -1,0 +1,148 @@
+---
+id: EN5043662015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alcohol interlocks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods and performance requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Data security'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alcohol interlocks - Test methods and performance requirements - Part
+    6: Data security'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55987,3831538&cs=1F60CCA7888946DD18A7BAA1F5CBB31D3
+docidentifier:
+- content: EN 50436-6:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-12-29'
+- type: issued
+  at: '2015-03-06'
+- type: announced
+  at: '2015-06-29'
+- type: published
+  at: '2015-12-29'
+- type: obsoleted
+  at: '2017-12-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Alcohol interlocks
+      identifier:
+      - type: number
+        content: '220'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tGeneral\r\nThis European Standard specifies security requirements
+    for the protection and handling of event records which are stored in the data
+    memory of breath alcohol controlled alcohol interlocks and which may be downloaded,
+    processed and transferred to supervising persons or organizations.\r\nThis European
+    Standard is a supplement to EN 50436-1. It is to be decided by the respective
+    jurisdiction whether the present standard has to be applied in addition to EN
+    50436-1.\r\nThis European standard may also be used as a supplement to EN 50436-2
+    if a jurisdiction or a vehicle fleet operator decides that the data security in
+    his preventive application has to have the same high level of requirements as
+    for alcohol interlocks used in drink-driving-offender programmes.\r\nThis European
+    Standard is mainly directed to test houses, manufacturers of alcohol interlocks,
+    legislating authorities and organizations which handle and use the alcohol interlock
+    event records.\r\nIn this European Standard, the alcohol interlock consists basically
+    of handset and control unit. Optional accessory devices (e.g. cameras or GPS systems
+    generating data related to event data of the alcohol interlock, as well as accessory
+    devices handling or transferring data for a drink-driving-offender programme)
+    authorized by the manufacturer as being part of the alcohol interlock system and
+    which are intended to be used in the vehicle during operation are also to be considered
+    part of the alcohol interlock, where applicable.\r\nThe service application communicates
+    with the alcohol interlock and sends out the event records to a register, either
+    directly or alternatively indirectly through a broker.\r\nThe scheme is depicted
+    in Figure 1. It also shows which parts are within the scope of this European Standard
+    and which are outside of the scope.\r\nNOTE\tIn this, and all other figures, the
+    direction of the arrows indicates the flow of event records.\r\nThis European
+    Standard applies to\r\n-\tthe alcohol interlock,\r\n-\tthe service application.\r\nThis
+    European Standard does not apply to\r\n-\tdata security of the broker,\r\n-\tdata
+    security of the register,\r\n-\tstorage of downloaded data,\r\n-\trequirements
+    for organizational processes, for example defining rights of access to the data.\r\n1.2\tConformance
+    claim\r\nThis European Standard conforms according to the Common Criteria for
+    Information Technology Security Evaluation as Protection Profile to:\r\n-\tCommon
+    Criteria, Version 3.1, Revision 4, as defined by CCp1, CCp2, CCp3 and CEMe,\r\n-\tCommon
+    Criteria - Part 2 as Common Criteria - Part 2 conformant,\r\n-\tCommon Criteria
+    - Part 3 as Common Criteria - Part 3 conformant.\r\nNOTE 1\tAn earlier revision
+    of CCp1 is published as ISO/IEC 15408 1.\r\nNOTE 2\tAn earlier revision of CCp2
+    is published as ISO/IEC 15408 2.\r\nNOTE 3\tAn earlier revision of CCp3 is published
+    as ISO/IEC 15408 3.\r\nNOTE 4\tAn earlier revision of CEMe is published as ISO/IEC
+    18045.\r\nThis European Standard is not based on any other Protection Profile.\r\nThis
+    European Standard conforms to the evaluation assurance level EAL3 + ALC_FLR.2
+    (for explanation see 7.4).\r\nProtection profiles or security targets that conform
+    to this Protection Profile shall apply \"Strict Protection-Profile-Conformance\".\r\nFor
+    more information, see CCp1, Annex B5."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:55987&cs=168DAC41E7F859AA3A20CF3EB691130E3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50436'
+    partnumber: '6'

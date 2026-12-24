@@ -1,0 +1,119 @@
+---
+id: ENISO10360132021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Acceptance and reverification tests for coordinate measuring systems (CMS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 13: Optical 3D CMS (ISO 10360-13:2021)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS) - Acceptance and reverification
+    tests for coordinate measuring systems (CMS) - Part 13: Optical 3D CMS (ISO 10360-13:2021)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67242,6271&cs=1E8051459DD3397460DBBE449055F0F76
+docidentifier:
+- content: EN ISO 10360-13:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-09-05'
+- type: issued
+  at: '2021-09-22'
+- type: announced
+  at: '2021-12-31'
+- type: published
+  at: '2022-03-31'
+- type: obsoleted
+  at: '2022-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Dimensional and geometrical product specification and verification
+      identifier:
+      - type: number
+        content: '290'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the acceptance tests for verifying the performance of an optical 3D coordinate measuring system (CMS) when measuring lengths as stated by the manufacturer. It also specifies the reverification tests that enable the user to periodically reverify the performance of the optical 3D CMS.
+    This document is applicable to verification of the measuring performance of CMSs if the surface characteristics (e.g. glossiness, colour) of the object to be scanned are restricted and within a cooperative range.
+    This document does not apply to other types of CMSs, including those covered by the other parts of the ISO 10360 series.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14253-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14253-1,67242&cs=10847560D749FA5C5F5D2B29BADB3FAA6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC Guide 99
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-Guide-SPACE-99,67242&cs=1F481E3C81938DFA2C3442A10EFFD343B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '10360'
+    partnumber: '13'

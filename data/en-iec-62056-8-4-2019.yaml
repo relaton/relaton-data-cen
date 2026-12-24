@@ -1,0 +1,243 @@
+---
+id: ENIEC62056842019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: the DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8-4: Communication profiles for narrow-band OFDM PLC PRIME neighbourhood
+    networks'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - the DLMS/COSEM suite - Part 8-4:
+    Communication profiles for narrow-band OFDM PLC PRIME neighbourhood networks'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65354,1257151&cs=15D9A6F8A207B7A4AF22DA7C4358781F7
+docidentifier:
+- content: EN IEC 62056-8-4:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-01-17'
+- type: issued
+  at: '2019-03-01'
+- type: announced
+  at: '2019-04-17'
+- type: published
+  at: '2019-10-17'
+- type: obsoleted
+  at: '2022-01-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 62056 specifies DLMS/COSEM communication profiles for
+    narrow-band OFDM power line carrier PRIME neighbourhood networks using the modulation
+    as specified in Recommendation ITU-T G.9904:2012.\r\nThree communication profiles
+    are specified:\r\n- a profile using the IEC 61334-4-32 LLC layer;\r\n- a profile
+    using TCP-UDP/IPv4;\r\n- a profile using TCP-UDP/IPv6."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61334-4-32:1996
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47958&cs=1E16A29269834DB2641D8D8455FD60E87
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61334-4-511:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55336&cs=1630FCD7208C847C2707378873C555140
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-1-0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62056-1-0,65354&cs=18079D22EDC208CAC031A1843799FE766
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-4-7:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50136&cs=1CF7392ED06BB58BD4F399B50EC02A274
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-6-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62056-6-1,65354&cs=1759048B40CDC8387CA854003F45A16C6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-9-7:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42646&cs=11D727C1888FB83E8230F72EFBCA79F61
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62056-1-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62056-1-1,65354&cs=15106E91FF58604B212CE8D4FC0548AB9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2464
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2464,65354&cs=1C3CD2B6AA3CBB83241C205CEC7B0BEA8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 3315
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-3315,65354&cs=14A83442180069A1BCC7152B2021A8B83
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4291
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4291,65354&cs=17AAA40CEF869D1623550CFDB93181484
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4862
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4862,65354&cs=16FF9D7BEE42E767A9104823D16B96D9E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 1144
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-1144,65354&cs=16A9EBBB9A7EC2619418404CB33D1B92A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 2460
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-2460,65354&cs=13614D58B3F0DE05FA0CABCAA9FD07FD6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 6282
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-6282,65354&cs=19832323D0097CF41F523842165E647A3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: STD 0005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:STD-SPACE-0005,65354&cs=1CFB29214080BF4599D5FEC3CCE184BBC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: STD 0006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:STD-SPACE-0006,65354&cs=113852E3BC4159E3F1C5BB9FFF8B9356E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: STD 0007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:STD-SPACE-0007,65354&cs=1BF3C9798B3E0F58FB68E7A4235D76506
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '35.110'
+    text: Networking
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62056'
+    partnumber: '8'

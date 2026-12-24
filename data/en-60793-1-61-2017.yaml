@@ -1,0 +1,134 @@
+---
+id: EN607931612017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical fibres
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-61: Measurement methods and test procedures'
+  type: title-main
+- language: en
+  script: Latn
+  content: Polarization crosstalk
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical fibres - Part 1-61: Measurement methods and test procedures -
+    Polarization crosstalk'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62971,1258369&cs=1D53DF3796F9053A1A082B05C6DE1DA50
+docidentifier:
+- content: EN 60793-1-61:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-03-14'
+- type: issued
+  at: '2017-05-19'
+- type: announced
+  at: '2017-06-14'
+- type: published
+  at: '2017-12-14'
+- type: obsoleted
+  at: '2020-03-14'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Optical fibres and optical fibre cables
+      identifier:
+      - type: number
+        content: 86A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |2
+    
+    	IEC 60793-1-61: 2017 establishes uniform requirements for measuring the polarization crosstalk of polarization-maintaining (PM) fibres. This document gives two methods for measuring the polarization crosstalk of PM fibres. Method A is the power ratio method, which uses the maximum and minimum values of output power at a specified wavelength, and Method B is the in-line method, which uses an analysis of the Poincaré sphere. Details of each method are described in Clause 6. Crosstalk values obtained by Methods A and B are based on different definitions. The crosstalk measured by Method A is defined as an "averaged" value over a measured wavelength range. In contrast, the crosstalk value obtained from Method B shows the "worst case" crosstalk value.
+
+    	Keywords: polarization-maintaining (PM) fibres
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 60793-1-61
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:83030&cs=19BB640CB85ED7C83AC39143EC7A9B5FD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-1,62971&cs=125F423ACB242DCD81DEC1F3B4DF85FC5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60793-1-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60793-1-1,62971&cs=1A78851BD09CF761C16F304317C5D3A4C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60793-2-70
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60793-2-70,62971&cs=127A2B72949C3C994F2680E8011D29CAD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60793'
+    partnumber: 1:61

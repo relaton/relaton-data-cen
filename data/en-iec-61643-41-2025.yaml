@@ -1,0 +1,122 @@
+---
+id: ENIEC61643412025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage surge protective devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 41: Surge protective devices connected to DC low-voltage power systems
+    -- Requirements and test methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage surge protective devices - Part 41: Surge protective devices
+    connected to DC low-voltage power systems -- Requirements and test methods'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74389,1258617&cs=128EF8AC657FDD0A44E1FEB5DF3C4E8CB
+docidentifier:
+- content: EN IEC 61643-41:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-07-15'
+- type: issued
+  at: '2025-08-22'
+- type: announced
+  at: '2026-02-28'
+- type: published
+  at: '2026-08-31'
+- type: obsoleted
+  at: '2028-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Low voltage surge protective devices
+      identifier:
+      - type: number
+        content: 37A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61643-41:2025 is applicable to devices for surge protection against indirect and direct effects of lightning or other transient overvoltages.
+
+    These devices are intended to be connected to DC power circuits and equipment rated up to 1 500 V DC. Performance and safety requirements, tests and ratings are specified in this document. These devices contain at least one nonlinear component and are intended to limit surge voltages and divert surge currents.
+
+    The test requirements provided by this document are based on the assumption that the SPD is connected to a DC power circuit fed by a power source providing a linear voltage-current characteristic. When the SPD is to be connected to a different kind of source, careful consideration is required. This mainly applies with regard to system and fault conditions to be expected in such a system (e.g. expected short circuit current, TOV-stresses).
+
+    This document can apply for railway applications, when related product standards do not exist for that area or for certain applications.
+
+    Based on a risk assessment it might not be necessary to apply all requirements of this document to SPDs designed for specific power applications only, e.g. circuits with a low power capability, circuits supplied by nonlinear sources, circuits with protective separation from the utility supply.
+
+    NOTE 1 More information on risk assessment is provided in IEC Guide 116.
+
+    SPDs for PV applications are not covered by this document.
+
+    NOTE 2 Such SPDs for PV applications are covered by IEC 61643-31.
+
+    NOTE 3 Other exclusions based on national regulations are possible.
+
+    This International Standard is to be used in conjunction with IEC 61643-01.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61643-01
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61643-01,74389&cs=139CBAF66D0FCB4CE305D8EF18B903292
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.240.10
+    text: Substations. Surge arresters
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61643'
+    partnumber: '41'

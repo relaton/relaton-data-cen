@@ -1,0 +1,182 @@
+---
+id: ENISO37442026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of sound power levels of noise sources using sound pressure
+  type: title-main
+- language: en
+  script: Latn
+  content: Engineering methods for an essentially free field over a reflecting plane
+    (ISO 3744:2025, including corrected version 2026-01)
+  type: title-part
+- language: en
+  script: Latn
+  content: Acoustics - Determination of sound power levels of noise sources using
+    sound pressure - Engineering methods for an essentially free field over a reflecting
+    plane (ISO 3744:2025, including corrected version 2026-01)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73477,6192&cs=1D507C3F02FA57BE2DC729B574A7FEADD
+docidentifier:
+- content: EN ISO 3744:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-10-13'
+- type: issued
+  at: '2026-03-11'
+- type: announced
+  at: '2026-06-30'
+- type: published
+  at: '2026-09-30'
+- type: obsoleted
+  at: '2026-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Acoustics
+      identifier:
+      - type: number
+        content: '211'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    1.1        General
+    This document specifies methods for determining the sound power level of a noise source from sound pressure levels measured on a surface enveloping the noise source (machinery or equipment) in an environment that approximates to an acoustic free field near one or more reflecting planes. The sound power level produced by the noise source, in frequency bands or with A-weighting applied, is calculated using those measurements.
+    NOTE   Differently shaped measurement surfaces can yield differing estimates of the sound power level of a given noise source which are accounted for in the uncertainty associated with this test method. An appropriately drafted noise test code (see ISO 12001) gives detailed information on the selection of the surface.
+    1.2        Types of noise and noise sources
+    The methods specified in this document are suitable for all types of noise (steady, non-steady, and fluctuating) as defined in ISO 12001, except for short duration, impulsive events.
+    This document is applicable to all types and sizes of noise source (e.g. stationary or slowly moving component or sub-assembly), provided that the conditions for the measurements can be met.
+    NOTE   It is possible that the conditions for measurements given in this document are impracticable for very tall or very long sources such as chimneys, ducts, conveyors and multi-source industrial plants. A noise test code for the determination of noise emission of specific sources can provide alternative methods in such cases.
+    1.3        Test environment
+    The test environments that are applicable for measurements made in accordance with this document can be located indoors or outdoors, with one or more sound-reflecting planes present on or near which the noise source under test is mounted. The ideal environment is a completely open space with no bounding or reflecting surfaces other than the reflecting plane(s), such as that provided by a qualified hemi-anechoic chamber, but procedures are given for applying corrections (within limits that are specified) in the case of environments that are less than ideal. Annex A or ISO 26101-2 specifies methods for determining the adequacy of the test environment and for determination of corrections to be applied to account for the effect of the test environment.
+    1.4        Measurement uncertainty
+    Information is given on the uncertainty of the sound power levels determined in accordance with this document, for measurements made in limited bands of frequency and with frequency A-weighting applied. Annex I specifies procedures for testing laboratories that can be used to reduce measurement uncertainty. The uncertainty conforms to ISO 12001, accuracy grade 2 (engineering grade). General information on measurement uncertainty is provided in this document and additional information can be found in ISO 5114-1[8].
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 3744:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:23314&cs=134FE536C5A8C5BBA3E1312FBCDE0D17C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61260-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61260-2,73477&cs=182FC4FE1C616177615FA5266DD5742B5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61260-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61260-3,73477&cs=1A4670EBF390A08002881C840D2168730
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61672-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61672-1,73477&cs=16AEB9E1C79F719195566E7314B2D836B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61672-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61672-3,73477&cs=125E8CB23392B4B5BECB318D070E2D2D0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 12001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-12001,73477&cs=133E09F9C369B28C72F1F0E15B3F70D40
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 26101-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-26101-1,73477&cs=1A6085B03FDC046C0A921953B1BDEF4F2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6926
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-6926,73477&cs=14016CAD1F42A7BDCA4AD5C094D03FEBE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 17025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-17025,73477&cs=1C2214EF741DC27FC971320FD0764A59C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '3744'

@@ -1,0 +1,158 @@
+---
+id: EN5032512019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communications subsystem based on ISO 11898 (CAN) for controller-device
+    interfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communications subsystem based on ISO 11898 (CAN) for controller-device
+    interfaces - Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68055,1257871&cs=1F21867736F5228CA55B463EDF7AB76E5
+docidentifier:
+- content: EN 50325-1:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-11-01'
+- type: issued
+  at: '2019-12-20'
+- type: announced
+  at: '2020-05-01'
+- type: published
+  at: '2020-11-01'
+- type: obsoleted
+  at: '2022-11-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard applies to controller device interfaces that provide
+    defined interfaces between low voltage switchgear, controlgear, control circuit
+    devices, switching elements and controlling devices (e.g. programmable controllers,
+    personal computers, etc.). It may also be applied for the interfacing of other
+    devices and elements to a controller device interface.\r\nThis standard specifies
+    requirements for controllers and devices utilising these interfaces, including
+    not only the communication protocol specification, but also associated relevant
+    electrical and mechanical characteristics.  It also specifies the electrical and
+    EMC tests required to verify the performance of each controller device interface
+    when connected to the appropriate controllers and devices.\r\nThis part 1 establishes
+    a consistent terminology and format for the subsequent interfaces.  It also harmonises
+    requirements of a general nature in order to reduce the need for testing to different
+    standards, increase understanding and facilitate comparisons of controller device
+    interface standards.  Those requirements of the various controller device interface
+    standards which can be considered as general have therefore been gathered in this
+    part 1.\r\nIn addition to meeting the specific requirements stated in this part
+    1, the controller device interfaces included in this standard\r\n\tare documented
+    in the English language in accordance with the requirements specified in this
+    part 1,\r\n\tare already in use in commercial products and running in industrial
+    plants,\r\n\tare available in quantity and at low price,\r\n\tare available
+    from several sources and commercialised openly,\r\n\tto satisfy the tests specified,
+    amongst others,  in EN 61000 4 2, EN 61000 4 3, EN 61000 4 4, \r\nEN 61000 4 5,
+    and EN 61000 4 6 against the test levels specified in EN 50082 2,\r\n\thave appropriate
+    mechanisms for transmission error detection,\r\n\tare open, widely accepted,
+    well documented, stable and support inter operability,\r\n\tare complete and
+    describe the necessary interfaces in sufficient detail to enable error free implementation,\r\n\tare
+    free of any restriction related to testing the implementation.\r\nFor each controller
+    device interface only two documents are necessary to determine all requirements
+    and tests:\r\n\tthe general requirements of this standard, referred to as \"part
+    1\" in the relevant parts covering the various types of controller device interfaces;\r\n\tthe
+    relevant controller device interface standard hereinafter referred to as the \"relevant
+    controller device interface standard\" or \"controller device interface standard\".\r\nThe
+    solutions described in this standard have been used for many years by industry
+    to solve application requirements involving low voltage switchgear and controlgear.
+    They are characterised by:\r\n\ttheir ability to power connected devices directly
+    from the network;\r\n\ttheir ability to operate in harsh environments typified
+    by those encountered at the machine level by controls in industrial applications;\r\n\tusage
+    of the sophisticated medium access rules of CAN which allows both organisation
+    of traffic based on user assigned priorities and efficient resolution of occasional
+    access conflict;\r\n\ta wide range of exchange services allowing precise tailoring
+    of data exchange to the actual application needs as well as simultaneous distribution
+    of data to a selected set of connected devices;\r\n\ttheir capability to simultaneously
+    support data acquisition, diagnostics, messaging and \r\n\tprogramming/configuration
+    as required, amongst others, for systems interfacing controllers to\r\nlow voltage
+    switchgear and controlgear in industrial applications.\r\nNOTE\tThe controller
+    device interface standards currently part of this series are:\r\n\tEN 50325 2:
+    \ DeviceNet\r\n\tEN 50325 3:  Smart Distributed System (SDS)\r\n\tEN 50325-4:
+    CANopen\r\n\tEN 50325-5 : Functional safety communication based on EN 50325-4"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50325-1:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48969&cs=15CB47FE3D3263FCC00A56E48280B28C4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:68055&cs=13F6EA7312FAD0EEEA33BC1BDFEC3EB15
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50325'
+    partnumber: '1'

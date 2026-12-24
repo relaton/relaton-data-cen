@@ -1,0 +1,146 @@
+---
+id: EN50065232003
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-3: Immunity requirements for mains communications equipment and
+    systems operating in the range of frequencies 3 kHz to 95 kHz and intended for
+    use by electricity suppliers and distributors'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz - Part 2-3: Immunity requirements for mains communications
+    equipment and systems operating in the range of frequencies 3 kHz to 95 kHz and
+    intended for use by electricity suppliers and distributors'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57377,2798242&cs=14FF5E2644777EA0AAF9C2E14718085AB
+docidentifier:
+- content: EN 50065-2-3:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2001-09-01'
+- type: issued
+  at: '2003-01-16'
+- type: announced
+  at: '2002-02-01'
+- type: published
+  at: '2003-08-01'
+- type: obsoleted
+  at: '2004-08-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Mains communicating systems
+      identifier:
+      - type: number
+        content: '219'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard applies to electrical equipment using signals in the frequency
+    range 3 kHz to\r\n95 kHz to transmit or receive information on low voltage electrical
+    systems, for electricity\r\nsuppliers and distributors. In the case of equipment
+    which includes functions other than the\r\ntransmission or reception of information
+    on low voltage electrical supplies, this standard applies\r\nonly to that part
+    of the equipment intended for such transmission or reception of information.\r\nOther
+    parts of the equipment shall comply with the immunity standard or standards relevant
+    to the\r\nfunctions of those other parts. In the event of tests being specified
+    in those other standards of a\r\ndifferent severity and where the construction
+    of the equipment is such that the functions cannot\r\nbe tested separately, the
+    higher severity shall apply to all affected functions.\r\nThe object of this standard
+    is to limit mutual influence between mains communication equipment\r\nand systems
+    (MCES) operating in different frequency bands as defined in EN 50065-1 and to\r\ncontribute
+    to ensuring electromagnetic compatibility in general. It specifies essential immunity\r\nrequirements
+    and test methods, including those tests which are to be performed during typetesting\r\nof
+    MCES on low-voltage installations, for electromagnetic interference in general
+    and\r\nmore specific interference coming from other MCES. It therefore defines
+    the immunity test\r\nrequirements for apparatus in relation to continuous and
+    transient disturbances, both conducted\r\nand radiated, and electrostatic discharges.
+    Test requirements are specified for each port\r\nconsidered.\r\nThis standard
+    gives limits which are applicable to products operating in the public supply network,\r\noperated
+    by electricity utilities. The levels do not however cover extreme cases which
+    may occur\r\nin any location but with a low probability of occurrence. In special
+    cases situations will arise where\r\nthe level of disturbances may exceed the
+    levels specified in this standard e.g. where a hand-held\r\ntransmitter is used
+    in proximity to an apparatus. In these instances special mitigation measures\r\nmay
+    have to be employed.\r\nIt does not specify immunity between mains communication
+    systems operating in the same band\r\n(as defined in EN 50065-1) or immunity to
+    signals originating from power line carrier systems\r\noperating on high or medium
+    voltage networks.\r\nSafety considerations are not included in this standard."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-2-3:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:65171&cs=12489C895985091384F6E042400E6C8E9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:57377&cs=165764C6457EACA7EA6674F9645915C27
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.040.30
+    text: Switching and signalling systems
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50065'
+    partnumber: '2:3'

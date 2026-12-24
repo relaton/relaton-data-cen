@@ -1,0 +1,154 @@
+---
+id: CENTS1821222026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Personal identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for biometric products
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Interoperability tests'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Personal identification - Requirements for biometric products - Part 2:
+    Interoperability tests'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77619,6205&cs=12BA3C8D62709D82B3966E57CFA7349DD
+docidentifier:
+- content: CEN/TS 18212-2:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-03-20'
+- type: issued
+  at: '2026-04-15'
+- type: announced
+  at: '2026-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    The CEN/TS 18212 series specifies a generic framework for the establishment of requirements and their evaluation methodology for biometric products. The requirements depend on the biometric mode considered, and are adapted to each scenario, through the definition of a variety of application profiles (APs).
+    This series of standards are expected to provide the evaluation methodology, the individual tests, and the APs (with their particular requirements).
+    This document specifies:
+    -	tests for evaluating the interoperability of all biometric input data (received or read);
+    -	test for evaluating the interoperability of all biometric output data (stored or transmitted);
+    -	test for evaluating the interoperability of all exchange of information between the TOE and external components or devices.
+    NOTE 1   Additional parts are provided covering the specifics of each biometric mode. For each of these modalities, application-independent tests are defined, as well as a set of APs, that detail the applicable tests, the evaluation parameters, and the passing criteria.
+    The Technical Specifications within this series can be taken by any certification body and/or sector, to define and evaluate the requirements for their biometric products within their selected applications.
+    NOTE 2   Regarding biometrics for public sector applications, see also BSI TR 03121 [2] which can apply.
+    NOTE 3   For an overview of sectors addressed in the Cybersecurity Act, see Regulation (EU) 2019/881.
+    NOTE 4   This part defines all potential tests that could be applicable when evaluating the interoperability of a biometric product. It will be the relevant AP, the one that will specify which of these tests are applicable.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 18212-1:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:77618&cs=106EDBA5BFEAC318F137784CD48A516E6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 2382-37
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO%2FIEC-SPACE-2382-37,77619&cs=1BF886BF2B0FD8641FF4D731FD23EE3DA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19794 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19794-SPACE-series,77619&cs=17C4B8AB9F711C189DA5B4E5628C92E9B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 29794 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-29794-SPACE-series,77619&cs=1DF7E373AA6DD05303A264DE822B9DFAC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 39794 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-39794-SPACE-series,77619&cs=15738AD63B90D26226A8035FA12CDDF2A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:77619&cs=1DF0E6DF4157A697331312A16EA6F0AD4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18212'
+    partnumber: '2'

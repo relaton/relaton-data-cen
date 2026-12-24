@@ -1,0 +1,113 @@
+---
+id: CENTS1805312024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Digital Chain of Custody for CBRNE Evidence — Part 1: Overview and Concepts'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Digital Chain of Custody for CBRNE Evidence — Part 1: Overview and Concepts'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77004,680331&cs=1AFDA3724B24F37504BF0423F9CE0063B
+docidentifier:
+- content: CEN/TS 18053-1:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-05-26'
+- type: issued
+  at: '2024-09-04'
+- type: announced
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Societal and Citizen Security
+      identifier:
+      - type: number
+        content: '391'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document provides guidance for technical and non-technical personnel
+    within the organisation, including those responsible for compliance with statuary
+    and regulatory requirements and industry standards. It provides an overview to
+    the concepts related to the custody transfer lifecycle within the dCoC, framing
+    how such personnel can identify and audit the custody ownership of CBRNE evidence;
+    set policies and follow good practices for metadata governance, and conduct digital
+    operations to ensure the integrity of the data at each custody transfer point.
+    In addition to the metadata required to perform audits, the document also aims
+    to provide: \n- Unambiguous definitions of the concepts related to the digital
+    log for each custody transfer (i.e., who owns the custody at each transfer point).\n-
+    Guidelines for a dCoC data governance process to ensure the integrity of the DCM
+    and situational-awareness at each transfer point within the dCoC.\n- Suggestions
+    regarding metadata management policies and compliance with good practices for
+    non-repudiation digital log, ensuring a standard data structure for data management
+    and auditing\nThis document is the first part of a series of Technical Specifications
+    on the provision of DCM services for the management of datarelated to the custody
+    of CBRNE evidence. It will be complemented by other specific parts, which give
+    more detailed guidelines for related services, such as the specification of BPMN
+    processes for data governance within the dCoC."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:77004&cs=1E780746873249A915EF4B278A87ADDF3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.300'
+    text: Protection against dangerous goods
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18053'
+    partnumber: '1'

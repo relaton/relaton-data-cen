@@ -1,0 +1,141 @@
+---
+id: CENTS174962021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cooperative intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Cooperative intelligent transport systems - Communication profiles
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:64103,6259&cs=14AC3F745BDC25955E23895C315F0F51A
+docidentifier:
+- content: CEN/TS 17496:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-11-30'
+- type: issued
+  at: '2021-02-17'
+- type: announced
+  at: '2021-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies a methodology to define ITS-S communication profiles
+    (ITS-SCPs) based on standardized communication protocols to interconnect trusted
+    devices. These profiles enable secure information exchange between such trusted
+    devices, including secure low-latency information exchange, in different configurations.
+    The present document, in order to exemplify the methodology, also normatively
+    specifies some ITS-SCPs based on the methodology, yet without the intent of covering
+    all possible cases. Further ITS-SCPs can be specified at a later stage.\r\nConfigurations
+    of trusted devices for which this document defines ITS-SCP’s include:\r\na)\tITS
+    station communication units (ITS-SCU) of the same ITS station unit (ITS-SU), i.e.
+    station-internal communications;\r\nb)\tan ITS-SU and an external entity such
+    as a sensor and control network (SCN), or a service in the Internet;\r\nc)\tITS-SUs.\r\nThe
+    specifications given in this document can be equally applied to secured and unsecured
+    communications, being groupcast and unicast communications, being localized or
+    networked communications."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17419
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-17419,64103&cs=1C3E7F67F894513CF1C7098FCF16CB06C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17423
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-17423,64103&cs=1657F1062AFCB7B26BD64F0042D9BADAD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 21217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-21217,64103&cs=13A24F0F70571B286E6DD7E0B811EF8F9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-1,64103&cs=1BA407258C25D28DC85D2D4ECDA1FF1E6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:64103&cs=1E5A058469018B329376551FE5FA6FCCD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17496'

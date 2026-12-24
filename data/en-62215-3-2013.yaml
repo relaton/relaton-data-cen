@@ -1,0 +1,128 @@
+---
+id: EN6221532013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrated circuits
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of impulse immunity
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Non-synchronous transient injection method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Integrated circuits - Measurement of impulse immunity - Part 3: Non-synchronous
+    transient injection method'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:49002,3289823&cs=1EBE9C7F9D7878DCF10D979A4AD1E3FFA
+docidentifier:
+- content: EN 62215-3:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-08-21'
+- type: issued
+  at: '2013-10-04'
+- type: announced
+  at: '2013-11-21'
+- type: published
+  at: '2014-05-21'
+- type: obsoleted
+  at: '2016-08-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62215-3:2013 specifies a method for measuring the immunity of an integrated
+    circuit (IC) to standardized conducted electrical transient disturbances. The
+    disturbances, not necessarily synchronized to the operation of the device under
+    test (DUT), are applied to the IC pins via coupling networks. This method enables
+    understanding and classification of interaction between conducted transient disturbances
+    and performance degradation induced in ICs regardless of transients within or
+    beyond the specified operating voltage range.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-4:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56570&cs=105D3F8A4486BA99BBEA2FF9005A950F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62132-4:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47408&cs=191D8B1F5F7438BC21F244A9DF864AAC3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-SPACE-series,49002&cs=19EE2447B3D5316C7435820C7F471EA40
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62215'
+    partnumber: '3'

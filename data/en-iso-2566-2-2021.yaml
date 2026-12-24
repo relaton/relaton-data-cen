@@ -1,0 +1,120 @@
+---
+id: ENISO256622021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel
+  type: title-intro
+- language: en
+  script: Latn
+  content: Conversion of elongation values
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Austenitic steels (ISO 2566-2:2021, Corrected version 2022-05)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Steel - Conversion of elongation values - Part 2: Austenitic steels (ISO
+    2566-2:2021, Corrected version 2022-05)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72111,733642&cs=1C433A0C726824B1F345CDFB473E7A5EB
+docidentifier:
+- content: EN ISO 2566-2:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-11-15'
+- type: issued
+  at: '2021-12-22'
+- type: announced
+  at: '2022-03-31'
+- type: published
+  at: '2022-06-30'
+- type: obsoleted
+  at: '2022-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: ECISS - European Committee for Iron and Steel Standardization
+      identifier:
+      - type: number
+        content: '459'
+      type: technical-committee
+      subtype: TC
+    - name:
+      - content: Test methods for steel (other than chemical analysis)
+      identifier:
+      - type: number
+        content: '1'
+      type: subcommittee
+      subtype: SC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies a method of converting room temperature percentage elongations after fracture obtained on various proportional and non-proportional gauge lengths to other gauge lengths.
+    Formula (1), on which conversions are based, is considered to be reliable when applied to austenitic stainless steels within the tensile strength range 450 to 750 N/mm2 and in the solution treated condition.
+    These conversions are not applicable to:
+    a) cold reduced steels;
+    b) quenched and tempered steels;
+    c) non-austenitic steels.
+    These conversions are not applicable when the gauge length exceeds 25√S0 or where the width to thickness ratio of the test piece exceeds 20.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 2566-2:1999
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:19654&cs=1848A6C8265FF4A74DDE8BB09ACD6D002
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '2566'
+    partnumber: '2'

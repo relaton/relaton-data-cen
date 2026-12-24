@@ -1,0 +1,161 @@
+---
+id: CLCTR505102012
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic access to end-user
+  type: title-intro
+- language: en
+  script: Latn
+  content: A guideline to building of FTTX fibre optic network
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibre optic access to end-user - A guideline to building of FTTX fibre
+    optic network
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:41941,1258369&cs=1E9CA823CD67D8FC8B8D87A567A329F70
+docidentifier:
+- content: CLC/TR 50510:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-10-15'
+- type: issued
+  at: '2012-11-16'
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Optical fibres and optical fibre cables
+      identifier:
+      - type: number
+        content: 86A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The abbreviation FTTx refers to grids using fibres in the terminal area,
+    meaning beyond the last exchange Central Office. “x” thereby denotes different
+    penetration levels, for instance: •	FTTC = Fibre to the Curb, meaning to the street
+    (to the last cabinet); •	FTTB = Fibre to the Building, meaning to the building,
+    normally into the basement; •	FTTH = Fibre to the Home, meaning into the residential
+    area. Most FTTx networks are designed without any active equipment in the external
+    network and are therefore classified as passive optical networks. The only active
+    equipment is at the central office and the customer premises. FTTH - PON networks
+    can be designed around different architectures. The purpose of this Technical
+    Report is to be a first guideline for those considering to install a high bandwidth
+    (high bit-rate) FTTx-network. After studying the Technical Report operators, communities,
+    energy companies, installers and others will understand the necessary steps to
+    take to plan and install FTTx networks with high quality and cost effectiveness,
+    and to secure a uniform structure and a high quality level on such networks. The
+    main part of this Technical Report describes the FTTx-networks, but Clause 2 also
+    contains more general information to give an understanding as to how these networks
+    fit into the planning of other network infrastructures. FTTx has for many years
+    been regarded as the most future-proof technique for transmission of broadband
+    multi-media applications. The building of FTTx-networks has previously been prevented
+    by high costs. New investigations show, however, that the cost to install a new
+    fibre based network (100 Mbit/s) is a little less than to install a new copper
+    network. The FTTx-network is also the only structure, which with certainty can
+    offer both the present and the future needs, which broadband access services require.
+    At the same time the technique allows efficient operating maintenance and cost
+    savings.  The networks to be presented are usually called FTTx, but with the strategy
+    described here fibre networks can reach any point in the network. The end-user
+    can be separate homes, houses, office environments, optoelectrical transitions
+    in equipment for alarms, surveillance, monitoring devices etc. The Technical Report
+    also describes recommendations and gives basic requirements to be fulfilled by
+    an optical fibre installation in an FTTx-network to satisfy present and future
+    requirements on capacity, transmission distance and network quality. As a target,
+    the minimum capacity is set to 1 Gbit/s (1 000 Mbit/s) up to 10 km distance. Relevant
+    types of single-mode optical fibres are specified in EN 60793 2 50. However, in
+    the industry single-mode optical fibre is typically described by the relevant
+    ITU-T recommendations. The physical network should have an expected lifetime of
+    at least 25 years. The recommendations are written for a general audience, but
+    in particular for people involved in private and public enterprises, people responsible
+    for broadband decisions, planning, training and installations. The Technical Report
+    is divided into eight clauses: • 	Clause 1 introduces the term “broadband” and
+    its background. 	Clause 2 introduces the telecommunications infrastructures and
+    provides an overview of the basic structure for the FTTx network. •	Clause 3 describes
+    system implementations for FTTx including requirements on products and installation
+    techniques.  •	Clause 4 provides guidance on how to create a network and gives
+    an overview of applicable network topologies. •	Clause 5 provides basic information
+    in relation to various installation practises and the planning relevant to those
+    practises. Clause 6 addresses installation of the FTTx network. •	Clause 7 addresses
+    the testing, documentation and maintenance of the installed network. 	Clause 8
+    addresses the overall quality. '
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 50510:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45538&cs=1DE55C70D5259C4875896FDD882AF4BB7
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 50510:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67960&cs=1E587560698E5E1971FB1613B0927E282
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:41941&cs=19EB7BA140B44B09B8515A7CAD3AB03F4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.99
+    text: Other fibre optic equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50510'

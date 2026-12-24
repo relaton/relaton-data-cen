@@ -1,0 +1,110 @@
+---
+id: EN6232545112013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Framework for energy market communications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 451-1: Acknowledgement business process and contextual model for
+    CIM European market'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Framework for energy market communications - Part 451-1: Acknowledgement
+    business process and contextual model for CIM European market'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55217,1258723&cs=10892C73BBE41B3580E8088D2AB3BC97B
+docidentifier:
+- content: EN 62325-451-1:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-11-11'
+- type: issued
+  at: '2013-12-20'
+- type: announced
+  at: '2014-02-11'
+- type: published
+  at: '2014-08-11'
+- type: obsoleted
+  at: '2016-11-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62351-451-1:2013 specifies a UML package for the acknowledgment business
+    process and its associated document contextual model, assembly model and XML schema
+    for use within the European style electricity markets, on the basis of the European
+    style market contextual model (IEC 62325-351). The relevant aggregate core components
+    (ACCs) defined in IEC 62325-351 have been contextualised into aggregated business
+    information entities (ABIEs) to satisfy the requirements of the European style
+    market acknowledgment business process. The contextualised ABIEs have been assembled
+    into the acknowledgment document contextual model.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:62470&cs=18A027F27AC0285E3D9AB104D722B5DD4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62325'
+    partnumber: '451:1'

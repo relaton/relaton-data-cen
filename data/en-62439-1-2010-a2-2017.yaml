@@ -1,0 +1,116 @@
+---
+id: EN6243912010A22017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: High availability automation networks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General concepts and calculation methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - High availability automation networks
+    - Part 1: General concepts and calculation methods'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58976,1257871&cs=1136C52FAF1787409EDB7927B4BB7885C
+docidentifier:
+- content: EN 62439-1:2010/A2:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-04-01'
+- type: issued
+  at: '2017-11-10'
+- type: announced
+  at: '2018-02-10'
+- type: published
+  at: '2018-05-10'
+- type: obsoleted
+  at: '2020-11-10'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62439-2:2016 is applicable to high-availability automation networks based on the ISO/IEC/IEEE 8802-3 (IEEE 802.3) (Ethernet) technology. This part of the IEC 62439 series specifies a recovery protocol based on a ring topology, designed to react deterministically on a single failure of an inter-switch link or switch in the network, under the control of a dedicated media redundancy manager node.This second edition cancels and replaces the first edition published in 2010. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - adding a protocol extension to select the media redundancy manager automatically;
+
+    - adding a protocol to redundantly connect media redundancy protocol rings.
+
+
+    This publication is to be read in conjunction with IEC 62439-1:2010.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62439-1:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:81801&cs=1021FC045EA80D19D866566E711759C61
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62439'
+    partnumber: '1'

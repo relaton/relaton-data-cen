@@ -1,0 +1,107 @@
+---
+id: EN619704532008
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 453: CIM based graphics exchange'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    453: CIM based graphics exchange'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57968,1258723&cs=10B7F1B9BD545051BA193296C23EEEC4F
+docidentifier:
+- content: EN 61970-453:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-07-01'
+- type: issued
+  at: '2008-08-29'
+- type: announced
+  at: '2008-10-01'
+- type: published
+  at: '2009-04-01'
+- type: obsoleted
+  at: '2011-07-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61970-453:2008(E) defines, at an abstract level, the content and exchange
+    mechanisms used for data transmitted between control center components. Includes
+    the general use cases for exchange of graphic schematic display definitions, and
+    guidelines for linking the schematic definitions with Common Information Model
+    (CIM) data. Also gives guidelines for management of schematic definitions through
+    multiple revisions.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-453:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:49431&cs=1ED10A7FC688DDB161413ED63EE5D5E0E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61970'
+    partnumber: '453'

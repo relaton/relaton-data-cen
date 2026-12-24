@@ -1,0 +1,135 @@
+---
+id: ENIEC61169232025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 23: Pin and socket connector for use with 3,5 mm rigid precision
+    coaxial lines with inner diameter of outer conductor of 3,5 mm (0,1378 in)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 23: Pin and socket connector for use
+    with 3,5 mm rigid precision coaxial lines with inner diameter of outer conductor
+    of 3,5 mm (0,1378 in)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77382,1258597&cs=13C36281D005F1AD8A34685F1691D6823
+docidentifier:
+- content: EN IEC 61169-23:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-10-01'
+- type: issued
+  at: '2025-10-17'
+- type: announced
+  at: '2026-04-30'
+- type: published
+  at: '2026-10-31'
+- type: obsoleted
+  at: '2028-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: RF and microwave passive components
+      identifier:
+      - type: number
+        content: 46F
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61169-23:2025, which is a sectional specification (SS), provides information and rules for the preparation of detail specifications (DS) for pin and socket connector for use with 3,5 mm rigid precision coaxial lines with inner diameter of outer conductor 3,5 mm (0,137 8 in).
+
+    This document specifies mating face dimensions for high performance connectors – grade 1, dimensional details of standard test connectors – grade 0, gauging information and tests selected from IEC 61169-1, applicable to all detail specifications relating to series 3,5 mm RF connectors.
+
+    This document indicates recommended performance characteristics to be considered when writing a detail specification and it covers test schedules and inspection requirements for assessment levels M and H.
+
+    These connectors are constructed so as to affix on the 50 Ω, 3,5 mm rigid precision coaxial line described in IEC 60457-5, and to provide low reflection to 34 GHz. These connectors can be intermated with SMA (IEC 61169-15) and 2,92 mm (IEC 61169-35) connectors.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60169-23:1993
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43495&cs=1597276A725395B786BE438CF039EB564
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47085&cs=1AB7AB0379D108AA1F3618081D7903DE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62037-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62037-3,77382&cs=174CDE2016AED747C20A3E2AA84F2F448
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62153-4-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62153-4-7,77382&cs=1CB3829944D7A9544EE6783312C659E19
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61169'
+    partnumber: '23'

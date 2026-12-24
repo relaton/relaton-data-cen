@@ -1,0 +1,120 @@
+---
+id: CLCTS5013492018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Social alarm systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: IP Communications Protocol'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - Social alarm systems - Part 9: IP Communications Protocol'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61809,1257171&cs=12F0D7D55028A292D832F06B1E458FE89
+docidentifier:
+- content: CLC/TS 50134-9:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-05-28'
+- type: issued
+  at: '2018-09-14'
+- type: announced
+  at: '2019-03-14'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Alarm systems
+      identifier:
+      - type: number
+        content: '79'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification specifies a protocol for point-to-point transmission
+    of alarms, faults, control signals and communications monitoring, between a Local
+    Unit and Controller and an Alarm Receiving Centre using the Internet protocol
+    (IP). The protocol is intended for use over any network that supports the transmission
+    of IP data with sufficient quality of service to support VoIP or a separate voice
+    channel.\r\nThe Alarm Protocol is defined as an XML scheme including the alarm
+    types, codes and necessary additional information.\r\nThe alarm protocol is an
+    application layer protocol using another Internet Protocol as a transport protocol
+    to handle addressing and transport functions. The transport protocol initially
+    defined in this Technical Specification is SIP (Session Initiation Protocol).\r\nThe
+    system performance characteristics for alarm transmission are specified in EN
+    50134-5. The performance characteristics of the Local Unit and Controller are
+    expected to comply with the requirements of its associated alarm system standard
+    and to apply for the transmission of social alarms.\r\nThe protocols described
+    in this standard are based on the SS 91100:2014 SCAIP standard [7] and defined
+    to enable backwards compatibility with existing products based on the SCAIP standard."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:61809&cs=144207430BCA5D32C9FFD0FD8D654167D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50134'
+    partnumber: '9'

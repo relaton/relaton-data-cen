@@ -1,0 +1,158 @@
+---
+id: ENISO660312000
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of puncture impact behaviour of rigid plastics
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Non-instrumented impact testing (ISO 6603-1:2000)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Plastics - Determination of puncture impact behaviour of rigid plastics
+    - Part 1: Non-instrumented impact testing (ISO 6603-1:2000)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12260,6230&cs=1598A5716C270A2DC1EC450028C074FA6
+docidentifier:
+- content: EN ISO 6603-1:2000
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2000-02-14'
+- type: issued
+  at: '2000-03-01'
+- type: announced
+  at: '2000-06-30'
+- type: published
+  at: '2000-09-30'
+- type: obsoleted
+  at: '2000-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Plastics
+      identifier:
+      - type: number
+        content: '249'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This International Standard specifies methods for the determination of puncture-impact properties of rigid plastics in
+    the form of flat test specimens, such as discs or square pieces, under defined conditions. Specimens may be
+    moulded directly, cut from sheets or taken from finished products. Different types of test specimens and test
+    conditions are defined.
+    These falling-dart methods are used to investigate the behaviour of plastic sheeting or mouldings under the impact
+    of a striker applied perpendicular to the plane of the specimen.
+    This part of ISO 6603 can be used if it is sufficient to characterize the impact behaviour of plastics by a threshold
+    value of impact-failure energy based on many test specimens. ISO 6603-2 is used if a force-deflection or force-time
+    diagram, recorded at nominally constant striker velocity, is necessary for detailed characterization of the impact
+    behaviour.
+    These test methods are applicable to specimens with a thickness between 1 mm and 4 mm.
+    NOTE For thicknesses less than 1 mm, ISO 7765 should preferably be used. Thicknesses greater than 4 mm may be
+    tested if the equipment is suitable, but the test falls outside the scope of ISO 6603-1 and ISO 6603-2.
+    These methods are suitable for use with the following types of material:
+    _ rigid thermoplastic moulding and extrusion materials, including filled, unfilled and reinforced compounds and
+    sheets;
+    _ rigid thermosetting moulding and extrusion materials, including filled and reinforced compounds, sheets and
+    laminates;
+    _ fibre-reinforced thermoset and thermoplastic composites incorporating unidirectional or non-unidirectional
+    reinforcements such as mats, woven fabrics, woven rovings, chopped strands, combination and hybrid
+    reinforcements, rovings, milled fibres and sheets made from pre-impregnated materials (prepregs).
+    These methods are also applicable to specimens which are either moulded or machined from finished products,
+    laminates and extruded or cast sheet.
+    The test results are comparable only if the conditions of preparation of the specimens, their dimensions and
+    surfaces as well as the test conditions are the same. In particular, results determined on specimens of different
+    thickness cannot be compared with one another (see annex E of ISO 6603-2:—). Comprehensive evaluation of the
+    reaction to impact stress requires that determinations be made as a function of impact velocity and temperature for
+    different material variables, such as crystallinity and moisture content.
+    The impact behaviour of finished products cannot be predicted directly from this test, but specimens may be taken
+    from finished products (see above) for test by these methods.
+    Test data developed by these methods should not be used for design calculations. However, information on the
+    typical behaviour of the material can be obtained by testing at different temperatures and impact velocities (see
+    annex D of ISO 6603-2:—), by varying the thickness (see annex E of ISO 6603-2:—) and by testing specimens
+    prepared under different conditions.
+    Two statistical methods of test are described in this part of ISO 6603:
+    _ Method A: staircase method (individual) (preferred)
+    In this method, a uniform energy increment is employed during testing. The energy is decreased or increased
+    by the uniform increment after testing each specimen, depending upon the observed result (pass or fail) for the
+    preceding test.
+    _ Method B: group method (optional)
+    In this method, successive groups of at least ten test specimens are tested. The impact failure energy is
+    calculated by statistics.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6603-1:1996
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:11903&cs=1458C765BB531D13F5AA9AF334002017B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6603-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-6603-2,12260&cs=1BE11889D573B8B330CC721261FE51CAC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  - code: 83.080.10
+    text: Thermosetting materials
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '6603'
+    partnumber: '1'

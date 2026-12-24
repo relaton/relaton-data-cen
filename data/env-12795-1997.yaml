@@ -1,0 +1,112 @@
+---
+id: ENV127951997
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road Traffic and Transport Telematics (RTTT)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dedicated Short Range Communication (DSRC)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'DSRC Data Link Layer: Medium Access and Logical Link Control'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road Traffic and Transport Telematics (RTTT) - Dedicated Short Range Communication
+    (DSRC) - DSRC Data Link Layer: Medium Access and Logical Link Control'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:14007,6259&cs=1E0E6B25C0E01753BBEB6D611DB76CEBD
+docidentifier:
+- content: ENV 12795:1997
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1997-07-25'
+- type: issued
+  at: '1997-08-20'
+- type: announced
+  at: '1997-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European draft standard defined the Data Link Layer irrespective of
+    the physical medium to be used.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12795:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:20573&cs=11D26633B744F5529B96C353F116572A3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:14007&cs=1BA04402A6E14CD8D857667919624737F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12795'

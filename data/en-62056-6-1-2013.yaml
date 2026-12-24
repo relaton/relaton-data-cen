@@ -1,0 +1,123 @@
+---
+id: EN62056612013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6-1: Object Identification System (OBIS)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS/COSEM suite - Part 6-1:
+    Object Identification System (OBIS)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:56884,1257151&cs=16F7193CA9ECB886005CEB4304AF0298B
+docidentifier:
+- content: EN 62056-6-1:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-07-04'
+- type: issued
+  at: '2013-08-23'
+- type: announced
+  at: '2013-10-04'
+- type: published
+  at: '2014-04-04'
+- type: obsoleted
+  at: '2016-07-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62056-6-1:2013 specifies the overall structure of the OBject Identification
+    System (OBIS) and the mapping of all commonly used data items in metering equipment
+    to their identification codes. OBIS provides a unique identifier for all data
+    within the metering equipment, including not only measurement values, but also
+    abstract values used for configuration or obtaining information about the behaviour
+    of the metering equipment.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-61:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47676&cs=1FD64E1BF2F2F337850CCDE88D2EC0E1A
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-6-1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52637&cs=190F417A8CD5A7FD3D52F5A542613D5C0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  - code: '35.110'
+    text: Networking
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62056'
+    partnumber: '6:1'

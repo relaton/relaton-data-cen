@@ -1,0 +1,169 @@
+---
+id: EN160722025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: ESafety
+  type: title-main
+- language: en
+  script: Latn
+  content: Pan-European eCall operating requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - ESafety - Pan-European eCall operating
+    requirements
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78465,6259&cs=123FD772865E5E6436364A075818F1244
+docidentifier:
+- content: EN 16072:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-03-07'
+- type: issued
+  at: '2025-04-09'
+- type: announced
+  at: '2025-07-31'
+- type: published
+  at: '2025-10-31'
+- type: obsoleted
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    The objective of implementing the pan-European in-vehicle emergency call system (eCall) is to automate the notification of a traffic accident, wherever in Europe, with the same technical standards and the same quality of services objectives by using ‘Public Land Mobile Networks’(PLMN), which supports the European pre-assigned emergency destination address (see normative references) and to provide a means of manually triggering the notification of an incident.
+    This document specifies the general operating requirements and intrinsic procedures for in-vehicle emergency call (eCall) services in order to transfer an emergency message from a vehicle to a Public Safety Answering Point (PSAP) in the event of a crash or emergency, via an eCall communication session and to establish a voice channel between the in-vehicle equipment and the PSAP.
+    Private third party in-vehicle emergency supporting services can also provide a similar eCall function by other means. The provision of such services are defined in EN 16102, and are outside the scope of this document.
+    The communications protocols and methods for the transmission of the MSD are not specified in this document.
+    This document specifies the operating requirements for an eCall service. An important part of the eCall service is a Minimum Set of Data (MSD). The operating requirements for the MSD are determined in this document, but the form and data content of the MSD is not defined herein. A common European MSD is determined in EN 15722.
+    This document does not specify whether eCall is provided using embedded equipment or other means (for example in the case of aftermarket equipment).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16072:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:71888&cs=15A969025DAF1DFFC0E9212112F073DB3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15722
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-15722,78465&cs=10E4DE4CF333B6E5EFDE6B0B1A3D8E77C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16062
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16062,78465&cs=1413C3D9C26B76E5C3E1D248EDC2E2A76
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17184
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-17184,78465&cs=1F595C24E56232164B3BA20B19A04E847
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 24978
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-24978,78465&cs=10EBEDC6F7B3BBCE033EBD0650B177CC1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 133203 V 18.1.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-133203-SPACE-V-SPACE-18.1.0,78465&cs=16EC2A47F513E9E18ECF5C45285A50017
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 8147
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-8147,78465&cs=1D90BCC6D83E8B0C904B24C7796842B2B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:78465&cs=1C0825AFA6E54A4DDB77CF921302470C2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16072'

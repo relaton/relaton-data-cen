@@ -1,0 +1,115 @@
+---
+id: ENISO2154932004
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Patient healthcard data
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Limited clinical data (ISO 21549-3:2004)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Patient healthcard data - Part 3: Limited clinical
+    data (ISO 21549-3:2004)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:22072,6232&cs=18A09D85A82229717A35EAB699FF6AC2E
+docidentifier:
+- content: EN ISO 21549-3:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-04-30'
+- type: issued
+  at: '2004-05-15'
+- type: announced
+  at: '2004-08-31'
+- type: published
+  at: '2004-11-30'
+- type: obsoleted
+  at: '2004-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 21549-3:2004 describes and defines the limited clinical data objects
+    used in or referenced by patient-held health data cards using UML, plain text
+    and abstract syntax notation (ASN.1).\r\nIt is applicable to situations in which
+    such data are recorded on or transported by patient healthcards whose physical
+    dimensions are compliant with those of ID-1 cards as defined by ISO/IEC 7810.\r\nIt
+    specifies the basic structure of the data contained within the data object limited
+    clinical data, but does not specify or mandate particular data-sets for storage
+    on devices. In particular, the data contained within the data objects in limited
+    clinical data are intended to aid the delivery of emergency care, but are by themselves
+    neither intended, nor suitable, for the provision of all the information required."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 21549-3:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38538&cs=174742D201FA27216A8BD2D2F5A6E8027
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '21549'
+    partnumber: '3'

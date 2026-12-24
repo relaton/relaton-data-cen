@@ -1,0 +1,127 @@
+---
+id: CENISOTS1482742022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data interfaces between centres for transport information and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Data interfaces between centres for Intelligent transport systems
+    (ITS) using XML (Profile B) (ISO/TS 14827-4:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - Data interfaces between centres for transport
+    information and control systems - Part 4: Data interfaces between centres for
+    Intelligent transport systems (ITS) using XML (Profile B) (ISO/TS 14827-4:2022)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73579,6259&cs=17FECE362B51F6647BD8DE749BEEB4BA6
+docidentifier:
+- content: CEN ISO/TS 14827-4:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-08-29'
+- type: issued
+  at: '2022-10-12'
+- type: announced
+  at: '2023-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document, based on ISO/TS 19468, specifies a platform-specific method for implementing data exchange among centres based on simple object access protocol (SOAP), supporting the EN 16157 series (DATEX II) for Push/Pull data delivery and service request/feedback collaborative intelligent transport system (ITS) services.
+    This document defines the message rules and procedures for communication between transport information and control systems using XML (Profile B).
+    This document clarifies how to package end-application messages and relevant data.
+    The payload data definition used in specific end-applications and the exact structure of the content payload delivered in the messages are beyond the scope of this document.
+    Rules and procedures for exchanging data-packets in lower communication layers are also out of the scope of this document. These functionalities can be implemented using generic protocols defined in the industry standards. However, this document does define how to use these protocols.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 14827-4 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:82990&cs=13E7B2CA88FA9C5F3382ADFA13D92C6FD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2616
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2616,73579&cs=119C85FC2AFCBE5D84894E83C992075F5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 19468
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-19468,73579&cs=1C2FEF69E1747EE0728BACD81C53BFD55
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14827'
+    partnumber: '4'

@@ -1,0 +1,156 @@
+---
+id: EN1490872019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open communication in building automation, controls and building management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control Network Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Communication via internet protocols'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Open communication in building automation, controls and building management
+    - Control Network Protocol - Part 7: Communication via internet protocols'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:65732,6228&cs=166FA86CD2CBC993B95467805A36E63C0
+docidentifier:
+- content: EN 14908-7:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-07-13'
+- type: issued
+  at: '2019-12-04'
+- type: announced
+  at: '2020-03-31'
+- type: published
+  at: '2020-06-30'
+- type: obsoleted
+  at: '2020-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies a communication protocol for networked control
+    systems. The protocol provides peer-to-peer communication for networked control
+    using web-services. The document describes services in layer 2 and layer 3.\r\nThe
+    layer 2 (data link layer) specification also describes the MAC sub-layer interface
+    to the physical layer. The physical layer provides a choice of transmission media.
+    The layer 3 (network layer), as described in EN 14908 1, is integrated in UDP/IP
+    communication using IPv4 and IPv6 protocols."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-14908-1,65732&cs=11893A1690258BA705CAE797D9B3371B0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-14908-2,65732&cs=1590049B1197BDEFC8208BB100D639128
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-14908-3,65732&cs=16DEA7453859BA40DB3FA3EF89190E24C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-14908-4,65732&cs=15DB2929CA4E60CEBC8B9F10515D7B327
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-14908-6,65732&cs=12EDE812BD98280467FF2BE366D59343B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:65732&cs=12300E9E0383F21179666067231E9DAD4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.140.01
+    text: Installations in buildings in general
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14908'
+    partnumber: '7'

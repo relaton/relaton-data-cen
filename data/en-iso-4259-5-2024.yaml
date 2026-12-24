@@ -1,0 +1,151 @@
+---
+id: ENISO425952024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum and related products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Precision of measurement methods and results
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Statistical assessment of agreement between two different measurement
+    methods that claim to measure the same property (ISO 4259-5:2023, Corrected version
+    2024-03)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Petroleum and related products - Precision of measurement methods and
+    results - Part 5: Statistical assessment of agreement between two different measurement
+    methods that claim to measure the same property (ISO 4259-5:2023, Corrected version
+    2024-03)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72631,6003&cs=184CA6B14283F1CF1255252348082FC1F
+docidentifier:
+- content: EN ISO 4259-5:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-12-10'
+- type: issued
+  at: '2024-01-10'
+- type: announced
+  at: '2024-04-30'
+- type: published
+  at: '2024-07-31'
+- type: obsoleted
+  at: '2024-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Gaseous and liquid fuels, lubricants and related products of petroleum,
+          synthetic and biological origin
+      identifier:
+      - type: number
+        content: '19'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies statistical methodology for assessing the expected
+    agreement between two test methods that purport to measure the same property of
+    a material, and for deciding if a simple linear bias correction can further improve
+    the expected agreement.\nThis document is applicable for analytical methods which
+    measure quantitative properties of petroleum or petroleum products resulting from
+    a multi-sample-multi-lab study (MSMLS). These types of studies include but are
+    not limited to interlaboratory studies (ILS) meeting the requirements of ISO 4259-1
+    or equivalent, and proficiency testing programmes (PTP) meeting the requirements
+    of ISO 4259-3 or equivalent. \nThe methodology specified in this document establishes
+    the limiting value for the difference between two results where each result is
+    obtained by a different operator using different apparatus and two methods X and
+    Y, respectively, on identical material. One of the methods (X or Y) has been appropriately
+    bias-corrected to agree with the other in accordance with this practice. This
+    limit is designated as the between-methods reproducibility. This value is expected
+    to be exceeded with a probability of 5 % under the correct and normal operation
+    of both test methods due to random variation.\nNOTE      Further conditions for
+    application of this methodology are given in 5.1 and 5.2."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 4259-5 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84817&cs=16A507C4DC97E8831D1D6C334D9343890
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4259-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4259-1,72631&cs=1760BAA9341092557577412ABD1F5FE87
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4259-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4259-3,72631&cs=19C5969B55C2C515B3A47EA3A40876343
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4259-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4259-4,72631&cs=107C82B6E19A0E881148648AE02E0123D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '4259'
+    partnumber: '5'

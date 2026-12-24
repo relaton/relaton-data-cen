@@ -1,0 +1,115 @@
+---
+id: CENTS163262013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal Services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hybrid Mail
+  type: title-main
+- language: en
+  script: Latn
+  content: Functional Specification for postal registered electronic mail
+  type: title-part
+- language: en
+  script: Latn
+  content: Postal Services - Hybrid Mail - Functional Specification for postal registered
+    electronic mail
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:33626,6301&cs=1F823E9ACCBCDD45E8BD1703F02F35008
+docidentifier:
+- content: CEN/TS 16326:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-02-07'
+- type: issued
+  at: '2013-01-09'
+- type: announced
+  at: '2013-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification constitutes the functional specification
+    of a secure electronic postal service, referred to as the postal registered electronic
+    mail or PReM service. PReM provides a trusted and certified electronic mail exchange
+    between mailer, postal operators and addressee/mailee. In addition, evidence of
+    corresponding events and operations within the scope of PReM will be generated
+    and archived for future attestation.\r\nThe PReM service is defined by reference
+    to the concepts, schemas and operations defined in CEN/TS 15121-1:2011. It utilises
+    six SePS operational verbs (CheckIntegrity, LogEvent, Postmark, RetrieveResults,
+    Sign and Verify) and the five additional server-side operational verbs (SendMessagetoDestination,
+    Subscribe Notification, UnscbscribeNotification, RejectMessage and ReceiveNotification)
+    to fulfil the operational requirements of a PReM System.\r\nReturn of Investment
+    (ROI), market potential, revenues model, business plan and pricing policy are
+    outside the scope of this functional specification. Postal operators are advised
+    to make the necessary marketing study and research prior to considering leasing,
+    procuring or developing such a PReM system in accordance with this functional
+    specification."
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN/TS 16326 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:79606&cs=159AB8A2228106F9E7AF66FB5FC7E98BF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.240'
+    text: Postal services
+  - code: 35.240.69
+    text: IT applications in postal services
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16326'

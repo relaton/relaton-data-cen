@@ -1,0 +1,120 @@
+---
+id: EN6180073042008
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adjustable speed electrical power drive systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-304: Generic interface and use of profiles for power drive systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Mapping of profile type 4 to network technologies
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Adjustable speed electrical power drive systems - Part 7-304: Generic
+    interface and use of profiles for power drive systems - Mapping of profile type
+    4 to network technologies'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58184,1258337&cs=16E096DC9BA5A5FAFE608E6A57B320B4D
+docidentifier:
+- content: EN 61800-7-304:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-02-01'
+- type: issued
+  at: '2008-04-11'
+- type: announced
+  at: '2008-05-01'
+- type: published
+  at: '2008-11-01'
+- type: obsoleted
+  at: '2011-02-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power electronics
+      identifier:
+      - type: number
+        content: 22X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'It specifies profiles for Power Drive Systems (PDS) and their mapping
+    to existing communication systems by use of a generic interface model It also
+    specifies the mapping of the profile type 4 (SERCOS) specified in IEC 61800-7-204
+    onto different network technologies: SERCOS I / II, SERCOS III, EtherCAT.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61491:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48639&cs=1FC24B35D6F3F5466E8BFE1AC25631F27
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-7-304:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57310&cs=1422187111577633414B52835A1BF758B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61800'
+    partnumber: 7:304

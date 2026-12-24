@@ -1,0 +1,126 @@
+---
+id: CLCTS505602014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interoperability framework requirement specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Interoperability framework requirement specification
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55413,1258281&cs=1B82E2016C8CD6EA0EE62C53B3A9DB7DA
+docidentifier:
+- content: CLC/TS 50560:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-08-11'
+- type: issued
+  at: '2014-10-24'
+- type: announced
+  at: '2015-02-11'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Home and Building Electronic Systems (HBES)
+      identifier:
+      - type: number
+        content: '205'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification contains a specification of an Interoperability
+    Requirements Framework, specifying seven levels of interoperability, based on
+    four groups of interoperability steps specified by five types of interaction,
+    plus a methodology based on conformance clauses for satisfying requirements related
+    to the claimed level of interoperability of devices installed in a Home and Building
+    Electronic System (HBES, HES).\r\nIt is applicable to installations of a single
+    type of HBES, or that interconnect two or more dissimilar HBESs. Within a HBES
+    of a single type any of its capabilities for service, applications and connectivity
+    topology can be used. Interconnection technologies used to interconnect dissimilar
+    HBES are similarly unconstrained.\r\nFor applicable installations, the scope of
+    its provisions applies to: the connection of devices to the various communications
+    services to enable them to communicate end-to-end across internetworked media;
+    the processes of discovery by which devices find out about each other and configuration
+    to associate them with each other; and the generic aspects of application operation;
+    and management.\r\nThis Technical Specification is not applicable to the interoperability
+    required between devices to implement specific applications, such as heating or
+    lighting control, energy management, or entertainment. The interoperability requirements
+    defined in this Technical Specification are necessary for such application interoperability
+    but not sufficient. This Technical Specification does not define how measurements
+    are made; nor the algorithms that receive, process and respond to them; nor the
+    interaction between users, service providers, and the HBES application(s). This
+    is the responsibility of experts and organisations that specialise in particular
+    application domains.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CWA 50560:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58367&cs=19E21D9AE40DB0DE5C37A8FA757885F35
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:55413&cs=10FD6CC0484B61770EF74F66F5C6F7D45
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50560'

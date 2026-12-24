@@ -1,0 +1,145 @@
+---
+id: EN5008392002
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Interfaces for CATV/SMATV headends and similar professional equipment
+    for DVB/MPEG-2 transport streams'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 9: Interfaces for CATV/SMATV headends and similar professional equipment
+    for DVB/MPEG-2 transport streams'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57456,1258287&cs=108EDCA35A3379EE02B531B530619930D
+docidentifier:
+- content: EN 50083-9:2002
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2002-07-01'
+- type: issued
+  at: '2002-12-20'
+- type: announced
+  at: '2003-01-01'
+- type: published
+  at: '2003-07-01'
+- type: obsoleted
+  at: '2005-07-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cable networks for television signals, sound signals and interactive
+          services
+      identifier:
+      - type: number
+        content: '209'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tGeneral\r\n\r\nStandards of the EN 50083 series deal with cabled
+    distribution systemsnetworks for television signals, sound signals and interactive
+    multimedia signalsservices including equipment, systems and installations\r\n•\t\t\t-
+    for headend -reception, processing and distribution of television and sound and
+    \t\t\t\t  television signals and their associated data signals and\r\n•\t\t\t-
+    for processing, interfacing and transmitting all kinds of signals for interactive
+    \t\t\t  multimedia signalsservices \r\nusing all applicable transmission media.\r\n\r\nThey
+    cover aAll kinds of systemsnetworks like\r\n•\t\t\t- CATV-systemsnetworks,\r\n•\t\t\t-
+    MATV-networks and SMATV-systemsnetworks,\r\n•\t\t\t- iIndividual receiving systemsnetworks\r\nand
+    all kinds of equipment, systems and installations installed in such systemsnetworks,
+    are within this scope.\r\n\r\nThe extent of theseis standardsization work is from
+    the antennas, special signal source inputs to the headend or other interface points
+    to the systemnetwork up to the system outlet or the terminal input, where no system
+    outlet exists.\r\n\r\nThe standardization of any user terminals (i.e. tuners,
+    receivers, decoders, multimedia terminals etc.) as well as of any coaxial and
+    optical cables and accessories therefor is excluded.\r\n\r\n1.2\tSpecific scope
+    of this part 9\r\n\r\nThis standard describes physical interfaces for the interconnection
+    of signal processing devices for professional CATV/SMATV headend equipment or
+    for similar systems, such as in uplink stations. Especially this document specifies
+    the transfer of DVB/MPEG-2 data signals in the standardized transport layer format
+    between devices of different signal processing functions.\r\n\r\nRF interfaces
+    and interfaces to telecom networks are not covered in this document.\r\n\r\nIn
+    addition references are made to all other parts of EN 50083 series (Cabled distribution
+    networks systems for television signals, and sound signals and interactive services)
+    and in particular for RF, video and audio interfaces to part 5: \"Headend equipment“.\r\n\r\nFor
+    connections to telecom networks a special Data Communication Equipment (DCE) is
+    necessary to adapt the serial or parallel interfaces specified in this document
+    to the bitrates and transmission formats of the public Plesiochronic Digital Hierarchy
+    (PDH) networks. Other emerging technologies such as Connectionless Broadband Data
+    Services (CBDS), Synchronous Digital Hierarchy (SDH), Asynchronous Transfer Mode
+    (ATM) etc. can be used for transmitting MPEG-2 Transport Streams (TS) between
+    remote locations. ATM is particularly suitable for providing bandwidth on demand
+    and it allows for high data rates.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50083-9:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53644&cs=119D1622FEC76D2262995B208ABB5D517
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:57456&cs=1A489641B30B47E4485679FDCAD918DFD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50083'
+    partnumber: '9'

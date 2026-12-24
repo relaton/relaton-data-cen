@@ -1,0 +1,142 @@
+---
+id: ENIEC6021652022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical insulating materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thermal endurance properties
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Determination of relative temperature index (RTI) of an insulating
+    material'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical insulating materials - Thermal endurance properties - Part
+    5: Determination of relative temperature index (RTI) of an insulating material'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:70736,1258645&cs=1FC579B823F592730E8289650C81E084D
+docidentifier:
+- content: EN IEC 60216-5:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-12-22'
+- type: issued
+  at: '2022-12-23'
+- type: announced
+  at: '2023-03-22'
+- type: published
+  at: '2023-09-22'
+- type: obsoleted
+  at: '2025-12-22'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Evaluation and qualification of electrical insulating materials and
+          systems (to be defined)
+      identifier:
+      - type: number
+        content: '112'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60216-5:2022 specifies the experimental and calculation procedures to be used for deriving the relative temperature index of a material from experimental data obtained in accordance with the instructions of IEC 60216-1 and IEC 60216-2. The calculation procedures are supplementary to those of IEC 60216-3. Guidance is also given for assessment of thermal ageing after a single fixed time and temperature, without extrapolation. This edition includes the following significant technical changes with respect to the previous edition:
+
+    	Annex C “Computer program” has been completely reworked;
+    	in 3.1, the terms “ATE” and “RTE” were replaced by “ATI” and “RTI” to emphasize their reference to an electrical insulating material (EIM).
+
+    This standard is to be read in conjunction with IEC 60216-1:2013, IEC 60216-2:2005 and IEC 60216-3:2021.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60216-5:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47751&cs=1857B4C623E271FB0D3376870AD56470D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60216-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57600&cs=1A8191E1C3747D7675341064DB5A483F9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60216-2:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53496&cs=1DECE5D709284986D8A1B0E04F6FBC1EC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60216-3:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67390&cs=192FAC2B6E9EA629388FF96C0A113C80A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60216'
+    partnumber: '5'

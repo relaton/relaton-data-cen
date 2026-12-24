@@ -1,0 +1,118 @@
+---
+id: ENISO11073104202012
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Personal health device communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10420: Device specialization -- Body composition analyzer (ISO 11073-10420:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Personal health device communication - Part 10420:
+    Device specialization -- Body composition analyzer (ISO 11073-10420:2012)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38176,6232&cs=185601C280DA120089E5A78C042948953
+docidentifier:
+- content: EN ISO 11073-10420:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-10-20'
+- type: issued
+  at: '2012-11-01'
+- type: announced
+  at: '2013-02-28'
+- type: published
+  at: '2013-05-31'
+- type: obsoleted
+  at: '2013-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Within the context of the ISO/IEEE 11073 family of standards for device
+    communication, ISO/IEEE 11073-10420:2012 establishes a normative definition of
+    the communication between personal body composition analyzing devices and managers
+    (e.g. cell phones, personal computers, personal health appliances, set top boxes)
+    in a manner that enables plug-and-play interoperability. It leverages appropriate
+    portions of existing standards including ISO/IEEE 11073 terminology and IEEE 11073-20601
+    information models. It specifies the use of specific term codes, formats, and
+    behaviors in telehealth environments restricting optionality in base frameworks
+    in favor of interoperability. ISO/IEEE 11073-10420:2012 defines a common core
+    of communication functionality for personal telehealth body composition analyzer
+    devices. In this context, body composition analyzer devices are being used broadly
+    to cover body composition analyzer devices that measure body impedances, and compute
+    the various body components including body fat from the impedance.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEEE 11073-10420:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:75848&cs=1157876B85DD4A242D394454F20511F4A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11073'
+    partnumber: '10420'

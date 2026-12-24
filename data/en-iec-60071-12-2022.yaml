@@ -1,0 +1,131 @@
+---
+id: ENIEC60071122022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Insulation co-ordination
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 12: Application guidelines for LCC HVDC converter stations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Insulation co-ordination - Part 12: Application guidelines for LCC HVDC
+    converter stations'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73431,1258275&cs=12A4950C7882C6C6E650886D5A2131828
+docidentifier:
+- content: EN IEC 60071-12:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-11-18'
+- type: issued
+  at: '2022-11-25'
+- type: announced
+  at: '2023-02-18'
+- type: published
+  at: '2023-08-18'
+- type: obsoleted
+  at: '2025-11-18'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power installations exceeding 1 kV a.c. (1,5 kV d.c.)
+      identifier:
+      - type: number
+        content: 99X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60071-12:2022 applies guidelines on the procedures for insulation co-ordination of line commutated converter (LCC) stations for high-voltage direct current (HVDC) project, whose aim is evaluating the overvoltage stresses on the converter station equipment subjected to combined DC, AC power frequency, harmonic and impulse voltages, and determining the specified withstand voltages for equipment.
+
+    This document deals only with metal-oxide surge arresters, without gaps, which are used in modern HVDC converter stations. The criteria for determining the protective levels of series and/or parallel combinations of surge arresters used to ensure optimal protection are also presented. Typical arrester protection schemes and stresses of arresters are presented.
+
+    Annex A contains examples of insulation co-ordination for LCC HVDC converters which support the concepts described in the main text, and the basic analytical techniques used.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60071-5:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:49423&cs=1933973C30097859CE743161829865284
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60099-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60099-4,73431&cs=1E35A966A3C4C2FAFAE96094EA204493A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60071-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60071-11,73431&cs=1C547A31B6D3A5909B73EB28803C4CCBE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60633
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60633,73431&cs=15F1A512F4C09AA9EE75B730714C6C38D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.080.30
+    text: Insulation systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60071'
+    partnumber: '12'

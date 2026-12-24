@@ -1,0 +1,134 @@
+---
+id: prEN167987rev
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ventilation for buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Calculation methods for the determination of air flow rates in
+    buildings including infiltration (Modules M5-5)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy performance of buildings - Ventilation for buildings - Part 7:
+    Calculation methods for the determination of air flow rates in buildings including
+    infiltration (Modules M5-5)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:83814,6138&cs=10819B88078B0FF3B87A186E202D48077
+docidentifier:
+- content: prEN 16798-7 rev
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Ventilation for buildings
+      identifier:
+      - type: number
+        content: '156'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1 Multizone option is missing\r\nParagraph 6.4.3.1 now explicitly limits
+    the application of the calculation methods described in the standard to single
+    zone conditions. Here, a multi-zone option needs to be added, and the relevant
+    equations added to 6.4.3.9. As a basis, the conclusions from the COMIS workshop
+    (COMIS fundamentals) and IEA-EBC Annex 23 ‘multizone air flow modeling’ will be
+    used. Additionally, the reference material from the AIRNET/CONTAM code can be
+    used to fill in gaps. This may require a new structure for the standard. \r\n\r\n1.2
+    Louvres and other ventilative cooling components are not considered\r\nLouvres
+    or other ventilative cooling components can be included in the calculation procedure
+    in chapter 6 ( Calculation of air flow rates due to window openings) by specifying
+    a method to determine the “opening free area” of louvres or ventilative cooling
+    components.\r\nOne possible approach is to use the ratio of the louvre discharge
+    coefficient and the discharge coefficient of an ideal window (similarly as in
+    6.4.3.5.2 for Aw,i):\r\n- Louvre opening free area AL ,i = CD;L/CD;w ⋅ AL;max
+    ,i\r\nwhere AL;max ,i is the rough louvre area (excluding the frame or flanges),
+    where CD;L = (CE+CD)/2 is determined from CE and CD measured according to EN 13030
+    and where CD;w=0.67 (Table D.1).\r\nOnce the free area is determined, the calculation
+    procedure in chapter 6 can be straightforwardly applied for combinations of windows,
+    louvres, or other ventilative cooling components (provided the discharge coefficient
+    can determined).\r\n\r\n1.3 Thermal stack effect is underestimated in case of
+    multiple openings\r\nIn chapter 6.4.3.5 (Airflow due to windows opening), formula
+    (45) - (48): A fixed coefficient Cst (Table 11) is used for the calculation of
+    the thermal stack effect in both case with (1) one opening or (2) multiple openings.
+    In cases with multiple openings (2) the coefficient Cst can be much higher because
+    there is no interfacial mixing of supply and exhaust flows (Alloca 1999).\r\n1.4
+    No Cross-ventilation for roof windows possible\r\nNow there is no cross-ventilation
+    possible because the difference in wind pressure coefficient ΔCp is always zero
+    for roof windows. Formula (45) - (48) can be refined w.r.t. calculation of cross-ventilation
+    for roof windows or a minimum difference in wind\r\n pressure coefficient could
+    be used for roof windows that are not in the same roof plane.\r\n\r\n1.5 Calculation
+    of airflow due to window opening not possible (6.4.3.5.2)\r\nIn the current standard,
+    it is not possible to calculate the airflow due to window opening. R_W;arg,i as
+    a function of angle βw,i is not defined. An approximation for R_W;arg,i as a function
+    of βw,i is missing (see EN 15242:2007 equation (15)).\r\n\r\n1.6 Values for fctrl
+    are too unspecific for energy calculations (Table A.8 resp. B.4)\r\nThe value
+    of fctrl depends on the quality of the sensors and the implementation of the automation
+    strategy (e.g. location of sensors and control devices in relation to occupancy
+    and pollutant levels in the various rooms in the zone, hysteresis control, set
+    values, supply air/exhaust air compensation, etc.). In the current standard, values
+    for fctrl are too general. Switzerland’s approach in their national annex should
+    be considered."
+status:
+  stage:
+    content: Preliminary
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16798-7:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41434&cs=1019CF2C4DC992C33AC39D94845913C82
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

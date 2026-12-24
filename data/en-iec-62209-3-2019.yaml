@@ -1,0 +1,142 @@
+---
+id: ENIEC6220932019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement procedure for the assessment of specific absorption rate of
+    human exposure to radio frequency fields from hand-held and body-mounted wireless
+    communication devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Vector measurement-based systems (Frequency range of 600 MHz to
+    6 GHz)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Measurement procedure for the assessment of specific absorption rate of
+    human exposure to radio frequency fields from hand-held and body-mounted wireless
+    communication devices - Part 3: Vector measurement-based systems (Frequency range
+    of 600 MHz to 6 GHz)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67340,1258483&cs=1E196B49E4AD0C83527A297F6C3E5A50E
+docidentifier:
+- content: EN IEC 62209-3:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-10-29'
+- type: issued
+  at: '2019-11-22'
+- type: announced
+  at: '2020-01-29'
+- type: published
+  at: '2020-07-29'
+- type: obsoleted
+  at: '2022-10-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic fields in the human environment
+      identifier:
+      - type: number
+        content: 106X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62209-3: 2019 specifies measurement protocols and test procedures for the reproducible measurement of peak spatial-average specific absorption rate (psSAR) induced inside a simplified model of a human head or body by radio-frequency (RF) transmitting devices, with a specified measurement uncertainty. Requirements are provided for psSAR assessment using vector measurement-based systems. Such systems determine the psSAR by three-dimensional (3D) field reconstruction within the volume of interest in accordance with the requirements herein for the measurement system, calibration, uncertainty assessment and validation methods. The protocols and procedures apply for the psSAR assessments covering a significant majority of people including children during use of wireless communication devices operated in close proximity to the head or body.
+
+    This document is applicable to wireless communication devices intended to be used at a position near the human head or body at distances up to and including 200 mm. This document may be employed to evaluate SAR compliance of different types of wireless communication devices used next to the ear, in front of the face, mounted on the body, combined with other RF-transmitting or non-transmitting devices or accessories (e.g. belt-clip), or embedded in garments. The overall applicable frequency range is from 600 MHz to 6 GHz.
+
+    The system validation procedures provided within this document cover frequencies from 600 MHz to 6 GHz.
+
+    With a vector measurement-based system this document can be employed to evaluate SAR compliance of different types of wireless communication devices.
+
+    The wireless communication device categories covered include but are not limited to mobile telephones, cordless microphones, auxiliary broadcast devices and radio transmitters in personal computers, desktop and laptop devices, multi-band, multi-antenna, and push-to-talk devices.
+
+    Key Words: Human Exposure, Hand-Held and Body Mounted Wireless Communication Devices.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC/IEEE 62209-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:83742&cs=1CD12E064316D1F11DF0EEED9448E93A8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62479
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62479,67340&cs=1293BF1CDE3154459A5020E97AD02E07F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/IEEE 62704-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FIEEE-SPACE-62704-1,67340&cs=1810637BE29742BFF52B00EB546477C22
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC Guide 98-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-Guide-SPACE-98-3,67340&cs=1B5DC710E017C8F52AE7329822B6B10C4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62209'
+    partnumber: '3'

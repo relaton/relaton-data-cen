@@ -1,0 +1,122 @@
+---
+id: ENISOCIE1166452024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Colorimetry
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: CIE 1976 L*u*v* colour space and u'', v'' uniform chromaticity
+    scale diagram (ISO/CIE 11664-5:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Colorimetry - Part 5: CIE 1976 L*u*v* colour space and u'', v'' uniform
+    chromaticity scale diagram (ISO/CIE 11664-5:2024)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77136,6121&cs=14230F034A9DC15314891110BD1F081AA
+docidentifier:
+- content: EN ISO/CIE 11664-5:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-05-29'
+- type: issued
+  at: '2024-06-19'
+- type: announced
+  at: '2024-09-30'
+- type: published
+  at: '2024-12-31'
+- type: obsoleted
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Paints and varnishes
+      identifier:
+      - type: number
+        content: '139'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the method of calculating the coordinates of the CIE 1976 L*u*v* colour space including correlates of lightness, chroma, saturation and hue. It includes two methods for calculating Euclidean distances in this space to represent the relative perceived magnitude of colour differences. It also specifies the method of calculating the coordinates of the u′,v′ uniform chromaticity scale diagram.
+    This document is applicable to tristimulus values calculated using the colour-matching functions of the CIE 1931 standard colorimetric system or the CIE 1964 standard colorimetric system. This document is applicable for the specification of colour stimuli perceived as belonging to a reflecting or transmitting object, where a three-dimensional space more uniform than tristimulus space is required. This includes self-luminous displays, like computer, television and smart-phone displays, if they are being used to simulate reflecting or transmitting objects and if the stimuli are appropriately normalized.
+    This document, as a whole, does not apply to colour stimuli perceived as belonging to an area that appears to be emitting light as a primary light source or that appears to be specularly reflecting such light. Only the u′,v′ uniform chromaticity scale diagram defined in 4.1 and the correlates of hue and saturation defined in 4.3 apply to such colour stimuli.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11664-5:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:60915&cs=1FBC25718B8B399378613355E1CC7E6B5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/CIE 11664-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FCIE-SPACE-11664-1,77136&cs=1B337B9BA70C39F2E22DE1568AF14E106
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/CIE 11664-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FCIE-SPACE-11664-2,77136&cs=1A5469C86DEC9BFF7E969DEB1DA3585C7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11664'
+    partnumber: '5'

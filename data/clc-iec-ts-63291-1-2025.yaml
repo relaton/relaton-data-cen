@@ -1,0 +1,212 @@
+---
+id: CLCIECTS6329112025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High voltage direct current (HVDC) grid systems and connected converter
+    stations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guideline and parameter lists for functional specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Guideline'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High voltage direct current (HVDC) grid systems and connected converter
+    stations - Guideline and parameter lists for functional specifications - Part
+    1: Guideline'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:80870,1258595&cs=12ABBB0EF60FF1E0DA7DB0D03A71D5FB5
+docidentifier:
+- content: CLC IEC/TS 63291-1:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-08-26'
+- type: issued
+  at: '2025-09-12'
+- type: announced
+  at: '2026-03-31'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: System aspects of electrical energy supply
+      identifier:
+      - type: number
+        content: 8X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    From this edition, the CLC TS 50654-1 is the adoption (identical) of the IEC TS 63291-1 (not covered by a parallel procedure).
+
+    This document contains guidelines on planning, specification, and execution of multi-vendor HVDC grid systems also referred to as HVDC grids. The terms "HVDC grid systems" or "HVDC grids" are used in this document to describe HVDC systems for power transmission having more than two HVDC stations connected to a common DC circuit. The DC circuit can be of radial or meshed topology or a combination thereof. In this document, the term "HVDC grids" is used.
+    While this document focuses on requirements specific for HVDC grids, some requirements are considered applicable to all HVDC systems in general, i.e., including point-to-point HVDC systems. Existing IEC (e.g. IEC TR 63363-1 [1]), Cigre or other relevant documents have been used for reference as far as possible.
+    Corresponding to electric power transmission applications, this document is applicable to high voltage systems, i.e. those having typically nominal DC voltages higher than 50 kV with respect to earth are considered in this document. NOTE While the physical principles of DC networks are basically voltage independent, the technical options for designing equipment get much wider with lower DC voltage levels, e.g. in the case of converters or switchgear.
+    This document covers technical aspects of:
+    •	coordination of HVDC grid and AC systems,
+    •	HVDC grid characteristics,
+    •	HVDC grid control,
+    •	HVDC grid protection,
+    •	AC/DC converter stations,
+    •	HVDC grid installations, including DC switching stations and HVDC transmission lines,
+    •	studies and associated models,
+    •	testing.
+    Beyond the scope of this document, the following content is proposed for future work:
+    •	DC/DC converter stations.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 50654-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69274&cs=10A6A555DFB74F9BFD69A0BC74BBA75ED
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC IEC/TS 63291-2:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:80871&cs=1D3F272525793A05C3C6B4BD0A79D574F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60909 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60909-SPACE-series,80870&cs=1586BFD17F6A052A5C0DAB7ABD6B2FB20
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61975:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44898&cs=18FC829DB9CCB8835832B53244CE165B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61975:2010/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60322&cs=18570A7272B714E9435E9E06DD35717E3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61975:2010/A2:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74405&cs=1DFBD97F0802EEE04B4E2E2042AE7560E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62747:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44461&cs=1FED08788608FE03D3332DB30CAC2776B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62747:2014/A1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:65180&cs=134EF31909D47F18253CF182DF197A036
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62271-100
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62271-100,80870&cs=10ADE07756FFB0D25DEAE34C2A0AAC5D7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62271-102
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62271-102,80870&cs=1564ADECB7BB0E60889A103CF0C5B9518
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 63014-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-63014-1,80870&cs=1584AFDA65303BC71C1888BB2E9E6CFB3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:80870&cs=12613ADB6DC9CC23C88F1D83AFF843506
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63291'
+    partnumber: '1'

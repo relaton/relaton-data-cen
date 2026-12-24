@@ -1,0 +1,142 @@
+---
+id: ENIEC6101020332021A112021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control,
+    and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-033: Particular requirements for hand-held multimeters for domestic
+    and professional use, capable of measuring mains voltage'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety requirements for electrical equipment for measurement, control,
+    and laboratory use - Part 2-033: Particular requirements for hand-held multimeters
+    for domestic and professional use, capable of measuring mains voltage'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71291,2448818&cs=1934DB5DC564736E34D63223D1541CA4F
+docidentifier:
+- content: EN IEC 61010-2-033:2021/A11:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-01-18'
+- type: issued
+  at: '2021-11-12'
+- type: announced
+  at: '2022-02-12'
+- type: published
+  at: '2022-05-12'
+- type: obsoleted
+  at: '2024-11-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Safety of measuring, control, and laboratory equipment
+      identifier:
+      - type: number
+        content: 66X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document applies to electrical equipment using signals in the frequency
+    range 3 kHz to 95 kHz to transmit or receive information on low voltage electrical
+    systems, for electricity suppliers and distributors. In the case of equipment
+    which includes functions other than the transmission or reception of information
+    on LV distribution networks or installations of network users connected to the
+    public electricity distribution network, this document applies only to that part
+    of the equipment intended for such transmission or reception of information. Other
+    parts of the equipment are expected to comply with the immunity standard or standards
+    relevant to the functions of those other parts.\r\nThe object of this document
+    is to contribute to ensuring EMC in general. It specifies essential immunity requirements
+    and test methods, including those tests which are to be performed during type-testing
+    of MCE, for electromagnetic interference (EMI) generated on LV installations.\r\nIt
+    defines the methods and requirements for testing immunity concerning the basic
+    function of an MCE, in relation to continuous and transient disturbances, both
+    conducted and radiated, and electrostatic discharges. Test requirements are specified
+    for each port considered.\r\nFurthermore it provides guidelines for the assessment
+    of the performance of the communication function of an MCE. Normative specifications
+    are under consideration.\r\nThis document gives limits which are applicable to
+    MCE used by electricity suppliers and distributors (e.g. DSOs) for purposes like
+    energy management and network monitoring and automation. The levels do not however
+    cover extreme cases which could occur in any location but with a low probability
+    of occurrence. In special cases situations will arise where the level of disturbances
+    could exceed the levels specified in this document, e.g. where a hand-held transmitter
+    is used in proximity of an apparatus. In these instances special mitigation measures
+    might have to be employed.\r\nIt does not specify immunity between MCE operating
+    in the same nominal frequency band or immunity to signals originating from power
+    line carrier systems operating on high or medium-voltage networks.\r\nSafety considerations
+    are not included in this document.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61010-2-033:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:82040&cs=1461B19E9A47E43F54CE44484B7581621
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:71291&cs=1708721CB5EFB01F6B3E8CF2D48154D6F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: 71.040.10
+    text: Chemical laboratories. Laboratory equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61010'
+    partnumber: '2'

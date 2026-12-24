@@ -1,0 +1,155 @@
+---
+id: EN1553112022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service interface for real-time information relating to public transport
+    operations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Context and framework'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Service interface for real-time information relating
+    to public transport operations - Part 1: Context and framework'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:71755,6259&cs=136A1385BB2D887C0D16B4A0BDE0FC34D
+docidentifier:
+- content: EN 15531-1:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-06-13'
+- type: issued
+  at: '2022-08-03'
+- type: announced
+  at: '2022-11-30'
+- type: published
+  at: '2023-02-28'
+- type: obsoleted
+  at: '2023-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tInterfaces specified by this document\r\n1.1.1\tBusiness Context\r\nReal-time
+    information may be exchanged between a number of different organisations, or between
+    different systems belonging to the same organisation. Key interfaces include the
+    following:\r\n-\tBetween public transport vehicle control centres - generally,
+    for fleet and network management.\r\n-\tBetween a control centre and an information
+    provision system - generally, to provide operational information for presentation
+    to the public.\r\n-\tBetween information provision systems - generally, sharing
+    information to ensure that publicly available information is complete and comprehensive.\r\n-\tBetween
+    information provision systems - and data aggregation systems that collect and
+    integrate data from many different sources and different types of data supplier
+    and then distribute it onwards.\r\n-\tBetween information provision systems and
+    passenger information devices such as mobile phones, web browsers, etc.\r\nAnnex
+    B describes the business context for SIRI in more detail.\r\nSIRI is intended
+    for wide scale, distributed deployment by a wide variety of installations. In
+    such circumstances it is often not practical to upgrade all the systems at the
+    same time. SIRI therefore includes a formal versioning system that allows for
+    the concurrent operation of different levels at the same time and a disciplined
+    upgrade process.\r\nIn this general framework, SIRI defines a specific set of
+    concrete functional services. The services separate the communication protocols
+    from the message content (‘functional services’). This allows the same functional
+    content to be exchanged using different transport mechanisms, and different patterns
+    of exchange. Figure 1 below shows this diagrammatically.\r\n1.1.2\tSIRI Communications\r\nSIRI
+    provides a coherent set of functional services for exchanging data for different
+    aspects of PT operation. A common data model, based on Transmodel 6.0, is used
+    across all services.\r\n..."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15531-1:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38716&cs=1E33E29AAF452A5700C692DEF2B8C523D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639-1,71755&cs=17FEB6C15A877A8E004E08C1C8FB7683E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8601,71755&cs=11CF886489FFACECD5822FBE7925F77A5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:71755&cs=18F3B470069EA42BA710BBD17F5821BE1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15531'
+    partnumber: '1'

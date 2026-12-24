@@ -1,0 +1,138 @@
+---
+id: ENIEC60268162020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sound system equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 16: Objective rating of speech intelligibility by speech transmission
+    index'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Sound system equipment - Part 16: Objective rating of speech intelligibility
+    by speech transmission index'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66412,1258737&cs=1F8D61D41DC75CB34AA96455F733928DA
+docidentifier:
+- content: EN IEC 60268-16:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-10-30'
+- type: issued
+  at: '2020-11-13'
+- type: announced
+  at: '2021-01-30'
+- type: published
+  at: '2021-07-30'
+- type: obsoleted
+  at: '2023-10-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60268-16:2020 defines the STI model, test signals, measurement and prediction methods.
+
+    The objective of this document is to provide a comprehensive manual for all types of users of the STI model in the fields of audio, communications and acoustics.
+
+    This document does not provide STI criteria for certification of transmission channels (e.g. criteria for a voice-alarm system), but some typical application values are provided in Annex G.
+
+    Every measurement method has limitations, and the reader is referred to clauses relating to limitations such as speech privacy, echo and systems using digital voice compression (vocoders).
+
+    This document does not cover the case of fluctuating noise on the STI, although some general comments on dealing with this complex issue are provided in 7.13 and 8.9.3.
+
+    IEC 60268-16:2020 cancels and replaces the fourth edition published in 2011. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) the spectrum of the male speech test signal has been changed, with significant reductions in the 125 Hz and 250 Hz bands being implemented;
+
+    b) some corrections to formulae have been made;
+
+    c) additional information has been included on prediction and measurement procedures;
+
+    d) spectrum and weighting factors for female speech have been removed;
+
+    e) verification information for STI measurement devices added;
+
+    f) the relationships between STI and number of other speech intelligibility measures have been updated in Annex E;
+
+    g) greater information is given in Annex M about adjustments to the measured STI results to simulate effects of alternative ambient noise and speech levels.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60268-16:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57536&cs=117A0830EA7DA08073E59FD58136D7361
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61260-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46000&cs=113941E78A3E4961D7CA429E1754BF085
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60268'
+    partnumber: '16'

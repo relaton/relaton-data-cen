@@ -1,0 +1,153 @@
+---
+id: ENIEC634972026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Shunt-connected active correction devices (ACD)
+  type: title-main
+- language: en
+  script: Latn
+  content: Shunt-connected active correction devices (ACD)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77947,1258337&cs=103D23FB51D33C392C865A218D211AFA2
+docidentifier:
+- content: EN IEC 63497:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-04-20'
+- type: issued
+  at: '2026-04-24'
+- type: announced
+  at: '2026-10-31'
+- type: published
+  at: '2027-04-30'
+- type: obsoleted
+  at: '2029-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power electronics
+      identifier:
+      - type: number
+        content: 22X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 63497:2026, which is a product standard, is intended to specify the
+    EMC, performance and safety requirements of shunt-connected active correction
+    devices (ACD) with rated system voltages not exceeding 1 000 V AC or 1 500 V DC.\n\r\nThese
+    devices can be either cord or permanently connected. They can be movable, stationary,
+    or fixed devices.\n\r\nAn ACD includes both a static VAR generator (SVG) and an
+    active harmonic filter (AHF).\n\r\nThe primary function of a shunt connected ACD
+    is to do one or more of the following:\n\r\n- active harmonic filtering;\n\r\n-
+    reactive power compensation;\n\r\n- unbalanced load compensation.\n\r\nAdditional
+    functions of a shunt-connected ACD, not addressed by this document, can be the
+    following:\n\r\n- flicker compensation;\n\r\n- interharmonic component filtering.\n\r\nIn
+    case of hybrid devices, combining a passive harmonic filter and an ACD, this document
+    covers only the active part.\n\r\nThis document does not cover\n\r\n- active mitigation
+    functions part of another device (variable speed drive, uninterruptible power
+    supply, dynamic voltage restorer, etc.),\n\r\n- switched power capacitors,\n\r\n-
+    switched inductors,\n\r\n- passive harmonic filters,\n\r\n- energy storage converters,
+    and\n\r\n- series-connected active correction devices."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60664-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64235&cs=1EC6A50D85579A99AAAC104F452B339DB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-6-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60994&cs=183E440BAA4DF3F4A233E8693F82DF90D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-6-4:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63297&cs=1AB2FB886350EF61A4DB12CFA351B957B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62477-1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67701&cs=1749F31A7EE10CE96318F381DCA77EB99
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprHD 60364-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FprHD-SPACE-60364-1,77947&cs=191C913BA6F8D823652720C6A1149B667
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60529
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60529,77947&cs=1C704C359C3299BC1A0E8615D848CAA54
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63497'

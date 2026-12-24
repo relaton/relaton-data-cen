@@ -1,0 +1,142 @@
+---
+id: EN1332122012
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Data Communication in Building Automation, Controls and Building Management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Home and Building Electronic Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: KNXnet/IP Communication'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Open Data Communication in Building Automation, Controls and Building
+    Management - Home and Building Electronic Systems - Part 2: KNXnet/IP Communication'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:36020,6228&cs=15702995FAA8F913E4C453B42217938DC
+docidentifier:
+- content: EN 13321-2:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-09-30'
+- type: issued
+  at: '2012-12-12'
+- type: announced
+  at: '2013-03-31'
+- type: published
+  at: '2013-06-30'
+- type: obsoleted
+  at: '2013-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard defines the integration of KNX protocol implementations
+    on top of Internet Protocol (IP) networks, called KNXnet/IP. It describes a standard
+    protocol for KNX devices connected to an IP network, called KNXnet/IP devices.
+    The IP network acts as a fast (compared to KNX transmission speed) backbone in
+    KNX installations.\r\nWidespread deployment of data networks using the Internet
+    Protocol (IP) presents an opportunity to expand building control communication
+    beyond the local KNX control bus, providing:\r\n-\tremote configuration;\r\n-\tremote
+    operation (including control and annunciation);\r\n-\tfast interface from LAN
+    to KNX and vice versa;\r\n-\tWAN connection between KNX systems (where an installed
+    KNX system is at least one line).\r\nA KNXnet/IP system contains at least these
+    elements:\r\n-\tone EIB line with up to 64 (255) EIB devices;\r\nOR\r\none KNX
+    segment (KNX-TP1, KNX-TP0, KNX-RF, KNX-PL110, KNX-PL132);\r\n-\ta KNX-to-IP network
+    connection device (called KNXnet/IP server);\r\nand typically additional\r\n-\tsoftware
+    for remote functions residing on e.g. a workstation (may be data base application,
+    BACnet Building Management System, browser, etc.).\r\nFigure 1 shows a typical
+    scenario where a KNXnet/IP client (e.g. running ETS) accesses multiple KNX installed
+    systems or KNX subnetworks via an IP network. The KNXnet/IP client may access
+    one or more KNXnet/IP servers at a time. For subnetwork, routing server-to-server
+    communication is possible.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13321-2:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:24098&cs=10E7ED9B188F0BFC7F0C9E84FDFDE6F71
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22510:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:65019&cs=1DB4D72346CFFE10F821784C77B0C7CA6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:36020&cs=1305A934680034ED264C26905E334A901
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13321'
+    partnumber: '2'

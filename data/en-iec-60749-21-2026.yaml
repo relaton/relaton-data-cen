@@ -1,0 +1,131 @@
+---
+id: ENIEC60749212026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 21: Solderability'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 21:
+    Solderability'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:80400,3289823&cs=1548025A26B9BB073D5328C9E2B6ABB7E
+docidentifier:
+- content: EN IEC 60749-21:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-13'
+- type: issued
+  at: '2026-01-30'
+- type: announced
+  at: '2026-07-31'
+- type: published
+  at: '2027-01-31'
+- type: obsoleted
+  at: '2029-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60749-21:2025 establishes a standard procedure for determining the solderability of device package terminations that are intended to be joined to another surface using tin-lead (SnPb) or lead-free (Pb-free) solder for the attachment. This test method provides a procedure for “dip and look” solderability testing of through hole, axial and surface mount devices (SMDs) as well as an optional procedure for a board mounting solderability test for SMDs for the purpose of allowing simulation of the soldering process to be used in the device application. The test method also provides optional conditions for ageing. This test is considered destructive unless otherwise detailed in the relevant specification.
+
+    NOTE 1 This test method does not assess the effect of thermal stresses which can occur during the soldering process. More details can be found in IEC 60749‑15 or IEC 60749‑20.
+
+    NOTE 2 If a qualitative test method is preferred, the Wetting balance test method can be found in IEC 60068-2-69.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    - revision to certain operating conditions in line with current working practices.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-21:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45663&cs=17460B4483541DAC78A991F841A2D1290
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61190-1-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48927&cs=1980829FE81F701208A8C73FB3D971E87
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61190-1-3:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60411&cs=13B5BDD57694BA48F96018569E1839D71
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60749'
+    partnumber: '21'

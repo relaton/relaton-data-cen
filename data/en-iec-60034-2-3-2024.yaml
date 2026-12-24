@@ -1,0 +1,156 @@
+---
+id: ENIEC60034232024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-3: Specific test methods for determining losses and efficiency
+    of converter-fed AC motors'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 2-3: Specific test methods for determining
+    losses and efficiency of converter-fed AC motors'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75143,1257145&cs=160708EFED1CAAEF65139C640D8F83FF4
+docidentifier:
+- content: EN IEC 60034-2-3:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-04-16'
+- type: issued
+  at: '2024-04-19'
+- type: announced
+  at: '2024-07-16'
+- type: published
+  at: '2025-01-16'
+- type: obsoleted
+  at: '2027-04-16'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Rotating machinery
+      identifier:
+      - type: number
+        content: '2'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60034-2-3:2024 specifies test methods and an interpolation procedure for determining losses and efficiencies of converter-fed motors. The motor is then part of a variable frequency power drive system (PDS) as defined in IEC 61800‑9‑2. This document also specifies procedures to determine motor losses at any load point (torque, speed) within the constant flux range (constant torque range, base speed range), the field weakening range and the overload range based on determination of losses at seven standardized load points. This procedure is applicable to any variable speed AC motor (induction and synchronous) rated according to IEC 60034-1 for operation on a variable frequency and variable voltage power supply. This second edition cancels and replaces the first edition of IEC 60034-2-3 published in 2020. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - Harmonization of requirements and procedures with IEC 60034-2-1.
+
+    - Extension of the interpolation procedure to the field weakening range.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60034-2-3:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:63120&cs=184F902944BA3F5999E05D529C5B2FF64
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC IEC/TS 60034-30-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC-SPACE-IEC%2FTS-SPACE-60034-30-2,75143&cs=1530308FA7602627755D680BF2FF29752
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-30-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60034-30-1,75143&cs=1110FFC456DB311A3FB686131A71AE973
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-2-4,75143&cs=140512B0DE62BC8445A16626E69676EAE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60034-2-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60034-2-1,75143&cs=1845438A9989B90FC895B58C2DC1A6E83
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61800-9-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61800-9-2,75143&cs=12D9EB5AE12DE45C41ECDF562D48B5714
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN IEC 60034-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FprEN-SPACE-IEC-SPACE-60034-1,75143&cs=18558C1822C3E7788DA89A485E154822A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60034'
+    partnumber: '2'

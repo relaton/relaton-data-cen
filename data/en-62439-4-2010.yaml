@@ -1,0 +1,145 @@
+---
+id: EN6243942010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: High availability automation networks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Cross-network Redundancy Protocol (CRP)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - High availability automation networks
+    - Part 4: Cross-network Redundancy Protocol (CRP)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:46708,1257871&cs=17B5C7E2E235E87EA9BDECE5DAFFA1C3E
+docidentifier:
+- content: EN 62439-4:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-03-01'
+- type: issued
+  at: '2010-03-19'
+- type: announced
+  at: '2010-06-01'
+- type: published
+  at: '2010-12-01'
+- type: obsoleted
+  at: '2013-03-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62439-4:2010(E) is applicable to high-availability automation networks
+    based on the ISO/IEC 8802-3 (IEEE 802.3) (Ethernet) technology. It specifies a
+    redundancy protocol that is based on the duplication of the network, the redundancy
+    protocol being executed within the end nodes, as opposed to a redundancy protocol
+    built in the switches. The switchover decision is taken in each node individually.
+    The cross-network connection capability enables single attached end nodes to be
+    connected on either of the two networks. It cancels and replaces IEC 62439 published
+    in 2008 and constitutes a technical revision. It includes the following significant
+    technical changes with respect to IEC 62439 (2008):  - adding a calculation method
+    for RSTP (rapid spanning tree protocol, IEEE 802.1Q),  - adding two new redundancy
+    protocols: HSR (High-availability Seamless Redundancy) and DRP (Distributed Redundancy
+    Protocol),  - moving former Clauses 1 to 4 (introduction, definitions, general
+    aspects) and the Annexes (taxonomy, availability calculation) to IEC 62439-1,
+    which serves now as a base for the other documents,  - moving Clause 5 (MRP) to
+    IEC 62439-2 with minor editorial changes,  - moving Clause 6 (PRP) was to IEC
+    62439-3 with minor editorial     changes,  - moving Clause 7 (CRP) was to IEC
+    62439-4 with minor editorial changes, and  - moving Clause 8 (BRP) was to IEC
+    62439-5 with minor editorial changes,  - adding a method to calculate the maximum
+    recovery time of RSTP in a restricted configuration (ring) to IEC 62439-1 as Clause
+    8,  - adding specifications of the HSR (High-availability Seamless Redundancy)
+    protocol, which shares the principles of PRP to IEC 62439-3 as Clause 5, and  -
+    introducing the DRP protocol as IEC 62439-6.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43996&cs=1DE2742D3126AAD63AB57FDF99A6B5D3D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62439-1,46708&cs=1A7795C9A6C8DDED1DF44CFF9F9E549F7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8802-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8802-3,46708&cs=106A3198A9BD3C589A967D1D36D61CB7C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62439'
+    partnumber: '4'

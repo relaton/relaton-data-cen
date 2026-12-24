@@ -1,0 +1,115 @@
+---
+id: ENIEC6311012022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protocol for management of electric vehicles charging and discharging infrastructures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Basic definitions, use cases and architectures'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Protocol for management of electric vehicles charging and discharging
+    infrastructures - Part 1: Basic definitions, use cases and architectures'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67796,1258145&cs=1DDFF0BFDD96454730F6694C3140DB611
+docidentifier:
+- content: EN IEC 63110-1:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-09-02'
+- type: issued
+  at: '2022-09-09'
+- type: announced
+  at: '2022-12-02'
+- type: published
+  at: '2023-06-02'
+- type: obsoleted
+  at: '2025-09-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical systems for electric road vehicles
+      identifier:
+      - type: number
+        content: 69X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 63110, as a basis for the other parts of IEC 63110, covers
+    the definitions, use cases and architecture for the management of electric vehicle
+    charging and discharging infrastructures.\r\nIt addresses the general requirements
+    for the establishment of an e-mobility eco-system, therefore covering the communication
+    flows between different e-mobility actors as well as data flows with the electric
+    power system.\r\nThis document covers the following features:\r\n- management
+    of energy transfer (e.g., charging session), reporting, including information
+    exchanges related to the required energy, grid usage, contractual data, and metering
+    data;\r\n- asset management of EVSE, including controlling, monitoring, maintaining,
+    provisioning, firmware update and configuration (profiles) of EVSE;\r\n- authentication/authorization/payment
+    of charging and discharging sessions, including roaming, pricing, and metering
+    information;\r\n- the provision of other e-mobility services;\r\n- cybersecurity."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15118 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-15118-SPACE-series,67796&cs=15E17846A0DE77D43A5E38FFC1C16CB43
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63110'
+    partnumber: '1'

@@ -1,0 +1,167 @@
+---
+id: ENISO172622012
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic vehicle and equipment identification
+  type: title-main
+- language: en
+  script: Latn
+  content: Numbering and data structures (ISO 17262:2012)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Automatic vehicle and equipment identification
+    - Numbering and data structures (ISO 17262:2012)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:33975,6259&cs=10874952ED98E670C17F48F38881934EB
+docidentifier:
+- content: EN ISO 17262:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-08-31'
+- type: issued
+  at: '2012-09-01'
+- type: announced
+  at: '2012-12-31'
+- type: published
+  at: '2013-03-31'
+- type: obsoleted
+  at: '2013-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 17262:2012 defines generic numbering and data structures for unambiguous identification of equipment used for Intermodal goods transport. These data are known as "Intermodal Goods Transport Numbering and Data Structures".
+    It defines data independently of the data carrier. The modelling of data is based on Abstract Syntax Notation One (ASN.1) as defined in ISO/IEC 8824. It excludes any physical aspects such as interfaces, dimensions, etc. Data that form part of transmission or storage protocols (headers, frame markers and checksums) are excluded.
+    Data defined in ISO 17262:2012 require a system for control and distribution of number series independent of the different AVI/AEI systems. This is required in order to avoid ambiguity and to provide the necessary level of security where appropriate. For this reason the registration authority defined in ISO 14816 applies for ISO 17262:2012.
+    ISO 17262:2012 enables the use of optimised encoding schemes such as ASN.1 Packed Encoding Rules (PER).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 17262:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14042&cs=1A3813434C1E18CBC0584BD9F70C351D9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13044
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-13044,33975&cs=1763AD77D41CE0B7450865794C47C6A50
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-1,33975&cs=15F7FFD399DE02990C8A2D3FD48FDFBD3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-2,33975&cs=11635C92C8701F169AC6C5FBDF2FC1294
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-3,33975&cs=19F27A27938E1AA9C459B63617E4B7947
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-4,33975&cs=1B0C56803BE2E3E3EFE290A2F5EF97EEC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 17261
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-17261,33975&cs=1604624A946C4B6FD0363B197DA603761
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 26683-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-26683-2,33975&cs=19779053D039B461B5FA663E99FC82375
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17262'

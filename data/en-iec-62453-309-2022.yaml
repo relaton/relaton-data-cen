@@ -1,0 +1,151 @@
+---
+id: ENIEC624533092022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field device tool (FDT) interface specification
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 309: Communication profile integration -- IEC 61784 CPF 9'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field device tool (FDT) interface specification - Part 309: Communication
+    profile integration -- IEC 61784 CPF 9'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74043,1257871&cs=103AD9C3C60C45B9A3D35FA4EC1F2B9C7
+docidentifier:
+- content: EN IEC 62453-309:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-10-07'
+- type: issued
+  at: '2022-10-14'
+- type: announced
+  at: '2023-01-07'
+- type: published
+  at: '2023-07-07'
+- type: obsoleted
+  at: '2025-10-07'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "Communication Profile Family 9 (commonly known as HART®1) defines communication
+    profiles based on IEC 61158-5-20 and IEC 61158-6-20. The basic profile CP 9/1
+    is defined in IEC 61784-1.\r\nThis part of IEC 62453 provides information for
+    integrating the HART® technology into the FDT standard (IEC 62453-2).\r\nThis
+    part of the IEC 62453 specifies communication and other services.\r\nThis standard
+    neither contains the FDT specification nor modifies it."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62453-309:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66065&cs=16B6AEFDEC8CDD6ACD132EE0EE011D138
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-20
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-5-20,74043&cs=17A6179D9E61E6D86603A88B99D31B02A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-20
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-6-20,74043&cs=1DE1427EBCCC61CD7B417D104D559FA76
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62453-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62453-1,74043&cs=19D47717433FAFAD1ABEF29F0307E820F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61784-1,74043&cs=103D8CDEEDFA6150FDCB0ED49AC078909
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62453-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62453-2,74043&cs=17D96C830BA8A4080BFD4C39501A5AAE5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62453'
+    partnumber: '309'

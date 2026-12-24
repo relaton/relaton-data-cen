@@ -1,0 +1,126 @@
+---
+id: ENIEC6178872020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Superconductivity
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Electronic characteristic measurements -- Surface resistance of
+    high-temperature superconductors at microwave frequencies'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Superconductivity - Part 7: Electronic characteristic measurements --
+    Surface resistance of high-temperature superconductors at microwave frequencies'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66410,1258107&cs=14AE1B5B8DDA22DFBB882388CCA5890AA
+docidentifier:
+- content: EN IEC 61788-7:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-04-24'
+- type: issued
+  at: '2020-05-15'
+- type: announced
+  at: '2020-07-24'
+- type: published
+  at: '2021-01-24'
+- type: obsoleted
+  at: '2023-04-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Superconductivity
+      identifier:
+      - type: number
+        content: '90'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61788-7:2020 is available as IEC 61788-7:2020 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 61788-7:2020 describes measurement of the surface resistance (Rs) of superconductors at microwave frequencies by the standard two-resonator method. The object of measurement is the temperature dependence of Rs at the resonant frequency. The applicable measurement range of Rs for this method is as follows:
+
+    - Frequency: 8 GHz < f < 30 GHz
+
+    - Measurement resolution: 0,01 m Ω at 10 GHz
+
+    The Rs data at the measured frequency, and that scaled to 10 GHz, assuming the f 2 rule for comparison, is reported. This third edition cancels and replaces the second edition, published in 2006. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) informative Annex B, relative combined standard uncertainty for surface resistance measurement has been added;
+
+    b) precision and accuracy statements have been converted to uncertainty;
+
+    c) reproducibility in surface resistant measurement has been added.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61788-7:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51527&cs=12A0B31C7A3CD797B1349A74F2E14AF02
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-815
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-815,66410&cs=1891EBC24A0DE7D0F8BEE30D880050453
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '29.050'
+    text: Superconductivity and conducting materials
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61788'
+    partnumber: '7'

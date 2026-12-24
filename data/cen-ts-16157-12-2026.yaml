@@ -1,0 +1,119 @@
+---
+id: CENTS16157122026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: DATEX II data exchange specifications for traffic management and information
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 12: Facility related publications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - DATEX II data exchange specifications
+    for traffic management and information - Part 12: Facility related publications'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80891,6259&cs=10BEDA8F4B9D1799EEB73736D2F12F71F
+docidentifier:
+- content: CEN/TS 16157-12:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-10-18'
+- type: issued
+  at: '2026-12-23'
+- type: announced
+  at: '2027-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The proposed CEN/TS 16157-12 of the CEN TS/EN 16157 series will specify
+    publication sub-models within the DATEX II model that support the publication
+    of information about facilities. This is specified as a DATEX II \"Facilities\"
+    namespace, which is part of the DATEX II platform independent model and hence
+    follows the EN 16157-1 methodology and reuse common concepts that are specified
+    in EN 16157-2 (Location referencing) and EN 16157-7 (Common data elements).\r\nIt
+    will define a UML model with a corresponding data dictionary and XML Schema.\r\nThese
+    publications of CEN/TS 16157-12 will contain informational structures, relationships,
+    association ends, attributes and associated data types required for publishing
+    information about facilities within the DATEX II framework.\r\n\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16157-12:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:73025&cs=19474CE23AA0050E4E5F92A265CAFBA72
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:80891&cs=14B1FB02A68042C0D0131DD2E8590EC8A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16157'
+    partnumber: '12'

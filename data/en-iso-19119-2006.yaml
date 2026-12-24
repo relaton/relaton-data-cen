@@ -1,0 +1,115 @@
+---
+id: ENISO191192006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Services (ISO 19119:2005)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Services (ISO 19119:2005)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:25974,6268&cs=180C508A78A6CEF6593D1C96717D8459D
+docidentifier:
+- content: EN ISO 19119:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-05-19'
+- type: issued
+  at: '2006-06-21'
+- type: announced
+  at: '2006-09-30'
+- type: published
+  at: '2006-12-31'
+- type: obsoleted
+  at: '2006-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 19119:2005 identifies and defines the architecture patterns for service
+    interfaces used for geographic information, defines its relationship to the Open
+    Systems Environment model, presents a geographic services taxonomy and a list
+    of example geographic services placed in the services taxonomy. It also prescribes
+    how to create a platform-neutral service specification, how to derive conformant
+    platform-specific service specifications, and provides guidelines for the selection
+    and specification of geographic services from both platform-neutral and platform-specific
+    perspectives.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19119:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:36912&cs=10E382C3F9819338E9111F3C3ED79C05F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:25974&cs=18F9D220B46654B5DCCE01247C96F475C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19119'

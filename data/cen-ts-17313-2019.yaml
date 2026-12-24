@@ -1,0 +1,152 @@
+---
+id: CENTS173132019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: ESafety
+  type: title-main
+- language: en
+  script: Latn
+  content: Interoperability and user choice in eCall aftermarket and third party eCall
+    services
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - ESafety - Interoperability and user choice
+    in eCall aftermarket and third party eCall services
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:60750,6259&cs=18B9D2DE9CE99F64F03A9E34C7491A6E5
+docidentifier:
+- content: CEN/TS 17313:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-01-06'
+- type: issued
+  at: '2019-03-27'
+- type: announced
+  at: '2019-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document provides a description for voluntarily consenting vendors
+    (subsequently referred to as 'participating service providers’), who wish to provide
+    TPS-eCall service in an open market environment, where users can select and change
+    the service provider. It focusses on the use case 'TPS-eCall service', as standardized
+    in EN 16102, only (and for clarification, does not apply in respect of 112-eCall,
+    where no TPS provider is involved.)\r\nThe document determines the preconditions,
+    requirements and functional means needed in order that users of a TPS-eCall service
+    can choose and change her/his preferred service provider (TPSP) out of a range
+    of available TPSPs, who are participating in the open market provisions determined
+    in this specification.\r\nOutside the scope of this document are:\r\na)\tany commercial
+    considerations (e.g. whether the service is offered for free or a charged service
+    or part of a commercial service package offer),\r\nb)\tany contractual considerations
+    (e.g. how a service contract between an user and a TPSP is established),\r\nc)\tany
+    IT-security related issues in conjunction with the TPS in-vehicle system,\r\nd)\tany
+    considerations regarding communication costs (for voice and data) related to the
+    TPS-eCall service\r\ne)\tany PSAP related considerations (towards the PSAPs there
+    is no impact related to provider change, since any TPSP needs to negotiate acceptance
+    of its service offering with the PSAPs in the countries where the service is provided,
+    before such service can be provided)."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15722
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-15722,60750&cs=1DF0C17A252B12087CC57CAD97CDE12BC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16102
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16102,60750&cs=12B3E3F9E95511B82BA5DC43A58553896
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16454
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16454,60750&cs=12F84148C0A419B30A7B01EA9F1C25EE9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 24978
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-24978,60750&cs=1D4942A586F294213FFEA821D5B7D394C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:60750&cs=1930CA130FF4A13421FFD86DD338913E9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17313'

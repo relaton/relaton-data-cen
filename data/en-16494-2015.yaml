@@ -1,0 +1,128 @@
+---
+id: EN164942015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for ERTMS Trackside Boards
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications - Requirements for ERTMS Trackside Boards
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38171,6237&cs=1B085CDD89AE89B2DF9D462E41879673A
+docidentifier:
+- content: EN 16494:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-12-12'
+- type: issued
+  at: '2015-04-01'
+- type: announced
+  at: '2015-07-31'
+- type: published
+  at: '2015-10-31'
+- type: obsoleted
+  at: '2015-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Railway applications
+      identifier:
+      - type: number
+        content: '256'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard defines the requirements for the provision, visibility,
+    readability, maintenance and testing of a specific set of ERTMS trackside boards
+    associated with the following DMI and ETCS track conditions:\r\n-\tETCS stop marker;\r\n-\tETCS
+    location marker, the trackside ETCS signal to identify a specific location on
+    the line;\r\n-\tlevel transition, corresponding to transitions between ETCS levels;\r\n-\tlower
+    pantograph;\r\n-\tpantograph lowered;\r\n-\traise pantograph;\r\n-\tneutral section
+    announcement;\r\n-\tneutral section;\r\n-\tend of neutral section;\r\n-\tGSM-R
+    network border marker.\r\nThis European Standard includes the arrangement of the
+    boards and their interface with existing systems (track, cab design including
+    cab sight lines, visibility by the driver and train head lamps).\r\nNOTE 1\tThe
+    ETCS and GSM-R signs are needed when the information normally associated with
+    the DMI symbols is provided at the trackside.\r\nNOTE 2\tThe application of ERTMS
+    trackside boards is not within the scope of this standard.\r\nSighting requirements
+    are not included within the scope of this standard. Sighting requirements for
+    the boards may be different according to their level of authority: marker boards
+    ‘End of Authority’ need to be treated with the same level of authority as a signal
+    and may have enhanced sighting requirements; the remaining boards may be sighted
+    as generic signage sighting rules. The sighting process needs to be implemented
+    in accordance with national safety rules."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16494:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:73408&cs=1A9DDD5073BA9C688793386507D592B24
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:38171&cs=12DEB23D81591331A914097BCB4EE3C8C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.30
+    text: Transport by rail
+  - code: 33.070.50
+    text: Global System for Mobile Communication (GSM)
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16494'

@@ -1,0 +1,130 @@
+---
+id: ENIEC612672026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical diagnostic X-ray equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radiation conditions for use in the determination of characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical diagnostic X-ray equipment - Radiation conditions for use in the
+    determination of characteristics
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75008,1257161&cs=1DCD06D3A24E76631923D917C593E388B
+docidentifier:
+- content: EN IEC 61267:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-13'
+- type: issued
+  at: '2026-02-06'
+- type: announced
+  at: '2026-08-31'
+- type: published
+  at: '2027-02-28'
+- type: obsoleted
+  at: '2029-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical equipment in medical practice
+      identifier:
+      - type: number
+        content: '62'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61267:2025 applies to test procedures which, for the determination of characteristics of systems or components of medical diagnostic X-ray equipment, require well-defined X-ray radiation conditions. This document deals with methods for generating X-ray radiation conditions which can be used under test conditions typically found in test laboratories or in manufacturing facilities for the determination of characteristics of medical diagnostic X-ray equipment.
+
+    IEC 61267:2025 cancels and replaces the second edition published 2005. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) removing former Annex C “Measurement of the practical peak voltage”;
+
+    b) inserting informative “Tabulated values for the squared signal-to-noise ratio per air kerma (SNR2in)” and normative “Additional X-ray radiation conditions as used in mammography and determination of the corresponding nominal aluminium half-value layers”;
+
+    c) revision of X-ray radiation conditions;
+
+    d) new method for verification of X-ray radiation conditions;
+
+    e) change of term definitions.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61267:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50785&cs=1C09E4F16540E6652B70A8D2AECB58A80
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61674
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61674,75008&cs=1AADF671FF108C59C3F8A7FEAE5DDA603
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61676
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61676,75008&cs=1AAFA1F7C132B127926379E7F3AB30E87
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61267'

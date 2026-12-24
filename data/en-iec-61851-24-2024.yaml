@@ -1,0 +1,156 @@
+---
+id: ENIEC61851242024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric vehicle conductive charging system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 24: Digital communication between a DC EV supply equipment and an
+    electric vehicle for control of DC charging'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electric vehicle conductive charging system - Part 24: Digital communication
+    between a DC EV supply equipment and an electric vehicle for control of DC charging'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63679,1258145&cs=13DDD499E60F478A8213AB419F3195E22
+docidentifier:
+- content: EN IEC 61851-24:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-10-16'
+- type: issued
+  at: '2024-12-06'
+- type: announced
+  at: '2025-06-30'
+- type: published
+  at: '2025-12-31'
+- type: obsoleted
+  at: '2027-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical systems for electric road vehicles
+      identifier:
+      - type: number
+        content: 69X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61851-24:2023, together with IEC 61851-23, applies to digital communication between a DC EV supply equipment and an electric road vehicle (EV) for control of conductive DC power transfer, with a rated supply voltage up to 1 000 V AC or up to 1 500 V DC and a rated output voltage up to 1 500 V DC.
+
+    This document also applies to digital communication between the DC EV charging/discharging station and the EV for system A, as specified in Annex A.
+
+    The EV charging mode is mode 4, according to IEC 61851-23.
+
+    Annex A, Annex B, and Annex C give descriptions of digital communications for control of DC charging specific to DC EV charging systems A, B and C as defined in IEC 61851-23.
+
+    This second edition cancels and replaces the first edition published in 2014. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    - Annex A and Annex B have been updated in line with IEC 61851-23:2023 and relevant standards.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61851-24:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50106&cs=12F1948348E3E297500D684DE5495F4C7
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61851-24:2014/AC:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60940&cs=1FE05821602682EDF32C5A627E6D67C02
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61851-24:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:80405&cs=1DD75A92B65EF872F082D33F1D8258919
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61851-23:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63680&cs=15BC0FFD0C0AC0270F92BD3F4ECE6AD0F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15118-2:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:40100&cs=11AB2C9E395ED13668CF665B5CF4C508B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TR 8713
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTR-SPACE-8713,63679&cs=1093771F06C236930FA032F262968B7C8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61851'
+    partnumber: '24'

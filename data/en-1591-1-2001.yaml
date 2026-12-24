@@ -1,0 +1,145 @@
+---
+id: EN159112001
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Flanges and their joints
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design rules for gasketed circular flange connections
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Calculation method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Flanges and their joints - Design rules for gasketed circular flange connections
+    - Part 1: Calculation method'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:1901,6057&cs=1A4A1DA65906F4BA8960FD628917EDD32
+docidentifier:
+- content: EN 1591-1:2001
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2001-03-08'
+- type: issued
+  at: '2001-04-25'
+- type: announced
+  at: '2001-07-31'
+- type: published
+  at: '2001-10-31'
+- type: obsoleted
+  at: '2001-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Flanges and their joints
+      identifier:
+      - type: number
+        content: '74'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1  General\r\nThis European Standard defines a Calculation method for
+    bolted, gasketed, circular flange joints. Its purpose is to ensure structural
+    integrity and control of leaktightness. ENV 1591-2 gives values for gasket properties
+    which can be used in the Calculation method.\r\n1.2  Requirement for use of the
+    Calculation method\r\nWhere permitted, the Calculation method is an alternative
+    to design validation by other means e.g.\r\n  special testing;\r\n  proven practice;\r\n
+    \ use of standard flanges within permitted conditions.\r\n1.3  -Validity\r\n1.3.1
+    \ Geometry\r\nThe Calculation method is applicable to the configurations having:\r\nflanges
+    whose section is given or may be assimilated to those given in Figures 4 to 12;\r\nfour
+    or more identical bolts uniformly distributed;\r\ngasket whose section and configuration
+    after loading can be assimilated by one of those given in Figure 3;\r\nflange
+    dimension which meet the following conditions:\r\na) 0,2   bF/eF   5,0; 0,2   bL/eL
+    \  5,0\r\nb)\r\ne sub FUNC F ~>=~max ~LEFT LBRACE e sub 2;~ d sub { FUNC B0};~
+    \ p sub FUNC B ~ × ~ NROOT 3 {(0,01...0,10) ~ × ~ p sub FUNC B / b sub FUNC F
+    } RIGHT RBRACE                                                  \r\nc) cos s   1/(1
+    + 0,01 ds/es)\r\nNOTE 1    For explanations of symbols see clause 3.\r\nNOTE 2
+    \  The condition bF/eF   5,0 need not to be met for collar in combination with
+    loose flange.\r\nNOTE 3   The condition  \r\n is for limitation of non-uniformity
+    of gasket pressure due to spacing of bolts. The values 0,01 and 0,10 are to be
+    applied for soft (non-metallic) and hard (metallic) gaskets respectively. A more
+    precise criterion is given in annex A.\r\nNOTE 4   Attention may need to be given
+    to the effects of tolerances and corrosion on dimensions; reference should be
+    made to other codes under which the calculation is made, for example values are
+    given in EN 13445 and EN 13480.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1591-1:2001+A1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:32630&cs=1502C0C313C1DE3317B2663E4B0CFF014
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1591-1:2001+A1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:29680&cs=1FC0C08941FC3BBA10B386D0494271E25
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:1901&cs=1BF9571030496CD41A0FD8AFDAD347127
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 23.040.60
+    text: Flanges, couplings and joints
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '1591'
+    partnumber: '1'

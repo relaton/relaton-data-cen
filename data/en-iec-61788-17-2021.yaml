@@ -1,0 +1,119 @@
+---
+id: ENIEC61788172021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Superconductivity
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 17: Electronic characteristic measurements -- Local critical current
+    density and its distribution in large-area superconducting films'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Superconductivity - Part 17: Electronic characteristic measurements --
+    Local critical current density and its distribution in large-area superconducting
+    films'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69082,1258107&cs=12600B684B8CA804492F848BB83E22A77
+docidentifier:
+- content: EN IEC 61788-17:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-06-02'
+- type: issued
+  at: '2021-06-11'
+- type: announced
+  at: '2021-09-02'
+- type: published
+  at: '2022-03-02'
+- type: obsoleted
+  at: '2024-06-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Superconductivity
+      identifier:
+      - type: number
+        content: '90'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61788-17:2021 is available as IEC 61788-17:2021 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 61788-17:2021 specifies the measurements of the local critical current density (Jc) and its distribution in large-area high-temperature superconducting (HTS) films by an inductive method using third-harmonic voltages. The most important consideration for precise measurements is to determine Jc at liquid nitrogen temperatures by an electric-field criterion and obtain current-voltage characteristics from its frequency dependence. Although it is possible to measure Jc in applied DC magnetic fields [20] [21], the scope of this document is limited to the measurement without DC magnetic fields. This technique intrinsically measures the critical sheet current that is the product of Jc and the film thickness d. The range and measurement resolution for Jcd of HTS films are as follows.
+
+    - Jcd: from 200 A/m to 32 kA/m (based on results, not limitation).
+
+    - Measurement resolution: 100 A/m (based on results, not limitation).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61788-17:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52268&cs=1F161C93BE33953C31186957EF873AB6F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-815
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-815,69082&cs=1B64CD6EADE5B41BA743EF9CB9FA4DCCF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '29.050'
+    text: Superconductivity and conducting materials
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61788'
+    partnumber: '17'

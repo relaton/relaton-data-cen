@@ -1,0 +1,138 @@
+---
+id: ENISO167392016
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industry Foundation Classes (IFC) for data sharing in the construction
+    and facility management industries (ISO 16739:2013)
+  type: title-main
+- language: en
+  script: Latn
+  content: Industry Foundation Classes (IFC) for data sharing in the construction
+    and facility management industries (ISO 16739:2013)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:62045,1991542&cs=18C8B0F68062085B8FE4FAF10BD21E00D
+docidentifier:
+- content: EN ISO 16739:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-09-30'
+- type: issued
+  at: '2016-10-19'
+- type: announced
+  at: '2017-01-31'
+- type: published
+  at: '2017-04-30'
+- type: obsoleted
+  at: '2017-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Information Modelling (BIM)
+      identifier:
+      - type: number
+        content: '442'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 16739:2013 specifies a conceptual data schema and an exchange file
+    format for Building Information Model (BIM) data. The conceptual schema is defined
+    in EXPRESS data specification language. The standard exchange file format for
+    exchanging and sharing data according to the conceptual schema is using the Clear
+    text encoding of the exchange structure. Alternative exchange file formats can
+    be used if they conform to the conceptual schema. \r\nISO 16739:2013 represents
+    an open international standard for BIM data that is exchanged and shared among
+    software applications used by the various participants in a building construction
+    or facility management project. \r\nISO 16739:2013 consists of the data schema,
+    represented as an EXPRESS schema specification, and reference data, represented
+    as definitions of property and quantity names and descriptions. \r\nA subset of
+    the data schema and referenced data is referred to as a model view definition.
+    A particular model view definition is defined to support one or many recognized
+    workflows in the building construction and facility management industry sector.
+    Each workflow identifies data exchange requirements for software applications.
+    Conforming software applications need to identity the model view definition they
+    conform to. \r\nThe following are within the scope of ISO 16739:2013: \r\nBIM
+    exchange format definitions that are required during the life cycle phases of
+    buildings: \r\ndemonstrating the need; \r\nconception of need; \r\noutline feasibility;
+    \r\nsubstantive feasibility study and outline financial authority; \r\noutline
+    conceptual design; \r\nfull conceptual design; \r\ncoordinated design; \r\nprocurement
+    and full financial authority; \r\nproduction information; \r\nconstruction; \r\noperation
+    and maintenance; \r\nBIM exchange format definitions that are required by the
+    various disciplines involved within the life cycle phases: \r\narchitecture; \r\nbuilding
+    service; \r\nstructural engineering; \r\nprocurement; \r\nconstruction planning;
+    \r\nfacility management; \r\nproject management; \r\nclient requirement management;
+    \r\nbuilding authority for permits and approval; \r\nBIM exchange format definitions
+    including: \r\nproject structure; \r\nphysical components; \r\nspatial components;
+    \r\nanalysis items; \r\nprocesses; \r\nresources; \r\ncontrols; \r\nactors; \r\ncontext
+    definition. \r\nThe following are outside the scope of ISO 16739:2013: \r\nexchange
+    format definitions outside of the domain of construction and facility maintenance;
+    \r\nproject structure and component breakdown structures outside of building engineering;
+    \r\nbehavioral aspects of components and other information items. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16739-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:69380&cs=163C65A23BE488B1A051794D1C3DF63E8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:62045&cs=111F9AA7F9028F5E6EBC611FFFA7DA3BA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16739'

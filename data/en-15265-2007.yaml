@@ -1,0 +1,141 @@
+---
+id: EN152652007
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calculation of energy needs for space heating and cooling using dynamic
+    methods
+  type: title-main
+- language: en
+  script: Latn
+  content: General criteria and validation procedures
+  type: title-part
+- language: en
+  script: Latn
+  content: Energy performance of buildings - Calculation of energy needs for space
+    heating and cooling using dynamic methods - General criteria and validation procedures
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:2301,6072&cs=127592D3F45E34EE05B5D2DCB7167C27F
+docidentifier:
+- content: EN 15265:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-07-06'
+- type: issued
+  at: '2007-08-22'
+- type: announced
+  at: '2007-11-30'
+- type: published
+  at: '2008-02-29'
+- type: obsoleted
+  at: '2008-02-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Thermal performance of buildings and building components
+      identifier:
+      - type: number
+        content: '89'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies a set of assumptions, requirements and
+    validation tests for procedures used for the calculation of the annual energy
+    needs for space heating and cooling of a room in a building where the calculations
+    are done with a time step of one hour or less.\r\nThis European Standard does
+    not impose any specific numerical technique for the calculation of the room heating
+    or cooling need and the internal temperatures of a room.\r\nThe purpose of this
+    European Standard is to validate calculation methods used to:\r\n\tassess the
+    energy performance of each room of a building;\r\n\tprovide energy data to be
+    used as interface with system performance analysis (heating, cooling, ventilating,
+    lighting, domestic hot water etc).\r\nThe validation procedure is used to check
+    the energy need for space heating and cooling based on a transient sensible heat
+    balance model, taking into account:\r\n\tthe external surface heat balance;\r\n\tthe
+    conduction through the building envelope;\r\n\tthe thermal capacities of external
+    and internal structures;\r\n\tthe internal surface heat balance;\r\n\tthe air
+    heat balance;\r\n\tthe heat balance solution method.\r\nAll other aspects are
+    given either by prescribed boundary conditions or by input data and are not part
+    of the model validation. It is assumed, that for all these other matters e.g.
+    embedded heating and cooling systems, prescriptive models have to be used according
+    to existing European Standards.\r\nThe system performance analysis and moisture
+    balance are not within the scope of this European Standard."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 52017-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41933&cs=161A8FCD8EAD273666194E89541176832
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 52016-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41815&cs=1E719225EDE772CCA7D88ADE9901DB92C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:2301&cs=11792DC5678D5377423D806D480125ECE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.140.99
+    text: Other installations in buildings
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15265'

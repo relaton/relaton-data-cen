@@ -1,0 +1,165 @@
+---
+id: EN501592026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication, signalling and processing systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety-related communication in transmission systems
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Communication, signalling and processing systems
+    - Safety-related communication in transmission systems
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:79342,1257173&cs=1AC7B0F9205F39F451639C0458E14C554
+docidentifier:
+- content: EN 50159:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-06-15'
+- type: issued
+  at: '2026-07-10'
+- type: announced
+  at: '2027-01-31'
+- type: published
+  at: '2027-07-31'
+- type: obsoleted
+  at: '2029-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document is applicable to safety-related electronic systems using
+    for digital communication purposes a transmission system which was not necessarily
+    designed for safety-related applications. For transmission systems where the risk
+    of unauthorized access is not negligible, the document defines the interface to
+    the applicable cybersecurity standards.\r\nBoth safety-related equipment and non-safety-related
+    equipment can be connected to the transmission system.\r\nThis document gives
+    the specific requirements needed to achieve safety-related communication between
+    safety-related equipment connected to the transmission system, while the general
+    system requirements including allocation of safety requirements and content of
+    the safety case are defined in EN 50129.\r\nThis document is not applicable to
+    existing systems which had already been accepted prior to the release of this
+    document. However, so far as reasonably practicable, it is applicable to modifications
+    and extensions to existing systems, subsystems and equipment.\r\nThis document
+    does not specify:\r\n-\tthe transmission system;\r\n-\tequipment connected to
+    the transmission system;\r\n-\tsolutions (e.g. for interoperability);\r\n-\twhich
+    kind of data are safety-related and which are not.\r\nA safety-related equipment
+    connected through an open transmission system can be subjected to many different
+    cybersecurity threats, against which an overall program is defined encompassing
+    management, technical and operational aspects."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50159:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55462&cs=1DD24D839BCCF36EDAD25E586C3DC320D
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50159:2010/A1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:70139&cs=1EA2706C26B24983C11A2D837311F1086
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 50701:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74651&cs=17338CD315C868E27B1EF4583FA1E41BE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50129
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50129,79342&cs=114037B330BBDCDD5D836EEF22590C371
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN IEC 63452
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FprEN-SPACE-IEC-SPACE-63452,79342&cs=13C4E024D85181A0372C1735B05642266
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:79342&cs=1F3F750B272A1F688569705C2F2139924
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50159'

@@ -1,0 +1,140 @@
+---
+id: EN1553122022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service interface for real-time information relating to public transport
+    operations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Communications infrastructure'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Service interface for real-time information relating
+    to public transport operations - Part 2: Communications infrastructure'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:71754,6259&cs=1B81E9209A3DD5BA67BC221F78E9A89EA
+docidentifier:
+- content: EN 15531-2:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-10-16'
+- type: issued
+  at: '2022-11-16'
+- type: announced
+  at: '2023-02-28'
+- type: published
+  at: '2023-05-31'
+- type: obsoleted
+  at: '2023-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    Service Interface for Real Time Information (SIRI) is a specification for an interface that allows systems running computer applications to exchange information about the planned, current or projected performance of the public transport operations.
+    The scope of this WI is to update CEN/EN 15531-2:2015 which allows pairs of server computers to exchange structured real-time information about schedules, vehicles, and connections, together with general informational messages related to the operation of the services. The information can be used for many different purposes, for example:
+    • To provide real time-departure from stop information for display on stops, internet and mobile delivery systems;
+    • To provide real-time progress information about individual vehicles;
+    • To manage the movement of buses roaming between areas covered by different servers;
+    • To manage the synchronisation of guaranteed connections between fetcher and feeder services;
+    • To exchange planned and real-time timetable updates;
+    • To distribute status messages about the operation of the services;
+    • To provide performance information to operational history and other management systems.
+    Implementations SIRI have revealed a number of improvements and some minor enhancements necessary for a successful and uniform usage of the specification in the future.
+    The main elements out of this work item will be:
+    o Prepare an updated edition of the TS as a document
+    o Update the common XSD of SIRI parts 1-5
+    The new work item will consider the projects of
+    o PT companies and IT-suppliers especially in Switzerland, Germany, France, Netherlands and Sweden
+    o Railway traffic
+    o accessibility in public transport
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15531-2:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38717&cs=129DB3F67E7AE74AEB2132A3BEE82116F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15531-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-15531-1,71754&cs=190412508D1196F60227DCA0D36931592
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:71754&cs=12328067EF464279BCDC637BD9ADFEC9C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15531'
+    partnumber: '2'

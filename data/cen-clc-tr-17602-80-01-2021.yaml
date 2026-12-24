@@ -1,0 +1,313 @@
+---
+id: CENCLCTR1760280012021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reuse of existing software
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Reuse of existing software
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73110,887985&cs=1426DF229156F9D6E64A507C1D982E502
+docidentifier:
+- content: CEN/CLC/TR 17602-80-01:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-09-13'
+- type: issued
+  at: '2021-10-06'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This handbook provides recommendations, methods and procedures that can
+    be used for the selection and reuse of existing software in space software systems.\r\nThis
+    handbook is applicable to all types of software of a space system, including the
+    space segment, the launch service segment and the ground segment software (including
+    EGSEs) whenever existing software is intended to be reused within them.\r\nThis
+    handbook covers the following topics:\r\n• Software reuse approach including guidelines
+    to build the Software Reuse File \r\n• Techniques to support completion of existing
+    software qualification to allow its reuse in a particular project\r\n• Tool qualification\r\n•
+    Risk management aspects of reusing existing software Existing software can be
+    of any type: Purchased (or COTS), Legacy-Software, open-source software, customer-furnished
+    items (CFI's), etc.\r\nNOTE Special emphasis is put on guidance for the reuse
+    of COTS software often available as-is and for which no code and documentation
+    are often available.\r\nLegal and contractual aspects of reuse are in principle
+    out of scope; how ever guidelines to help in determine the\r\nreusability of existing
+    software from a contractual point of view is provided in [ESA/REG/002].\r\nAny
+    organization with the business objective of systematic reuse may need to implement
+    the organizational reuse processes presented in [ISO12207]. These processes w
+    ill support the identification of reusable software products and components within
+    selected reuse domains, their classification, storage and systematic reuse within
+    the projects of that organization, etc. But these processes are out of scope of
+    this handbook as the handbook is centred on the specific project activities to
+    reuse an existing software product, not part of those organizational reuse processes
+    more oriented to ‘design for reuse’ processes.\r\nIn addition, this handbook provides
+    guidelines to be used for the selection and analysis of tools for the development,
+    verification and validation of the operational software."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/CLC/TR 17602-80-04
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FCLC%2FTR-SPACE-17602-80-04,73110&cs=15559E1027CE06DFFA52FB47ECCC1F107
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16601-00-01
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16601-00-01,73110&cs=1C22DF8068D5140C0DFE9A59EA5644962
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-80
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16602-80,73110&cs=14FA61513A3BDBBE0B033F94CF625BEA6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-40
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16603-40,73110&cs=13F9724D8C79461993ACAA53151CCD77A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61508-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61508-1,73110&cs=157C6CF1F615A186FDED38F1D5B331FCF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61508-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61508-2,73110&cs=1E0F3A3D6811989B438F7AAC919A9CDEE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61508-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61508-3,73110&cs=1311224B1A1BFBDD49E0DD6E389F03FD8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61508-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61508-4,73110&cs=105A69DCB8C2B5C7F028FE037FF2C3978
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61508-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61508-5,73110&cs=1289803C5397571DD6A075A4030DB29F6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61508-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61508-6,73110&cs=19E5620F203E111D442E2FFB351B55C43
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61508-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61508-7,73110&cs=13085E5BF58506CE259AD57D7EAA2EAE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE 1517
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-1517,73110&cs=19710BF45FEEF6BD8DE7684BAC5EF4C68
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 26262-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-26262-1,73110&cs=180BA87E02EF47A5D45EEC85DE09EB67A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 26262-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-26262-10,73110&cs=101ABA772E7491471A0458951DCBE63BB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 26262-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-26262-2,73110&cs=1AF1D9A3689A283D86A76857FC4FD9547
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 26262-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-26262-3,73110&cs=1184731DAB3EFF2A15332D499B7D18BAA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 26262-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-26262-4,73110&cs=1013F3880AD6D41194EB37937DCFE9FAE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 26262-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-26262-5,73110&cs=1FD704F54A99D3B91F912D9A493B28B69
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 26262-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-26262-6,73110&cs=1888A0EDEF1D2E3BBBE95282A6B429F27
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 26262-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-26262-7,73110&cs=1E0D967CF36AF83C9A5F5D5AB1549F4D2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 26262-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-26262-8,73110&cs=10AD99A071D0A6B64F1F2282BEA8CF078
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 26262-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-26262-9,73110&cs=12DCB854EB87834A53A7E105A3C6CF2C7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC/IEEE 12207
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC%2FIEEE-SPACE-12207,73110&cs=17ABEB847B88DFBCFA1A1E4AB97009A1F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RTCA DO-178B
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RTCA-SPACE-DO-178B,73110&cs=139E18610EBF7C829D6B1AA45049D0F24
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:73110&cs=1FA6A43D1B5FB57D645294CC39CDBC846
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17602'
+    partnumber: '80:01'

@@ -1,0 +1,126 @@
+---
+id: ENIEC61169172022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 17: Sectional specification for RF coaxial connectors with inner
+    diameter of outer conductor 6,5 mm (0,256 in) with screw coupling -- Characteristic
+    impedance 50 ohms (Type TNC)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 17: Sectional specification for RF coaxial
+    connectors with inner diameter of outer conductor 6,5 mm (0,256 in) with screw
+    coupling -- Characteristic impedance 50 ohms (Type TNC)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73221,1258597&cs=18EC0079A44CF85D566E778749DF08C54
+docidentifier:
+- content: EN IEC 61169-17:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-04-08'
+- type: issued
+  at: '2022-04-15'
+- type: announced
+  at: '2022-07-08'
+- type: published
+  at: '2023-01-08'
+- type: obsoleted
+  at: '2025-04-08'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: RF and microwave passive components
+      identifier:
+      - type: number
+        content: 46F
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61169-17:2022, which is a sectional specification (SS), provides information and rules for the preparation of detail specifications (DS) for series TNC RF coaxial connectors with threaded coupling with a characteristic impedance of 50 Ω.
+
+    This document prescribes mating face dimensions for high performance connectors - grade 2, dimensional details of standard test connectors - grade 0, gauging information and tests selected from IEC 61169-1, applicable to all detail specifications relating to series TNC RF connectors.
+
+    This document indicates recommended performance characteristics to be considered when writing a detail specification and it covers test schedules and inspection requirements for assessment levels M and H.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47085&cs=1AB7AB0379D108AA1F3618081D7903DE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62037-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62037-3,73221&cs=1661DCB7B8E0EA7ABCE6D442CF6B35F93
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62153-4-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62153-4-7,73221&cs=1FD95593AC2AF9F9F9A92685909822859
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61169'
+    partnumber: '17'

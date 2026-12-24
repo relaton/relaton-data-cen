@@ -1,0 +1,123 @@
+---
+id: ENISO1316442020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radon-222
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Test method using two-phase liquid scintillation counting (ISO
+    13164-4:2015)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Water quality - Radon-222 - Part 4: Test method using two-phase liquid
+    scintillation counting (ISO 13164-4:2015)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68136,6211&cs=1F424D116DFB1CE9ADB2DF12AE6BDE4DE
+docidentifier:
+- content: EN ISO 13164-4:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-10-06'
+- type: issued
+  at: '2020-02-12'
+- type: announced
+  at: '2020-05-31'
+- type: published
+  at: '2020-08-31'
+- type: obsoleted
+  at: '2020-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Water analysis
+      identifier:
+      - type: number
+        content: '230'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 13164-4:2015 describes a test method for the determination of radon-222 (222Rn) activity concentration in non-saline waters by extraction and liquid scintillation counting.
+    The radon-222 activity concentrations, which can be measured by this test method utilizing currently available instruments, are at least above 0,5 Bq l−1 for a 10 ml test sample and a measuring time of 1 h.
+    This test method can be used successfully with drinking water samples and it is the responsibility of the laboratory to ensure the validity of this test method for water samples of untested matrices.
+    Annex A gives indication on the necessary counting conditions to meet the required detection limits for drinking water monitoring.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13164-4:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:74054&cs=1E896CE4B0F9E59272172B5B4AD8774E4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:68136&cs=197D86D9F60E6678C2EB9E76023400A53
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '13.280'
+    text: Radiation protection
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13164'
+    partnumber: '4'

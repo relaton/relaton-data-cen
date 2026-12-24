@@ -1,0 +1,109 @@
+---
+id: CENTR177922022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway Applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wheel-rail contact geometry parameters
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical report and background information about EN 15302
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway Applications - Wheel-rail contact geometry parameters - Technical
+    report and background information about EN 15302
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:66524,6237&cs=18BAC53327B8BAE6D4F7D543778E3D5C1
+docidentifier:
+- content: CEN/TR 17792:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-01-10'
+- type: issued
+  at: '2022-02-09'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Railway applications
+      identifier:
+      - type: number
+        content: '256'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    This document provides background information regarding the changes from EN 15302:2008+A1:2010 to the revised version dated 2021, including the reasons for decisions and additional explanation and guidance that is not appropriate in the standard.
+    The range of equivalent conicity results obtained with different software tools is described. The additional wheel-rail contact parameters, rolling radii coefficient and nonlinearity parameter, are explained. More information is also provided on the different calculation methods and the updated reference profiles for the assessment. The influence of simplifications used in determination of equivalent conicity is discussed.
+    To provide more information on the importance of considering the complete measurement and calculation process, methods for plausibility checks, eliminating outliers and assessing the uncertainty and repeatability of measurements are included as well as assessments of the smoothing process.
+    Guidance is given on fields of application of the wheel-rail contact parameters, on the selection of appropriate reference profiles (choice of reference rail profile and rail inclination for assessing wheel profiles and vice versa) and on handling special cases.
+    As some references in EN 14363 to wheel-rail contact test conditions have caused difficulties in understanding, clarifications issued by ERA are mentioned.
+    Interpretation of equivalent conicity results, using tools such as conicity maps, is discussed and various approximations such as ‘quick conicity’ assessments are also described.
+    Information is included on possible additional wheel-rail contact parameters, not yet ready for standardization, but where further experience is needed.
+    NOTE	In this document the commonly used term “wheel-rail contact geometry” is used as a synonym for the more precise term “wheelset-track contact geometry”.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:66524&cs=14DE66672C7698D5DB4D27BAA85C65F03
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.040.20
+    text: Properties of surfaces
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17792'

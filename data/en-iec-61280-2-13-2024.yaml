@@ -1,0 +1,109 @@
+---
+id: ENIEC612802132024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic communication subsystem test procedures
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-13: Digital systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of error vector magnitude
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic communication subsystem test procedures - Part 2-13: Digital
+    systems - Measurement of error vector magnitude'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:78096,1258127&cs=1A2501FEE771E1E87DDBF9D77A86F5B57
+docidentifier:
+- content: EN IEC 61280-2-13:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-08-21'
+- type: issued
+  at: '2024-09-06'
+- type: announced
+  at: '2024-11-21'
+- type: published
+  at: '2025-05-21'
+- type: obsoleted
+  at: '2027-08-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic systems and active devices
+      identifier:
+      - type: number
+        content: 86C
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61280-2-13:2024 series defines a procedure for calculating the root-mean-square
+    error vector magnitude of optical n-APSK signals from a set of measured symbols.
+    It specifically defines the normalization of the reference states and a procedure
+    for optimal scaling of the measured symbol states. The procedure described in
+    this document applies to single-polarized optical signals as well as to conventional
+    polarization-multiplexed signals with independently modulated polarization tributaries.
+    In general, it is not advisable to apply these procedures without modification
+    to signals, in which optical amplitude, phase, and polarization state are simultaneously
+    modulated to encode the information data. This document does not specify any signal
+    processing steps for extracting the symbols from the received optical signals,
+    because these steps depend on the optical receiver and can vary with the type
+    of the transmitted n-APSK signal. These and optional additional signal processing
+    steps are defined in application-specific documents.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61280'
+    partnumber: '2'

@@ -1,0 +1,124 @@
+---
+id: EN6235132014A12018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data and communications security
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Communication network and system security -- Profiles including
+    TCP/IP'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power systems management and associated information exchange - Data and
+    communications security - Part 3: Communication network and system security --
+    Profiles including TCP/IP'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65308,1258723&cs=16BA22BD2B8C397F72ED0484D7524594E
+docidentifier:
+- content: EN 62351-3:2014/A1:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-06-29'
+- type: issued
+  at: '2018-09-07'
+- type: announced
+  at: '2018-09-29'
+- type: published
+  at: '2019-03-29'
+- type: obsoleted
+  at: '2021-06-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 62351 specifies how to provide confidentiality, integrity
+    protection, and message level authentication for SCADA and telecontrol protocols
+    that make use of TCP/IP as a message transport layer when cyber-security is required.\r\nAlthough
+    there are many possible solutions to secure TCP/IP, the particular scope of this
+    part is to provide security between communicating entities at either end of a
+    TCP/IP connection within the end communicating entities. The use and specification
+    of intervening external security devices (e.g. “bump-in-the-wire”) are considered
+    out-of-scope.\r\nThis part of IEC 62351 specifies how to secure TCP/IP-based protocols
+    through constraints on the specification of the messages, procedures, and algorithms
+    of Transport Layer Security (TLS) (defined in RFC 5246) so that they are applicable
+    to the telecontrol environment of the IEC. TLS is applied to protect the TCP communication.
+    It is intended that this standard be referenced as a normative part of other IEC
+    standards that have the need for providing security for their TCP/IP-based protocol.
+    However, it is up to the individual protocol security initiatives to decide if
+    this standard is to be referenced.\r\nThis part of IEC 62351 reflects the security
+    requirements of the IEC power systems management protocols. Should other standards
+    bring forward new requirements, this standard may need to be revised."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-3:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:74622&cs=1BD7288BC4F8A57159F6D3D7ABB10ACE5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62351'
+    partnumber: '3'

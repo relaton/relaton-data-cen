@@ -1,0 +1,101 @@
+---
+id: CENTS163162012
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Open interface
+  type: title-main
+- language: en
+  script: Latn
+  content: Sortplan
+  type: title-part
+- language: en
+  script: Latn
+  content: Postal services - Open interface - Sortplan
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:32558,6301&cs=117F362A8D4466E81919D8160549159B6
+docidentifier:
+- content: CEN/TS 16316:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-01-09'
+- type: issued
+  at: '2012-06-13'
+- type: announced
+  at: '2012-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification specifies the sort plan file content and
+    structure. It does not deal with other configuration files in sorting machines
+    nor is it applicable to the transport mechanism. \r\nThe content of a sort plan
+    allows the specification of the following capabilities:  \r\n-\tsorting by address
+    and non-address attributes;\r\n-\tsorting of code ranges;\r\n-\tsorting of rejects;\r\n-\tsupport
+    of display and label texts;\r\n-\tdynamic outlet groups;\r\n-\tsorting to more
+    than one outlet;\r\n-\toverflow handling;\r\n-\tsupport of cut off time before
+    dispatch;\r\n-\tsequence sorting;\r\n-\tprovide volume information (option);\r\n-\tsupport
+    of Cards;\r\n-\tpossibility to add simple manufacturer specific information;\r\n-\tsupport
+    of various sort code formats and non-address attributes;\r\n-\tsupport of various
+    display and label formats;\r\n-\tcheck against characteristics of the sorting
+    machine.\r\n"
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.240'
+    text: Postal services
+  - code: 35.240.69
+    text: IT applications in postal services
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16316'

@@ -1,0 +1,147 @@
+---
+id: CENTR164272013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Traveller Information for Visually Impaired People (TI-VIP)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Public transport - Traveller Information
+    for Visually Impaired People (TI-VIP)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:36788,6259&cs=1522A925D590912E38C598096DEB6D996
+docidentifier:
+- content: CEN/TR 16427:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-09-18'
+- type: issued
+  at: '2013-01-09'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Report is based on work undertaken to define the scope
+    for a possible Technical Specification that would specify the information needed
+    by blind and visually impaired people (VIP) when they are travelling. This information
+    is primarily intended for users of road-based transport like buses, trolleybuses
+    and trams, but it can also be used for subway, regional and inter-city trains.\r\nThe
+    Technical Specification that is suggested would aim to define the contents of
+    the information required at an urban or regional level. Its goal would be to make
+    consistent information for VIP who are travelling anywhere in Europe. It would
+    define the nature and the structure of the information for VIP using public transport
+    to make it familiar, homogeneous and consistent.\r\nThe Technical Specification
+    would be applicable to organisations and operators of facilities for Public Transport
+    and related services, either urban or regional, who want to guarantee accessibility
+    for all and comply with local laws and recommendations in that field. The suggested
+    Technical Specification should comply with relevant laws and recommendations throughout
+    European countries. \r\nSuch a Technical Specification should define the information
+    and remotely controlled functions that should be available for VIPs at stops,
+    platforms, access areas and inside/outside vehicles. The provision and the updating
+    of the available information would be undertaken by the Public Transport operators
+    or their partners. It would have to be linked with existing information and management
+    systems. \r\nA Technical Specification would identify the contents of the information,
+    the events, the validity time periods and the information which should be offered
+    by different classes of end-user devices.\r\nThe Technical Specification would
+    state which information is to be provided by each one of the different classes
+    of end-user devices.\r\nTraveller information for Visually Impaired People is
+    defined in a three layer top-down framework:\r\n1.\tContents of the information:
+    this should be in accordance with relevant standards and other Technical Specifications
+    (Transmodel, IFOPT, SIRI, TPEG, etc.) to achieve consistency of end-user information.
+    All information has to be defined (including events for triggering, devices on
+    which the information is presented and validity time periods). This will be based
+    on use-cases;\r\n2.\tMessaging and Dialogues: this part of the processing would
+    have to comply with existing standards and Technical Specifications SIRI, TPEG,
+    etc. to allow interoperability;\r\n3.\tHardware or physical media: this would
+    define how to implement the messaging system specified above with different technical
+    solutions to assure delivery of traveller information to the end-user. This could
+    include collaboration with ETSI (layer for radio-communication).\r\nThe work to
+    develop such a Technical Specification may identify additional information elements
+    that need to be added to existing standards and Technical Specifications.\r\nIt
+    is suggested that the first part of the Technical Specification should encompass
+    only the first upper layer “Contents of the information” – and it is on this layer
+    that this report concentrates.\r\nA trip from one location to another location,
+    often described as “door to door” (PLACE to PLACE), of a VIP involves going through
+    several steps and phases (using various transport modes). The Technical Specification
+    would define the information linked to each step and area crossed during a trip
+    of a VIP. It would also define the information supply-chain for the VIP’s traveller
+    information and the updates needed. It would have to be based on the elements
+    and objects which are described in Transmodel and/or IFOPT. \r\nThe Technical
+    Specification would need to take into account:\r\n- the various transport modes
+    used during a PLACE to PLACE trip,\r\n- the information needed at each step in
+    the PLACE to PLACE trip,\r\n- the different classes of end-user devices,\r\n(...)"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:36788&cs=118FC0A1AB8D19CA0C25AB4E15BC07867
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 11.180.30
+    text: Aids for blind or partially sighted people
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16427'

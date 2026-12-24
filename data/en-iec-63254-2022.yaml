@@ -1,0 +1,108 @@
+---
+id: ENIEC632542022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Management and interfaces for WPT
+  type: title-intro
+- language: en
+  script: Latn
+  content: Device-to-device wireless charging (D2DWC) for mobile devices with wireless
+    power TX/RX module
+  type: title-main
+- language: en
+  script: Latn
+  content: Management and interfaces for WPT - Device-to-device wireless charging
+    (D2DWC) for mobile devices with wireless power TX/RX module
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71791,1258737&cs=13BEB27A6151026B8F23B479165A3D296
+docidentifier:
+- content: EN IEC 63254:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-11-02'
+- type: issued
+  at: '2022-11-04'
+- type: announced
+  at: '2023-02-02'
+- type: published
+  at: '2023-08-02'
+- type: obsoleted
+  at: '2025-11-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard defines specification and control protocol of D2DWC module
+    for using wireless power TX and RX functions by only one single device. And the
+    related antenna physical design examples are presented in Annex A for sharing
+    information. This standard propose D2DWC module circuit requirement which are
+    consisted with the D2DWC main AP, D2DWC IC, EMT/WPT Antenna Unit and PMIC unit.
+    In the Chapter 5, ‘Specifications and control protocol of D2DWC’, the register
+    information and message protocols for WPT control are defined in order to implement
+    the WPT TX function. In this standard, the interface and protocol in the wireless
+    power process of the mobile device can be used in accordance with the corresponding
+    wireless power transfer standard. Any wireless power transfer standard working
+    inside 100 - 350 kHz frequency range can be included from the scope of this standard.
+    This standard can be used to mobile wireless power transfer in mobile phones and
+    other mobile devices, IoT, and micro-sensor industries and related application
+    fields.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63254'

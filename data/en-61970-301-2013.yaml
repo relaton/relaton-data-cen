@@ -1,0 +1,122 @@
+---
+id: EN619703012013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 301: Common information model (CIM) base'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    301: Common information model (CIM) base'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:48030,1258723&cs=1E5CFBF00F8A2137A0D38571353C3EA0D
+docidentifier:
+- content: EN 61970-301:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-06-27'
+- type: issued
+  at: '2013-10-04'
+- type: announced
+  at: '2014-01-04'
+- type: published
+  at: '2014-04-04'
+- type: obsoleted
+  at: '2016-06-27'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61970-301:2013 deals with the common information model (CIM), an abstract
+    model that represents all the major objects in an electric utility enterprise
+    typically involved in utility operations. The object classes represented in the
+    CIM are abstract in nature and may be used in a wide variety of applications.
+    The use of the CIM goes far beyond its application in an EMS. This standard is
+    to be understood as a tool to enable integration in any domain where a common
+    power system model is needed to facilitate interoperability and plug compatibility
+    between applications and systems independent of any particular implementation.
+    Major changes from the third edition include the following:  - extensions have
+    been added to support UCTE exchange;  - the transformer regulation model has been
+    expanded to support phase shifting transformer models needed by ENTSO-E;  - zero
+    and negative sequence impedance terms have been added;  - new StateVariables package
+    has been added;  - additional classes have been added.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-301:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44264&cs=19D21D812F46332C61366B781BA13C3A0
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-301:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51692&cs=1ECD471F048D470824A93EB5E9EF334D1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61970'
+    partnumber: '301'

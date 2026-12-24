@@ -1,0 +1,138 @@
+---
+id: EN1314942004
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Road vehicle scheduling and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: General application rules for CANopen transmission buses'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Road vehicle scheduling and control systems - Part
+    4: General application rules for CANopen transmission buses'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:23205,6259&cs=192CACF69418207D605F9BE58F981E1DA
+docidentifier:
+- content: EN 13149-4:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-06-21'
+- type: issued
+  at: '2004-09-08'
+- type: announced
+  at: '2004-12-31'
+- type: published
+  at: '2005-03-31'
+- type: obsoleted
+  at: '2005-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the choice and the general application's rules
+    of an onboard data transmission bus between the different equipment for service
+    operations and monitoring of the fleet. This applies to equipment installed onboard
+    buses, trolleybuses and tramways only as part of a bus fleet operation. It excludes
+    tramways when they are operated as part of a train, subway or metro operation.
+    This equipment includes operation aid systems, automatic passenger information
+    systems, fare collection systems, etc.\r\nThe equipment directly related to the
+    safety-related functioning of the vehicle (propulsion management, brake systems,
+    door opening systems, etc.) is excluded from the scope of the present document
+    and are dealt with in other standardisation bodies.\r\nFor the described application
+    two bus systems are standardised. Part 1 to part 3 describes the WORLDFIP bus
+    system and part 4 to part 6 describes the CANopen bus system. There is no ranking
+    between the two bus systems.\r\nThis document covers the link between equipments
+    inside a single vehicle. Although it could be applied to multiple vehicles, this
+    application is not explicitly covered by this document.\r\nPart 4 of this document
+    (this document) specifies the CANopen-based network. This specification describes
+    the general architecture in terms of hierarchical layers according to the ISO
+    reference model for Open Systems Interconnection (OSI) specified in ISO 7498.\r\nPart
+    5 of this document specifies in detail the connectors and the connector pin assignment
+    and the cabling.\r\nPart 6 of this document specifies in detail the application
+    profiles for the virtual devices in public transport\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 13149-4:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14077&cs=13CEB0BB26301F91EC1E24C683980B66F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:23205&cs=107C0B172EE28C1AE0D73682C56DF4A28
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.080.20
+    text: Buses
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13149'
+    partnumber: '4'

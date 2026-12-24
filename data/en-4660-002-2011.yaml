@@ -1,0 +1,174 @@
+---
+id: EN46600022011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Modular and Open Avionics Architectures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 002: Common Functional Modules'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Modular and Open Avionics Architectures - Part 002:
+    Common Functional Modules'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:34889,6378&cs=1117171F19D16639FA72D9430C6F4C560
+docidentifier:
+- content: EN 4660-002:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-06-26'
+- type: issued
+  at: '2011-02-23'
+- type: announced
+  at: '2011-05-31'
+- type: published
+  at: '2011-08-31'
+- type: obsoleted
+  at: '2011-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard defines the functionality and principle interfaces for the
+    Common Functional Module (CFM) to ensure the interoperability of Common Functional
+    Modules and provides design guidelines to assist in implementation of such a CFM.
+    It is one of a set of standards that define an ASAAC (Allied Standard Avionics
+    Architecture Council) Integrated Modular Avionics System. \r\nThis definition
+    of interfaces and functionality allows a CFM design that is interoperable with
+    all other CFM to this standard, that is technology transparent, that is open to
+    a multi-vendor market and that can make the best use of COTS technologies. \r\nAlthough
+    the physical organisation and implementation of a CFM should remain the manufacturer’s
+    choice, in accordance with the best use of the current technology, it is necessary
+    to define a structure for each CFM in order to achieve a logical definition of
+    the CFM with a defined functionality. This definition includes:\r\n\tThe Generic
+    CFM, which defines the generic functionality applicable to the complete set of
+    CFMs. The generic functionality is defined in 4.1.\r\n\tThe processing capability,
+    which defines the unique functionality associated with each CFM type within the
+    set. This functionality is defined in 4.3.\r\n-\tThe logical and physical interfaces
+    that enable CFMs to be interoperable and interchangeable, these are defined in
+    Clause 6.\r\n-\tThe functionality required by a CFM to support the operation of
+    the System is defined in Clause 6.\r\n1.1\tRelationship with other ASAAC Standards\r\nThe
+    definition of the complete CFM is partitioned and is covered by the following
+    ASAAC standards:\r\n-\tCFM Mechanical properties and physical Interfaces - ASAAC
+    Standards for Packaging.\r\n-\tCFM Communication functions - ASAAC Standards for
+    Software.\r\n-\tCFM Network interface - ASAAC Standards for Communications and
+    Network.\r\n-\tCFM Software architecture - ASAAC Standards for Software.\r\n-\tCFM
+    Functional requirements - This document.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ASAAC2-GUI-32450-001-CPG Issue 01
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ASAAC2-GUI-32450-001-CPG-SPACE-Issue-SPACE-01,34889&cs=197CAD57D00E8909EEE025C92E3949491
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4660-001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-4660-001,34889&cs=1ACB624A4944EF54EBE148889BEFEF082
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4660-003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-4660-003,34889&cs=19C4CC3D2A48DEC5CFCA7BA93A2742FD9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4660-004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-4660-004,34889&cs=14AED23A8E1DF36D2AC958BB0B75088F1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4660-005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-4660-005,34889&cs=1B52FBD21A3D7E0F0B553D8DF572267D8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1540
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-1540,34889&cs=1B87A28C8480A22CA684E8E6ECDE59869
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:34889&cs=163E5AE6C9A2E02724F9110D1F1D66968
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '4660'
+    partnumber: '002'

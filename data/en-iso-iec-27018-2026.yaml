@@ -1,0 +1,131 @@
+---
+id: ENISOIEC270182026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines for protection of personally identifiable information (PII)
+    in public clouds acting as PII processors (ISO/IEC 27018:2025)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection - Guidelines
+    for protection of personally identifiable information (PII) in public clouds acting
+    as PII processors (ISO/IEC 27018:2025)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:83831,2307986&cs=1CACAD32E83B07A2AB5F395FC5F2E207F
+docidentifier:
+- content: EN ISO/IEC 27018:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-10-25'
+- type: issued
+  at: '2026-10-28'
+- type: announced
+  at: '2027-01-31'
+- type: published
+  at: '2027-04-30'
+- type: obsoleted
+  at: '2027-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document establishes commonly accepted control objectives, controls and guidelines for implementing measures to protect personally identifiable information (PII) in line with the privacy principles in ISO/IEC 29100 for the public cloud computing environment.
+    In particular, this document specifies guidelines based on ISO/IEC 27002:2022, taking into consideration the regulatory requirements for the protection of PII which can be applicable within the context of the information security risk environment(s) of a provider of public cloud services.
+    This document is applicable to all types and sizes of organizations, including public and private companies, government entities and not-for-profit organizations, which provide information processing services as PII processors via cloud computing under contract to other organizations.
+    The guidelines in this document can also be relevant to organizations acting as PII controllers.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27018:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:69312&cs=173D341DEB4557393E857CF718830C8C8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 22123-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-22123-1,83831&cs=12EE6CDDF5BC87F6631730D4FF5349675
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-27000,83831&cs=17FDC44B87AD1A4DFAB91DA9D27A5F3C7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:83831&cs=1D705A2D60D00BD7EA5F17BFB6AC1EB0C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '27018'

@@ -1,0 +1,123 @@
+---
+id: EN1596922022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tanks for transport of dangerous goods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital interface for the data transfer between tank vehicle and with stationary
+    facilities
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Commercial and logistic data'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Tanks for transport of dangerous goods - Digital interface for the data
+    transfer between tank vehicle and with stationary facilities - Part 2: Commercial
+    and logistic data'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72614,6277&cs=12983B1C5F22EA841BB8966D774471D9C
+docidentifier:
+- content: EN 15969-2:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-09-05'
+- type: issued
+  at: '2022-11-02'
+- type: announced
+  at: '2023-02-28'
+- type: published
+  at: '2023-05-31'
+- type: obsoleted
+  at: '2023-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Tanks for the transport of dangerous goods
+      identifier:
+      - type: number
+        content: '296'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the data structure needed for tour management, scheduling orders of measured and unmeasured products online to the truck. Processed orders are transferred back to the host in the office at once or later every time the truck is online.
+    It specifies the transfer of commercial and logistic data between transport vehicle equipment, on board computer of the tank vehicle and stationary facilities for all communication channels between these parties.
+    This document is used in conjunction with EN 15969-1 and does not modify or override any of the requirements of EN 15969-1.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15969-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61584&cs=16C315623BA314F246BA1BE5CE6C842FC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:72614&cs=1EC34AA7370DDEC9DE6ADF0DDA93E396D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.300'
+    text: Protection against dangerous goods
+  - code: 23.020.10
+    text: Stationary containers and tanks
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15969'
+    partnumber: '2'

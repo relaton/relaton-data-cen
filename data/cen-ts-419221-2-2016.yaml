@@ -1,0 +1,138 @@
+---
+id: CENTS41922122016
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protection Profiles for TSP cryptographic modules
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Cryptographic module for CSP signing operations with backup'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Protection Profiles for TSP cryptographic modules - Part 2: Cryptographic
+    module for CSP signing operations with backup'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38191,6205&cs=11B5CFF3854BB26578B80CC7CE0491AF5
+docidentifier:
+- content: CEN/TS 419221-2:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-05-08'
+- type: issued
+  at: '2016-07-20'
+- type: announced
+  at: '2016-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Technical Specification specifies a protection profile for cryptographic
+    modules used by certification service providers (as specified in Directive 1999/93)
+    for signing operations, with key backup. Target applications include root certification
+    authorities (certification authorities who issue certificates to other CAs and
+    who are at the top of a CA hierarchy) and other certification service providers
+    where there is a high risk of direct physical attacks against the module.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CWA 14167-2:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:24083&cs=1EA07448591480814CC976B6BCB1DDE09
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 419221-1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:41394&cs=1D396C012390C3FA6E2883A9D682D83E8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 101456 V 1.4.3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-101456-SPACE-V-SPACE-1.4.3,38191&cs=1AF5DF9DA430588067F7813C11FC32E81
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 102176-1 V 2.1.1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-102176-1-SPACE-V-SPACE-2.1.1,38191&cs=1214ABBA61505F1C1A75155323827DC60
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:38191&cs=1989618489F237D95A2E55C1CE4E68FA4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '419221'
+    partnumber: '2'

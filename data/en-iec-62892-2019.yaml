@@ -1,0 +1,182 @@
+---
+id: ENIEC628922019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Extended thermal cycling of PV modules
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: Extended thermal cycling of PV modules - Test procedure
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63868,1258463&cs=140F3ABBE66A74AFB23C19AF6080098CB
+docidentifier:
+- content: EN IEC 62892:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-05-22'
+- type: issued
+  at: '2019-06-07'
+- type: announced
+  at: '2019-08-22'
+- type: published
+  at: '2020-02-22'
+- type: obsoleted
+  at: '2022-05-22'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Solar photovoltaic energy systems
+      identifier:
+      - type: number
+        content: '82'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines a test sequence that extends the thermal cycling
+    test of IEC 61215-2. It is intended to differentiate PV modules with improved
+    durability to thermal cycling and evaluate modules for deployment in locations
+    most susceptible to thermal cycling type stress1. This document is based on the
+    ability for 95 % of the modules represented by the samples submitted for this
+    test to pass an equivalency of 500 thermal cycles, as defined in IEC 61215-2:2016,
+    4.11.3, with a maximum power degradation of less than 5 %. Provisions are also
+    provided to reduce overall test time by increasing the maximum cycle temperature
+    and/or the number of modules submitted for test.\r\nThe test procedure in this
+    document was developed based on analysis of the stress on tin-lead solder bonds
+    on crystalline silicon solar cells in a glass superstrate type package. Changes
+    to lead-free solder have an effect on the acceleration factors but not enough
+    to change the overall results of this test. Monolithic type modules with integral
+    cell interconnection do not suffer from this specific type of stress but there
+    are still electrical connections within the module, for example between the integrated
+    cell circuit and the module bus bars, that may be subject to wear out from thermal
+    cycling. Flexible modules (without glass) are not stressed in the same way as
+    those with glass superstrates or substrates, therefore use of the equivalency
+    factor employed in this document may not be applicable to these modules."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61215-1-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61215-1-1,63868&cs=13A9BB278F420FA97731BEE61128058D4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61215-1-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61215-1-2,63868&cs=1ADA997CB73773C6DCDF6499C29E981A0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61215-1-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61215-1-3,63868&cs=1EC8F83679E33E10FE9288A68873D882A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61215-1-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61215-1-4,63868&cs=11FC9BFA8EF0B38E4C2B73C9EE120D290
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61730-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61730-1,63868&cs=1DF82C981DECC8769F7AF44D221AE9770
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61730-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61730-2,63868&cs=1B573A17CC1E688D0D7F35CA7CAFE6CEE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62941:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67852&cs=132A9F8A75110D1D1FC460FC622AE1A97
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61836
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61836,63868&cs=19D17DD62480C03366199042F1C87F9AA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62915
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62915,63868&cs=1CD50A33161AFA40D94E1CAA93C1940C4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62892'

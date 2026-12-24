@@ -1,0 +1,122 @@
+---
+id: ENISO1911522010
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Metadata
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Extensions for imagery and gridded data (ISO 19115-2:2009)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Metadata - Part 2: Extensions for imagery and
+    gridded data (ISO 19115-2:2009)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:33053,6268&cs=147EAD62CFB1919149FFFAFCE84971959
+docidentifier:
+- content: EN ISO 19115-2:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-12-12'
+- type: issued
+  at: '2010-01-13'
+- type: announced
+  at: '2010-04-30'
+- type: published
+  at: '2010-07-31'
+- type: obsoleted
+  at: '2010-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 19115-2:2009 extends the existing geographic metadata standard by defining
+    the schema required for describing imagery and gridded data. It provides information
+    about the properties of the measuring equipment used to acquire the data, the
+    geometry of the measuring process employed by the equipment, and the production
+    process used to digitize the raw data. This extension deals with metadata needed
+    to describe the derivation of geographic information from raw data, including
+    the properties of the measuring system, and the numerical methods and computational
+    procedures used in the derivation. The metadata required to address coverage data
+    in general is addressed sufficiently in the general part of ISO 19115.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19115-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:58906&cs=13735BF3D807691CCC4E373AC928C2602
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:33053&cs=1EAFAD8C31645F931A1E2A6707064E5CF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19115'
+    partnumber: '2'

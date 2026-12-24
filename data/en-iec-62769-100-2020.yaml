@@ -1,0 +1,110 @@
+---
+id: ENIEC627691002020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field device integration (FDI)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 100: Profiles -- Generic protocols'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field device integration (FDI) - Part 100: Profiles -- Generic protocols'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66141,1257871&cs=1410C6D8ADFF51EAEF1E0042B71CAC1B8
+docidentifier:
+- content: EN IEC 62769-100:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-10-29'
+- type: issued
+  at: '2020-11-06'
+- type: announced
+  at: '2021-01-29'
+- type: published
+  at: '2021-07-29'
+- type: obsoleted
+  at: '2023-10-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62769-100:2020 specifies an FDI profile of IEC 62769 for generic protocols.
+    That means that all interfaces are defined, and a host can add support for more
+    protocols without changing its implementation. Nevertheless, there are some protocol-specific
+    definitions (PSD) that need to be specified per protocol using this profile. Annex
+    C specifies what PSDs need to be defined per protocol so that FDI Device Packages,
+    FDI Communication Packages for Gateways and FDI Communication Servers, FDI Communication
+    Servers, Gateways and Devices supporting such a protocol can work together in
+    a host not aware about this specific protocol.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-100:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:75018&cs=1C8056412388FD7AECD407FF6D95E6852
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62769'
+    partnumber: '100'

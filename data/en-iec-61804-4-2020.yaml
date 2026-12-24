@@ -1,0 +1,181 @@
+---
+id: ENIEC6180442020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Devices and integration in enterprise systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Function blocks (FB) for process control and electronic device description
+    language (EDDL)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: EDD interpretation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Devices and integration in enterprise systems - Function blocks (FB) for
+    process control and electronic device description language (EDDL) - Part 4: EDD
+    interpretation'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68239,1257871&cs=1007C5973208F340B0A12A5918BE892D9
+docidentifier:
+- content: EN IEC 61804-4:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-29'
+- type: issued
+  at: '2020-08-28'
+- type: announced
+  at: '2020-10-29'
+- type: published
+  at: '2021-04-29'
+- type: obsoleted
+  at: '2023-07-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61804-4:2020 specifies EDD interpretation for EDD applications and EDDs to support EDD interoperability. This document is intended to ensure that field device developers use the EDDL constructs consistently and that the EDD applications have the same interpretations of the EDD. It supplements the EDDL specification to promote EDDL application interoperability and improve EDD portability between EDDL applications.
+
+    This second edition cancels and replaces the first edition published in 2015. This edition constitutes a technical revision.
+
+    This edition was developed by merging material from multiple variants of existing EDDL specifications including those from FieldComm Group (Foundation™ Fieldbus , HART® ), PROFIBUS™ Nutzerorganisation e.V. (PNO), and ISA100_Wireless™ Compliance Institute (ISA100 WCI). When a profile deviation exists, it is now indicated in the context where the related deviation is found. As a result, the formatting and numbering of this edition may be different from any of the individual specifications from which this edition was derived.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    • communication profiles ISA100 and GPE were added;
+
+    • description of rules for optimized-column-width layout have been added;
+
+    • description of the concatenation of labels and help was added;
+
+    • color banding for meter type charts was added.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61804-4:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57229&cs=1E1A85DB63C2C99BC7AD0874CA3F443E7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62734
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62734,68239&cs=1DEAC3F29F5052361D95FA41D510EBCE6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62769-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62769-4,68239&cs=1F4F9C5F571D77BB5CF6CA07F3F9D8269
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62769-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62769-7,68239&cs=16DAE49644674532C31AEE484C4886598
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61784-1,68239&cs=1D32642EE1B3E18C9EAD936B5F1FE9F15
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61784-2,68239&cs=11989B5B7FEBAEC73A9ECC6B91C82676A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61804-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61804-3,68239&cs=102B0843DEDCCA2DD4D07F3EF0AD4FACB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61804-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61804-5,68239&cs=1215A10D168F145915FDA28FE1985BC7E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61804'
+    partnumber: '4'

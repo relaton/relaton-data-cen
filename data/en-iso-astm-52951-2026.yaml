@@ -1,0 +1,107 @@
+---
+id: ENISOASTM529512026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Additive manufacturing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data
+  type: title-main
+- language: en
+  script: Latn
+  content: Data packages for AM parts (ISO/ASTM 52951:2026)
+  type: title-part
+- language: en
+  script: Latn
+  content: Additive manufacturing - Data - Data packages for AM parts (ISO/ASTM 52951:2026)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80825,1961493&cs=1586208B38F9682D150A448E953130824
+docidentifier:
+- content: EN ISO/ASTM 52951:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-07-02'
+- type: issued
+  at: '2026-07-08'
+- type: announced
+  at: '2026-10-31'
+- type: published
+  at: '2027-01-31'
+- type: obsoleted
+  at: '2027-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Additive Manufacturing
+      identifier:
+      - type: number
+        content: '438'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the methods, parameter sets and models to develop and utilize a data package for a part created using AM technologies (AM part). This document is applicable to the information requirements associated with workflow of the fabrication of an AM part, from design to acceptance. Peripheral information related to entities such as organization, facility, operator, security, and others is addressed for sake of completeness; but is not the focus of this document and can be defined elsewhere. This document provides the means to develop an organizational or application-specific data package for the communication between and amongst the designer, the manufacturer, and all acceptance authorities, among other potential stakeholders.
+    This document does not impose a plan of execution to produce an AM part, though a digital thread is provided to establish a referenceable information workflow.
+    The requirements set forth in this document are based on the fabrication of a part using the PBF-LB/M (powder bed fusion-laser based/metal) process. While specific details directly relate to PBF-LB/M, generalized workflow requirements can be related to any AM process.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/ASTM 52900
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FASTM-SPACE-52900,80825&cs=176FCA8CA04528A950A266F810AE37F1C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '52951'

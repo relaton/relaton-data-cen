@@ -1,0 +1,129 @@
+---
+id: FprEN5006512027
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 526,5 kHz
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements, frequency bands and electromagnetic disturbances'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 526,5 kHz - Part 1: General requirements, frequency bands and electromagnetic
+    disturbances'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73918,2798242&cs=10FD1DC3BFD45FF90243A13B4A5625081
+docidentifier:
+- content: FprEN 50065-1:2027
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Mains communicating systems
+      identifier:
+      - type: number
+        content: '219'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document applies to mains communicating equipment (MCE) using signals
+    in the frequency range 3 kHz to 526,5 kHz to transmit information on low-voltage
+    electrical systems, either on the public electricity distribution network, within
+    installations which are connected to the public electricity distribution network
+    or within installations separated from the public electricity distribution network.\r\nNOTE
+    1\tInstallations separated from the public electricity distribution network can
+    be operated in DC. Typical applications include MCS communication between photovoltaic
+    panels and inverters over a DC bus in photovoltaic power generation systems. Requirements
+    specific to such installations are given in Annex G.\r\nIt specifies the frequency
+    bands allocated to the different applications as well as conducted and radiated
+    emission limits, including conducted emission limits for the transmitter MCE output
+    signal voltage in the operating band. It also specifies the required measurement
+    methods.\r\nIt does not specify modulation methods, coding methods or functional
+    features (except those for the prevention of mutual interference).\r\nEnvironmental
+    requirements and tests are not included.\r\nNOTE 2\tCompliance with this document
+    does not imply permission to establish communication with locations outside the
+    consumer’s installation or with other consumers through the public electricity
+    distribution network where this would not otherwise be allowed.\r\nMCE can fall
+    into one of the following categories:\r\na)\tMCE implementing transmission or
+    reception of information on low-voltage electrical systems as the sole function.
+    General requirements, frequency band allocation and emission limits applicable
+    to such equipment are entirely covered by this document.\r\nb)\tMCE being equipment
+    within the scope of other standards, integrating mains communication as one of
+    their functions. In this case, only the general requirements, frequency band allocation
+    and emission limits for the mains communication function of such equipment are
+    covered by this document. Requirements for all other available functions of this
+    equipment are covered by the relevant product standard.\r\nThis document aims
+    at contributing to EMC by limiting the mutual influence of different MCE or different
+    mains communicating systems (MCS) operated in the same environment. In addition,
+    this document is intended to limit interference caused by MCE signal transmission
+    to general electrical equipment and to radio services.\r\nNOTE 3\tThe usage of
+    operating frequency bands of MCE needs to consider local radio protection regulations."
+status:
+  stage:
+    content: Committee stage
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-1:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55894&cs=10ED5728D3D8D1549141F312464174FBF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.040.30
+    text: Switching and signalling systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50065'
+    partnumber: '1'

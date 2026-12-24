@@ -1,0 +1,125 @@
+---
+id: ENISO2100712005
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas cylinders
+  type: title-intro
+- language: en
+  script: Latn
+  content: Identification and marking using radio frequency identification technology
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Reference architecture and terminology (ISO 21007-1:2005)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Gas cylinders - Identification and marking using radio frequency identification
+    technology - Part 1: Reference architecture and terminology (ISO 21007-1:2005)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:549,6007&cs=16F819D6660DBF7EF6C1DC0B37F1DC680
+docidentifier:
+- content: EN ISO 21007-1:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-07-14'
+- type: issued
+  at: '2005-07-15'
+- type: announced
+  at: '2005-10-31'
+- type: published
+  at: '2006-01-31'
+- type: obsoleted
+  at: '2006-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transportable gas cylinders
+      identifier:
+      - type: number
+        content: '23'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 21007-1:2005 establishes a common framework for data structure for
+    unambiguous identification of single or manifolded gas cylinders and for other
+    common data elements in this sector. It also serves as a terminology document
+    in the area of radio frequency identification (RFID) technology.\nThe scheme and
+    reference model architecture proposed is designed to be an enabling structure
+    to allow some harmonization between different commercial systems and not prescriptive
+    in determining any one system. It is not frequency or air interface protocol specific,
+    provides maximum interoperability, has a high population capability and provides
+    the possibility of upwards migration to more capable systems.\nISO 21007-1:2005
+    provides a reference structure within which the key core elements of the data
+    structure form an unambiguous identification that may be used to identify the
+    message as a message from a gas cylinder within an electronic data interchange
+    (EDI) environment and provides an application reference identifying that different
+    data structure is contained in the message. A wide variety of such systems can
+    be supported within the structure determined in ISO 21007-1:2005 such as identification
+    of specialty gases and different gas applications. Each such system may range
+    from individual simple identification to identification of such factors as content,
+    fill date, history of use, etc.\nISO 21007-1:2005 does not include the air interface
+    or any aspect of the equipment, solely the data element structure. Subsequent
+    parts of ISO 21007 will define the data structures for gas cylinders and for specific
+    sectors of application.\nThe numbering scheme views the Identification (ID) as
+    a data element, and the common basic data structure is defined as a data identifier
+    code. The adoption of the Abstract Syntax Notification (ASN.1) structure in a
+    form to meet the requirements of ISO 21007-1:2005 and subsequent subordinate parts
+    of ISO 21007 enables the ISO 21007 series of standards to meet its objectives
+    of \nbeing adaptable and expandable,providing a migration path to enhancement
+    and future developments,avoiding carrying unnecessary information for irrelevant
+    applications in any data construct,using existing standard codings wherever possible,
+    and carrying a minimum of overhead in storage and transmission."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 23.020.35
+    text: Gas cylinders
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '21007'
+    partnumber: '1'

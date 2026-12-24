@@ -1,0 +1,279 @@
+---
+id: EN6116212016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital interfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Single talker and multiple listeners'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems - Digital
+    interfaces - Part 1: Single talker and multiple listeners'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:60755,1258049&cs=1E4A20B592337244042309EC973B7D499
+docidentifier:
+- content: EN 61162-1:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-10-05'
+- type: issued
+  at: '2016-12-16'
+- type: announced
+  at: '2017-01-05'
+- type: published
+  at: '2017-07-05'
+- type: obsoleted
+  at: '2019-10-05'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Maritime navigation and radiocommunication equipment and systems
+      identifier:
+      - type: number
+        content: '80'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61162-1:2010(E) contains the requirements for data communication between
+    maritime electronic instruments, navigation and radiocommunication equipment when
+    interconnected via an appropriate system. Is intended to support one-way serial
+    data transmission from a single talker to one or more listeners. This data is
+    in printable ASCII form and may include information such as position, speed, depth,
+    frequency allocation, etc. Typical messages may be from about 11 to a maximum
+    of 79 characters in length and generally require transmission no more rapidly
+    than one message per second. For applications where a faster transmission rate
+    is necessary, reference should be made to IEC 61162-2. The main changes with respect
+    to the previous edition are listed below:  - certain sentences have been removed
+    as they are not used by other standards prepared by technical committee 80;  -
+    new sentences have been added; corrections have been made to certain sentences
+    (ABK, BBM, DOR, FIR, SSD, TUT, and VTG);  - new fields have been added to certain
+    sentences;  - three additional tests have been added to Annex B.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61162-1:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43785&cs=13DFEBB04CD4676B2F2C52E9F3F33A191
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61162-1:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:77489&cs=1597A952D375039DFCA5003BCAD40B70A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60945:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43050&cs=1591766C8E13BA79BE49C36EC28B88465
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61108 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61108-SPACE-series,60755&cs=1ADE319369529CF03D663580F80FD0935
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61162 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61162-SPACE-series,60755&cs=117D165C662423E12FC533CA9C39DE483
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61162-2:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42981&cs=1A05AB537EFA06A036E79430899426D71
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61174
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61174,60755&cs=1BDBABBFEB0B76DA0DB7B1F95F0204564
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61996 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61996-SPACE-series,60755&cs=1CDDD98160B5A5D0E6DF843D61D0A068C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61097-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61097-6,60755&cs=1994479B1C314703B73A8F50876E04F5F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IMO 908E
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IMO-SPACE-908E,60755&cs=15B35EE6D94B256227278F9328D56E18A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IMO 951E
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IMO-SPACE-951E,60755&cs=1B4BFC2EC2905F04B3FD558C8DEDCF6D0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IMO MSC.252(83)
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IMO-SPACE-MSC.252%2883%29,60755&cs=1EC3BF57B05465625E6B846CF3E13B7ED
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IMO MSC.302(87)
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IMO-SPACE-MSC.302%2887%29,60755&cs=181F4E6C300B1B2AC1255D47BF12A57F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10646,60755&cs=103CF3017293E177F5EEB5B8F33051AA9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-SPACE-series,60755&cs=15358E94C97E25AAF46596D7ABB183C41
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-R Recommendation M.1084-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-R-SPACE-Recommendation-SPACE-M.1084-5,60755&cs=12B1989A0776E2AF47EA52F9F0E50B605
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-R Recommendation M.1371-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-R-SPACE-Recommendation-SPACE-M.1371-5,60755&cs=1928701F8F285F906FD4217D85AA367D7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-R Recommendation M.493-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-R-SPACE-Recommendation-SPACE-M.493-14,60755&cs=18A74BC7B53E3137FF89835B3810E238F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-R Recommendation M.625-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-R-SPACE-Recommendation-SPACE-M.625-3,60755&cs=107C73B2E1AAEB5A83D76AC850D4AB180
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-R Recommendation M.821-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-R-SPACE-Recommendation-SPACE-M.821-1,60755&cs=11C892017DB21EAFC4D4D8DA9C511F426
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-T X.27/V.11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-T-SPACE-X.27%2FV.11,60755&cs=11E5001DD4035D6EB0AC4DD5F14444F39
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61162'
+    partnumber: '1'

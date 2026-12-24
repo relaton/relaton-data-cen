@@ -1,0 +1,228 @@
+---
+id: EN61850712011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-1: Basic communication structure'
+  type: title-main
+- language: en
+  script: Latn
+  content: Principles and models
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems for power utility automation - Part
+    7-1: Basic communication structure - Principles and models'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:50244,1258723&cs=183074CEE9B24293AA701B9BE4FBC988F
+docidentifier:
+- content: EN 61850-7-1:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-08-19'
+- type: issued
+  at: '2011-10-14'
+- type: announced
+  at: '2011-11-19'
+- type: published
+  at: '2012-05-19'
+- type: obsoleted
+  at: '2014-08-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61850-7-1:2011 introduces the modelling methods, communication principles,
+    and information models that are used in the various parts of the IEC 61850-7 series.
+    The purpose is to provide - from a conceptual point of view - assistance to understand
+    the basic modelling concepts and description methods for:  - substation-specific
+    information models for power utility automation systems,  - device functions used
+    for power utility automation purposes, and  - communication systems to provide
+    interoperability within power utility facilities. Compared to the first edition,
+    this second edition introduces:  - the model for statistical and historical statistical
+    data,  - the concepts of proxies, gateways, LD hierarchy and LN inputs,  - the
+    model for time synchronisation,  - the concepts behind different testing facilities,  -
+    the extended logging function. It also clarifies certain items.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-1:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53404&cs=1B5D0516E737D62DE2223123D0660EEDF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-10,50244&cs=1DD4C875B13F9F8B48C23A0448F5D935D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-3,50244&cs=13C28E029AE20092E544101B3A09A27BF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-4,50244&cs=1E44129F7C5B04CC4933D0630EC3ADB66
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-5,50244&cs=1BD5DC812DA5CF85FCE370A1ADA68CF6D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-6,50244&cs=13DF437707B1CBEBAD5F899A87907F167
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-7-2,50244&cs=1FC669A7995D0D9F7B0FEEAF292664130
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-7-3,50244&cs=10E6A983A07627FBB9B9F7824639A2637
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-4:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43175&cs=1A6E698D63D06D56E2132BCEA18747E41
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-8-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-8-1,50244&cs=1B6B6F0D0F41FD1AA938BA2047C1F89C9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-9-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-9-2,50244&cs=1DCD4D0664288D5A746F5B30D68914201
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61850-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61850-2,50244&cs=19F28C8154812541854F91D2CF2D3DE6B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 9506-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-9506-1,50244&cs=1044B973BC63C29407E1A34FEDFC62C9B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 9506-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-9506-2,50244&cs=1B1E09A7E02591B572B8101A1076BD2F6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8802-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8802-3,50244&cs=1A3B77E14512DCF788DACAB2D524FF41C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61850'
+    partnumber: '7:1'

@@ -1,0 +1,164 @@
+---
+id: EN133722004
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road Transport and Traffic Telematics (RTTT)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dedicated short-range communication
+  type: title-main
+- language: en
+  script: Latn
+  content: Profiles for RTTT applications
+  type: title-part
+- language: en
+  script: Latn
+  content: Road Transport and Traffic Telematics (RTTT) - Dedicated short-range communication
+    - Profiles for RTTT applications
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:20575,6259&cs=1FF614077244E4549A33110204087388F
+docidentifier:
+- content: EN 13372:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-04-23'
+- type: issued
+  at: '2004-07-07'
+- type: announced
+  at: '2004-10-31'
+- type: published
+  at: '2005-01-31'
+- type: obsoleted
+  at: '2005-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies DSRC profiles which provide coherent
+    sets of communication tools for applications based on DSRC. These sets consist
+    of subsets of functionality described in prEN 12253, EN 12795 and EN 12834, out
+    of which a minimum subset is mandatory.\r\nThe DSRC Standards prEN 12253, EN 12795
+    and EN 12834, which together form a three-layered architecture for DSRC, are designed
+    to encompass a wide range of services for different purposes in order to make
+    the basic DSRC architecture suited for many different applications and for a wide
+    range of possible products and systems.\r\nDSRC systems can be built using one-way
+    (downlink) or two-way (interactive) communication. The DSRC profiles described
+    in this European Standard are intended for interactive DSRC systems based on two-way
+    communication and DSRC systems using one-way communication (broadcast services).\r\nWhile
+    prEN 12253 contains very little variation, EN 12795 and especially EN 12834 describe
+    a wide range of communication services. It has not been considered feasible to
+    assume that any one piece of equipment is designed to implement all of these services.
+    It is often the case that the functionality of the on board unit is more limited
+    than the functionality of the roadside unit.\r\nThis European Standard covers\r\n-\tPhysical
+    Layer parameter values\r\n-\tData Link Layer subsets\r\n-\tApplication Layer subsets\r\n-\tInitialisation
+    procedures\r\n-\tLate response procedures\r\n-\tTermination procedures\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 13372:1999
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14060&cs=138348FA192058BB0EB084872AB35BE20
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12253
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12253,20575&cs=1FA8278A4A97AE6716EFD9DA30647C80D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12795
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12795,20575&cs=1F564835EF615B6225124EF06479182CF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12834
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12834,20575&cs=1A3F47CB49E1595B069D8CE67677D3B17
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14906
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-14906,20575&cs=132535ECBA6A00A5D035ABCD280918162
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:20575&cs=1C864565B27592940CFE601C63C57C36C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13372'

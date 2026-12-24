@@ -1,0 +1,131 @@
+---
+id: ENISO41202021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sensory analysis
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methodology
+  type: title-main
+- language: en
+  script: Latn
+  content: Triangle test (ISO 4120:2021)
+  type: title-part
+- language: en
+  script: Latn
+  content: Sensory analysis - Methodology - Triangle test (ISO 4120:2021)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68139,6318&cs=1AFA2A9A97ECF40C48FE39FA0E48958F4
+docidentifier:
+- content: EN ISO 4120:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-02-23'
+- type: issued
+  at: '2021-03-17'
+- type: announced
+  at: '2021-06-30'
+- type: published
+  at: '2021-09-30'
+- type: obsoleted
+  at: '2021-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Food Products
+      identifier:
+      - type: number
+        content: C01
+      type: technical-committee
+      subtype: SS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies a procedure for determining whether a perceptible sensory difference or similarity exists between samples of two products. The method is a forced-choice procedure. The method is applicable whether a difference exists in a single sensory attribute or in several attributes.
+    The method is statistically more efficient than the duo-trio test (described in ISO 10399), but has limited use with products that exhibit strong carryover and/or lingering flavours.
+    The method is applicable even when the nature of the difference is unknown [i.e. it determines neither the size nor the direction of difference between samples, nor is there any indication of the attribute(s) responsible for the difference]. The method is applicable only if the products are homogeneous.
+    The method is effective for:
+    a)   determining that:
+
+         either a perceptible difference results (triangle testing for difference);
+         a perceptible difference does not result (triangle testing for similarity),
+
+    when, for example, a change is made in ingredients, processing, packaging, handling or storage;
+    b)   selecting, training and monitoring assessors.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 4120:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:27872&cs=1807AE426894E3F2BB9C8AAC2D1CEFC21
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 5492
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-5492,68139&cs=12AA17E17FEE076DE9C9DDF26CD17C032
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8589
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8589,68139&cs=10B5C233D6D2BF283FDB3A1150AEDDAB0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '67.240'
+    text: Sensory analysis
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '4120'

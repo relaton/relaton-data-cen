@@ -1,0 +1,113 @@
+---
+id: CENISOASTMTR529582026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Additive manufacturing of metals
+  type: title-intro
+- language: en
+  script: Latn
+  content: Powder bed fusion (PBF)
+  type: title-main
+- language: en
+  script: Latn
+  content: In-situ coaxial photodiode monitoring for lack of fusion flaw detection
+    in PBF-LB (ISO/ASTM TR 52958:2026)
+  type: title-part
+- language: en
+  script: Latn
+  content: Additive manufacturing of metals - Powder bed fusion (PBF) - In-situ coaxial
+    photodiode monitoring for lack of fusion flaw detection in PBF-LB (ISO/ASTM TR
+    52958:2026)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77699,1961493&cs=1C79296C0B8FDE6235C0996F06BC129A5
+docidentifier:
+- content: CEN ISO/ASTM TR 52958:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-05-22'
+- type: issued
+  at: '2026-06-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Additive Manufacturing
+      identifier:
+      - type: number
+        content: '438'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Le présent document fournit un flux de travail intégrant des modes opératoires
+    expérimentaux et des algorithmes de détection des défauts destinés à localiser
+    les défauts dans les pièces produites par le procédé de fusion laser sur lit de
+    poudre métallique (PBF-LB). Il met l'accent sur l'utilisation de la surveillance
+    in situ basée sur des photodiodes coaxiales et d'algorithmes statistiques et de
+    regroupement par apprentissage automatique, en particulier pour détecter des défauts
+    induits par un manque de fusion. Le flux de travail délimite les seuils de définition
+    pour la détection statistique et la détermination du nombre de grappes pour les
+    algorithmes d'apprentissage automatique, en utilisant des défauts implantés intentionnellement
+    dans les pièces. Les modes opératoires de validation sont fournis par des données
+    scannées par tomographie informatisée. Les limitations matérielles et les considérations
+    relatives aux procédés multi-laser sont abordées, en soulignant les problèmes
+    potentiels.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/ASTM 52900
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FASTM-SPACE-52900,77699&cs=13712753FD94667CE96E8FD335A094376
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '52958'

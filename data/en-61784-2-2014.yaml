@@ -1,0 +1,128 @@
+---
+id: EN6178422014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Additional fieldbus profiles for real-time networks based on ISO/IEC
+    8802-3'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 2: Additional fieldbus
+    profiles for real-time networks based on ISO/IEC 8802-3'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55423,1257871&cs=126973D6AEC999503701FF57CEE92E736
+docidentifier:
+- content: EN 61784-2:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-08-21'
+- type: issued
+  at: '2014-10-17'
+- type: announced
+  at: '2014-11-21'
+- type: published
+  at: '2015-05-21'
+- type: obsoleted
+  at: '2017-08-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61784-2:2014 specifies the performance indicators supporting classification schemes for Real-Time Ethernet (RTE) requirements; the profiles and related network components based on ISO/IEC 8802-3 or IEEE 802.3, IEC 61158 series, and IEC 61784-1 and the RTE solutions that are able to run in parallel with ISO/IEC 8802-3 or IEEE 802.3 based applications. These communication profiles are called Real-Time Ethernet communication profiles. This third edition cancels and replaces the second edition published in 2010 and constitutes a technical revision. The main changes are:
+
+    - update of selection tables for CPF 3;
+
+    - update of selection tables for CPF 11 and CPF 14;
+
+    - addition of a new profile CP 11/3 in 12.4;
+
+    - addition of a new profile CP 14/4 in 15.6;
+
+    - addition of a new Communication Profile Family - CPF 8 in Clause 20.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42104&cs=15DA07F0AAC5470A19785CDD1BE84E1A7
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64470&cs=15A8D1509DDE92862AF1FDEA660D78771
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61784'
+    partnumber: '2'

@@ -1,0 +1,120 @@
+---
+id: CENTS1661412014
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Network and Timetable Exchange (NeTEx)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Public transport network topology exchange format'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Network and Timetable Exchange (NeTEx) - Part 1: Public
+    transport network topology exchange format'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:36786,6259&cs=1CEB1A668161DD562F4F300DAF44E054D
+docidentifier:
+- content: CEN/TS 16614-1:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-11-12'
+- type: issued
+  at: '2014-05-14'
+- type: announced
+  at: '2014-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "Development of a service dedicated to the exchange of scheduled data based
+    on Transmodel V5.1 (EN12986), IFOPT (CEN/TS 00278207) and SIRI (CEN/TS 00278181-1
+    to 5) ) needed to support information exchange of relevance to public transport
+    services for passenger information and AVMS systems.\r\rNeTEx Part 1 is the description
+    of the Public transport network topology exchange format. This covers routes,
+    lines, route points, stop places and their components, stop points, navigation
+    paths and other places linked to the PT network and relevant for passenger information,
+    stop place equipment and services, network version, administrative information,
+    etc.\r\rNeTEx Part 1 is based on a former European standards: Transmodel, IFOPT,
+    SIRI and on specific needs for rural, inter-urban and long distance train operation
+    and flexible transport network that will therefore encompass all public transport.\r"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16614-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:66892&cs=1B7B4DE5ABE6A175AB3BD9DCECB03005E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:36786&cs=1D24B7F72C547ACC10FE9C5F6E62191A0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16614'
+    partnumber: '1'

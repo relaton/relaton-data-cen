@@ -1,0 +1,154 @@
+---
+id: ENIEC60068222025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-2: Tests'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test B: Dry heat'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Environmental testing - Part 2-2: Tests - Test B: Dry heat'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77565,1258367&cs=110E50C8F502910CFD9733AA5AB32CD52
+docidentifier:
+- content: EN IEC 60068-2-2:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-10-28'
+- type: issued
+  at: '2025-11-07'
+- type: announced
+  at: '2026-05-31'
+- type: published
+  at: '2026-11-30'
+- type: obsoleted
+  at: '2028-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Environmental conditions, classification and methods of test
+      identifier:
+      - type: number
+        content: '104'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60068-2-2:2025 specifies dry heat temperature tests that are applicable to non-heat-dissipating and heat-dissipating specimens, to determine the ability of components, equipment or other articles to be used, transported or stored at high temperature.
+
+    This document is applicable to energized as well as non-energized specimens that normally achieve temperature stability during the test. The specimens can be subject to test in packed condition (to simulate transportation and storage) or in unpacked condition (to simulate use).
+
+    This document does not specify tests to determine the impact of temperature changes on specimens.
+
+    This sixth edition cancels and replaces the fifth edition published in 2007. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) revision of the introduction and scope;
+
+    b) inclusion of new figures and symbols for clarification purposes;
+
+    c) clarification of the test procedure for ascertaining high or low air velocity in the test chamber;
+
+    d) clarification of the requirements for measuring points around, on or in specimens;
+
+    e) reintroduction of the nomogram procedure for the correction of the conditioning temperature when testing with high air velocity (Test Bd and Test Be);
+
+    f) revision of the temperature tolerances of the test;
+
+    g) revision of standardized requirements for the relevant specification and test report;
+
+    h) inclusion of the advantages and disadvantages of the testing procedures.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-2:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42921&cs=11931A49D4B156FA02C4E49C451DF9B33
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-1,77565&cs=17505004EAD188B9AAFA0309A612C09C5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-5-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-5-2,77565&cs=1D1F3082D64CBBAAD39AF2309516F2544
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60721 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60721-SPACE-series,77565&cs=19120E6F33B5E4C991D17254B0862E09C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60068'
+    partnumber: '2'

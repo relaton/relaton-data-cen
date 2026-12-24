@@ -1,0 +1,136 @@
+---
+id: EN6021632006
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical insulating materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thermal endurance properties
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Instructions for calculating thermal endurance characteristics'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical insulating materials - Thermal endurance properties - Part
+    3: Instructions for calculating thermal endurance characteristics'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:43186,1258645&cs=192AB248189B12ED01F9484F2BBC87A11
+docidentifier:
+- content: EN 60216-3:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-06-01'
+- type: issued
+  at: '2006-07-13'
+- type: announced
+  at: '2006-09-01'
+- type: published
+  at: '2007-03-01'
+- type: obsoleted
+  at: '2009-06-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Evaluation and qualification of electrical insulating materials and
+          systems (to be defined)
+      identifier:
+      - type: number
+        content: '112'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 60216-3:2006 specifies the calculation procedures to be used for deriving
+    thermal endurance characteristics from experimental data obtained in accordance
+    with the instructions of IEC 60216-1 and IEC 60216-2, using fixed ageing temperatures
+    and variable ageing times. \nThe experimental data may be obtained using non-destructive,
+    destructive or proof tests. Data obtained from non-destructive or proof tests
+    may be incomplete, in that measurement of times taken to reach the endpoint may
+    have been terminated at some point after the median time but before all specimens
+    have reached end-point. The procedures are illustrated by worked examples, and
+    suitable computer programs are recommended to facilitate the calculations. The
+    major technical changes with regard to the first edition concern an updating of
+    Table C.2. In addition, the scope has been extended to cover a greater range of
+    data characteristics, particularly with regard to incomplete data, as often obtained
+    from proof test criteria. The greater flexibility of use should lead to more efficient
+    employment of the time available for ageing purposes. Finally, the procedures
+    specified in this part of IEC 60216 have been extensively tested and have been
+    used to calculate results from a large body of experimental data obtained in accordance
+    with other parts of the standard. Annex E \"Computer program\" has been completely
+    reworked.\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60216-3:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56163&cs=1B7F62CF0AD72E3F6528F1DF60F27C26F
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60216-3:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67390&cs=192FAC2B6E9EA629388FF96C0A113C80A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60216'
+    partnumber: '3'

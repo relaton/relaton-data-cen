@@ -1,0 +1,254 @@
+---
+id: ENIEC6254152020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC Unified Architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Information Model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC Unified Architecture - Part 5: Information Model'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67645,1257871&cs=1A96229321CDFFEE366C0B1495BDCAC67
+docidentifier:
+- content: EN IEC 62541-5:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-08-14'
+- type: issued
+  at: '2020-09-18'
+- type: announced
+  at: '2020-11-14'
+- type: published
+  at: '2021-05-14'
+- type: obsoleted
+  at: '2023-08-14'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62541-5:2020 is available as IEC 62541-5:2020 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 62541-5:2020 defines the Information Model of the OPC Unified Architecture. The Information Model describes standardized Nodes of a Server’s AddressSpace. These Nodes are standardized types as well as standardized instances used for diagnostics or as entry points to server-specific Nodes. Thus, the Information Model defines the AddressSpace of an empty OPC UA Server. However, it is not expected that all Servers will provide all of these Nodes.
+
+    This third edition cancels and replaces the second edition published in 2015. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) Added Annex F on User Authentication. Describes the Role Information Model that also allows configuration of Roles.
+
+    b) Added new data types: "Union", "Decimal", "OptionSet", "DateString", "TimeString", "DurationString", NormalizedString", "DecimalString", and "AudioDataType".
+
+    c) Added Method to request a state change in a Server.
+
+    d) Added Method to set Subscription to persistent mode.
+
+    e) Added Method to request resending of data from a Subscription.
+
+    f) Added concept allowing to temporarily create a file to write to or read from a server in C.4.
+
+    g) Added new Variable type to support Selection Lists.
+
+    h) Added optional properties to FiniteStateMachineType to expose currently available states and transitions.
+
+    i) Added UrisVersion Property to ServerType. This version information can be used for session-less service invocation.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-5:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47548&cs=1BF50419F1CAA8853B277833C15BFAD32
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:77437&cs=1E0FFC9FEEB97D6C0E685BD41BA26FEA3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 62541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTR-SPACE-62541-1,67645&cs=10261B63EEC99B2D3DC5F53C5FF3765CB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-10,67645&cs=15180A5358C175C0CC4FAEB304CBB3BEC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-11,67645&cs=15453DC4BB3524E6E2CBF0CE60686A479
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-3,67645&cs=1A02257E552FFF74D58CAEC423D7CE068
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,67645&cs=19AD2AB28344BB3198565F94F697335F7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-6,67645&cs=114980DC9FD0E09624A0373A269384B8C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-7,67645&cs=153AD5BFCAB853147D8EFD8587366D050
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-9,67645&cs=1634D8435CB45203BEF66928250A45D17
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2045
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2045,67645&cs=1F9B9B8D9A71D4CFA3D02D16163DA13AA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2046
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2046,67645&cs=1AB7D625ED82C717859F25BA64707595D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2047
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2047,67645&cs=1F81EE231BE2958AC5D307390BF270357
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 3629
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-3629,67645&cs=18C2BBEB6ABE03116BFF2F781FD33BA78
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C Xpath
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-Xpath,67645&cs=16E2A65007F3FF2F5731B832B44ADFFFD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: XML-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:XML-1,67645&cs=1C08D65D120EA17D71F65AB9BFD552080
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: XML-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:XML-2,67645&cs=1A1B645465FD8DAEA413E2B1F9A12C8EA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '5'

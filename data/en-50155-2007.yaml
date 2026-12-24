@@ -1,0 +1,144 @@
+---
+id: EN501552007
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic equipment used on rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications - Electronic equipment used on rolling stock
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55190,1257173&cs=17D39E157292BCE7A793EA9FFCAE58270
+docidentifier:
+- content: EN 50155:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-03-01'
+- type: issued
+  at: '2007-07-13'
+- type: announced
+  at: '2007-09-01'
+- type: published
+  at: '2008-03-01'
+- type: obsoleted
+  at: '2010-03-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard applies to all electronic equipment for control, regulation,
+    protection, supply, etc., installed on rail vehicles and associated with: - either
+    the accumulator battery of the vehicle; - or a low voltage power supply source
+    with or without a direct connection to the contact system (transformer, potentiometer
+    device, auxiliary supply); with the exception of electronic power circuits, which
+    conform to EN 50207. This standard covers the conditions of operation, design,
+    construction, and testing of electronic equipment, as well as basic hardware and
+    software requirements considered necessary for competent, reliable equipment.
+    Additional requirements in other standards or individual specifications may complement
+    this standard, if they are justified. Specific requirements related to practices
+    necessary to assure defined levels of functional safety are to be determined in
+    accordance with 4.6.3.1 and 4.6.3.2 of EN 50126 and its informative Annex A. Software
+    safety integrity level of 1 or higher shall only be considered when it is shown
+    that a residual safety risk remains and that it has to be carried by the software
+    driven programmable electronic system. In such a case (i.e. software safety integrity
+    level 1 or higher), EN 50128 is applicable. For the purpose of this standard,
+    electronic equipment is defined as equipment mainly composed of semiconductor
+    devices and recognized associated components. These components will mainly be
+    mounted on printed boards. NOTE Sensors (current, voltage, speed, etc.) and firing
+    unit printed board assemblies for power electronic devices are covered by this
+    standard. Complete firing units are covered by EN 50207. '
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50155:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50349&cs=12C5F8CE675490C98736ACFEF0843F003
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50155:2001/A1:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51472&cs=1EF8F7439631864A2F573A6EEEF54CD0D
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50155:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:61051&cs=11CF3CF130DDD7CE1C931E3CC06BC6F3E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:55190&cs=1D38EEBA533D20F957922E0BD3DCAC804
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50155'

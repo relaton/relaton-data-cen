@@ -1,0 +1,120 @@
+---
+id: ENISOIEC270172026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information security controls based on ISO/IEC 27002 for cloud services
+    (ISO/IEC 27017:2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection - Information
+    security controls based on ISO/IEC 27002 for cloud services (ISO/IEC 27017:2026)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:79926,2307986&cs=19AEFB5C911578DD60826227FD25FCBC8
+docidentifier:
+- content: EN ISO/IEC 27017:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-07-02'
+- type: issued
+  at: '2026-08-05'
+- type: announced
+  at: '2026-11-30'
+- type: published
+  at: '2027-02-28'
+- type: obsoleted
+  at: '2027-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document provides guidance for information security controls, based on ISO/IEC 27002, applicable to the provision and use of cloud services. This document provides:
+
+    additional guidance for relevant controls specified in ISO/IEC 27002:2022;
+    additional controls with guidance that specifically relate to cloud services.
+
+    This document provides controls and guidance for cloud service customers (CSCs) and cloud service providers (CSPs).
+    This document is considered to be a horizontal document as it provides a foundation and a common understanding of security regarding the provision and use of cloud services.
+    NOTE            This document applies to all types of cloud deployment models including the private cloud. When applying this document to the private cloud, the controls and guidance of this document are applicable, although adjustments can be necessary to adapt to the relationships and abilities of an organization’s internal departments.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27017:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:69308&cs=1ECD649CEA3C8CBD05BDBB3F980BDF6F6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 22123-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-22123-1,79926&cs=1BDECB7BAA01FB1B3E7C3C0D5EA90B03F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '27017'

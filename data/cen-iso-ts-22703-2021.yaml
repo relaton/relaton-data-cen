@@ -1,0 +1,124 @@
+---
+id: CENISOTS227032021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for medication safety alerts (ISO/TS 22703:2021)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Requirements for medication safety alerts (ISO/TS
+    22703:2021)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:66562,6232&cs=198DEF4FEE45F1BF6F9C3BE4DC5598F6F
+docidentifier:
+- content: CEN ISO/TS 22703:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-09-12'
+- type: issued
+  at: '2021-10-20'
+- type: announced
+  at: '2022-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the requirements for medication safety alert systems and the topics which are relevant to alert system vendors. This document applies to clinical decision support systems (CDSSs) whether or not these are medical devices.
+    This document addresses:
+    —    requirements for terminology used in medication safety alerts;
+    —    requirements for choosing a knowledge base for medication safety alert systems;
+    —    requirements for the proper functionality of CDSSs as related to medication safety alert systems;
+    —    requirements for medication safety alert display;
+    —    requirements for quality measurements to improve the effectiveness of medication safety alerts.
+    The following are out of the scope of this document:
+    —    the development of content (rule-based knowledge base) for CDSS;
+    —    the development of algorithms for generating medication safety alerts in CDSS;
+    —    the development of alert processors for medication safety alerts in CDSS.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 82304-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-82304-1,66562&cs=1708EF78E07D5D2A6C600360D9250C25F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 27789
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-27789,66562&cs=17379F161CCAD66C60DC3EC682351B15A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 22756
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-22756,66562&cs=1EF94DD39DAB565A12992A053E1E82C76
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '22703'

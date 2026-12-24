@@ -1,0 +1,119 @@
+---
+id: ENIEC63563112025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Qi Specification version 2.0
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: MPP Communications Protocol'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Qi Specification version 2.0 - Part 11: MPP Communications Protocol'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:79699,1258737&cs=13840912D9F53C7EAC6A4A7AA3182FC11
+docidentifier:
+- content: EN IEC 63563-11:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-03-17'
+- type: issued
+  at: '2025-03-28'
+- type: announced
+  at: '2025-09-30'
+- type: published
+  at: '2026-03-31'
+- type: obsoleted
+  at: '2028-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63563-11:2025 describes Magnetic power profile (MPP) which is a protocol extension that provides additional messages, new power states/modes, new power transfer contract elements, and aims to provide the following functionalities:
+
+    • Operating Frequency Negotiation
+
+    • Cloaking (Power Pause)
+
+    • Generic Information Exchange
+
+    • Simultaneous Data Stream Transactions
+
+    • Fast PTx to PRx communication
+
+    • Maximum Power and Power Control Profiles Determination
+
+    • Extended Power Negotiation
+
+    • Extended PTx/PRx Identification and Capabilities
+
+    • Extended Control Error Packets and Received Power Packets
+
+    • Power Transmitter Battery Level Reporting
+
+    • Ecosystem Scalability
+
+    MPP extension allows devices to operate under Restricted mode (no PTx communication) at 360kHz without performing any explicit negotiation with the Power Transmitter. This flexibility enables devices with limited resources (e.g., devices with no FSK support) to take advantage of the frequency change feature.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63563'
+    partnumber: '11'

@@ -1,0 +1,141 @@
+---
+id: EN1521352013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: After-theft systems for the recovery of stolen vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Messaging interface'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - After-theft systems for the recovery of
+    stolen vehicles - Part 5: Messaging interface'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38491,6259&cs=143CDD711AD24C9DB5C5830E31454E18F
+docidentifier:
+- content: EN 15213-5:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-04-26'
+- type: issued
+  at: '2013-06-12'
+- type: announced
+  at: '2013-09-30'
+- type: published
+  at: '2013-12-31'
+- type: obsoleted
+  at: '2013-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies guidelines for co-operation and the procedures
+    to be followed between the LEA and ATSVR System Operating Centers (SOC) in response
+    to alarm signals by ATSVR systems. For purposes of optimum mutual communication,
+    this European Standard also includes suggestions and a format for the electronic
+    exchange of information.\r\nATSVR are electronic systems that enable a communication
+    centre or other authorised facility, such as the LEA, to monitor the location
+    and theft status of a vehicle. Other information may also be available including
+    the speed and direction of the vehicle. These systems may be automatically activated
+    by a signal from an anti theft security device or upon receipt of a signal from
+    an authorised SOC following confirmation of theft. \r\nSystems may be short range
+    or long range and may use different technology to achieve results. Systems may
+    identify the vehicle from on-board data or via reference to data held externally
+    to the vehicle. Nevertheless, the standards of data and speed of communication
+    should be compliant with requirements in this set of standards. System reliability
+    and good, consistent procedures are extremely important. \r\nSystem operators
+    and users will remain aware that the level and timing of any response ultimately
+    remains the responsibility of the LEA where the vehicle is currently located by
+    an ATSVR system. It is implicit that there should be a uniform way of dealing
+    internationally with these systems when a stolen vehicle is in a country other
+    than where the originating SOC is located."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15213-5:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:25520&cs=1EAD3C9A29CF5B0045D7908F5CCD8ECCD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15213-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:38486&cs=1C6B8143099D47381CF026A2D31EFC32F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:38491&cs=19638A600832B5E461D6EC3147BB91FFB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15213'
+    partnumber: '5'

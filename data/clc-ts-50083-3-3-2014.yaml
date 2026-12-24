@@ -1,0 +1,126 @@
+---
+id: CLCTS50083332014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-3: Active wideband equipment for cable networks'
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement of the maximum operating output level in the return
+    path
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 3-3: Active wideband equipment for cable networks - Methods of measurement
+    of the maximum operating output level in the return path'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57566,1258287&cs=1C1B6EEFA5E0EE33FE18E68935978E2B3
+docidentifier:
+- content: CLC/TS 50083-3-3:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-09-30'
+- type: issued
+  at: '2014-11-07'
+- type: announced
+  at: '2015-03-30'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cable networks for television signals, sound signals and interactive
+          services
+      identifier:
+      - type: number
+        content: '209'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Technical Specification is applicable to the method of non-linearity
+    measurement for active cable network equipment which carry a digital channel load
+    in the return path. The digital channel load is represented by standard DVB-C
+    signals. The method of measurement of the maximum operating output level takes
+    account of a full channel load in the return path frequency range although different
+    applications of return path amplifiers with partial channel load or single channel
+    load are also in practical use. The maximum operating output level for applications
+    with reduced channel loads could be derived from the result with a full channel
+    load by applying a given calculation formula.  The method considers the specific
+    signal form and behaviour of digitally modulated signals and can be applied in
+    the return path frequency range (5 MHz to 65 MHz) as well as in the extended return
+    path frequency range (5 MHz to 85 MHz) according to EN 60728-10.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60728-3:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:63042&cs=12BEB5173A7D6F947A1B30D857078C0A8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:57566&cs=1FA9D8019719CDB26200C5C6D0911DEA3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50083'
+    partnumber: '3:3'

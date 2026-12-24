@@ -1,0 +1,146 @@
+---
+id: ENIEC623861032022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital addressable lighting interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 103: General requirements -- Control devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Digital addressable lighting interface - Part 103: General requirements
+    -- Control devices'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72980,2317905&cs=1AE81764CCD012188C6D02C6707A5F195
+docidentifier:
+- content: EN IEC 62386-103:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-12-21'
+- type: issued
+  at: '2022-12-23'
+- type: announced
+  at: '2023-03-21'
+- type: published
+  at: '2023-09-21'
+- type: obsoleted
+  at: '2025-12-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Lighting
+      identifier:
+      - type: number
+        content: '34'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 62386-103:2022 is applicable to control devices for control by digital signals of electronic lighting equipment. This second edition cancels and replaces the first edition published in 2014 and Amendment 1:2018. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    	the scope has been updated;
+    	quiescent mode has been updated;
+    	non-volatile memory (NVM) save time has been added, and SAVE PERSISTENT VARIABLES command removed;
+    	memory bank 0 has been modified, and common memory bank requirements have been added;
+    	IDENTIFY DEVICE has been updated;
+    	version number has been changed;
+    	bus unit configuration has been added; and
+    	instance types and configuration have been added.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62386-103:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55077&cs=166867D7A6A3880DECA2A4EF64BA99E6C
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62386-103:2014/A1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:63369&cs=10AE20A057B81DEE08726D140DAAB1DFD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62386 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62386-SPACE-series,72980&cs=1D140A598F81D33F25B0824D22EE4340D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62386-101:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72974&cs=18AC074EE12C63212C584D8E92C6AC759
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62386-102:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72971&cs=1FDD3F4B07051BBFB1C44F9D4315EF2DC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62386'
+    partnumber: '103'

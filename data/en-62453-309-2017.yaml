@@ -1,0 +1,129 @@
+---
+id: EN624533092017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field device tool (FDT) interface specification
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 309: Communication profile integration -- IEC 61784 CPF 9'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field device tool (FDT) interface specification - Part 309: Communication
+    profile integration -- IEC 61784 CPF 9'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66065,1257871&cs=1446561C7D61F954FC5BC209F8803BB47
+docidentifier:
+- content: EN 62453-309:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-07-19'
+- type: issued
+  at: '2017-12-08'
+- type: announced
+  at: '2018-03-08'
+- type: published
+  at: '2018-06-08'
+- type: obsoleted
+  at: '2020-12-08'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 62453-309:2016 provides information for integrating the HART® technology
+    into the FDT standard (IEC 62453-2). It specifies communication and other services.
+    This second edition cancels and replaces the first edition published in 2009,
+    and constitutes a technical revision. The main changes are provided in order to
+    provide improved support for updates of the HART protocol (see 6.7 and the updated
+    datatypes in Clauses 9, 10, and 12) and to support introduction of the technology
+    according to IEC 62453-42.\n\n\nThis publication is to be read in conjunction
+    with IEC 62453-2:2009. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62453-309:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46674&cs=1FE7EAABB39B15A7C04894F67F42E0146
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62453-309:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:74043&cs=1E1EC8FADBFA23276336DEA4601523DE3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:66065&cs=1740FEDB42815E4D384890F7753B26AFD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62453'
+    partnumber: '309'

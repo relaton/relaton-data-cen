@@ -1,0 +1,121 @@
+---
+id: ENISOIEC275552025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines on personally identifiable information deletion (ISO/IEC 27555:2021)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection - Guidelines
+    on personally identifiable information deletion (ISO/IEC 27555:2021)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80014,2307986&cs=18258383D4752987C1E13D21B28714F5B
+docidentifier:
+- content: EN ISO/IEC 27555:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-03-07'
+- type: issued
+  at: '2025-03-12'
+- type: announced
+  at: '2025-06-30'
+- type: published
+  at: '2025-09-30'
+- type: obsoleted
+  at: '2025-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document contains guidelines for developing and establishing policies and procedures for deletion of personally identifiable information (PII) in organizations by specifying:
+    —    a harmonized terminology for PII deletion;
+    —    an approach for defining deletion rules in an efficient way;
+    —    a description of required documentation;
+    —    a broad definition of roles, responsibilities and processes.
+    This document is intended to be used by organizations where PII is stored or processed.
+    This document does not address:
+    —    specific legal provision, as given by national law or specified in contracts;
+    —    specific deletion rules for particular clusters of PII that are defined by PII controllers for processing PII;
+    —    deletion mechanisms;
+    —    reliability, security and suitability of deletion mechanisms;
+    —    specific techniques for de-identification of data.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO/IEC 27555
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:82767&cs=1F5E4C5E710E885435915A27833D4BC32
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:80014&cs=1B1047580F891DF0E144048C22ADF8F98
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '27555'

@@ -1,0 +1,137 @@
+---
+id: EN61000422009
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-2: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrostatic discharge immunity test
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-2: Testing and measurement
+    techniques - Electrostatic discharge immunity test'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:50407,1258289&cs=18936742ECA7BF6FB3023E0A939494968
+docidentifier:
+- content: EN 61000-4-2:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-03-01'
+- type: issued
+  at: '2009-03-31'
+- type: announced
+  at: '2009-06-01'
+- type: published
+  at: '2009-12-01'
+- type: obsoleted
+  at: '2012-03-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 61000-4-2:2008 relates to the immunity requirements and test methods for electrical and electronic equipment subjected to static electricity discharges, from operators directly, and from personnel to adjacent objects. It additionally defines ranges of test levels which relate to different environmental and installation conditions and establishes test procedures. The object of IEC 61000-4-2:2008 is to establish a common and reproducible basis for evaluating the performance of electrical and electronic equipment when subjected to electrostatic discharges. In addition, it includes electrostatic discharges which may occur frompersonnel to  objects near vital equipment. IEC 61000-4-2:2008 defines typical waveform of the discharge current, range of test levels, test equipment, test setup, test procedure, calibration procedure and measurement uncertainty. IEC 61000-4-2:2008 gives specifications for test performed in "laboratories" and "post-installation tests" performed on equipment in the final installation. This second edition cancels and replaces the first edition published in 1995, its amendment 1 (1998) and its amendment 2 (2000) and constitutes a technical revision. It has the status of a basic EMC publication in accordance with IEC Guide 107. The main changes with respect to the first edition of this standard and its amendments are the following:
+
+    - the specifications of the target have been extended up to 4 GHz. An example of target matching these requirements is also provided;
+
+    - information on radiated fields from human-metal discharge and from ESD generators is provided;
+
+    - measurement uncertainty considerations with examples of uncertainty budgets are given too.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2:1995
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52292&cs=188EB086F2E2AB075F2502C9F801E1A9D
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2:1995/A1:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51060&cs=12FAF9F5C28004EC3C6EECC2C1B640F41
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2:1995/A2:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:49217&cs=1FCBF638711B75C6029A87E93E66AECF3
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-2:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:73976&cs=1D87D89D40520F44F3B2778BD9CE11A82
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '4:2'

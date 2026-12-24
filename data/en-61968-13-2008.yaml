@@ -1,0 +1,112 @@
+---
+id: EN61968132008
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application integration at electric utilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: System interfaces for distribution management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 13: CIM RDF Model exchange format for distribution'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application integration at electric utilities - System interfaces for
+    distribution management - Part 13: CIM RDF Model exchange format for distribution'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:47333,1258723&cs=13B37E95B1CA8B160AA5A5FBB106D5D8C
+docidentifier:
+- content: EN 61968-13:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-09-01'
+- type: issued
+  at: '2008-10-17'
+- type: announced
+  at: '2008-12-01'
+- type: published
+  at: '2009-06-01'
+- type: obsoleted
+  at: '2011-09-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61968-13:2008(E) specifies the format and rules for exchanging modelling
+    information based upon the Common Information Model ('CIM') and related to distribution
+    network data. Allows the exchange of instance data in bulk. Thus, the imported
+    network model data should be sufficient to allow performing network connectivity
+    analysis, including network tracing, outage analysis, load flow calculations,
+    etc. This standard could be used for synchronizing geographical information system
+    databases with remote control system databases.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61968-13:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:62602&cs=14CFAC33ECD40441D6A235E0342A699C5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61968'
+    partnumber: '13'

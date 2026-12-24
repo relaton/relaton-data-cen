@@ -1,0 +1,128 @@
+---
+id: EN6202632009
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: Controller-device interfaces (CDIs)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: DeviceNet'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Controller-device interfaces
+    (CDIs) - Part 3: DeviceNet'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:51956,1929958&cs=1569D2C94F34A48E609624EB6381E368F
+docidentifier:
+- content: EN 62026-3:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-05-01'
+- type: issued
+  at: '2009-06-11'
+- type: announced
+  at: '2009-08-01'
+- type: published
+  at: '2010-02-01'
+- type: obsoleted
+  at: '2012-05-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Low-voltage switchgear and controlgear
+      identifier:
+      - type: number
+        content: 121A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 62026 specifies an interface system between single or
+    multiple controllers, and control circuit devices or switching elements. The interface
+    system uses two twisted shielded conductor pairs within one cable - one of these
+    pairs provides a differential communication medium and the other pair provides
+    power to the devices. This part establishes requirements for the interchangeability
+    of components with such interfaces.  This second edition of IEC 62026-3 cancels
+    and replaces the first edition published in 2000. This second edition constitutes
+    a technical revision. The main changes with respect to the previous edition are
+    listed below:  - addition of new services to the base messaging protocol in 5.2;  -
+    replacement of detailed application layer requirements in former annexes by references
+    in 5.3 to corresponding specifications in the new edition of IEC 61158 (2007);  -
+    addition of requirements for a corresponding safety protocol in 5.6 (by reference
+    to IEC 61784 3);  - modified presentation of cable and connector specifications
+    in 8.2 and 8.4, and addition of a new type;  - addition of references for safety
+    tests for both EMC and logical tests in 8.10 and 9.3).'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50325-2:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55576&cs=137FEEE8DF17D38348DD8854C0EFAFB9C
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62026-3:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51292&cs=1F012718946E64C872FE38B5C9ED5519F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62026'
+    partnumber: '3'

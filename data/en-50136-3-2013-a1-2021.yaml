@@ -1,0 +1,135 @@
+---
+id: EN5013632013A12021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Alarm transmission systems and equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Requirements for Receiving Centre Transceiver (RCT)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - Alarm transmission systems and equipment - Part 3: Requirements
+    for Receiving Centre Transceiver (RCT)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68892,1257171&cs=1CEE496D9C4D231D1AB44F58568EBD12D
+docidentifier:
+- content: EN 50136-3:2013/A1:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-04-12'
+- type: issued
+  at: '2021-05-07'
+- type: announced
+  at: '2021-10-12'
+- type: published
+  at: '2022-04-12'
+- type: obsoleted
+  at: '2024-04-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Alarm systems
+      identifier:
+      - type: number
+        content: '79'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the minimum equipment requirements for
+    the performance, reliability, resilience, security and safety characteristics
+    of the receiving centre transceiver (RCT) installed in ARC and used in alarm transmission
+    systems. The alarm transmission system requirements and classifications are defined
+    within EN 50136 1. Different types of alarm systems may in addition to alarm messages
+    also send other types of messages, e.g. fault messages and status messages. These
+    messages are also considered to be alarm messages. The term alarm message is used
+    in this broad sense throughout the document.  Where application specific standards
+    exist, the RCT should comply with relevant standards called up by that application.
+    The RCT can be either an integrated element of any receiving/annunciation equipment,
+    or a stand-alone device. In either case, the requirements of this European Standard
+    should apply. The function of the RCT is to monitor the ATPs, receive alarm messages,
+    forward alarm messages to one or more AEs and send acknowledgements to the SPTs.
+    Management of the transmission network is not in the scope of this European Standard.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50136-1:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42097&cs=107A31CDB4CB77D179E7A2B344C8B4F92
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50136-1:2012/A1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60942&cs=1D8453179475EA598E60812482FC2FF79
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:68892&cs=1DACF28C143D01506D0724376B40F00CD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50136'
+    partnumber: '3'

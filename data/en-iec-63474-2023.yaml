@@ -1,0 +1,108 @@
+---
+id: ENIEC634742023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical and electronic household and office equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of networked standby power consumption of edge equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical and electronic household and office equipment - Measurement
+    of networked standby power consumption of edge equipment
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76882,1258737&cs=13DFB09BE5CB08B74BCE34F04001BCE93
+docidentifier:
+- content: EN IEC 63474:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-06-27'
+- type: issued
+  at: '2023-07-21'
+- type: announced
+  at: '2023-09-27'
+- type: published
+  at: '2024-03-27'
+- type: obsoleted
+  at: '2026-06-27'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63474:2023 specifies methods of measurement of electrical power consumption in networked standby and the reporting of the results for edge equipment.
+
+    Power consumption in standby (other than networked standby) is covered by EN 50564, including the input voltage range.
+
+    This document also provides a method to test power management and to test whether it is possible to deactivate wireless network connection(s).
+
+    This document does not apply to the measurement of electrical power consumption in networked standby for interconnecting equipment.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63474:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:78057&cs=148BC8A7FA36117CE98A1E2921BF47D9F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63474'

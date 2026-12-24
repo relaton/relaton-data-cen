@@ -1,0 +1,140 @@
+---
+id: EN84352006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Advanced technical ceramics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical properties of monolithic ceramics at room temperature
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Statistical analysis'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Advanced technical ceramics - Mechanical properties of monolithic ceramics
+    at room temperature - Part 5: Statistical analysis'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:21744,6165&cs=147FC77447CD22B1F719DC953011FE7CD
+docidentifier:
+- content: EN 843-5:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-11-11'
+- type: issued
+  at: '2006-12-13'
+- type: announced
+  at: '2007-03-31'
+- type: published
+  at: '2007-06-30'
+- type: obsoleted
+  at: '2007-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Advanced technical ceramics
+      identifier:
+      - type: number
+        content: '184'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of EN 843 specifies a method for statistical analysis of ceramic
+    strength data in terms of a two-parameter Weibull distribution using a maximum
+    likelihood estimation technique. It assumes that the data set has been obtained
+    from a series of tests under nominally identical conditions.\r\nNOTE 1\tIn principle,
+    Weibull analysis is considered to be strictly valid for the case of linear elastic
+    fracture behaviour to the point of failure, i.e. for a perfectly brittle material,
+    and under conditions in which strength limiting flaws do not interact and in which
+    there is only a single strength-limiting flaw population.\r\nIf subcritical crack
+    growth or creep deformation preceding fracture occurs, Weibull analysis can still
+    be applied if the results fit a Weibull distribution, but numerical parameters
+    may change depending on the magnitude of these effects. Since it is impossible
+    to be certain of the degree to which subcritical crack growth or creep deformation
+    has occurred, this European Standard permits the analysis of the general situation
+    where crack growth or creep may have occurred, provided that it is recognized
+    that the parameters derived from the analysis may not be the same as those derived
+    from data with no subcritical crack growth or creep.\r\nNOTE 2\tThis European
+    Standard employs the same calculation procedures as method A of ISO 20501:2003,
+    but does not provide a method for dealing with censored data (method B of ISO
+    20501)."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 843-5:1996
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:8158&cs=17EA908B89313DC540613C772F1EADCD6
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 20501:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:76121&cs=13AF59D78B3832B608024495226B70058
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:21744&cs=171FE2EB2B917371A23A9CB8DC654D141
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 81.060.30
+    text: Advanced ceramics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '843'
+    partnumber: '5'

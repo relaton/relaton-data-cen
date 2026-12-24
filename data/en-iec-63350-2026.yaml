@@ -1,0 +1,130 @@
+---
+id: ENIEC633502026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household electric appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification of the properties of a digital system for measuring the performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Household electric appliances - Specification of the properties of a digital
+    system for measuring the performance
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:79946,1257245&cs=160B484C22449E4CB66FC89684D12D2CB
+docidentifier:
+- content: EN IEC 63350:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-03-04'
+- type: issued
+  at: '2026-03-13'
+- type: announced
+  at: '2026-09-30'
+- type: published
+  at: '2027-03-31'
+- type: obsoleted
+  at: '2029-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Performance of household and similar electrical appliances
+      identifier:
+      - type: number
+        content: 59X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63350:2026 specifies generic requirements for creating a digital system that is used for measuring the characteristics of visually detectable performance, such as browning intensity and lightness.
+
+    It defines the metrological requirements of this digital system and demonstrates the procedures for compliance. The digital system contains the measuring instrument, the software, and the reference materials necessary to realize the measurement process.
+
+    References to this document can be made by a customer when specifying the digital system and by the suppliers when specifying products offered.
+
+    Interested parties can agree to use this document as an input for satisfying measurement management system requirements in any activities.
+
+    This first edition cancels and replaces IEC TS 63350, published in 2022.
+
+    This edition includes the following significant technical changes with respect to IEC TS 63350:
+
+    a) Revision of 4.2: movable items (e.g., containers, jigs, reference objects) can now be present in the assessment area provided that mitigation measures are applied and periodic verification against known reference artefacts is documented; the requirement to keep the assessment area as constant as possible is retained.
+
+    b) Addition of new supporting document: Note in 5.1 introduces the Fogra 52 profile (included in the reference colour supporting documents from the IEC SC 59K supporting documents web site) which is referencing the conditions ISO 12647-7 and ISO 12647-2.
+
+    c) Four additional reference shades with hue angles > 130° are introduced in 5.3 for calibration (to enable accurate pixel‑wise hue‑angle measurement). These do not create new shade classes.
+
+    d) Revision of 6.2: Calculation of sampling positions remains unchanged, but the procedure changes to reflect better the actual test scenario.
+
+    e) Added reporting of input image colour channel data (7.7).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CIE 15
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CIE-SPACE-15,79946&cs=176E713D0B6FF47D2376CD51A868B3064
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15076-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-15076-1,79946&cs=162B33E266788DA50049372FF6BFF73F0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 97.040.20
+    text: Cooking ranges, working tables, ovens and similar appliances
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63350'

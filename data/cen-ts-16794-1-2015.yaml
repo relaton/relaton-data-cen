@@ -1,0 +1,131 @@
+---
+id: CENTS1679412015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication between contactless readers and fare media
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Implementation requirements for ISO/IEC 14443'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Communication between contactless readers and fare
+    media - Part 1: Implementation requirements for ISO/IEC 14443'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:41722,6259&cs=18217D8E3FA9FFEE839340BA90FBA2CD5
+docidentifier:
+- content: CEN/TS 16794-1:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-02-24'
+- type: issued
+  at: '2015-04-29'
+- type: announced
+  at: '2015-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification sets out the technical requirements to be
+    met by contactless fare management system terminals and contactless fare media
+    hosting a transport ticketing application in order to be able to interface together
+    using the ISO/IEC 14443 standard contactless communications protocol.\r\nThis
+    Technical Specification applies to:\r\n-\tany contactless fare management system
+    terminal acting as a PCD contactless reader based on ISO/IEC 14443 standard series;\r\n-\tany
+    contactless fare media acting as a PICC contactless object based on ISO/IEC 14443
+    standard series.\r\nThe purpose of these implementation requirements is to ensure
+    contactless communications interoperability between contactless fare management
+    system terminals and any contactless fare media liable to be accepted by them,
+    once both terminal and fare media have been certified as meeting the requirements
+    of these implementation requirements. An interface-oriented test approach will
+    be used to evaluate the interoperability of relevant components and is defined
+    in CEN/TS 16794-2, Public transport - Communication between contactless readers
+    and fare media - Part 2: Test plan for ISO/IEC 14443.\r\nApplication-to-application
+    exchanges executed once contactless communication has been established at RF level
+    fall outside the scope of these implementation requirements. In line with the
+    rules on independency between OSI protocol layers, these implementation requirements
+    work on the assumption that application-to-application exchanges are not contingent
+    on the type of contactless communication established or by the parameters used
+    for the low-level protocol layers that serve as the platform for these application-to-application
+    exchanges. \r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16794-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61206&cs=18F915F480A47057FB6FFD1956C081BCE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:41722&cs=14090145518A93D2531515E992B33899F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16794'
+    partnumber: '1'

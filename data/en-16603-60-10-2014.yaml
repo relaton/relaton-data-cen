@@ -1,0 +1,130 @@
+---
+id: EN1660360102014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control performances
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Control performances
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:40077,887985&cs=159AE926A778B1B8C163D345FD4D885F1
+docidentifier:
+- content: EN 16603-60-10:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-03-01'
+- type: issued
+  at: '2014-09-10'
+- type: announced
+  at: '2014-12-31'
+- type: published
+  at: '2015-03-31'
+- type: obsoleted
+  at: '2015-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard deals with control systems developed as part of a space
+    project. It is applicable to all the elements of a space system, including the
+    space segment, the ground segment and the launch service segment.\rIt addresses
+    the issue of control performance, in terms of definition, specification, verification
+    and validation methods and processes. \rThe standard defines a general framework
+    for handling performance indicators, which applies to all disciplines involving
+    control engineering, and which can be applied as well at different levels ranging
+    from equipment to system level. It also focuses on the specific performance indicators
+    applicable to the case of closed-loop control systems – mainly stability and robustness.\rRules
+    are provided for combining different error sources in order to build up a performance
+    error budget and use this to assess the compliance with a requirement.\rNOTE 1\tAlthough
+    designed to be general, one of the major application field for this Standard is
+    spacecraft pointing. This justifies why most of the examples and illustrations
+    are related to AOCS problems. \rNOTE 2\tIndeed the definitions and the normative
+    clauses of this Standard apply to pointing performance; nevertheless fully specific
+    pointing issues are not addressed here in detail (spinning spacecraft cases for
+    example). Complementary material for pointing error budgets can be found in ECSS-E-HB-60-10.\rNOTE
+    3\tFor their own specific purpose, each entity (ESA, national agencies, primes)
+    can further elaborate internal documents, deriving appropriate guidelines and
+    summation rules based on the top level clauses gathered in this ECSS-E-ST-60-10
+    standard.\rThis standard may be tailored for the specific characteristic and constrains
+    of a space project in conformance with ECSS-S-ST-00.\r"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16601-00-01
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16601-00-01,40077&cs=11160A725A9471321263CE07A206BC319
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:40077&cs=1DE80458BBE3FDC5CF1125786B19BEA54
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16603'
+    partnumber: '60:10'

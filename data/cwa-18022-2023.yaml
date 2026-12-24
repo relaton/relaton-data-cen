@@ -1,0 +1,107 @@
+---
+id: CWA180222023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Exchanging of building and infrastructure damage information with Common
+    Alerting Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: Exchanging of building and infrastructure damage information with Common
+    Alerting Protocol
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78106,3090334&cs=11AE8A315707DAC34E99951198D5F4C62
+docidentifier:
+- content: CWA 18022:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-07-07'
+- type: issued
+  at: '2023-08-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Exchanging of building and infrastructure damage information with
+          the Common Alerting Protocol
+      identifier:
+      - type: number
+        content: RDA
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies a protocol that aims to cover the dissemination
+    of the status of buildings, after the occurrence of a natural hazard or a man-made
+    incident, in a form of an alert. The related results/alerts are communicated to
+    the command-and-control centres of the agencies that manage the emergency. \nThis
+    CWA describes an interpretation of the OASIS CAP v1.2 standard necessary to meet
+    the needs of the public alerting in situations of potential damage.\nThe message
+    can be targeted to the designated groups such as civil authorities or responders,
+    general public or to specific individuals. \nThe CAP-DAMAGE profile that is proposed
+    on this CWA defines a list of parameters so that damage information would be delivered
+    to the interested parties (e.g. asset managers, civil protection agencies etc.)
+    even if operating with alerting systems of different characteristics.\n\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:78106&cs=18B2523BAD78EF444B32DFDD927AD5FEC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.200'
+    text: Accident and disaster control
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: 91.010.99
+    text: Other aspects
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18022'

@@ -1,0 +1,126 @@
+---
+id: ENISO3254322026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Characteristics of focal spots in industrial X-ray systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Edge method with hole or disk type test objects (ISO 32543-2:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Non-destructive testing - Characteristics of focal spots in industrial
+    X-ray systems - Part 2: Edge method with hole or disk type test objects (ISO 32543-2:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:79151,6120&cs=1A8FFD9FAD48325309A3A48B61BA0A8A6
+docidentifier:
+- content: EN ISO 32543-2:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-12-25'
+- type: issued
+  at: '2026-01-21'
+- type: announced
+  at: '2026-04-30'
+- type: published
+  at: '2026-07-31'
+- type: obsoleted
+  at: '2026-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Non-destructive testing
+      identifier:
+      - type: number
+        content: '138'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies a method for the measurement of effective focal spot dimensions > 0,2 µm of X-ray systems by means of the edge method applied to digital images taken from hole type or disk type test objects if no phase contrast is observed. The imaging quality and the resolution of X-ray images depends highly on the characteristics of the effective focal spot, in particular its size and two-dimensional intensity distribution as seen from the detector plane.
+    This document specifies procedures for determining the effective size (dimensions) of standard, mini and micro focal spots of industrial X-ray tubes for users in applications where the pin hole method according to ISO 32543-1 is not applicable. The method specified in this document is applicable for measurement and long-term monitoring of focal spot sizes without a pin hole camera.
+    This document can be used by manufacturers, if special hole test objects manufactured with lower tolerances according to 6.2.1 are applied (see Figure 1). For measurements of the effective focal spot size, the accuracy of the method in this document is lower than the methods specified in ISO 32543-1 (pin hole method) and ISO 32543-3 (microfocus tubes) if using ASTM hole plate IQIs (see ASTM E1025, ASTM E1742), due to its manufacturing tolerance of ±10 %.
+    NOTE            For characterization of commercial X-ray tube types (i.e. for advertising or trade), the nominal values of Annex A are preferred.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12543-4:1999
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:4816&cs=11692B4F4C2C8998D7DF7F1F67C20179A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16371-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-16371-1,79151&cs=15AABA4A6E35F32D299231CB928506EAF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19232-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19232-5,79151&cs=1771D9CBF06C76326A4FCE68AB5724999
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '32543'
+    partnumber: '2'

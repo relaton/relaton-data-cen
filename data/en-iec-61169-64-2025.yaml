@@ -1,0 +1,133 @@
+---
+id: ENIEC61169642025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 64: Sectional specification -- RF coaxial connectors with 0,8 mm
+    inner diameter of outer conductor -- Characteristic impedance 50 Ω (type 0,8)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 64: Sectional specification -- RF coaxial
+    connectors with 0,8 mm inner diameter of outer conductor -- Characteristic impedance
+    50 Ω (type 0,8)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75499,1258597&cs=109F2A8D414ED518A73D8DC3C35AD32C4
+docidentifier:
+- content: EN IEC 61169-64:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-11-26'
+- type: issued
+  at: '2025-11-28'
+- type: announced
+  at: '2026-05-31'
+- type: published
+  at: '2026-11-30'
+- type: obsoleted
+  at: '2028-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: RF and microwave passive components
+      identifier:
+      - type: number
+        content: 46F
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61169-64:2025, which is a sectional specification (SS), provides information for the preparation of detail specifications (DS) for coaxial connectors with 0,8 mm inner diameter of the outer conductor, characteristic impedance of 50 Ω, and with screw coupling. These connectors are referred to below as type 0,8 connectors. They are used in telecommunications technology as well as in test and measurement applications for operating frequencies up to 145 GHz.
+
+    This document describes mating face dimensions for high performance connectors (grade 1) and standard test connectors (grade 0), gauging information and tests selected from IEC 61169-1, applicable to all detail specifications relating to type 0,8 connectors.
+
+    This document indicates the recommended performance characteristics to consider when writing a detail specification and it covers test schedules and inspection requirements for assessment levels M and H.
+
+    This second edition cancels and replaces the first edition published in 2019. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) upgrading of the inferior connector class to a grade 1 “high performance connector”;
+
+    b) alignment of the mating face dimensions as well as the ratings and characteristics with the precision 0,8 mm connectors specified in the IEEE 287.1-2021 and IEEE 287.3-2021 standards;
+
+    c) figures: true-to-scale design; change of datum system for tolerances; introduction of an additional dimension;
+
+    d) gauge pins: correction of dimensions and test procedures;
+
+    e) simplification of the clauses on quality assessment (Clause 5), preparation of a detail specification (Clause 6), and marking (Clause 7) by making direct reference to the generic specification IEC 61169-1;
+
+    f) introduction of an optional design for the coupling nut.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61169-64:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66804&cs=1F4A7889A7A800662E1700E46C4E05127
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47085&cs=1AB7AB0379D108AA1F3618081D7903DE5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61169'
+    partnumber: '64'

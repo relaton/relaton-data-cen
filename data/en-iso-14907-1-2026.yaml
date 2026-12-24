@@ -1,0 +1,136 @@
+---
+id: ENISO1490712026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test procedures for user and fixed equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Description of test procedures (ISO 14907-1:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic fee collection - Test procedures for user and fixed equipment
+    - Part 1: Description of test procedures (ISO 14907-1:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:82424,6259&cs=1468435C9FFF3BE6336AD05AF586F96FC
+docidentifier:
+- content: EN ISO 14907-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-04-17'
+- type: issued
+  at: '2026-11-04'
+- type: announced
+  at: '2027-02-28'
+- type: published
+  at: '2027-05-31'
+- type: obsoleted
+  at: '2027-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the test procedures for roadside equipment (RSE and on-board equipment (OBE for electronic fee collection (EFC) with regard to conformance to standards and requirements for type approval and acceptance testing.
+    The scope of this document is restricted to systems operating within the radio emission, electromagnetic compatibility (EMC) regulations, traffic, and other regulations of the regions in which they are operated.
+    This document identifies a set of suitable parameters and provides test procedures to enable the proof of a complete EFC system, as well as components of an EFC system, e.g. OBE, related to the defined requirements of an application. The defined parameter and tests are assigned to the following groups of parameters:
+
+    functionality;
+    quality;
+    referenced pre-tests.
+
+    This document describes procedures, methods and tools, and a test plan which shows the relation between all tests and the sequence of these tests. It lists all tests that are required to measure the performance of EFC equipment. It describes which EFC equipment is covered by the test procedures; the values of the parameters to be tested are not included. It also describes how the tests are intended to be performed, and which tools and prerequisites are necessary before this series of tests can be undertaken. It is assumed that the security of the system is inherent in the communications and EFC functionality tests, therefore they are not addressed in this document. All tests in this document provide instructions on how to evaluate the test results.
+    This document defines only the tests and test procedures, not the benchmark values against which they are intended to be measured. The test procedures defined in this document can be used as input, e.g. by scheme owners, for prototype testing, type approvals, tests of installations and periodic inspections.
+    Related to a conceptual model of an EFC system, this document relates only to the equipment of the user and the service provider.
+    EFC systems for DSRC consist, in principle, of a group of technical components, which in combination fulfil the functions required for the collection of fees by electronic automatic means. These components comprise all, or most, of the following:
+
+    OBE within a vehicle;
+    OBE containing the communications and computing sub-functions;
+    optional integrated circuit card which can carry electronic money, service rights, and other secured information;
+    communication between OBE and RSE based on DSRC;
+    equipment for the fee collection at the RSE containing the communications and computing sub-functions;
+    equipment for the enforcement at the roadside;
+    central equipment for the administration and operation of the system.
+
+    The scope of this document relates solely to OBE and RSE and the DSRC interface between OBE and RSE including its functions to perform the fee collection. All the equipment used for enforcement (e.g. detection, classification, localization, and registration) and central equipment are outside the scope of this document.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14907-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:69610&cs=162CF8DA799A4A611823BBAB41851B36C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17573-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17573-2,82424&cs=1B744A074D4BEB9808DB3D49BE910DB85
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14907'
+    partnumber: '1'

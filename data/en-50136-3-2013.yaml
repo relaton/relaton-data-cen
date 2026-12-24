@@ -1,0 +1,119 @@
+---
+id: EN5013632013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Alarm transmission systems and equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Requirements for Receiving Centre Transceiver (RCT)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - Alarm transmission systems and equipment - Part 3: Requirements
+    for Receiving Centre Transceiver (RCT)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:49921,1257171&cs=18A74FAB35A327D207F269BD76FBB2C0F
+docidentifier:
+- content: EN 50136-3:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-08-12'
+- type: issued
+  at: '2013-08-30'
+- type: announced
+  at: '2014-02-12'
+- type: published
+  at: '2014-08-12'
+- type: obsoleted
+  at: '2016-08-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Alarm systems
+      identifier:
+      - type: number
+        content: '79'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the minimum equipment requirements for
+    the performance, reliability, resilience, security and safety characteristics
+    of the receiving centre transceiver (RCT) installed in ARC and used in alarm transmission
+    systems. The alarm transmission system requirements and classifications are defined
+    within EN 50136 1. Different types of alarm systems may in addition to alarm messages
+    also send other types of messages, e.g. fault messages and status messages. These
+    messages are also considered to be alarm messages. The term alarm message is used
+    in this broad sense throughout the document.  Where application specific standards
+    exist, the RCT should comply with relevant standards called up by that application.
+    The RCT can be either an integrated element of any receiving/annunciation equipment,
+    or a stand-alone device. In either case, the requirements of this European Standard
+    should apply. The function of the RCT is to monitor the ATPs, receive alarm messages,
+    forward alarm messages to one or more AEs and send acknowledgements to the SPTs.
+    Management of the transmission network is not in the scope of this European Standard.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:49921&cs=10EB0EB9C79AC571723B93C1A8064A12B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50136'
+    partnumber: '3'

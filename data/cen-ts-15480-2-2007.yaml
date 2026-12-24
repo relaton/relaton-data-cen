@@ -1,0 +1,135 @@
+---
+id: CENTS1548022007
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification card systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: European Citizen Card
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Logical data structures and card services'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Identification card systems - European Citizen Card - Part 2: Logical
+    data structures and card services'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:25082,6205&cs=15FD7CEC503F6D556B392E264FD49D712
+docidentifier:
+- content: CEN/TS 15480-2:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-07-17'
+- type: issued
+  at: '2007-04-04'
+- type: announced
+  at: '2007-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification specifies the logical characteristics and
+    security features at the card/system interface for the European Citizen Card.
+    The European Citizen Card is a smart card with Identification, Authentication
+    and electronic Signature (IAS) services. Therefore:\r\n-\tthe supported services
+    are specified;\r\n-\tthe supported data structures as well as the access to these
+    structures are specified;\r\n-\tthe command set is defined.\r\nThis Technical
+    Specification has the objective of ensuring the interoperability at card/system
+    interface in the usage phase.\r\nIn order to reach the interoperability objective,
+    IAS services are compliant to prEN 14890 part 1 and part 2. As the CWA documents
+    offer options, this specification fully defines a complete profile. This specification
+    also provides other features not defined in the CWA documents (biometric on card
+    matching, command chaining, role authentication..). This Technical Specification
+    is also compliant with ICAO specification (authentication methods, basic access
+    control..). This Technical Specification does not mandate the use of a particular
+    technology, and is intended to allow both native and Java card technologies. This
+    specification encompasses mandatory and optional features. Optional features make
+    up a toolbox of modular options from which issuers can pick up the necessary protocols
+    to fulfil the requisites of their use cases. Mandatory features are necessarily
+    to be implemented for a smart card to be compliant to this Technical Specification.
+    Two IAS-enabled smart cards issued by two different issuers, and compliant with
+    this Technical Specification but implementing different modular options out of
+    this Technical Specification, can interoperate with a terminal provided such a
+    terminal supports both options. Therefore, interoperability requires a specific
+    agreement between issuers/governments in order to determine which cross-border
+    services are to be shared, and consequently which protocols are to be supporte"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15480-2:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:35139&cs=14CEAA924EC898496445A70B803795BCC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:25082&cs=1885247221AA347FE7F1F9CAABA8F5F3A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15480'
+    partnumber: '2'

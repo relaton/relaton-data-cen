@@ -1,0 +1,112 @@
+---
+id: EN6232545142015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Framework for energy market communications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 451-4: Settlement and reconciliation business process, contextual
+    and assembly models for European market'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Framework for energy market communications - Part 451-4: Settlement and
+    reconciliation business process, contextual and assembly models for European market'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:56005,1258723&cs=1AEC0F101F007BF9397F78C45CC2083B2
+docidentifier:
+- content: EN 62325-451-4:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-12-25'
+- type: issued
+  at: '2015-03-27'
+- type: announced
+  at: '2015-06-27'
+- type: published
+  at: '2015-09-27'
+- type: obsoleted
+  at: '2017-12-25'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62325-451-4:2014 specifies a package for the settlement and reconciliation
+    business process and the associated document contextual model, assembly model
+    and XML schema for use within European style markets. The relevant aggregate core
+    components (ACCs) defined in IEC 62325-351 have been contextualised into aggregated
+    business information entities (ABIEs) to satisfy the requirements of this business
+    process. The contextualised ABIEs have been assembled into the relevant document
+    contextual models. Related assembly models and XML schema for the exchange of
+    information between market participants are automatically generated from the assembled
+    document contextual models. This International Standard provides a uniform layout
+    for the transmission of aggregated data in order to settle the electricity market.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-4:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:62977&cs=1B28BDF7911DB025970D6E77AAF2C8C90
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62325'
+    partnumber: '451:4'

@@ -1,0 +1,124 @@
+---
+id: ENISO191112007
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spatial referencing by coordinates (ISO 19111:2007)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Spatial referencing by coordinates (ISO 19111:2007)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:25213,6268&cs=12E0A0C80ACDFE640D6700ACEADA2CAF5
+docidentifier:
+- content: EN ISO 19111:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-06-30'
+- type: issued
+  at: '2007-07-01'
+- type: announced
+  at: '2007-10-31'
+- type: published
+  at: '2008-01-31'
+- type: obsoleted
+  at: '2008-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 19111:2007 defines the conceptual schema for the description of spatial
+    referencing by coordinates, optionally extended to spatio-temporal referencing.
+    It describes the minimum data required to define one-, two- and three-dimensional
+    spatial coordinate reference systems with an extension to merged spatial-temporal
+    reference systems. It allows additional descriptive information to be provided.
+    It also describes the information required to change coordinates from one coordinate
+    reference system to another.\r\nIn ISO 19111:2007, a coordinate reference system
+    does not change with time. For coordinate reference systems defined on moving
+    platforms such as cars, ships, aircraft and spacecraft, the transformation to
+    an Earth-fixed coordinate reference system can include a time element.\r\nISO
+    19111:2007 is applicable to producers and users of geographic information. Although
+    it is applicable to digital geographic data, its principles can be extended to
+    many other forms of geographic data such as maps, charts and text documents.\r\nThe
+    schema described can be applied to the combination of horizontal position with
+    a third non-spatial parameter which varies monotonically with height or depth.
+    This extension to non-spatial data is beyond the scope of ISO 19111:2007 but can
+    be implemented through profiles."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19111:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:24037&cs=136DB34B33ECCB1C79AAEBBA27485298A
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19111:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:70083&cs=1AC57A466AB98E0B1F1C506746F6BF9D0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19111'

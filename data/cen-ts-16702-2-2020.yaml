@@ -1,0 +1,186 @@
+---
+id: CENTS1670222020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Secure monitoring for autonomous toll systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Trusted recorder'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic fee collection - Secure monitoring for autonomous toll systems
+    - Part 2: Trusted recorder'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:66755,6259&cs=12162573CB6D6A298557E226A3CF510F3
+docidentifier:
+- content: CEN/TS 16702-2:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-11-25'
+- type: issued
+  at: '2020-01-22'
+- type: announced
+  at: '2020-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines the requirements for the secure application module
+    (SAM) used in the secure monitoring compliance checking concept. It specifies
+    two different configurations of a SAM:\r\n-\ttrusted recorder, for use inside
+    an OBE;\r\n-\tverification SAM, for use in other EFC system entities.\r\nThis
+    document describes\r\n-\tterms and definitions used to describe the two Secure
+    Application Module configurations;\r\n-\toperation of the two Secure Application
+    Modules in the secure monitoring compliance checking concept;\r\n-\tfunctional
+    requirements for the two Secure Application Modules configurations, including
+    a classification of different security levels;\r\n-\tthe interface, by means of
+    transactions, messages and data elements, between an OBE or front end and the
+    trusted recorder;\r\n-\trequirements on basic security primitives and key management
+    procedures to support Secure Monitoring using a trusted recorder.\r\nThis document
+    is consistent with the EFC architecture as defined in EN ISO 17573-1 and the derived
+    suite of standards and Technical Specifications, especially CEN/TS 16702-1 and
+    CEN ISO/TS 19299.\r\nThe following is outside the scope of this document:\r\n-\tThe
+    life cycle of a Secure Application Module and the way in which this is managed;\r\n-\tThe
+    interface commands needed to get a Secure Application Module in an operational
+    state;\r\n-\tThe interface definition of the verification SAM;\r\n-\tDefinition
+    of a hardware platform for the implementation of a Secure Application Module."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16702-2:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38637&cs=18D3245502312D4658AD819A86D31B40B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16702-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:65303&cs=18D09D0B66F5E2AD248EB1644EBA5B52A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14906
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-14906,66755&cs=1F632EB25A5C177C04A48295C5F1BA604
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10118-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10118-3,66755&cs=12BAD3AD7C6230F187761D19AC2D5FC21
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 18031
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-18031,66755&cs=1EF8DDD2535D29655A45490DB6DE97954
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 18033-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-18033-3,66755&cs=1A0DBEB268355C881430C7883BFE49051
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-2,66755&cs=1EB49D6EB6F1C18C04CA650C4C0632D35
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9797-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9797-1,66755&cs=15E65BF1ECF617159E2ED4353148649D7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:66755&cs=1563935BEA442C09FBC65A3678464E6AE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16702'
+    partnumber: '2'

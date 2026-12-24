@@ -1,0 +1,122 @@
+---
+id: EN6180432015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Function Blocks (FB) for process control and Electronic Device Description
+    Language (EDDL)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: EDDL syntax and semantics'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Function Blocks (FB) for process control and Electronic Device Description
+    Language (EDDL) - Part 3: EDDL syntax and semantics'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:44554,1257871&cs=14C69306B2907AFF1A1DE8CA0FE82EABA
+docidentifier:
+- content: EN 61804-3:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-07-14'
+- type: issued
+  at: '2015-09-18'
+- type: announced
+  at: '2015-10-14'
+- type: published
+  at: '2016-04-14'
+- type: obsoleted
+  at: '2018-07-14'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61804-3:2015 specifies the Electronic Device Description Language (EDDL) technology, which enables the integration of real product details using the tools of the engineering life cycle. It specifies EDDL as a generic language for describing the properties of automation system components. This third edition cancels and replaces the second edition published in 2010. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition: Builtins and their profiles removed and relocated into IEC 61804-5. The following extensions are integrated in the EDDL specification to meet FDI requirements:
+
+    - new contructs BLOB, PLUGIN;
+
+    - component construct for communication server requirements (additional attributes);
+
+    - extension of the class attribute;
+
+    - new attributes PRIVATE, VISIBILITY, WRITE_MODE.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61804-3:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50468&cs=14B904297ACC4AA5BF6C1A3D17DC85DC7
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61804-3:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:68236&cs=10391B35B8C01E5A5D24EF6FF61E9E6AA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61804'
+    partnumber: '3'

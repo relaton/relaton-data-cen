@@ -1,0 +1,119 @@
+---
+id: CENTS176312021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Personal identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Biometric group access control
+  type: title-main
+- language: en
+  script: Latn
+  content: Personal identification - Biometric group access control
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67661,6205&cs=1F9D08C8682B24102146D91E6C893E0DD
+docidentifier:
+- content: CEN/TS 17631:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-05-09'
+- type: issued
+  at: '2021-06-16'
+- type: announced
+  at: '2021-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    This document provides guidance on providing access:
+    — to areas with physical access control, e.g. entertainment facilities, train stations, shops, libraries, banks, or border control,
+    — for small groups of persons, e.g. families with small children or seniors, or other accompanied persons in need of support,
+    — by means of biometric authentication technologies, e.g. facial, fingerprint, or vein recognition,
+    — in the European regulatory context.
+    The document addresses the following aspects, which are specific for biometric and group access:
+    — accessibility and usability,
+    — user guidance including group guidance and interaction control,
+    — privacy including data set content,
+    — presentation attack detection,
+    — applicable biometric technologies,
+    — storage of reference data,
+    — biometric process integration,
+    — specific needs considering biometrics for groups,
+    — biometric performance and error rates, and
+    — group internal linkage.
+    The following aspects which reflect on generic access control issues are out of scope:
+    — IT security,
+    — application specific physical security,
+    — policy definition,
+    — processes not related to biometric authentication, and
+    — specific performance requirements of identification (1:N) and verification (1:1) applications.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:67661&cs=121C66FA5D37D4734F5D01AD92790F99D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17631'

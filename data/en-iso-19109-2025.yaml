@@ -1,0 +1,118 @@
+---
+id: ENISO191092025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: General feature model and rules for application schema (ISO 19109:2025)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - General feature model and rules for application
+    schema (ISO 19109:2025)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:75786,6268&cs=1CC66243F6F3AD2723FB61D8EABBE0AFB
+docidentifier:
+- content: EN ISO 19109:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-06-20'
+- type: issued
+  at: '2025-07-23'
+- type: announced
+  at: '2025-10-31'
+- type: published
+  at: '2026-01-31'
+- type: obsoleted
+  at: '2026-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines the General Feature Model (GFM) as the metamodel for creating application schemas in the context of geo-information modelling. The GFM is explained and implemented as rules for creating and documenting application schemas, including principles for the definition of features.
+    This document is applicable to:
+    —     conceptual modelling of features and their properties from a universe of discourse;
+    —     definition of application schemas;
+    —     general rules for using a conceptual schema language for application schemas;
+    —     rules for application schemas using UML as the conceptual schema language;
+    —     transition from the concepts in the conceptual model to the data types in the application schema;
+    —     integration of standardized schemas from other ISO geographic information standards with the application schema.
+    This document does not apply to:
+    —     choice of one particular conceptual schema language for application schemas;
+    —     definition of any particular application schemas;
+    —     representation of feature types and their properties in a feature catalogue;
+    —     representation of metadata;
+    —     rules for mapping one application schema to another;
+    —     implementation of the application schema in a computer environment;
+    —     computer system and application software design;
+    —     programming.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19109:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:36911&cs=1BADF25DE0BB296A22829B3FD6131C1C4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19109'

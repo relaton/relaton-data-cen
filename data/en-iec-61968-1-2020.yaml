@@ -1,0 +1,215 @@
+---
+id: ENIEC6196812020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application integration at electric utilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: System interfaces for distribution management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Interface architecture and general recommendations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application integration at electric utilities - System interfaces for
+    distribution management - Part 1: Interface architecture and general recommendations'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68142,1258723&cs=10895753BC844AE93C7910A2DA18DA6C5
+docidentifier:
+- content: EN IEC 61968-1:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-06-03'
+- type: issued
+  at: '2020-06-19'
+- type: announced
+  at: '2020-09-03'
+- type: published
+  at: '2021-03-03'
+- type: obsoleted
+  at: '2023-06-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61968-1:2020 is the first in a series that, taken as a whole, defines interfaces for the major elements of an interface architecture for power system management and associated information exchange.
+
+    This document identifies and establishes recommendations for standard interfaces based on an Interface Reference Model (IRM). Subsequent clauses of this document are based on each interface identified in the IRM. This set of standards is limited to the definition of interfaces. They provide for interoperability among different computer systems, platforms, and languages. IEC 61968-100 gives recommendations for methods and technologies to be used to implement functionality conforming to these interfaces.
+
+    As used in IEC 61968, distribution management consists of various distributed application components for the utility to manage electrical distribution networks. These capabilities include monitoring and control of equipment for power delivery, management processes to ensure system reliability, voltage management, demand-side management, outage management, work management, network model management, facilities management, and metering. The IRM is specified in Clause 3. The IRM defines the high-level view of the TC 57 reference architecture and the detailed in the relevant 61968 series, 61970 series or 62325 series. The goal of the IRM is to provide a common relevant context view for TC 57 that covers domains like transmission, distribution, market, generation, consumer, regional reliability operators, and regulators.
+
+    This third edition cancels and replaces the second edition published in 2012. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) update of IRM section, which has been out of date since the 2nd edition;
+
+    b) update to IRM model using ArchiMate modelling language;
+
+    c) addition of missing business functions and business objects;
+
+    d) alignment with newly released documents from the technical committee;
+
+    e) alignment with IEC 61968-100;
+
+    f) update of annexes.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:49776&cs=120EB6A567DE4799147D78165BB5317A6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-100
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61968-100,68142&cs=105C794A3E6E9F0650CA13D7B5F474AB7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61968-11,68142&cs=1FD92C77269E14A2DA3C82B45CF4538E2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-13
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61968-13,68142&cs=17EC172B12E97C77ECC09B01217A99759
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61968-6,68142&cs=1C960100E8EB25A406AEB64AE058AD29D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61968-8,68142&cs=1A509FABABE3BF835E391A0960E9BCC27
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61968-9,68142&cs=1A21F0DE7FFCC2E9B4C9421F282A69E0D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62351-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62351-11,68142&cs=1E715EA48A8A125D82D011B76DBBC7E58
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61968-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61968-3,68142&cs=16B47EF4CAC955693323F2F55CC31F29A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61968-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61968-4,68142&cs=11D13CBDA8A99730C99A0F72F70F55C9E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61968-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61968-5,68142&cs=1C6D7380F1D6D76849A835DE9F91C2931
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: 'IEC/TR 62361-103 '
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTR-SPACE-62361-103-SPACE-,68142&cs=18BBCA51A911489CEA15120F069CF8FEC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61968'
+    partnumber: '1'

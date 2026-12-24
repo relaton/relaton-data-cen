@@ -1,0 +1,136 @@
+---
+id: ENISO5201632023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Energy needs for heating and cooling, internal temperatures and sensible
+    and latent heat loads
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Calculation procedures regarding adaptive building envelope elements
+    (ISO 52016-3:2023)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy performance of buildings - Energy needs for heating and cooling,
+    internal temperatures and sensible and latent heat loads - Part 3: Calculation
+    procedures regarding adaptive building envelope elements (ISO 52016-3:2023)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67613,6072&cs=181E951CCAE934EF49D6CBDD1496B5938
+docidentifier:
+- content: EN ISO 52016-3:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-09-03'
+- type: issued
+  at: '2023-10-04'
+- type: announced
+  at: '2024-01-31'
+- type: published
+  at: '2024-04-30'
+- type: obsoleted
+  at: '2024-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Thermal performance of buildings and building components
+      identifier:
+      - type: number
+        content: '89'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies procedures for the calculation of the energy needs for heating and cooling, internal temperatures and sensible and latent heat loads of a building according to the hourly calculation methodology in ISO 52016-1. Additions or modifications of the calculations are provided in this document if the building envelope contains one or more adaptive building envelope elements (building envelope elements with adaptive components that are either environmentally or actively controlled as a function of specific conditions). The adaptive building envelope element replaces the transparent building element in the calculation according to ISO 52016-1.
+    The three types of adaptive building envelope elements covered in this document are:
+    —     building envelope elements with dynamic solar shading;
+    —     building envelope elements with chromogenic glazing;
+    —     building envelope elements with an actively ventilated cavity.
+    Environmentally activated control is described for building envelope elements with chromogenic glazing, but can also occur for other types of adaptive building envelope elements. In that case the same approach applies as for environmentally activated chromogenic glazing.
+    This document is applicable to the assessment of the energy performance of buildings (EPB) (energy performance labels and certificates), including comparison between buildings and checking conformity with minimum energy performance criteria.
+    It is also applicable to assess the contribution of the adaptive building envelope element to the smart readiness of a building.
+    In addition, this document provides indicators for the impact of the adaptive building envelope element on the performance of the building compared to a reference building envelope element. It is applicable to buildings at the design stage, to new buildings after construction and to existing buildings in the use phase.
+    This document is not applicable to geometrically complex adaptive building envelope elements that can only be modelled as multiple coupled thermal zones.
+    NOTE            The background to the selection of adaptive building envelope elements is given in ISO/TR 52016-4.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15099
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-15099,67613&cs=1A593806DFB4F61C994329864442C45DC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 52000-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-52000-1,67613&cs=15D032EBEA9F9D56997BF7EF09FC37263
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 7345
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-7345,67613&cs=1B4FECADEBCCA6853FFB055931110A47E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '52016'
+    partnumber: '3'

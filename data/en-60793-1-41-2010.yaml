@@ -1,0 +1,134 @@
+---
+id: EN607931412010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical fibres
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-41: Measurement methods and test procedures'
+  type: title-main
+- language: en
+  script: Latn
+  content: Bandwidth
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical fibres - Part 1-41: Measurement methods and test procedures -
+    Bandwidth'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:44156,1258369&cs=15F12F11BD736B0501984D1D4323440B1
+docidentifier:
+- content: EN 60793-1-41:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-10-01'
+- type: issued
+  at: '2010-10-08'
+- type: announced
+  at: '2011-01-01'
+- type: published
+  at: '2011-07-01'
+- type: obsoleted
+  at: '2013-10-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Optical fibres and optical fibre cables
+      identifier:
+      - type: number
+        content: 86A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60793-1-41:2010 describes three methods for determining and measuring
+    the modal bandwidth of multimode optical fibres (see IEC 60793-2-10, IEC 60793-30
+    series and IEC 60793-40 series). The baseband frequency response is directly measured
+    in the frequency domain by determining the fibre response to a sinusoidaly modulated
+    light source. The baseband response can also be measured by observing the broadening
+    of a narrow pulse of light. The calculated response is determined using differential
+    mode delay (DMD) data. The three methods are:  - Method A - Time domain (pulse
+    distortion) measurement  - Method B - Frequency-domain measurement   - Method
+    C - Overfilled launch modal bandwidth calculated from differential mode delay
+    (OMBc).  The main change with respect to the previous edition is the addition
+    of a third method for determining modal bandwidth based on DMD data and to improve
+    measurement procedures for A4 fibres. This standard should be read in conjunction
+    with IEC 60793-1-1 and IEC 60793-1-2, which cover generic specifications.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60793-1-41:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42490&cs=1F6349E58AAD2EAAB2C30D58FD9B611F4
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60793-1-41:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:76132&cs=1C294C7544491714A49917EA5B5A8BA19
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60793-1-49
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60793-1-49,44156&cs=1D21753F6A1EB56F26C6CDFEC6955F9F6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60793'
+    partnumber: '1:41'

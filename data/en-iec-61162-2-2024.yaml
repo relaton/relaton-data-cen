@@ -1,0 +1,141 @@
+---
+id: ENIEC6116222024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital interfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Single talker and multiple listeners, high-speed transmission'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems - Digital
+    interfaces - Part 2: Single talker and multiple listeners, high-speed transmission'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77490,1258049&cs=1910AEECAF09B7126983C026BE971EFA5
+docidentifier:
+- content: EN IEC 61162-2:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-05-09'
+- type: issued
+  at: '2024-05-17'
+- type: announced
+  at: '2024-08-09'
+- type: published
+  at: '2025-02-09'
+- type: obsoleted
+  at: '2027-05-09'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Maritime navigation and radiocommunication equipment and systems
+      identifier:
+      - type: number
+        content: '80'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61162-2:2024 contains the requirements for data communication between
+    maritime electronic instruments, navigation and radiocommunication equipment when
+    interconnected via an appropriate interface. This document is intended to support
+    one-way serial data transmission from a single talker to one or more listeners.
+    This data is in printable ASCII form and can include any information as specified
+    by approved sentences or information coded according to the rules for proprietary
+    sentences. Typical messages can be from 11 to a maximum of 79 characters in length
+    and generally require repetition rates up to once per 20 ms. The electrical definitions
+    in this document are intended to accommodate higher data rates than are specified
+    in IEC 61162-1. Since there is no provision for guaranteed delivery of messages
+    and only limited error-checking capability, it is important this document is used
+    with caution in all safety applications.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61162-2:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42981&cs=1A05AB537EFA06A036E79430899426D71
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60945
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60945,77490&cs=1126A409F3E931D7B6EB981291C58A2E0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61162-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61162-1,77490&cs=122FEA186C1DE676F277899EDB26F6E93
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-T Recommendation X.27/V.11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-T-SPACE-Recommendation-SPACE-X.27%2FV.11,77490&cs=1F84453ECD24AAF41FE4C74C25107DE6D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61162'
+    partnumber: '2'

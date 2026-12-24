@@ -1,0 +1,107 @@
+---
+id: CWA179602022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ModGra
+  type: title-intro
+- language: en
+  script: Latn
+  content: a Graphical representation of physical process models
+  type: title-main
+- language: en
+  script: Latn
+  content: ModGra - a Graphical representation of physical process models
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77117,3146284&cs=1D969DC752F9546D87F72FBE9706B1FD3
+docidentifier:
+- content: CWA 17960:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-11-10'
+- type: issued
+  at: '2022-12-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: ModGra -Graphical representation of physical process models
+      identifier:
+      - type: number
+        content: ModGra
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The planned Workshop establishes a common graphical representation for
+    multi-scale process models. It covers models of physical processes, including
+    control components that capture the model control structure, the model’s logic
+    and the physical process control. \r\nThe simplicity of the graphical language
+    leads to efficient communication, especially for industrial end-users to understand
+    and lower the barrier to utilising multiscale process modelling. It also aims
+    to define a minimal set of basic building blocks that is rich enough to capture
+    the various models on any level of complexity, including the model controls.\r\nThe
+    graphical language ModGra provides systematic documentation of process models
+    limited to capturing the process's temporary behaviour and spatial characteristics.
+    No attempt is made to provide a comprehensive mathematical description. Instead,
+    the mathematical input/output behaviour of the language’s fundamental entities
+    is given only on the top level, as detailed applications are achieved by additional
+    assumptions, which are hard to systematise due to their highly specialised application."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:77117&cs=19262B2C6966FC068F4A6967995173516
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17960'

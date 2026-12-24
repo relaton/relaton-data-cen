@@ -1,0 +1,133 @@
+---
+id: ENIEC60749262018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 26: Electrostatic discharge (ESD) sensitivity testing -- Human body
+    model (HBM)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 26:
+    Electrostatic discharge (ESD) sensitivity testing -- Human body model (HBM)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:64025,3289823&cs=18BF29CEB37109D3BADD95AF3F04F3E66
+docidentifier:
+- content: EN IEC 60749-26:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-02-19'
+- type: issued
+  at: '2018-03-23'
+- type: announced
+  at: '2018-05-19'
+- type: published
+  at: '2018-11-19'
+- type: obsoleted
+  at: '2021-02-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 60749-26:2018 establishes the procedure for testing, evaluating, and
+    classifying components and microcircuits according to their susceptibility (sensitivity)
+    to damage or degradation by exposure to a defined human body model (HBM) electrostatic
+    discharge (ESD).\n\nThe purpose of this document is to establish a test method
+    that will replicate HBM failures and provide reliable, repeatable HBM ESD test
+    results from tester to tester, regardless of component type. Repeatable data will
+    allow accurate classifications and comparisons of HBM ESD sensitivity levels.\n\nESD
+    testing of semiconductor devices is selected from this test method, the machine
+    model (MM) test method (see IEC 60749-27) or other ESD test methods in the IEC 60749
+    series. Unless otherwise specified, this test method is the one selected.\n\nThis
+    fourth edition cancels and replaces the third edition published in 2013. This
+    edition constitutes a technical revision. This standard is based upon ANSI/ESDA/JEDEC
+    JS-001-2014. It is used with permission of the copyright holders, ESD Association
+    and JEDEC Solid state Technology Association.\n\nThis edition includes the following
+    significant technical changes with respect to the previous edition:\n\na)   a
+    new subclause relating to HBM stressing with a low parasitic simulator is added,
+    together with a test to determine if an HBM simulator is a low parasitic simulator;\n\nb)  
+    a new subclause is added for cloned non-supply pins and a new annex is added for
+    testing cloned non-supply pins.\n\n\t\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-26:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52502&cs=18174D72CDE69F011A722540B51772C86
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60749-26:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:80695&cs=16C465D1E5E67225ADCDA381FA74BD410
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60749'
+    partnumber: '26'

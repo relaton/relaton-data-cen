@@ -1,0 +1,139 @@
+---
+id: CENTS1548052013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification card systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: European Citizen Card
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: General Introduction'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Identification card systems - European Citizen Card - Part 5: General
+    Introduction'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:37184,6205&cs=1FCA180FFAEAFC64783ED4CB18959983E
+docidentifier:
+- content: CEN/TS 15480-5:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-02-12'
+- type: issued
+  at: '2013-04-24'
+- type: announced
+  at: '2013-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tScope of CEN/TS 15480-5:2013\r\nThe scope of this Technical Specification
+    is to provide a general description of the standard together with an introduction
+    to each part of the ECC standard.\r\nInformative Annex A maps the relationship
+    between the various parts of the ECC standard and other ISO/IEC standards relating
+    to the card platform.\r\n1.2\tScope of the ECC standard\r\nThe European Citizen
+    Card (ECC) standard addresses the difficulties presented to citizens when attempting
+    to access various public services using a smart card as an access token. The scope
+    of the ECC standard covers card capabilities and structures specified under the
+    following headings:\r\n- Specific definition of minimum features (for example,
+    card surface print structure).\r\n- Definition of optional features that may be
+    required to provide the desired electronic services.\r\n- Specification of discovery
+    mechanisms to allow supported and in-use card capabilities and features to be
+    identified.\r\n- Besides covering the hardware and software of the card, the ECC
+    standard also addresses interfaces to readers and servers through middleware components.\r\nThis
+    simple concept can enable ECC cards to adopt a widely different set of personas,
+    even though a common application may be housed on cards used in different environments
+    and in different ways. Generically, we can consider ECC cards as being classed
+    as one of the following groups, even though the same application may be loaded
+    (alongside others) in each environment. These groupings are:\r\n- eID Verification
+    token;\r\n- Inter-European Union travel document;\r\n- Provider of logical access
+    to e-Government or local administration services or to private sector services
+    by housing personal credentials.\r\nIn order to support the above, it is noted
+    that there will be certain minimum requirements upon any card conforming to the
+    ECC, specifically, the European Citizen Card will be at a minimum a smart card
+    with Identification, Authentication and electronic Signature (IAS) service capabilities.
+    The ECC may act as a bridge between different application requirements of an integrated
+    circuit card and in so doing act to reduce the number of different European specifications
+    and standards required.\r\nThe ECC will be issued under the responsibility of
+    a European National Public Administration in order to provide a token supporting
+    one of the above usage groupings by housing one or more relevant applications.
+    In addition, there is nothing to stop the ECC being used to support private applications
+    and environments which would therefore allow the ECC to be used in a shared public-private
+    application scenario.\r\nIt is apparent that the ECC is intended to offer the
+    card issuer/ service provider with a great deal of flexibility in the services
+    that the ECC provides, the authentication mechanisms supported and the local national
+    specific public policy with an special concern to protect the citizen privacy
+    according to the applicable European legislation."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:37184&cs=1E1F0D7CF2CC68ED5ADCF0435463E3107
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15480'
+    partnumber: '5'

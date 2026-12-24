@@ -1,0 +1,127 @@
+---
+id: EN6254152015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Information Model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 5: Information Model'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:47548,1257871&cs=1A52901B0FD3DF2451E1A618E55CDE8D6
+docidentifier:
+- content: EN 62541-5:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-04-29'
+- type: issued
+  at: '2015-05-29'
+- type: announced
+  at: '2015-07-29'
+- type: published
+  at: '2016-01-29'
+- type: obsoleted
+  at: '2018-04-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 62541-5.2015 defines the Information Model of the OPC Unified Architecture.
+    The Information Model describes standardised Nodes of a Server's AddressSpace.
+    These Nodes are standardised types as well as standardised instances used for
+    diagnostics or as entry points to server-specific Nodes. This second edition cancels
+    and replaces the first edition published in 2011 and constitutes a technical revision.
+    This edition includes the following changes:\n\n- Defined ProgressEventType;\n\n-
+    Defined DataType called BitFieldMaskDataType;\n\n- Delete Property SamplingRateCount
+    in ServerDiagnosticSummaryDataType;\n\n- Added the Property \"EffectiveTransitionTime\"
+    to TransitionVariableType;\n\n- Introduced VariableType OptionSetType;\n\n- Added
+    a new EventType called SystemStatusChangeEventType;\n\n- Added properties to ServerCapabilitiesType.
+    Added an object for operation limits. Added type OperationLimitsType containing
+    that information;\n\n- Added SecureChannelId to AuditActivateSessionEventType;\n\n-
+    Added normative Annex C defining FileType and Methods;\n\n- Added a Method GetMonitoredItems
+    on ServerType;\n\n- Removed the concept of ModelParent. Added meta data for namespaces
+    in ServerType and created types for managing that. Added representations for ModellingRules
+    OptionalPlaceholder and MandatoryPlaceholder;\n\n- Added new types NonTransparentNetworkRedundancyType,
+    NetworkGroupDataType and EndpointUrlListDataType. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-5:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56428&cs=19695276C096A3BA036770DC11DA99C83
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67645&cs=199D5B4CA9FEB389A50487707AD425534
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '5'

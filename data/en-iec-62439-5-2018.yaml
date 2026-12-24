@@ -1,0 +1,128 @@
+---
+id: ENIEC6243952018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: High availability automation networks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Beacon Redundancy Protocol (BRP)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - High availability automation networks
+    - Part 5: Beacon Redundancy Protocol (BRP)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66055,1257871&cs=195ACA5C3A259F0C40B7BE41F254073E0
+docidentifier:
+- content: EN IEC 62439-5:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-05-04'
+- type: issued
+  at: '2018-02-02'
+- type: announced
+  at: '2018-05-02'
+- type: published
+  at: '2018-08-02'
+- type: obsoleted
+  at: '2021-02-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62439-5:2016 is applicable to high-availability automation networks based on the ISO/IEC/IEEE 8802-3 (IEEE 802.3) Ethernet technology. This part of the IEC 62439 series specifies a redundancy protocol that is based on the duplication of the network, the redundancy protocol being executed within the end nodes, as opposed to a redundancy protocol built in the switches. Fast error detection is provided by two beacon nodes, the switchover decision is taken in every node individually. The cross-network connection capability enables singly attached end nodes to be connected on either of the two networks. This second edition cancels and replaces the first edition published in 2010. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - The protocol is now independent of application (Path_Check_Request is sent periodically);
+
+    - Failure_Notify message has been removed;
+
+    - Frame format had been changed;
+
+    - New MAC address had been added.
+
+
+    This publication is to be read in conjunction with IEC 62439-1:2010.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439-5:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:54516&cs=1EF7E2FAB4113A2CF6FE5B1CA48A4A848
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:66055&cs=1BD9BA75C4927A20C1A40EE44AAB17531
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62439'
+    partnumber: '5'

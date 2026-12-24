@@ -1,0 +1,233 @@
+---
+id: EN160622023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: ESafety
+  type: title-main
+- language: en
+  script: Latn
+  content: eCall high level application requirements (HLAP) using GSM/UMTS circuit
+    switched networks
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - ESafety - eCall high level application
+    requirements (HLAP) using GSM/UMTS circuit switched networks
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:71841,6259&cs=142C0D6606DC0760E1D590123014AA41C
+docidentifier:
+- content: EN 16062:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-07-24'
+- type: issued
+  at: '2023-08-09'
+- type: announced
+  at: '2023-11-30'
+- type: published
+  at: '2024-02-29'
+- type: obsoleted
+  at: '2024-02-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    In respect of pan-European eCall (operating requirements defined in EN 16072), this document defines the high-level application protocols, procedures and processes required to provide the eCall service using a TS12 emergency call over a circuit-switched mobile communications network.
+    NOTE 1	The objective of implementing the pan-European in-vehicle emergency call system (eCall) is to automate the notification of a traffic accident, wherever in Europe, with the same technical standards and the same quality of services objectives by using a PLMN (such as ETSI prime medium) which supports the European harmonized 112/E112 emergency number (TS12 ETSI TS 122 003) and to provide a means of manually triggering the notification of an emergency incident.
+    NOTE 2	HLAP requirements for third-party services supporting eCall can be found in EN 16102, and have been developed in conjunction with the development of this work item, and is consistent in respect of the interface to the PSAP. This deliverable makes reference to those provisions but does not duplicate them.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16062:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41810&cs=118E1CB077EA312BBFA179AF681037E56
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15722:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:67105&cs=12AD9D669B6352C0905D3E7B8892B3B24
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16072
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16072,71841&cs=1CF88A3998E87643A5E330E8688AAAFD3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16102
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16102,71841&cs=1170B8F08BCFB71159D02552820FBEFF3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16454
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16454,71841&cs=1CCC520E49F3046182A0B59C652CDC3D3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 122003 V 17.0.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-122003-SPACE-V-SPACE-17.0.0,71841&cs=11C3240D8B463384D9E07721350E7EC84
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 122011 V 17.6.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-122011-SPACE-V-SPACE-17.6.0,71841&cs=11C1A4E8DCF98BBB00FC970321781D56B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 122071 V 17.0.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-122071-SPACE-V-SPACE-17.0.0,71841&cs=1D158806E6C5485B0B92DE9140B650F5E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 122101 V 17.6.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-122101-SPACE-V-SPACE-17.6.0,71841&cs=1620AF93B54C209234805F4177050EF91
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 124008 V 17.9.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-124008-SPACE-V-SPACE-17.9.0,71841&cs=1B84E34AA30EAF3A4E968A0E26F358DA5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 126267 V 17.0.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-126267-SPACE-V-SPACE-17.0.0,71841&cs=1FF599F7DF683CA9ABA1291A415C62B36
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 126268 V 17.0.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-126268-SPACE-V-SPACE-17.0.0,71841&cs=195193589F91724AD7D90253ABEC7F48E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 126269 V 17.0.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-126269-SPACE-V-SPACE-17.0.0,71841&cs=1EC8A4E9AABA2A4197F4D56B20A9AFDA5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 127007 V 17.9.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-127007-SPACE-V-SPACE-17.9.0,71841&cs=1728BFC2E3DBF38C5675318A7A0125355
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-T G.168
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-T-SPACE-G.168,71841&cs=1B9BBF57246524DBFCF498824119A2737
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:71841&cs=171DCB46346AA78731494E6C2CD366073
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: '13.200'
+    text: Accident and disaster control
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16062'

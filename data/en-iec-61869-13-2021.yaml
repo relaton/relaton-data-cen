@@ -1,0 +1,332 @@
+---
+id: ENIEC61869132021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Instrument transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 13: Stand-alone merging unit (SAMU)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Instrument transformers - Part 13: Stand-alone merging unit (SAMU)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63836,1258251&cs=1E9F630FC3C53EDBDF5286FC90286AAD6
+docidentifier:
+- content: EN IEC 61869-13:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-03-10'
+- type: issued
+  at: '2021-07-16'
+- type: announced
+  at: '2021-10-16'
+- type: published
+  at: '2022-01-16'
+- type: obsoleted
+  at: '2024-07-16'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Instrument transformers
+      identifier:
+      - type: number
+        content: '38'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61869-13:2021 is a product standard and covers only additional requirements for stand-alone merging units (SAMUs) used for AC applications having rated frequencies from 15 Hz to 100 Hz. The digital output format specification is not covered by this document; it is standardized in IEC 61869-9 as an application of IEC 61850, which specifies the power utility communication architecture.
+
+    This document covers SAMUs having standardized analogue inputs (for example: 1 A, 5 A, 3,25 V / √3 or 100 V / √3) provided by instrument transformers compliant with relevant product standards (e.g. IEC 61869-2 to IEC 61869-5, IEC 61869-7, IEC 61869-8, IEC 61869-10, IEC 61869-11, IEC 60044-1 to IEC 60044-6, IEC 60185, IEC 60186, IEEE C57.13), and aims to convert them to the digital output compliant with IEC 61869-9. Other input and output types are outside the scope of this document. Appropriate SAMU functionality can be combined with switchgear controller functionality defined in IEC 62271-3 or other IED functionality defined in IEC 60255 (all parts).
+
+    Cyber security requirements are outside the scope of this document and are covered by the IEC 62351 series.
+
+    IEC 61869-13:2021 is to be used in conjunction with IEC 61869-9:2016, Digital interface for instrument transformers, and IEC 61869­6:2016, Additional general requirements for low-power instrument transformers, which, in turn, are based on IEC 61869-1:2007, General requirements.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-55011,63836&cs=19DD9D899A8E0B059D6599E52C6640479
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55032:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59765&cs=10D260272794FE08EBF1A0692E56F50DA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55032:2015/A1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67276&cs=1836DCB713172F4951B51B5B0A0FFC359
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-1:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57980&cs=111E15C52D1966D1AF608FDA455B1E727
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-2:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42921&cs=11931A49D4B156FA02C4E49C451DF9B33
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-30:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43462&cs=175A2EF04945395801CAB0132BBB6042B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-78:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48057&cs=131385A6A101E00B7DFC23B963A628439
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60255-27:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51689&cs=13104282768F182DEA5997BED4DD3B98A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-10:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60305&cs=1F64586829F57D1BB0B37081B6E1BC27D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-13
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-13,63836&cs=1D6DF141965C4A3A5EC830DBD9316BBB3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-16:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59917&cs=12EF69C51D80B0567E0E2156EE7C7A29E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-17:1999
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46336&cs=120F5A9A9BD80AD380B952420527184BD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-17:1999/A1:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46322&cs=1456E54756DED817C938A48CB4CDC3208
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-17:1999/A2:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53444&cs=1901404BD11E4D84923576A6544292AB4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-29:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55651&cs=1895FB1041BCC0E81CFC16740724980FB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50407&cs=1275DDE691939ED35394461DBF3D6BBB3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-4:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56570&cs=105D3F8A4486BA99BBEA2FF9005A950F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56414&cs=13E8D47F318FF390A8668AB8CB5FBF563
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-8:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48510&cs=150A43F858FA2C7DF19E09263613FA550
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-9:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60304&cs=17001D5D3F08B4C19BBCD5B2712CF6D53
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-7-4,63836&cs=17B695AB0D2B791FCA08543D6E250A454
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61869-1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43110&cs=15D87ADA38877630BEDD368B5B68B5960
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61869-2:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48091&cs=17DD95C5BCB5C93F1DE932498BE193952
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61869-6:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:52545&cs=13828815CFB0EE678F117ACB6EB1FCCB7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60664-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64235&cs=1EC6A50D85579A99AAAC104F452B339DB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-11:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67797&cs=1C95D0E7AE9050CC5780A88B4008EFE16
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61869-10:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61859&cs=1E2ECF2FD5DA52BEBD1BEE98ECF51ADF2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61869-11:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62935&cs=122EC4E2EA6224C72FBA01B24750C8A98
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61869-9:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57685&cs=108CE882A5432E156A7A727E4E52ADAFE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61869'
+    partnumber: '13'

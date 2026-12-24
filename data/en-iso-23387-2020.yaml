@@ -1,0 +1,116 @@
+---
+id: ENISO233872020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building information modelling (BIM)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data templates for construction objects used in the life cycle of built
+    assets
+  type: title-main
+- language: en
+  script: Latn
+  content: Concepts and principles (ISO 23387:2020)
+  type: title-part
+- language: en
+  script: Latn
+  content: Building information modelling (BIM) - Data templates for construction
+    objects used in the life cycle of built assets - Concepts and principles (ISO
+    23387:2020)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:64242,1991542&cs=1AA8F816F40A6525FD04A62DCE9DEA6EB
+docidentifier:
+- content: EN ISO 23387:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-06-27'
+- type: issued
+  at: '2020-07-22'
+- type: announced
+  at: '2020-10-31'
+- type: published
+  at: '2021-01-31'
+- type: obsoleted
+  at: '2021-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Information Modelling (BIM)
+      identifier:
+      - type: number
+        content: '442'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document sets out the principles and structure for data templates for construction objects. It is developed to support digital processes using machine-readable formats using a standard data structure to exchange information about any type of construction object, e.g. product, system, assembly, space, building etc., used in the inception, brief, design, production, operation and demolition of facilities.
+    This document provides the specification of a taxonomy model that defines concepts from ISO 12006-3:2007, i.e. objects, collections and relationships between them, to support the information need for the specific purpose of the data template.
+    This document provides an EXPRESS specification with extensions of the EXPRESS-G notation and specification from ISO 12006-3:2007. These extensions have been provided to support market needs developed since the publication of ISO 12006-3 in 2007.
+    This document provides the rules for linking between data templates and IFC classes within a data dictionary based on ISO 12006-3:2007.
+    This document provides the rules for linking between data templates and classification systems within a data dictionary based on ISO 12006-3:2007.
+    The target audience of this document is software developers and not construction industry domain experts appointed to create data templates based on sources describing information needs.
+    It is not in the scope of this document to provide the content of any data templates. The data structure provided is intended to be used for developing specific data templates based on standards developed in ISO/IEC, CEN/CENELEC, national standardization organizations, or other sources describing information needs.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 23387:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:76427&cs=105C2A99717C63AE600D5BD1D24B75B57
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.010.01
+    text: Construction industry in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '23387'

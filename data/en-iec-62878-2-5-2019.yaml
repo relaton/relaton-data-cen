@@ -1,0 +1,104 @@
+---
+id: ENIEC62878252019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Device embedding assembly technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-5: Guidelines'
+  type: title-main
+- language: en
+  script: Latn
+  content: Implementation of a 3D data format for device embedded substrate
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Device embedding assembly technology - Part 2-5: Guidelines - Implementation
+    of a 3D data format for device embedded substrate'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67855,1258109&cs=1358B141BDA3BC6FDA6AE8AD524F09E03
+docidentifier:
+- content: EN IEC 62878-2-5:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-10-21'
+- type: issued
+  at: '2019-11-08'
+- type: announced
+  at: '2020-01-21'
+- type: published
+  at: '2020-07-21'
+- type: obsoleted
+  at: '2022-10-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronics assembly technology
+      identifier:
+      - type: number
+        content: '91'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62878-2-5:2019 specifies requirements based on XML schema that represents a design data format for device embedded substrate, which is a board comprising embedded active and passive devices whose electrical connections are made by means of a via, electroplating, conductive paste or printing of conductive material.
+
+    This data format is to be used for simulation (e.g. stress, thermal, EMC), tooling, manufacturing, assembly, and inspection requirements. Furthermore, the data format is used for transferring information among printed board designers, printed board simulation engineer, manufacturers, and assemblers.
+
+    IEC 62878-2-5:2019 applies to substrates using organic material. It neither applies to the re-distribution layer (RDL) nor to the electronic modules defined as M-type business model in IEC 62421.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  - code: '31.190'
+    text: Electronic component assemblies
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62878'
+    partnumber: '2'

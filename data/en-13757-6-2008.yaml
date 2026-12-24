@@ -1,0 +1,121 @@
+---
+id: EN1375762008
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters and remote reading of meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Local Bus'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters and remote reading of meters - Part 6:
+    Local Bus'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:27984,6275&cs=109DC1653E107127534C1A3A8DC5B0480
+docidentifier:
+- content: EN 13757-6:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-08-16'
+- type: issued
+  at: '2008-10-15'
+- type: announced
+  at: '2009-01-31'
+- type: published
+  at: '2009-04-30'
+- type: obsoleted
+  at: '2009-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication systems for meters
+      identifier:
+      - type: number
+        content: '294'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard specifies the physical layer parameters of a local meter
+    readout system (Local Bus) for the communication with and the readout of a single
+    meter or a small cluster of meters (max. 5) via a single battery powered readout
+    device (master) which can be connected temporarily or stationary for the communication
+    directly to a meter (i.e. local readout) or via a fixed wiring or a small bus
+    (total cable length max. 50 m, i.e. local remote readout).\r\nFor generic descriptions
+    concerning communication systems for meters and remote reading of meters, refer
+    to EN 13757-1."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-6:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41515&cs=1D311C391171352044BD9A44582DD5318
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:27984&cs=1F2B0BBE833BA32E6B4C9F09CA4DF267B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.10
+    text: Physical layer
+  - code: 35.100.20
+    text: Data link layer
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13757'
+    partnumber: '6'

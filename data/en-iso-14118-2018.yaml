@@ -1,0 +1,123 @@
+---
+id: ENISO141182018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Prevention of unexpected start-up (ISO 14118:2017)
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery - Prevention of unexpected start-up (ISO 14118:2017)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:59185,6096&cs=13E9D474D75C921418722774D8B3479AB
+docidentifier:
+- content: EN ISO 14118:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-10-07'
+- type: issued
+  at: '2018-02-07'
+- type: announced
+  at: '2018-05-31'
+- type: published
+  at: '2018-08-31'
+- type: obsoleted
+  at: '2018-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Safety of machinery
+      identifier:
+      - type: number
+        content: '114'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 14118:2017 specifies requirements for designed-in means aimed at preventing unexpected machine start-up (see 3.2) to allow safe human interventions in danger zones (see Annex A).
+    ISO 14118:2017 applies to unexpected start-up from all types of energy source, i.e.:
+    -      power supply, e.g. electrical, hydraulic, pneumatic;
+    -      stored energy due to, e.g. gravity, compressed springs;
+    -      external influences, e.g. from wind.
+    ISO 14118:2017 does not specify performance levels or safety integrity levels for safety-related parts of control systems. While available means to prevent unexpected start-up are identified, this document does not specify the means for the prevention of unexpected machine start-up for specific machines.
+    NOTE       A type-C standard can define the required means for the prevention of harm arising from unexpected start-up. Otherwise, the requirements for a specific machine need to be determined by risk assessment outside the scope of this document.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1037:1995+A1:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:30779&cs=14F30237B0ADB17071D312DC3130BE02F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62061
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-62061,59185&cs=115222AFA58B61DE35F5B8876852FD23A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13849-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-13849-1,59185&cs=12A27BDE361AB23C4373D31CBAF32181C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14118'

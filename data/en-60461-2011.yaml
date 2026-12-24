@@ -1,0 +1,155 @@
+---
+id: EN604612011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Time and control code
+  type: title-main
+- language: en
+  script: Latn
+  content: Time and control code
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:54856,1258737&cs=17BA2EED3FBF70D131F008C7FAF7B5341
+docidentifier:
+- content: EN 60461:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-01-02'
+- type: issued
+  at: '2011-03-18'
+- type: announced
+  at: '2011-04-02'
+- type: published
+  at: '2011-10-02'
+- type: obsoleted
+  at: '2014-01-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60461:2010(E) specifies a digital time and control code for use in
+    television, film, and accompanying audio systems operating at nominal rate of
+    60, 59, 94, 50, 30, 29, 97, 25, 24 and 23,98 frames per second. This International
+    Standard specifies a time address, binary groups, and flag bit structure. In addition,
+    the standard specifies a binary group flag assignment, a linear time code transport,
+    and a vertical interval time code transport. It cancels and replaces the third
+    edition published in 2001, of which it constitutes a technical revision. It includes
+    the following significant change with regard to the previsous edition: The time
+    code for progressive television systems with a frame rate greater than 30 frames
+    per second is added.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60461:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57783&cs=1EB4523239277EFB888DA02DC42A7CAE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-2022,54856&cs=175C713564FAF115DDE81CDFA3BCA557C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-646,54856&cs=1A8A4D0FA34CE97FA395B6C7E22D52434
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-R BT.1700
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-R-SPACE-BT.1700,54856&cs=1C4CA193764F70D7AD5D0E6429E2A933B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: SMPTE 258M
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:SMPTE-SPACE-258M,54856&cs=159F831E9BC32796C5E93938AB3E88993
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: SMPTE 262M
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:SMPTE-SPACE-262M,54856&cs=1B85B01245B84D2C4A323C7A4C1444EE7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: SMPTE 309M
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:SMPTE-SPACE-309M,54856&cs=1A2EDACAB05CE972B2C7B49847B323E42
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  - code: '33.170'
+    text: Television and radio broadcasting
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60461'

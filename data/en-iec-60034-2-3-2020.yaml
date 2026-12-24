@@ -1,0 +1,132 @@
+---
+id: ENIEC60034232020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-3: Specific test methods for determining losses and efficiency
+    of converter-fed AC motors'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 2-3: Specific test methods for determining
+    losses and efficiency of converter-fed AC motors'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63120,1257145&cs=10AA2518C9705F6A4B5CA38BF0F5B393B
+docidentifier:
+- content: EN IEC 60034-2-3:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-04-23'
+- type: issued
+  at: '2020-05-08'
+- type: announced
+  at: '2020-07-23'
+- type: published
+  at: '2021-01-23'
+- type: obsoleted
+  at: '2023-04-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Rotating machinery
+      identifier:
+      - type: number
+        content: '2'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60034-2-3:2020 specifies test methods and an interpolation procedure for determining losses and efficiencies of converter-fed motors within the scope of IEC 60034-1:2017. The motor is then part of a variable frequency power drive system (PDS) as defined in IEC 61800‑9‑2:2017.
+
+    Applying the approach of the comparable converter, the motor efficiency determined by use of this document is applicable for comparison of different motor designs only.
+
+    The document also specifies procedures to determine motor losses at any load point (torque, speed) within the base speed range (constant torque range, constant flux range) based on determination of losses at seven standardized load points. This procedure is applicable to any variable speed AC motor (induction and synchronous) rated according to IEC 60034-1:2017 for operation on a variable frequency and variable voltage power supply.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60034-2-3:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:75143&cs=15478A82AA2AE4E363084BD046D77FFEE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-2-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47115&cs=18258A69D59F2682494664E57F7782B54
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-4:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56172&cs=170ADAE7C5A90231CF71633ACABDC23AC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-9-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60385&cs=18B3A88EDA02A759B7D861449C489ED44
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60034'
+    partnumber: '2'

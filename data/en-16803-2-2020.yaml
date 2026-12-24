@@ -1,0 +1,157 @@
+---
+id: EN1680322020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space
+  type: title-intro
+- language: en
+  script: Latn
+  content: Use of GNSS-based positioning for road Intelligent Transport Systems (ITS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Assessment of basic performances of GNSS-based positioning terminals'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Space - Use of GNSS-based positioning for road Intelligent Transport Systems
+    (ITS) - Part 2: Assessment of basic performances of GNSS-based positioning terminals'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:40532,887985&cs=174B6563B1765BC91CBB79E31A604B1D3
+docidentifier:
+- content: EN 16803-2:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-06-15'
+- type: issued
+  at: '2020-09-23'
+- type: announced
+  at: '2020-12-31'
+- type: published
+  at: '2021-03-31'
+- type: obsoleted
+  at: '2021-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "Like the other ENs of the whole series, this EN deals with the use of
+    GNSS-based positioning terminals (GBPT) in road Intelligent Transport Systems
+    (ITS). GNSS-based positioning means that the system providing position data, more
+    precisely Position, Velocity and Time (PVT) data, comprises at least a GNSS receiver
+    and, potentially, for performance improvement, other additional sensor data or
+    sources of information that can be hybridized with GNSS data.\r\nThis new EN proposes
+    testing procedures, based on the replay of data recorded during field tests, to
+    assess the basic performances of any GBPT for a given use case described by an
+    operational scenario. These tests address the basic performance features Availability,
+    Continuity, Accuracy and Integrity of the PVT information, but also the Time-To-First-Fix
+    (TTFF) performance feature, as they are described in EN 16803-1, considering that
+    there is no particular security attack affecting the SIS during the operation.
+    This EN does not cover the assessment tests of the timing performances other than
+    TTFF, which do not need field data and can preferably be executed in the lab with
+    current instruments.\r\n\"Record and Replay\" (R&R) tests consist in replaying
+    in a laboratory environment GNSS SIS data, and potentially additional sensor data,
+    recorded in specific operational conditions thanks to a specific test vehicle.
+    The dataset comprising GNSS SIS data and potential sensor data resulting from
+    these field tests, together with the corresponding metadata description file,
+    is called a \"test scenario\". A dataset is composed of several data files.\r\nThis
+    EN 16803-3 addresses the \"Replay\" part of the test scenario data set. It does
+    not address the \"Record\" part, although it describes as informative information
+    the whole R&R process. This \"Record\" part will be covered by EN 16803-4 under
+    preparation.\r\nAlthough the EN 16803 series concerns the GNSS-based positioning
+    terminals and not only the GNSS receivers, the present release of this EN addresses
+    only the replay process of GNSS only terminals. The reason is that the process
+    of replaying in the lab additional sensor data, especially when these sensors
+    are capturing the vehicle’s motion, is generally very complex and not mature enough
+    to be standardized today. It would need open standardized interfaces in the GBPT
+    as well as standardized sensor error models and is not ready to be standardized.
+    But, the procedure described in the present EN has been designed to be extended
+    to GBPT hybridizing GNSS and vehicle sensors in the future.\r\nThis EN 16803-3
+    does not address R&R tests when specific radio frequency signals simulating security
+    attacks are added to the SIS. This case is specifically the topic of EN 16803-3.\r\nOnce
+    standardized assessment tests procedures have been established, it is possible
+    to set minimum performance requirements for various intelligent transport applications
+    but it makes sense to separate the assessment tests issue from minimum performance
+    requirements, because the same test procedure may be applicable to many applications,
+    but the minimum performance requirements typically vary from one application to
+    another. So, this EN does not set minimum performance requirements for any application.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16803-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16803-3,40532&cs=1631FED9F7F90E7EF610F7D180DD5A178
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:40532&cs=162DD52CEED488FCBB5C5CD9EFF1E73B8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16803'
+    partnumber: '2'

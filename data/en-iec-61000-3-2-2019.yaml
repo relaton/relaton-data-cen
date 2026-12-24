@@ -1,0 +1,181 @@
+---
+id: ENIEC61000322019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-2: Limits'
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits for harmonic current emissions (equipment input current ≤16 A per
+    phase)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 3-2: Limits - Limits for harmonic
+    current emissions (equipment input current ≤16 A per phase)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63381,1258289&cs=1055B480EB9651F56FBA694022D452543
+docidentifier:
+- content: EN IEC 61000-3-2:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-03-02'
+- type: issued
+  at: '2019-03-01'
+- type: announced
+  at: '2019-06-01'
+- type: published
+  at: '2019-09-01'
+- type: obsoleted
+  at: '2022-03-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    NEW!IEC 61000-3-2:2018 is available as IEC 61000-3-2:2018 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 61000-3-2:2018 deals with the limitation of harmonic currents injected into the public supply system. It specifies limits of harmonic components of the input current which can be produced by equipment tested under specified conditions. It is applicable to electrical and electronic equipment having a rated input current up to and including 16 A per phase, and intended to be connected to public low‑voltage distribution systems. Arc welding equipment which is not professional equipment, with a rated input current up to and including 16 A per phase, is included in this document. Arc welding equipment intended for professional use, as specified in IEC 60974-1, is excluded from this document and can be subject to installation restrictions as indicated in IEC 61000-3-12. The tests according to this document are type tests. For systems with nominal voltages less than but not equal to 220 V (line-to-neutral), the limits have not yet been considered.
+
+    This fifth edition cancels and replaces the fourth edition published in 2014. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a)   an update of the emission limits for lighting equipment with a rated power ≤ 25 W to take into account new types of lighting equipment;
+
+    b)   the addition of a threshold of 5 W under which no emission limits apply to all lighting equipment;
+
+    c)   the modification of the requirements applying to the dimmers when operating non‑incandescent lamps;
+
+    d)   the addition of test conditions for digital load side transmission control devices;
+
+    e)   the removal of the use of reference lamps and reference ballasts for the tests of lighting equipment;
+
+    f)    the simplification and clarification of the terminology used for lighting equipment;
+
+    g)   the classification of professional luminaires for stage lighting and studios under Class A;
+
+    h)   a clarification about the classification of emergency lighting equipment;
+
+    i)    a clarification for lighting equipment including one control module with an active input power ≤ 2 W;
+
+    j)    an update of the test conditions for television receivers;
+
+    k)   an update of the test conditions for induction hobs, taking also into account the other types of cooking appliances;
+
+    l)    for consistency with IEC 61000-3-12, a change of the scope of IEC 61000-3-2 from equipment with an input current ≤ 16 A to equipment with a rated input current ≤ 16 A.
+
+
+
+    Keywords: harmonic currents
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:54706&cs=1F34B46470E195ABBE6BACCE12E29A3A3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60155
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60155,63381&cs=18E1A68867D687C60202EDB793CE0E7CB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60268-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60268-3,63381&cs=1E3015CAD7035DC13100B0FCB70E54877
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-7:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51499&cs=174ED97E1DBA6301082E5E63D55692173
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-7:2002/A1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42372&cs=1D3AC261E144902747EAC6ADA6FAA78BF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-161
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-161,63381&cs=12AB6518D00129040D7DC11B372BB951B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '3'

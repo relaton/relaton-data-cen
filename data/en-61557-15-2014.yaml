@@ -1,0 +1,191 @@
+---
+id: EN61557152014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical safety in low voltage distribution systems up to 1 000 V a.c.
+    and 1 500 V d.c.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment for testing, measuring or monitoring of protective measures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 15: Functional safety requirements for insulation monitoring devices
+    in IT systems and equipment for insulation fault location in IT systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical safety in low voltage distribution systems up to 1 000 V a.c.
+    and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective
+    measures - Part 15: Functional safety requirements for insulation monitoring devices
+    in IT systems and equipment for insulation fault location in IT systems'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55229,1258743&cs=1908B4A1B092CFD12E7DDAE9A676DFE59
+docidentifier:
+- content: EN 61557-15:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-03-19'
+- type: issued
+  at: '2014-05-16'
+- type: announced
+  at: '2014-06-19'
+- type: published
+  at: '2014-12-19'
+- type: obsoleted
+  at: '2017-03-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Measuring equipment for electrical and electromagnetic quantities
+      identifier:
+      - type: number
+        content: 85X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61557-15:2014 specifies requirements related to functional safety and
+    is based on the IEC 61508 standard series for the realization of Insulation Monitoring
+    Devices (IMD) as specified in IEC 61557-8 and for Insulation Fault Location Systems
+    (IFLS) according to IEC 61557-9, according to phase 10 of the IEC 61508-1 lifecycle.
+    These devices provide safety related functions for IT systems. This part of IEC
+    61557 is  - concerned only with functional safety requirements intended to reduce
+    the functional risk during the use of IMDs and IFLSs;  - restricted to risks arising
+    directly from the device itself or from several IMDs or IFLSs working together
+    in a system; and  - intended to define the basic safety functions provided by
+    the devices. This part of IEC 61557 does not  - deal with electrical safety according
+    to IEC 61010-1 and the requirements of IEC 61557-8 and IEC 61557-9;  - cover the
+    hazard and risk analysis of a particular use of the IMD or IFLS;  - identify all
+    the safety functions for the application in which the IMD or IFLS is used; and  -
+    cover the IMD or IFLS manufacturing process. This part of IEC 61557 is to be used
+    in conjunction with Part 8 and Part 9. Functional safety requirements depend on
+    the application and should be considered as part of the overall risk assessment
+    of the specific application. The supplier of IMDs and IFLSs is not responsible
+    for the application. The application designer is responsible for the risk assessment
+    and for specifying the overall functional safety requirements of the complete
+    IT system and he should select the functional safety level (SIL) of the IMD and/or
+    IFLS when their safety function is part of the functional safety assessment in
+    the IT system.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55737&cs=12B62B2904D852B8EEB6321FB83260873
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47376&cs=121CC5F913A852F73F7EB066AAF28BAB6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-3:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54787&cs=1EF8FA2A55C5A81A8A5FDBBE16C542D16
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-4:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55469&cs=1D3E41312977A1DEB9B2B9B8DBDB58671
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-5:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42697&cs=12BEB2CB507F765C14017B47587839C07
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-6:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54485&cs=1D1B5463F037497B11D708691D311954C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61557-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61557-1,55229&cs=1BF62F89A1BDA7C8E76EAFF591931D90C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61557-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61557-8,55229&cs=1BD019A3834C189D91CD43054758EDDDB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 29.080.01
+    text: Electrical insulation in general
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61557'
+    partnumber: '15'

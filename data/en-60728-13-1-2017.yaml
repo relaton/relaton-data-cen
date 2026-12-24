@@ -1,0 +1,131 @@
+---
+id: EN607281312017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 13-1: Bandwidth expansion for broadcast signal over FTTH system'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 13-1: Bandwidth expansion for broadcast signal over FTTH system'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62937,1258287&cs=1B00439E255170DA4E9E9169E12B98EA0
+docidentifier:
+- content: EN 60728-13-1:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-08-31'
+- type: issued
+  at: '2017-11-10'
+- type: announced
+  at: '2017-11-30'
+- type: published
+  at: '2018-05-31'
+- type: obsoleted
+  at: '2020-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cable networks for television signals, sound signals and interactive
+          services
+      identifier:
+      - type: number
+        content: '209'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 60728-13-1:2017(E) is the precise description of an FTTH (fibre to the home) system for expanding broadband broadcast signal transmission from CATV services only, towards CATV plus broadcast satellite (BS) plus communication satellite (CS) services, additionally to other various signals such as data services.
+
+    This second edition cancels and replaces the first edition published in 2012. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition.
+
+    - Transmission frequency was expanded in order to achieve satellite signal for 4 K video service. The transmission frequency over FTTH would be 3 300 MHz.
+
+    - High signal modulation case like 16 APSK and 32 APSK was added in order to correspond to transmission for 4 K video service.
+
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-13-1:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43609&cs=1CE6099FB6C34BFC7E4A65EFAAF695F01
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-13-1:2012/AC:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46411&cs=129CE366B0375A1669E28227535C0ABF4
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60728-113:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:73504&cs=1006BB79C2BC9CB99C23FC5F940F0ED80
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  - code: 33.180.01
+    text: Fibre optic systems in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60728'
+    partnumber: '13:1'

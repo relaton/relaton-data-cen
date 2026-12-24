@@ -1,0 +1,135 @@
+---
+id: ENISOIEEE11073104192023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Personal health device communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10419: Device specialization -- Insulin pump (ISO/IEEE 11073-10419:2019)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Personal health device communication - Part 10419:
+    Device specialization -- Insulin pump (ISO/IEEE 11073-10419:2019)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77249,6232&cs=118D40CF91D3F9D18C525D2FE5A4A37AA
+docidentifier:
+- content: EN ISO/IEEE 11073-10419:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-08-24'
+- type: issued
+  at: '2023-08-30'
+- type: announced
+  at: '2023-11-30'
+- type: published
+  at: '2024-02-29'
+- type: obsoleted
+  at: '2024-02-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard establishes a normative definition of communication between
+    personal telehealth insulin pump devices (agents) and managers (e.g., cell phones,
+    personal computers, personal health appliances, set top boxes) in a manner that
+    enables plug-and-play interoperability. It leverages work done in other ISO/IEEE
+    11073 standards including existing terminology, information profiles, application
+    profile standards, and transport standards. It specifies the use of specific term
+    codes, formats, and behaviors in telehealth environments, restricting optionality
+    in base frameworks in favor of interoperability. This standard defines a common
+    core functionality of personal telehealth insulin pump devices. \nIn the context
+    of personal health devices (PHDs), an insulin pump is a medical device used for
+    the administration of insulin in the treatment of diabetes mellitus, also known
+    as continuous subcutaneous insulin infusion (CSII) therapy. \nThis standard provides
+    the data modeling according to ISO/IEEE 11073-20601 and does not specify the measurement
+    method."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11073-10419:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61192&cs=166435AF26219D3740827A6964DC67A0E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO/IEEE 11073-10419
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:83974&cs=14F37B790560CC6B0E1D205D444D89FA1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:77249&cs=19D34EE6C4BF7D824FE6633380624DCDD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11073'
+    partnumber: '10419'

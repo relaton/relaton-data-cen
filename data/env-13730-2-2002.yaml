@@ -1,0 +1,117 @@
+---
+id: ENV1373022002
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Healthcare Informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Blood transfusion related messages
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Production related messages (BTR-PROD)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Healthcare Informatics - Blood transfusion related messages - Part 2:
+    Production related messages (BTR-PROD)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12602,6232&cs=1A9AA1965B203427E6687C32FE78ED8DB
+docidentifier:
+- content: ENV 13730-2:2002
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2001-10-18'
+- type: issued
+  at: '2002-09-18'
+- type: announced
+  at: '2002-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "Transfusion of blood [3.10]  and blood components[3.12] to subjects of
+    care[3.56] is a medical activity that is subject to many legal regulations and
+    constraints. Many problems may be encountered during treatment due to immunological
+    conditions, transmitted diseases, sustainability and other difficulties. Mistakes
+    and failures may have serious or even fatal consequences. Minimising human activity
+    through the increased use of data processing and automated messaging will introduce
+    an additional safety mechanism.\r\n\r\nThis prENV specifies general messages[3.43]
+    for electronic information interchange between computer systems used by healthcare
+    [3.34] parties [3.38] in the blood transfusion [3.18] domain. The content and
+    structure of the messages specified in this prENV have been developed with the
+    aim of optimising the safety of Blood transfusion activity and to facilitate compliance
+    monitoring and secure audit trails [3.4].\r\n\r\nThis prENV is applicable to Blood
+    transfusion related messages including those for:\r\n- the collection of blood/blood
+    components[3.25] from donor\r\n- manufacturing [3.47]and processing[3.52] of blood
+    components\r\n- classification [3.19]of Blood donations\r\n- dispensing [3.28]of
+    \ blood components (to be transfused) to the recipient\r\n\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12602&cs=16E14138D34E30175290D33C547DC855C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13730'
+    partnumber: '2'

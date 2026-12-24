@@ -1,0 +1,173 @@
+---
+id: EN504022017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical apparatus for the detection and measurement of combustible or
+    toxic gases or vapours or of oxygen
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements on the functional safety of gas detection systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical apparatus for the detection and measurement of combustible or
+    toxic gases or vapours or of oxygen - Requirements on the functional safety of
+    gas detection systems
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58549,1257157&cs=16D7527B40BD3DEA2F4F0A870633280D9
+docidentifier:
+- content: EN 50402:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-02-04'
+- type: issued
+  at: '2017-03-17'
+- type: announced
+  at: '2017-08-04'
+- type: published
+  at: '2018-02-04'
+- type: obsoleted
+  at: '2020-02-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical apparatus for potentially explosive atmospheres
+      identifier:
+      - type: number
+        content: '31'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard is applicable to apparatus and systems for the
+    detection and measurement of flammable or toxic gases or vapours or oxygen. \r\nThis
+    European Standard is a product standard which is based on EN 61508 (all parts)
+    and for gas detection systems covers both low and high demand mode at SIL capabilities
+    of 1, 2 or 3 only. Gas detection apparatus and gas detection systems are developed
+    as generic products. This standard covers part of the phase 10 “realisation” of
+    the overall safety lifecycle defined in Figure 2 of EN 61508-1:2010. Configuration
+    and integration into specific applications is not covered by this standard. \r\nIn
+    the event of conflict between the requirements of this standard and those of EN
+    61508, EN 50402 will take precedence.\r\nNOTE 1\tApplications requiring a SIL
+    capability of 4 for a gas detection system are not practicable.\r\nNOTE 2\tThis
+    European Standard is dedicated mainly to fixed apparatus. For portable gas detectors
+    claiming a SIL higher than 1, this European Standard may be applied.\r\nThis European
+    Standard supplements the requirements of the European Standards for electrical
+    apparatus for the detection and measurement of flammable gases, vapours (e.g.
+    EN 60079-29-1 or EN 60079-29-4), toxic gases (e.g. EN 45544) or oxygen (e.g. EN
+    50104).\r\nNOTE 3\tThese European Standards are called in the text \"metrological
+    standards\".\r\nThe examples above show the state of the standardisation for industrial
+    applications at the time of publishing this European Standard. There may be other
+    metrological standards covering other application fields, for which this European
+    Standard is also applicable.\r\nEN 50271 specifies minimum requirements for apparatus
+    using software and/or digital components. It also defines additional optional
+    requirements for compliance with SIL 1 in low demand mode operation. EN 50402
+    includes all requirements of EN 50271.\r\nEN 50402 is also dedicated to apparatus
+    and gas detection systems and/or components and should be used instead of EN 50271
+    in the following cases:\r\n-\tAt SIL 1 when the system contains components not
+    covered by EN 50271;\r\n-\tAt SIL 2 and SIL 3;\r\n-\tAt all SILs when non-digital
+    based apparatus is used.\r\nApplying the above-mentioned metrological standards
+    will ensure the measuring performance is adequate in normal operation of a gas
+    detection system. Additionally the requirements of this European Standard address
+    the functional safety of gas detection systems and encompass criteria for reliability,
+    fault tolerance and avoidance of systematic failures. The avoidance and control
+    of systematic failures will be covered by the requirements for the development
+    processes and techniques and diagnostic measures chosen in the design. This European
+    Standard will lead to the characterisation of the gas detection system by a SIL-capability
+    and related hardware failure rate representing a hierarchical order of safety
+    levels. This will allow the user to incorporate the gas detection system into
+    an overall safety system according to the safety integrity levels of EN 61508
+    (all parts). \r\nThis European Standard is applicable for gas detection systems,
+    which may consist of the following functional units:\r\n-\tgas-sampling;\r\n-\tsensor;\r\n-\tsignal
+    transmission;\r\n-\tinput to control unit;\r\n-\tsignal processing in control
+    unit;\r\n-\toutput from control unit.\r\nThis European Standard does not specify
+    requirements for the installation and maintenance of gas detection systems. It
+    also does not specify the physical positioning of measuring points / locations.\r\nThis
+    European Standard does not specify which SIL-capability is sufficient for which
+    application.\r\nNOTE 4\tThe SIL-capability required for an application will be
+    specified by the user (see Clause 9 and Annex A )."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50402:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45771&cs=1F7D9BD68315400A3CCE67D33CFD49C38
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50402:2005/A1:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47223&cs=1CCD0B693E13D8DC4424C17C8FBA649D9
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50402:2005/corrigendum Jan. 2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42486&cs=120C8E895FF8ECF45A8D59B5CBBFAD941
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:58549&cs=186FB966934A46F89895D7917BD9470E0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50402'

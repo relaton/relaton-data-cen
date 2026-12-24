@@ -1,0 +1,120 @@
+---
+id: prEN9247
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Programme management
+  type: title-main
+- language: en
+  script: Latn
+  content: Verification and validation of numerical models and simulations
+  type: title-part
+- language: en
+  script: Latn
+  content: Aerospace series - Programme management - Verification and validation of
+    numerical models and simulations
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:81105,6378&cs=1F25A65159BB4429812AB7D3BA1F8B8AC
+docidentifier:
+- content: prEN 9247
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document provides an inventory of best practices, shared by actors
+    from the aerospace and defence sector, concerning the verification and validation
+    (V&V) of numerical simulations and models, in order to ensure the credibility
+    of the outputs obtained in a logic of faster development of decision-making support,
+    of reducing the number of physical tests, of shortening development times, of
+    facilitating numerical qualification and certification, etc. These are all the
+    major challenges concerning simulation.\r\nThe approach applies to models based
+    on physical equations.\r\nEXAMPLE\tMechanics, acoustics, electrical, electromagnetism,
+    thermal physics for electronics, fluid dynamics, multibody dynamics, multiphysics,
+    optical, signal integrity and power integrity.\r\nThe objective is to determine
+    recommendations depending on the challenges of the simulation, in order to adapt
+    the procedures to be applied to ensure the credibility of the simulation. The
+    items being considered are:\r\n-\tcriticality of the product and the simulation;\r\n-\tcomplexity
+    of the phenomenon or the product;\r\n-\tcapability, fidelity and maturity of the
+    model;\r\n-\tproduct lifecycle;\r\n-\tskills;\r\n-\tverification and validation
+    approach, with uncertainties quantification;\r\n-\tetc.\r\nThis document is organized
+    as follows:\r\n-\tterms and definitions;\r\n-\tgeneral principles and concepts
+    of simulation V&V:\r\no\tthe document’s objectives and added value;\r\no\tstate
+    of the art;\r\no\tdifferent uses of simulation depending on the maturity (approximation
+    level) of the model and product lifecycle, linked to the expected fidelity of
+    the model and the simulation outputs;\r\no\tpresentation of the different types
+    of models and impacts on criteria and quantities of interest, as well as on requirements;\r\n-\trecommended
+    V&V process and activities (linked to the degree of maturity);\r\n-\tan example
+    of a simulation plan template;\r\n-\texamples for a clearer understanding.\r\nThe
+    aim of this document is to complete and reference the information available in
+    the literature. This document takes a generic approach so that it is applicable
+    by most organizations and for different types and domains of simulation.\r\nThis
+    document addresses simulation specialists, simulation team managers and other
+    stakeholders involved in the simulation process or decision-making support.\r\nThis
+    document provides recommendations for each criticality level, linked also to the
+    level of confidence in the simulation, at each stage of the simulation process.\r\nModelling
+    and simulation have long been part of product qualification and certification,
+    and the recommendations laid down in this document do not aim to replace the many
+    qualification, certification and analysis processes already proven and established.
+    The practices recommended in this document were specifically developed in response
+    to potential future applications of modelling and simulation which could, in some
+    cases, give it a more prominent role in qualification and certification, thereby
+    reducing programme costs and development times.\r\n"
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '9247'

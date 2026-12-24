@@ -1,0 +1,108 @@
+---
+id: EN61300391997
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic test and measurement procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-9: Examinations and measurements -- Far-end crosstalk'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Basic test
+    and measurement procedures - Part 3-9: Examinations and measurements -- Far-end
+    crosstalk'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42438,1258371&cs=1838E8689B803DF39C2333B89B4BB1EC4
+docidentifier:
+- content: EN 61300-3-9:1997
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1997-03-11'
+- type: issued
+  at: '1997-04-25'
+- type: announced
+  at: '1997-06-01'
+- type: published
+  at: '1997-12-01'
+- type: obsoleted
+  at: '1997-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic interconnect, passive and connectorised components
+      identifier:
+      - type: number
+        content: 86BXA
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61300-3-9:1997 describes the procedure to measure the far-end crosstalk
+    of light between channels of a multiport MxN or 1xN fibre optic passive components
+    (switch, WDM or, in particular cases, fan-out). The far-end crosstalk is defined
+    as the ratio of the optical power that goes out from a given output port to an
+    optical power that goes out from another output port, nominally isolated from
+    the previous one. For WDMs the signal travelling in the two output paths have
+    different wavelengths and the far-end crosstalk corresponds to the ratio of the
+    optical power, at a given wavelength, that goes out from the corresponding output
+    port to an optical power, at the same wavelength, that goes out from another output
+    port, nominally isolated from the previous one at that wavelength. For WDM components
+    the term isolation is more commonly used than far-end crosstalk.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61300'
+    partnumber: '3:9'

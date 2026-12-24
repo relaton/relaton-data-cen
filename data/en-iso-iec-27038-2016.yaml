@@ -1,0 +1,107 @@
+---
+id: ENISOIEC270382016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for digital redaction (ISO/IEC 27038:2014)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Specification for digital
+    redaction (ISO/IEC 27038:2014)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:61346,2307986&cs=1E0AA34E1736DF8C045F557046C1F7C9E
+docidentifier:
+- content: EN ISO/IEC 27038:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-06-19'
+- type: issued
+  at: '2016-08-24'
+- type: announced
+  at: '2016-11-30'
+- type: published
+  at: '2017-02-28'
+- type: obsoleted
+  at: '2017-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO/IEC 27038:2014 specifies characteristics of techniques for performing digital redaction on digital documents. It also specifies requirements for software redaction tools and methods of testing that digital redaction has been securely completed.
+    ISO/IEC 27038:2014 does not include the redaction of information from databases.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:61346&cs=1BDB3082F845466A403B1302791F23351
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '27038'

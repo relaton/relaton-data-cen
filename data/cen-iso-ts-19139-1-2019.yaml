@@ -1,0 +1,152 @@
+---
+id: CENISOTS1913912019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: XML schema implementation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Encoding rules (ISO/TS 19139-1:2019)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - XML schema implementation - Part 1: Encoding
+    rules (ISO/TS 19139-1:2019)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:58606,6268&cs=11ACE668F051BDCC8145228CA8EC5FA35
+docidentifier:
+- content: CEN ISO/TS 19139-1:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-02-22'
+- type: issued
+  at: '2019-03-27'
+- type: announced
+  at: '2019-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines XML based encoding rules for conceptual schemas specifying types that describe geographic resources. The encoding rules support the UML profile as used in the UML models commonly used in the standards developed by ISO/TC 211. The encoding rules use XML schema for the output data structure schema.
+    The encoding rules described in this document are not applicable for encoding UML application schema for geographic features (see ISO 19136 for those rules).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 19139:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:31078&cs=1379B922F9391C03446E43A7796A92958
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19118
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19118,58606&cs=177A13296DFDACDC6C94E18FB29A8DAE4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C Namespaces
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-Namespaces,58606&cs=1188F24E926BEC2F9A609F6A7C0E50A04
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C XML 1.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-XML-SPACE-1.0,58606&cs=1A5D7011ED1908A6E70537A03F699E4EE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C XML Schema Part 1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-XML-SPACE-Schema-SPACE-Part-SPACE-1,58606&cs=10D6B94DFC6724CE003AF169E9B276989
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C XML Schema Part 2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-XML-SPACE-Schema-SPACE-Part-SPACE-2,58606&cs=17418FB7D123E073AC5DFB4EA6F0C42FC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C Xlink
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-Xlink,58606&cs=1EF253E51BBBC3728A996F7D5881F55FC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19139'
+    partnumber: '1'

@@ -1,0 +1,118 @@
+---
+id: CENTR1693192024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic invoicing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: VAT reporting and gap analysis with current e-invoicing standardization
+    deliverables'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic invoicing - Part 9: VAT reporting and gap analysis with current
+    e-invoicing standardization deliverables'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:79760,1883209&cs=192BEB43D65BF2D764AC84601D483D546
+docidentifier:
+- content: CEN/TR 16931-9:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-11-11'
+- type: issued
+  at: '2024-11-20'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronic Invoicing
+      identifier:
+      - type: number
+        content: '434'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The European Commission will in its project “VAT in the digital age” mandate
+    that VAT reporting on intra-EU transactions is performed in near real time and
+    based on EN 16931. This document defines the impact of this legislation on the
+    various deliverables of CEN/TC 434, with a focus on the subset to be sent to tax
+    authorities and how EN 16931-1 will need to be changed.\nNOTE 1\tThe ViDA proposal
+    only applies to EU member states.\nThis document does not define the subset of
+    the electronic invoice to be sent to the authorities. \nNOTE 2\tThe definition
+    of that subset is a task of the European Commission. As the subset message is
+    not an invoice, but a VAT report, it is not regarded as a Core Invoice Usage Specification
+    (CIUS). The subset therefore needs not to obey the rules for developing a CIUS.
+    For example, not all mandatory elements in the invoice need to be part of the
+    subset.\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TR 16931-9:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:82145&cs=18AA883EED729C322110BCB0C79F9FA9D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:79760&cs=1D477A95C274BF3D13E18CEFD7C22EE30
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16931'
+    partnumber: '9'

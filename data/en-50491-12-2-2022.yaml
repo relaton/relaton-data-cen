@@ -1,0 +1,118 @@
+---
+id: EN504911222022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General requirements for Home and Building Electronic Systems (HBES) and
+    Building Automation and Control Systems (BACS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 12-2: Smart grid'
+  type: title-main
+- language: en
+  script: Latn
+  content: Application specification -- Interface and framework for customer -- Interface
+    between the Home / Building CEM and Resource manager(s) -- Data model and messaging
+  type: title-part
+- language: en
+  script: Latn
+  content: 'General requirements for Home and Building Electronic Systems (HBES) and
+    Building Automation and Control Systems (BACS) - Part 12-2: Smart grid - Application
+    specification -- Interface and framework for customer -- Interface between the
+    Home / Building CEM and Resource manager(s) -- Data model and messaging'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69013,1258281&cs=16929BB5AB60501178FB469601980C1B9
+docidentifier:
+- content: EN 50491-12-2:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-02-17'
+- type: issued
+  at: '2022-04-15'
+- type: announced
+  at: '2022-10-17'
+- type: published
+  at: '2023-02-17'
+- type: obsoleted
+  at: '2025-02-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Home and Building Electronic Systems (HBES)
+      identifier:
+      - type: number
+        content: '205'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the fundamental aspects of semantic interoperability
+    for the S2 interface and the related data exchange between a CEM and the Resource
+    Managers within the premises. It provides a technology independent set of data
+    models and interaction patterns in order to enable applications for Energy Management
+    within the premises. This document does not include:\r\n—\tmappings to concrete
+    data representations (XML, JSON and similar);\r\n—\tmappings to application protocols
+    for the message passing;\r\n—\tsecurity related aspects."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:69013&cs=180904C2C940687E1F167147609DE4B35
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50491'
+    partnumber: '12:2'

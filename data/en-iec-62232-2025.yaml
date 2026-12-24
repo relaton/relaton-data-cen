@@ -1,0 +1,217 @@
+---
+id: ENIEC622322025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of RF field strength, power density and SAR in the vicinity
+    of base stations for the purpose of evaluating human exposure
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of RF field strength, power density and SAR in the vicinity
+    of base stations for the purpose of evaluating human exposure
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:78778,1258483&cs=16726E081CB606EE141278ED5A92F085B
+docidentifier:
+- content: EN IEC 62232:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-06-03'
+- type: issued
+  at: '2025-06-13'
+- type: announced
+  at: '2025-12-31'
+- type: published
+  at: '2026-06-30'
+- type: obsoleted
+  at: '2028-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic fields in the human environment
+      identifier:
+      - type: number
+        content: 106X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62232:2025 provides methods for the determination of RF field strength, power density and specific absorption rate (SAR) in the vicinity of base stations (BS) for the purpose of evaluating human exposure.
+
+    This document:
+
+    a) considers intentionally radiating BS which transmit on one or more antennas using one or more frequencies in the range 110 MHz to 300 GHz;
+
+    b) considers the impact of ambient sources on RF exposure at least in the 100 kHz to 300 GHz frequency range;
+
+    c) specifies the methods to be used for RF exposure evaluation for compliance assessment applications, namely:
+
+    1) product compliance – determination of compliance boundary information for a BS product before it is placed on the market;
+
+    2) product installation compliance – determination of the total RF exposure levels in accessible areas from a BS product and other relevant sources before the product is put into operation;
+
+    3) in-situ RF exposure assessment – measurement of in-situ RF exposure levels in the vicinity of a BS installation after the product has been taken into operation;
+
+    d) specifies how to perform RF exposure assessment based on the actual maximum approach;
+
+    e) describes several RF field strength, power density, and SAR measurement and computation methodologies with guidance on their applicability to address both the in-situ evaluation of installed BS and laboratory-based evaluations;
+
+    f) describes how surveyors establish their specific evaluation procedures appropriate for their evaluation purpose;
+
+    g) provides guidance on how to report, interpret and compare results from different evaluation methodologies and, where the evaluation purpose requires it, determine a justified decision against a limit value;
+
+    h) provides methods for the RF exposure assessment of BS using time-varying beam-steering technologies such as new radio (NR) BS using massive multiple input multiple output (MIMO).
+
+    NOTE 1 Practical implementation case studies are provided as examples in the companion Technical Report IEC TR 62669 [5].
+
+    NOTE 2 Although the current BS product types have been specified to operate up to 200 GHz (see, for example, [6] and [7]), the upper frequency of 300 GHz is consistent with applicable exposure limits.
+
+    NOTE 3 The lower frequency considered for ambient sources, 100 kHz, is derived from ICNIRP-1998 [2] and ICNIRP-2020 [1]. However, some applicable exposure guidelines require ambient fields to be evaluated as low as 3 kHz, e.g. Safety Code 6 [4] and IEEE Std C95.1-2019 [3].
+
+    NOTE 4 Specification of appropriate RF exposure mitigation measures such as signage, access control, and training are beyond the scope of this document. It is possible to refer to the applicable regulations or recommended practices on these topics.
+
+    NOTE 5 While this document is based on the current international consensus about the best engineering practice for assessing the compliance of RF exposure with the applicable exposure limits, it is possible that national regulatory agencies specify different requirements. The entity conducting an RF exposure assessment needs to be aware of the applicable regulations.
+
+    This fourth edition cancels and replaces the third edition published in 2022. It includes corrections of obvious errors and text improvements on the third edition in order to bring more clarity in the description of the assessment methods and avoid misinterpretations. This edition has the same technical content as the third edition.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62232:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:71142&cs=1E4541ED09236C875A274D0F98AF61BCC
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62232
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:82313&cs=181D0FDB6BF52C7D9098856848B96817E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62479
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62479,78778&cs=164AFD8D98C7C90E185F1F7F1A423E9EE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62209-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62209-3,78778&cs=1C3E72241E1E45F3788C6184B3B123885
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62311
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62311,78778&cs=15C01BDAE753EF447E2BEC88A81F4E846
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC/IEEE 62209-1528
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC%2FIEEE-SPACE-62209-1528,78778&cs=1ACE4C3A8826E8BED40B2E525EE82A64A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC/IEEE 63195-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC%2FIEEE-SPACE-63195-1,78778&cs=14C651307F655416791E2321E0E188E1A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC/IEEE 63195-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC%2FIEEE-SPACE-63195-2,78778&cs=1E3BB38DEADEBB45EE3976EE3DFD1EE97
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN 62704-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FprEN-SPACE-62704-2,78778&cs=1C8F0621F29603403387C798584FF3169
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/IEEE 62704-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FIEEE-SPACE-62704-1,78778&cs=14773014C9B901BCB69BCA252E5F5C868
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 62704-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:prEN-SPACE-62704-3,78778&cs=194EEE8E147D589E2B5D736333CED24D8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62232'

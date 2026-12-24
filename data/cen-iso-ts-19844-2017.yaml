@@ -1,0 +1,193 @@
+---
+id: CENISOTS198442017
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Identification of medicinal products
+  type: title-main
+- language: en
+  script: Latn
+  content: Implementation guidelines for data elements and structures for the unique
+    identification and exchange of regulated information on substances (ISO/TS 19844:2016)
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Identification of medicinal products - Implementation
+    guidelines for data elements and structures for the unique identification and
+    exchange of regulated information on substances (ISO/TS 19844:2016)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:61975,6232&cs=1CAAE3CDA17742DE7EEACCBA27FA33C5B
+docidentifier:
+- content: CEN ISO/TS 19844:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-07-26'
+- type: issued
+  at: '2017-08-30'
+- type: announced
+  at: '2017-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO/TS 19844:2016 is used in the implementation of ISO 11238. This document
+    defines substances based on their scientific identity (i.e. what they are) rather
+    than on their use or method of production.\nISO 11238 provides the conceptual
+    framework for defining Substances and Specified Substances and for assigning unique
+    identifiers in the context of the ISO IDMP standards. ISO 11238 describes general
+    concepts for defining and distinguishing substances and a high level model for
+    the structuring of information for substances. This document provides detailed
+    explanations of each type or grouping of substance information, an element-by-element
+    description for implementation of ISO 11238, and examples for a variety of Substances
+    and Specified Substances. \nThis second edition of the document addresses substances,
+    Groups 1 to 3 of the Specified Substances as defined in ISO 11238 and Annexes
+    A, B, C, D, E, F, G and H. It is anticipated that Specified Substances Group 4,
+    as defined in ISO 11238, will be addressed in a subsequent edition of this document.
+    Some information that would typically fall under Specified Substances Group 4
+    may be covered in the Annexes of this document. This information, although not
+    defining of either a Substance or a Specified Substance Group 1, may be essential
+    to distinguishing substances. This document addresses the following:\n·         Data
+    elements necessary for defining Substances and Specified Substances Groups 1 to
+    3; \n·         The logical use of data elements as defined in ISO 11238;\n·         Substances
+    and Specified Substances Groups 1 to 3 business rules for \n-  determining necessary
+    data elements,\n-  distinguishing and defining materials according to ISO 11238,\n-
+    \ triggering the assignment of identifiers.\nISO/TS 19844:2016 does not address
+    the following:\n·         Business processes for data management;\n·         Implementation
+    of a specific data information system (e.g. a relational database schema);\n·
+    \        Normative messaging standards for substances;\n·         The maintenance
+    of controlled vocabularies;\n·         The specific global identifier system that
+    should be used;\n·         Nomenclature standards for substances."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 19844:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:59944&cs=1B9F91906D36FB7CD9D595B8708FA19F2
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN ISO/TS 19844-3 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:82441&cs=11BCD8C3F77E698F29BCC12F7207F176E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN ISO/TS 19844-2 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:80250&cs=12A02419973A4F445B220ECCD046E3753
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN ISO/TS 19844 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:68577&cs=1A07DC1476AD9D559D63CFD5976CF6654
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN ISO/TS 19844 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:72982&cs=1C864EAFB43C0246245643E289413231E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprCEN ISO/TS 19844-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:80249&cs=15A7018984F19D38ACE24D5F1124A6D58
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11238
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11238,61975&cs=12DB785C24725F44BF0F98047BD3800DF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8601,61975&cs=13D2E163A8256A2BE0E6C62E0481B8F0E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:61975&cs=1C9FBA7F65ECA17AD5C390D707B56D3B2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19844'

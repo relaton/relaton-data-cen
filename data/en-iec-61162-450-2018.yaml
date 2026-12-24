@@ -1,0 +1,277 @@
+---
+id: ENIEC611624502018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital interfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 450: Multiple talkers and multiple listeners -- Ethernet interconnection'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems - Digital
+    interfaces - Part 450: Multiple talkers and multiple listeners -- Ethernet interconnection'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63185,1258049&cs=14EDC6B69FA1E9B352D18C0D46DBD53EB
+docidentifier:
+- content: EN IEC 61162-450:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-06-08'
+- type: issued
+  at: '2018-08-17'
+- type: announced
+  at: '2018-09-08'
+- type: published
+  at: '2019-03-08'
+- type: obsoleted
+  at: '2021-06-08'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Maritime navigation and radiocommunication equipment and systems
+      identifier:
+      - type: number
+        content: '80'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    NEW!IEC 61162-450:2018 is available as IEC 61162-450:2018 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 61162-450:2018 specifies interface requirements and methods of test for high speed communication between shipboard navigation and radiocommunication equipment as well as between such systems and other ship systems that need to communicate with navigation and radio-communication equipment. This document is based on the application of an appropriate suite of existing international standards to provide a framework for implementing data transfer between devices on a shipboard Ethernet network. This document specifies an Ethernet based bus type network where any listener can receive messages from any sender with the following properties.
+
+    - This document includes provisions for multicast distribution of information formatted according to IEC 61162-1, for example position fixes and other measurements, as well as provisions for transmission of general data blocks (binary file), for example between radar and VDR, and also includes provisions for multicast distribution of information formatted according to IEC 61162-3, for example position fixes and other measurements.
+
+    - This document is limited to protocols for equipment (network nodes) connected to a single Ethernet network consisting only of OSI level one or two devices and cables (Network infrastructure).
+
+    - This document provides requirements only for equipment interfaces. By specifying protocols for transmission of IEC 61162-1 sentences, IEC 61162-3 PGN messages and general binary file data, these requirements will guarantee interoperability between equipment implementing this document as well as a certain level of safe behaviour of the equipment itself.
+
+    - This document permits equipment using other protocols than those specified in this document to share a network infrastructure, provided that it is supplied with interfaces which satisfy the requirements described for ONF.
+
+    - This document includes provisions for filtering of the network traffic in order to limit the amount of traffic to manageable level for each individual equipment.
+
+    This document does not contain any system requirements other than the ones that can be inferred from the sum of individual equipment requirements. An associated standard, IEC 61162-460, further addresses system requirements.
+
+    This second edition of IEC 61162-450 cancels and replaces the first edition published in 2011 and Amendment 1:2016. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) network traffic filtering based on IGMP snooping added;
+
+    b) network traffic balancing added;
+
+    c) new encapsulation of IEC 61162-3 PGNs added;
+
+    d) new alternative for binary file transfer added: TCP/IP based on Annex H of IEC 62388:2007 on radars;
+
+    e) general authentication tag "a:" added to support managing of cyber security risk.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61162-450:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43191&cs=18823118200EA76164B0D6646A0AF52AF
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61162-450:2011/A1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60479&cs=1EA984B4F7A21D5EA52FF338847FE7259
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61162-450:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:77491&cs=155A2A01C8D28B0EE31F2A0DDF4EC53E6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60825-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60825-2,63185&cs=10F2A0471E1CE8F3F2B6EE40F59F6A2F5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60945
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60945,63185&cs=13838DFD3922AE957E301570AE79650B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61162-1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60755&cs=1BBA8BCF80D0F0A5DC3E9D07FF5046C95
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61162-3:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:49556&cs=1B210828BBA85C2128D5D528B5694F109
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 1112
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-1112,63185&cs=1A86C8DDBEAFFFD371498DF9E5379BBF4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 1918
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-1918,63185&cs=1C9718E2BC8663E772BE57B683F4096FB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2236
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2236,63185&cs=11D024268DB669FF73BC78E147685AC91
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2474
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2474,63185&cs=183DBBFFAD97B5896772F94514AC65FD4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 3376
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-3376,63185&cs=114E2C29CC5308141312CDA5A8354F7A5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5000,63185&cs=1B6A16426185939B3A78883A0C77DD703
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5227
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5227,63185&cs=14FCCA80E62FF5DF88F4F6E0C73E3238B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5424
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5424,63185&cs=13BD54E47228C06F264C15A2AD13A58D5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 768
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-768,63185&cs=1013A42D2E650643A9BD0365050540FC9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 791
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-791,63185&cs=1D2C3DD7C75594D6FDC6C34B75C78B58B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 792
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-792,63185&cs=10575B0E3EFE4A855DD84FC611DFE4ED8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 826
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-826,63185&cs=1B136125D353447308254BE35019EB5F9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61162'
+    partnumber: '450'

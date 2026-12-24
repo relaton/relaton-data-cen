@@ -1,0 +1,116 @@
+---
+id: CENISOTS187502015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cooperative systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Definition of a global concept for Local Dynamic Maps (ISO/TS 18750:2015)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Cooperative systems - Definition of a global
+    concept for Local Dynamic Maps (ISO/TS 18750:2015)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:39313,6259&cs=16287B60882150C987638CEF6EC5C2B95
+docidentifier:
+- content: CEN ISO/TS 18750:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+  at: '2015-05-27'
+- type: announced
+  at: '2015-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO/TS 18750:2015\r\n- describes the functionality of a \"Local Dynamic
+    Map\" (LDM) in the context of the \"Bounded Secured Managed Domain\" (BSMD), and\r\n-
+    specifies\r\n- general characteristics of LDM Data Objects (LDM-DOs) that may
+    be stored in an LDM, i.e. information on real objects such as vehicles, road works
+    sections, slow traffic sections, special weather condition sections, etc. which
+    are as a minimum requirement location-referenced and time-referenced, \r\n- service
+    access point functions providing interfaces in an ITS station (ITS-S) to access
+    an LDM for \r\n- secure add, update, and delete access for ITS-S application processes,
+    \r\n- secure read access (query) for ITS-S application processes, \r\n- secure
+    notifications (upon subscription) to ITS-S application processes, and \r\n- management
+    access, \r\n- secure registration, de-registration, and revocation of ITS-S application
+    processes at LDM, and\r\n- secure subscription and cancellation of subscriptions
+    of ITS-S application processes,\r\n- procedures in an LDM considering \r\n- means
+    to maintain the content and integrity of the data store, and \r\n- mechanisms
+    supporting several LDMs in a single ITS station unit. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 18750:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61105&cs=119FC9DCE2FEEEABF8446FE8C4204DFF0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18750'

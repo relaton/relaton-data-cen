@@ -1,0 +1,147 @@
+---
+id: ENISO185922019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Resistance welding
+  type: title-intro
+- language: en
+  script: Latn
+  content: Destructive testing of welds
+  type: title-main
+- language: en
+  script: Latn
+  content: Method for the fatigue testing of multi-spot-welded specimens (ISO 18592:2019)
+  type: title-part
+- language: en
+  script: Latn
+  content: Resistance welding - Destructive testing of welds - Method for the fatigue
+    testing of multi-spot-welded specimens (ISO 18592:2019)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:64154,6103&cs=14E1ACDCED28DFF73796CEBE4ED940125
+docidentifier:
+- content: EN ISO 18592:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-08-05'
+- type: issued
+  at: '2019-09-18'
+- type: announced
+  at: '2019-12-31'
+- type: published
+  at: '2020-03-31'
+- type: obsoleted
+  at: '2020-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Welding and allied processes
+      identifier:
+      - type: number
+        content: '121'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies test specimens and procedures for performing constant load amplitude fatigue tests on multi-spot-welded and multi-axial specimens in the thickness range from 0,5 mm to 5 mm at room temperature and a relative humidity of maximum 80 %. The applicability of this document to larger thicknesses can be limited by mechanical properties such as yield strength and formability of the specimen material. The thickness range for advanced high strength steels (AHSS) is generally below 3,0 mm. Greater thicknesses apply for aluminium alloys, for example.
+    Depending on the specimen used, it is possible from the results to evaluate the fatigue behaviour of:
+    —          spot welds subjected to defined uniform load distribution;
+    —          spot welds subjected to defined non-uniform load distribution;
+    —          spot welds subjected to different defined combinations of shear-, peel- and normal-tension loads; and
+    —          the tested specimen.
+    Multi-spot specimens with which the different load distributions can be realized are the following:
+    a)    defined uniform load distribution:
+
+         H-specimens for shear- and peel-loading, (welds subjected to uniform shear or peel loading transverse to the joint line);
+         single- and double-hat specimens subjected to four-point bending (spot welds subjected to uniform shear load in the direction of the row of welds);
+         double-disc specimen under torsion (spot welds subjected to uniform shear load);
+         double-disc specimen under tensile load (spot welds subjected to uniform peel load);
+         double-disc specimen under combined torsion and tensile loading;
+         flat multi-spot specimens using defined grips;
+
+    b)    defined non-uniform load distribution:
+
+         H-specimens with modified grips;
+         modified H-specimens with standard grips;
+         modified H-specimens with modified grips;
+         flat multi-spot specimens with modified grips;
+         modified multi-spot flat specimens with standard grips;
+         modified multi-spot flat specimens with modified grips;
+
+    c)    defined combinations of shear-, peel- and normal-tension loads:
+
+       the KS-2 specimen;
+       the double disc specimen;
+
+    d)    spot welds subjected to undefined non-uniform load distribution — single-hat, double-hat and similar closed hollow sections under torsion, 3-point bending and/or internal pressure.
+    The specimens and tests referred to under c) above are not dealt with further in this document, because the results obtained with these specimens are specific to the components as tested and may not be generalized or used for deriving data pertaining to the load-carrying behaviour of the welds. Results obtained with such tests are suitable for comparing the mechanical properties of the tested components with those of similar components tested in the same manner. These tests are, however, not suitable for evaluating or comparing the load-carrying properties of the welds.
+    The test results of the fatigue tests obtained with component like specimens are suitable for deriving criteria for the selection of materials and thickness combinations for structures and components subjected to cyclic loading. This statement is especially relevant for results obtained with specimens with boundary conditions, i.e. a local stiffness similar to that of the structure in question. The results of a fatigue test are suitable for direct application to design only when the loading conditions in service and the stiffness of the design in the joint area are identical.
+    NOTE       Specimens are modified to take into consideration constraints or specific demands posed by design, e.g. smaller than standard overlap, smaller or larger than standard nugget diameter, and specific load distribution, thus enhancing the value of the test results for the design
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 18592:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:23733&cs=124DECB5ED07518A1AC4F8B865535463F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14324
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14324,64154&cs=1A324CFD6C43E18BD828A391B21E868EC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18592'

@@ -1,0 +1,158 @@
+---
+id: ENIEC6007122023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Insulation co-ordination
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Application guidelines'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Insulation co-ordination - Part 2: Application guidelines'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74259,1258275&cs=100D4B2D4FD142F6B49055497D191DB78
+docidentifier:
+- content: EN IEC 60071-2:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-06-28'
+- type: issued
+  at: '2023-06-30'
+- type: announced
+  at: '2023-09-28'
+- type: published
+  at: '2024-03-28'
+- type: obsoleted
+  at: '2026-06-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power installations exceeding 1 kV a.c. (1,5 kV d.c.)
+      identifier:
+      - type: number
+        content: 99X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 60071 constitutes application guidelines and deals with
+    the selection of insulation levels of equipment or installations for three-phase
+    a.c. systems. Its aim is to give guidance for the determination of the rated withstand
+    voltages for ranges I and II of IEC 60071- 1 and to justify the association of
+    these rated values with the standardized highest voltages for equipment.\r\nThis
+    association is for insulation co-ordination purposes only. The requirements for
+    human safety are not covered by this document.\r\nThis document covers three-phase
+    a.c. systems with nominal voltages above 1 kV. The values derived or proposed
+    herein are generally applicable only to such systems. However, the concepts presented
+    are also valid for two-phase or single-phase systems.\r\nThis document covers
+    phase-to-earth, phase-to-phase and longitudinal insulation.\r\nThis document is
+    not intended to deal with routine tests. These are to be specified by the relevant
+    product committees.\r\nThe content of this document strictly follows the flow
+    chart of the insulation co-ordination process presented in Figure 1 of IEC 60071-1:2019.
+    Clauses 5 to 8 correspond to the squares in this flow chart and give detailed
+    information on the concepts governing the insulation coordination process which
+    leads to the establishment of the required withstand levels.\r\nThis document
+    emphasizes the necessity of considering, at the very beginning, all origins, all
+    classes and all types of voltage stresses in service irrespective of the range
+    of highest voltage for equipment. Only at the end of the process, when the selection
+    of the standard withstand voltages takes place, does the principle of covering
+    a particular service voltage stress by a standard withstand voltage apply. Also,
+    at this final step, this document refers to the correlation made in IEC 60071-1
+    between the standard insulation levels and the highest voltage for equipment.\r\nThe
+    annexes contain examples and detailed information which explain or support the
+    concepts described in the main text, and the basic analytical techniques used."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60071-2:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64433&cs=189471EDD629DB1812214F6CA7A1D305C
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 60071-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:79503&cs=12CF2628CC1644A7CE3AB454E47E98DC2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60060-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43645&cs=19F038D3C1B015190C8913458D1144991
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60505:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53063&cs=1675615F283C47E23E1784F7C9DD29DF2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60071-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:66215&cs=181B5ACBE5F1AC2C4D084749C886A7434
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.080.30
+    text: Insulation systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60071'
+    partnumber: '2'

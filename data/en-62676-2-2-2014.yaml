@@ -1,0 +1,123 @@
+---
+id: EN62676222014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Video surveillance systems for use in security applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-2: Video transmission protocols'
+  type: title-main
+- language: en
+  script: Latn
+  content: IP interoperability implementation based on HTTP and REST services
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Video surveillance systems for use in security applications - Part 2-2:
+    Video transmission protocols - IP interoperability implementation based on HTTP
+    and REST services'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42200,1257171&cs=1E90CAC92114721C9BD25BC1428915151
+docidentifier:
+- content: EN 62676-2-2:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-12-12'
+- type: issued
+  at: '2014-01-17'
+- type: announced
+  at: '2014-03-12'
+- type: published
+  at: '2014-09-12'
+- type: obsoleted
+  at: '2016-12-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Alarm systems
+      identifier:
+      - type: number
+        content: '79'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62676-2-2:2013 specifies a compliant IP video protocol based on HTTP
+    and REST services. Video transmission devices are often equipped with web servers
+    that respond to HTTP requests. The HTTP response may contain XML content (for
+    GET actions), XML response information (for SET actions), or various text/binary
+    content (for retrieval of configuration data, etc.). REST is an approach to creating
+    services that expose all information as resources in a uniform way. A video transmission
+    device supporting compliance to the requirements of this standard based on HTTP
+    and REST Services as described in this document is declared as compatible to ´IEC
+    62676-2 HTTP and REST interoperability.´
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50132-5-2:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51573&cs=1617944DD423F431867C0A568C8F2EF1B
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50132-5-2:2011/AC:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45302&cs=1FF1BC734995A2DA2EE540DE4B6639240
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62676'
+    partnumber: '2:2'

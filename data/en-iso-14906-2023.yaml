@@ -1,0 +1,201 @@
+---
+id: ENISO149062023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application interface definition for dedicated short-range communication
+    (ISO 14906:2022)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Application interface definition for dedicated
+    short-range communication (ISO 14906:2022)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73930,6259&cs=1F91C8B8A12225F1444EDD251422B32B4
+docidentifier:
+- content: EN ISO 14906:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-10-28'
+- type: issued
+  at: '2023-01-11'
+- type: announced
+  at: '2023-04-30'
+- type: published
+  at: '2023-07-31'
+- type: obsoleted
+  at: '2023-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the application interface in the context of electronic fee collection (EFC) systems using dedicated short-range communication (DSRC).
+    The EFC application interface is the EFC application process interface to the DSRC application layer, as can be seen in Figure 1. This document comprises specifications of:
+    —    EFC attributes (i.e. EFC application information) that can also be used for other applications and/or interfaces;
+    —    the addressing procedures of EFC attributes and (hardware) components (e.g. integrated circuit(s) card);
+    —    EFC application functions, i.e. further qualification of actions by definitions of the concerned services, assignment of associated ActionType values, and content and meaning of action parameters;
+    —    the EFC transaction model, which defines the common elements and steps of any EFC transaction;
+    —    the behaviour of the interface so as to ensure interoperability on an EFC-DSRC application interface level.
+    This is an interface standard, adhering to the open systems interconnection (OSI) philosophy (see ISO/IEC 7498-1), and it is as such not primarily concerned with the implementation choices to be realized at either side of the interface.
+    This document provides security-specific functionality as place holders (data and functions) to enable the implementation of secure EFC transactions. Yet the specification of the security policy (including specific security algorithms and key management) remains at the discretion and under the control of the EFC operator, and hence is outside the scope of this document.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14906:2018/A1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:69609&cs=114CF5FF621F0371625680683FC1A75B5
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14906:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:63231&cs=19D175822B4DD4558D95F0B20BFD9ADBA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12834
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12834,73930&cs=16F92FA11B3ADC0569FC31B938A47FEDD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1176
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-1176,73930&cs=1BDD9A6770E27E071FEBF90A636BA4714
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14816
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14816,73930&cs=15F2F1674DB1E77C3FC2FD9F35D8598E0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17573-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17573-3,73930&cs=1F5D9628BDAF8708BC7713E88645D6126
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3166-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3166-1,73930&cs=167A461ECD99FB7081C6064EF17E28165
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3779
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3779,73930&cs=18BF64EBF82291D45AD67F2883EEF7FD2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4217,73930&cs=17AA00A5483875771AE8E9C1556CC542A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 612
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-612,73930&cs=100513F39E4C1857E0EDEE21DEDEC65BB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7812-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7812-1,73930&cs=1021E747EB382884A66466082B8AFC60D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-2,73930&cs=1AD60A6AB3A0605C8B2F76518C75830A2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14906'

@@ -1,0 +1,163 @@
+---
+id: CENISOTS2453042006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Traffic and Travel Information (TTI)
+  type: title-intro
+- language: en
+  script: Latn
+  content: TTI via Transport Protocol Experts Group (TPEG) Extensible Markup Language
+    (XML)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: tpeg-ptiML (ISO/TS 24530-4:2006)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Traffic and Travel Information (TTI) - TTI via Transport Protocol Experts
+    Group (TPEG) Extensible Markup Language (XML) - Part 4: tpeg-ptiML (ISO/TS 24530-4:2006)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:22294,6259&cs=1F31975CBDF2D6D1E95F0636D2B899535
+docidentifier:
+- content: CEN ISO/TS 24530-4:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-03-05'
+- type: issued
+  at: '2006-04-15'
+- type: announced
+  at: '2006-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO/TS 24530-4:2006 establishes the XML encoding of the method of the Public Transport Information application.
+    The Public Transport Information application is intended to cover all modes of public (i.e. collective) transport as well as inter-urban and intra-urban travel. The application itself is designed to allow the efficient and language-independent transmission of public transport information either directly to an end-user, be it the public or another service provider, such as broadcasters, service operators or other information disseminating points, or to centres for onward transmission.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3166-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3166-1,22294&cs=1F355D2948DC76B546E8CC077E3221458
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8601,22294&cs=1E30B5A55E33EE8BCFA17C8EFAE70D0CC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 18234-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-18234-1,22294&cs=198E5E31E8D836D65B292135396B73AB9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 18234-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-18234-2,22294&cs=193E5F4C9E146A6FA011B93248FB40605
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 18234-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-18234-5,22294&cs=14C0E46A2D81948F95A58A6B78D3B3678
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 18234-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-18234-6,22294&cs=1FE756F89CF2F6C6700C63DAA2E7A37D1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 24530-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-24530-1,22294&cs=19067577E82E9CFA5CC3B7DCAF6BA3C1A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 24530-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-24530-2,22294&cs=17358E94C03E7ED549FFA4435EAD9D199
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '24530'
+    partnumber: '4'

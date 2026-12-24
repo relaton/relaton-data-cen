@@ -1,0 +1,258 @@
+---
+id: ENIEC62541122026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 12: Discovery and global services'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 12: Discovery and global services'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77441,1257871&cs=11834F50FE15AA0C91D7128C3C3129052
+docidentifier:
+- content: EN IEC 62541-12:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-26'
+- type: issued
+  at: '2026-02-20'
+- type: announced
+  at: '2026-08-31'
+- type: published
+  at: '2027-02-28'
+- type: obsoleted
+  at: '2029-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62541-12:2025 specifies how OPC Unified Architecture (OPC UA) Clients and Servers interact with DiscoveryServers when used in different scenarios. It specifies the requirements for the LocalDiscoveryServer, LocalDiscoveryServer-ME and GlobalDiscoveryServer. It also defines information models for Certificate management, KeyCredential management and AuthorizationServices.
+
+    Annex A informatively discusses deployment and configuration aspects.
+
+    Annex B defines NodeSet and numeric NodeIds.
+
+    Annex F provides installation rules for the LDS.
+
+    Annex H compares the Certificate management defined in this document with IETF RFC 7030.
+
+    This second edition cancels and replaces the first edition published in 2020. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) addition of a "Quantity Model" which can be referenced from EngineeringUnit Properties. The model defines quantities and assigned units. In addition it provides alternative units and the conversion to them;
+
+    b) addition of rules for ValuePrecision Property:
+
+    • can also be used for other subtypes like Duration and Decimal.
+
+    • additional rules when ValuePrecision has negative values.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-12:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:65866&cs=1FFB71323B00D3758FFDAD7DAE6BC7C32
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-1,77441&cs=1A2129C19F9CFE072B8A216BDF62B4E01
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-14,77441&cs=1142A42FE965832B9B9AAD047A45F6CFA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-17
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-17,77441&cs=1A714F35B8C5503CDA5C7E9C650B6C543
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-2,77441&cs=1CC80586A0E2D4D89774E9E83394CFB33
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-20
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-20,77441&cs=14CDF8BC98D3917821998653F116F7693
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-21
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-21,77441&cs=170CC3BAE97EC191D846165F86A7B0522
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-3,77441&cs=1D15778EAC3CD5CD3DFCD9173760DA1D1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,77441&cs=1D556F2ACCFACEEEEF54B3A1C6C16D5F3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-5,77441&cs=16CB77E81765F4A76AF3D253AD739536F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-6,77441&cs=17BD12CDA6D77746CD39B317337133296
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-7,77441&cs=1371726F7101AD6E6D6275C6580C7887A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-9,77441&cs=178BFC82323B4334B457B6C8C07CB3F7A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2986
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2986,77441&cs=150F7684C939F2C2A4A36861611DB3DAA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5958
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5958,77441&cs=163820C0F8C6C623834E5E7FA033DDA49
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6763
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6763,77441&cs=16CFC8A204B1969F2103A98328D538FB7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 7292
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-7292,77441&cs=109DE6EB135D3BAADBABD6679FE7AED12
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-T Recommendation X.500
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-T-SPACE-Recommendation-SPACE-X.500,77441&cs=135FFBD31A1CF53C72437748363EC780D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '12'

@@ -1,0 +1,98 @@
+---
+id: CWA174942020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Analytics Insights and Scaling Policies for Microservices
+  type: title-main
+- language: en
+  script: Latn
+  content: Analytics Insights and Scaling Policies for Microservices
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:71008,2524192&cs=138F14AC732EAF214465E917D6C73598E
+docidentifier:
+- content: CWA 17494:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-10-25'
+- type: issued
+  at: '2020-01-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: CEN Workshop on Analytics Insights and Scaling Policies for Microservices
+          (UNICORN)
+      identifier:
+      - type: number
+        content: Unicorn
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This CEN Workshop Agreement gives guidelines for platform-agnostic elasticity
+    management of elastic-by-design microservices. Platform-agnostic implies that
+    the mechanism/orchestration entity which will perform the actual scale-in/out
+    process is outside of the scope of this document. Instead, the definition of the
+    actual elasticity events and the relationship of this definition with the underlying
+    monitoring mechanisms will be formally described. The specification is using the
+    Backus Naur form [1].\r\nThis document is applicable to independent software vendors
+    (also known as ISVs) or developers of microservice orchestration platforms.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:71008&cs=1282BAAEBD829C72AFF1A14BE55038DB6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17494'

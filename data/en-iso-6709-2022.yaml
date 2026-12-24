@@ -1,0 +1,133 @@
+---
+id: ENISO67092022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard representation of geographic point location by coordinates (ISO
+    6709:2022)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard representation of geographic point location by coordinates (ISO
+    6709:2022)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:66349,6268&cs=19652ED14C9D310D1E37A9024D093F2EB
+docidentifier:
+- content: EN ISO 6709:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-07-05'
+- type: issued
+  at: '2022-10-26'
+- type: announced
+  at: '2023-01-31'
+- type: published
+  at: '2023-04-30'
+- type: obsoleted
+  at: '2023-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the representation of latitude and longitude and optionally height or depth compatible with previous editions of ISO 6709.
+    This document also supports the representations of other coordinate types and time that can be associated with those coordinates as defined through one or more coordinate reference systems (CRS).
+    This document describes a text string of coordinates, suitable for electronic data exchange, for one point, including reference system identification to ensure that the coordinates unambiguously represent the position of that point. Files containing multiple points with a single common reference system identification are out of scope. This document also describes a simpler text string structure for coordinate representation of a point location that is more suitable for human readability.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6709:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:32063&cs=1205B612FAD936E17801A151F72056C78
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19111
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19111,66349&cs=17D4CC211680D2D55ECE3669858ADDD64
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19162
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19162,66349&cs=19AB48E04159920C4693F2D99939B737D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8601-1,66349&cs=199DFA4F725C960E8103CFEF4F818F598
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8601-2,66349&cs=1FB42D7B0AAEC3D7E261D3EC0D51C95FD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '6709'

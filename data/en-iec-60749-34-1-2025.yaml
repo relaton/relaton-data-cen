@@ -1,0 +1,119 @@
+---
+id: ENIEC607493412025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 34-1: Power cycling test for power semiconductor module'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 34-1:
+    Power cycling test for power semiconductor module'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74844,3289823&cs=173FB43C754992DD384306DAE0C50D5FA
+docidentifier:
+- content: EN IEC 60749-34-1:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-07-25'
+- type: issued
+  at: '2025-08-15'
+- type: announced
+  at: '2026-02-28'
+- type: published
+  at: '2026-08-31'
+- type: obsoleted
+  at: '2028-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60749-34-1:2025 describes a test method that is used to determine the capability of power semiconductor modules to withstand thermal and mechanical stress resulting from cycling the power dissipation of the internal semiconductors and the internal connectors. It is based on IEC 60749-34, but is developed specifically for power semiconductor module products, including insulated-gate bipolar transistor (IGBT), metal-oxide-semiconductor field-effect transistor (MOSFET), diode and thyristor.
+
+    If there is a customer request for an individual use or an application specific guideline (for example ECPE Guideline AQG 324), details of the test method can be based on these requirements if they deviate from the content of this document.
+
+    This test caused wear-out and is considered destructive.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60191-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60191-4,74844&cs=155A1CDE33D7BD6722FE737A785F47F77
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-34
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-34,74844&cs=12E8E9657F7C5E47C58D2748E18126E13
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60749'
+    partnumber: '34'

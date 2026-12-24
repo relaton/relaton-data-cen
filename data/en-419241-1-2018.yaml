@@ -1,0 +1,165 @@
+---
+id: EN41924112018
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Trustworthy Systems Supporting Server Signing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General System Security Requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Trustworthy Systems Supporting Server Signing - Part 1: General System
+    Security Requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:61293,6205&cs=18EF1486EF9ABBA595812F2AD33D8647C
+docidentifier:
+- content: EN 419241-1:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-04-30'
+- type: issued
+  at: '2018-07-04'
+- type: announced
+  at: '2018-10-30'
+- type: published
+  at: '2019-01-31'
+- type: obsoleted
+  at: '2019-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tGeneral\r\nThis document specifies security requirements and recommendations
+    for Trustworthy Systems Supporting Server Signing (TW4S) that generate digital
+    signatures.\r\nThe TW4S is composed at least of one Server Signing Application
+    (SSA) and one Signature Creation Device (SCDev) or one remote Signature Creation
+    Device.\r\nA remote SCDev is a SCDev extended with remote control provided by
+    a Signature Activation Module (SAM) executed in a tamper protected environment.
+    This module uses the Signature Activation Data (SAD), collected through a Signature
+    Activation Protocol (SAP), in order to guarantee with a high level of confidence
+    that the signing keys are used under sole control of the signer.\r\nThe SSA uses
+    a SCDev or a remote SCDev in order to generate, maintain and use the signing keys
+    under the sole control of their authorized signer. Signing key import from CAs
+    is out of scope.\r\nSo when the SSA uses a remote SCDev, the authorized signer
+    remotely controls the signing key with a high level of confidence.\r\nA TW4S is
+    intended to deliver to the signer or to some other application, a digital signature
+    created based on the data to be signed.\r\nThis standard:\r\n-\tprovides commonly
+    recognized functional models of TW4S;\r\n-\tspecifies overall requirements that
+    apply across all of the services identified in the functional model;\r\n-\tspecifies
+    security requirements for each of the services identified in the TW4S;\r\n-\tspecifies
+    security requirements for sensitive system components which may be used by the
+    TW4S.\r\nThis standard is technology and protocol neutral and focuses on security
+    requirements.\r\n1.2\tOutside of the scope\r\nThe following aspects are considered
+    outside of the scope of this document:\r\n-\tother trusted services that may be
+    used alongside this service such as certificate issuance, signature validation
+    service, time-stamping service and information preservation service;\r\n-\tany
+    application or system outside of the TW4S (in particular the signature creation
+    application including the creation of advanced signature formats);\r\n-\tsigning
+    key and signing certificate import from CAs;\r\n-\tthe legal interpretation of
+    the form of signature (e.g. electronic signature, electronic seal, qualified or
+    otherwise).\r\n1.3\tAudience\r\nThis standard specifies security requirements
+    that are intended to be followed by:\r\n-\tproviders of TW4S systems;\r\n-\tTrust
+    Service Providers (TSP) offering a signature creation service."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 419241:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38189&cs=19898DCD1DBED2ADC256CA0868E2AC1DB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FIPS PUB 140-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FIPS-SPACE-PUB-SPACE-140-2,61293&cs=10A3CBE3E4F505B9916C86234C71B2A71
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15408 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-15408-SPACE-series,61293&cs=1DB59380873AF19A4D369BAD07BB762B7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19790
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19790,61293&cs=1749C5414EBBC02FC9D581D3EF2B70A77
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:61293&cs=11FB5D9744033464CF2181A574F20EF53
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '419241'
+    partnumber: '1'

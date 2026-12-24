@@ -1,0 +1,132 @@
+---
+id: EN143432008
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Heat Meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Data exchange and interfaces'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Heat Meters - Part 3: Data exchange and interfaces'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:27986,6275&cs=1663EA045888F8A82C43BEDE84FA36675
+docidentifier:
+- content: EN 1434-3:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-08-16'
+- type: issued
+  at: '2008-10-15'
+- type: announced
+  at: '2009-01-31'
+- type: published
+  at: '2009-04-30'
+- type: obsoleted
+  at: '2009-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication systems for meters
+      identifier:
+      - type: number
+        content: '294'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard applies to heat meters, that is to instruments
+    intended for measuring the heat which, in a heat-exchange circuit, is absorbed
+    or given up by a liquid called the energy-conveying liquid. The meter indicates
+    heat in legal units.\r\nElectrical safety requirements are not covered by this
+    standard.\r\nPart 3 specifies the data exchange between a meter and a readout
+    device (POINT / POINT communication). For these applications using the optical
+    readout head, the EN 62056-21 protocol is recommended.\r\nFor direct or remote
+    local readout of a single or a few meters via a battery driven readout device,
+    the physical layer of EN 13757-6 (local bus) is recommended.\r\nFor bigger networks
+    with up to 250 meters, a master unit with AC mains supply according to EN 13757-2
+    is necessary to control the M-Bus. For these applications the physical and link
+    layer of EN 13757-2 and the application layer of EN 13757-3 is required. \r\nFor
+    wireless meter communications, EN 13757-4 describes several alternatives of walk/drive-by
+    readout via a mobile station or by using stationary receivers or a network. Both
+    unidirectionally and bidirectionally transmitting meters are supported by this
+    standard. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1434-3:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:7858&cs=1DCD04B1B1D1A309003F23AE17E3BD614
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1434-3:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41516&cs=1FC2953DC915AF5EF04AA7D244FDDDA6B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:27986&cs=123723473A2A02EDF3637CA825690988B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.200.10
+    text: Heat. Calorimetry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '1434'
+    partnumber: '3'

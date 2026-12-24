@@ -1,0 +1,151 @@
+---
+id: ENIEC6197060022021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 600-2: Common Grid Model Exchange Specification (CGMES)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Exchange profiles specification
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    600-2: Common Grid Model Exchange Specification (CGMES) - Exchange profiles specification'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71073,1258723&cs=17FA7065603508F529A57BA2F30F923C2
+docidentifier:
+- content: EN IEC 61970-600-2:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-07-09'
+- type: issued
+  at: '2021-08-06'
+- type: announced
+  at: '2021-10-09'
+- type: published
+  at: '2022-04-09'
+- type: obsoleted
+  at: '2024-07-09'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61970-600-2:2021 defines the profiles included in the Common Grid Model Exchange Standard (CGMES) that are based on IEC 61970-450-series and IEC 61968-13 profiles. This document refers to the IEC 61970-450-series and IEC 61968-13 profiles only in cases where they are identical. If the referenced profile is not yet published, this document includes the profile definition and related constraints’ definitions. In the case where a CGMES profile makes restriction on the referenced profile, the restriction is defined in this document.
+
+    The equipment boundary profile (EQBD) is the only profile that is not part of IEC 61970-450-series and IEC 61968-13 profiles. This profile is deprecated as modifications have been made to align between EQBP and the equipment profile (EQ). Although the updated EQBD is addressing the requirement that boundary also can be located inside a substation, which will be the case for many Distribution System Operators (DSOs), additional information would need to be exchanged. For instance, system integrity protection schemes, that can be shared by multiple utility would require another way of boundary handling. In this document EQBD is included in CGMES only to create better backwards compatibility with previous version of the CGMES.
+
+    The machine-readable documentation that supports model driven development of the profiles defined in this part are generated as Resource Description Framework Schema (RDFS) according to IEC 61970-501:2006 (with some extension) and IEC 61970-501:ED2 when published.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61968-11,71073&cs=1892A6FC395A1E894D206257C2CBE636D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-453:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:49431&cs=1ED10A7FC688DDB161413ED63EE5D5E0E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61968-13
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61968-13,71073&cs=16F190B84F4BF94F54C548F3EF9DEA7FB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61970-301:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:69441&cs=1EAB63841B6A5641E66018A9C13C6877D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61970-302:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62426&cs=1D2E652B32E50B860F5F6B6417EFF87E4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61970-600-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:71072&cs=1F3A49E420B07D59951196F8978AB30CF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61970'
+    partnumber: '600'

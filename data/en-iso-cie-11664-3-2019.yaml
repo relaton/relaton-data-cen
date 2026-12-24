@@ -1,0 +1,137 @@
+---
+id: ENISOCIE1166432019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Colorimetry
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: CIE tristimulus values (ISO/CIE 11664-3:2019)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Colorimetry - Part 3: CIE tristimulus values (ISO/CIE 11664-3:2019)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:65402,6121&cs=1945E50F0E71AC917204CB973AC850C92
+docidentifier:
+- content: EN ISO/CIE 11664-3:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-05-24'
+- type: issued
+  at: '2019-07-17'
+- type: announced
+  at: '2019-10-31'
+- type: published
+  at: '2020-01-31'
+- type: obsoleted
+  at: '2020-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Paints and varnishes
+      identifier:
+      - type: number
+        content: '139'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies methods of calculating the tristimulus values of colour stimuli for which the spectral distributions are provided. These colour stimuli can be produced by self-luminous light sources or by reflecting or transmitting objects.
+    This document requires that the colour stimulus function be tabulated at measurement intervals of 5 nm or less in a wavelength range of at least 380 nm to 780 nm. Extrapolation methods are suggested for cases where the measured wavelength range is less than 380 nm to 780 nm.
+    The standard method is defined as summation at 1 nm intervals over the wavelength range from 360 nm to 830 nm. Alternative abridged methods are defined for larger intervals (up to 5 nm) and shorter ranges (down to 380 nm to 780 nm). The alternative methods are to be used only when appropriate and when the user has reviewed the impact on the final results.
+    This document can be used in conjunction with the CIE 1931 standard colorimetric observer or the CIE 1964 standard colorimetric observer.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11664-3:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38221&cs=1EC45BC5913D74999FB8ED26DCA3E8BC0
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO/CIE 11664-3 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:81822&cs=14A12890893C537879EBCE9F5B81448AA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CIE S 017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CIE-SPACE-S-SPACE-017,65402&cs=1741D4A9FC48AD131F34E7EED0F94820B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 23539
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-23539,65402&cs=10853EEDCF83B9963E2B1CB3D7D911F03
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/CIE 11664-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FCIE-SPACE-11664-1,65402&cs=1C66C2A48ACC99256A11284DE2C3AE321
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11664'
+    partnumber: '3'

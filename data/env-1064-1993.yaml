@@ -1,0 +1,117 @@
+---
+id: ENV10641993
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standard communication protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: Computer-assisted electrocardiography
+  type: title-part
+- language: en
+  script: Latn
+  content: Medical informatics - Standard communication protocol - Computer-assisted
+    electrocardiography
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12547,6232&cs=1101776AE8095100CF9B0AB734DFA6411
+docidentifier:
+- content: ENV 1064:1993
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1993-06-01'
+- type: issued
+  at: '1993-10-18'
+- type: announced
+  at: '1994-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present Standard relates to the conventional recording of the electrocardiogram
+    , i.e. the socalled standard 12-lead electrocardiogram and the vectorcardiogram
+    (VCG). Initially, the electric connections used for recording the ECG were made
+    to the limbs only. These connections to the right arm (RA), left arm (LA), left
+    leg (LL) and right leg (RL) were introduced by Einthoven. The electrical variations
+    detected by these leads are algebraically combined to form the bipolar leads I,II
+    and III.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1993'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1064:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12626&cs=1DD48CBD98B09C11A2A2E8B6A4C754345
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12547&cs=1F84C342635300D9469F0CD3D53BA9ED0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '1064'

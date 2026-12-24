@@ -1,0 +1,132 @@
+---
+id: EN55016422004
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for radio disturbance and immunity measuring apparatus and
+    methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-2: Uncertainties, statistics and limit modelling'
+  type: title-main
+- language: en
+  script: Latn
+  content: Uncertainty in EMC measurements
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Specification for radio disturbance and immunity measuring apparatus and
+    methods - Part 4-2: Uncertainties, statistics and limit modelling - Uncertainty
+    in EMC measurements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57850,1258289&cs=131751A5E3B40B36190E808AD50FF807B
+docidentifier:
+- content: EN 55016-4-2:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-09-01'
+- type: issued
+  at: '2004-10-22'
+- type: announced
+  at: '2005-03-01'
+- type: published
+  at: '2005-09-01'
+- type: obsoleted
+  at: '2007-09-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of CISPR 16 is designated a basic standard, which specifies the
+    manner in which measurement uncertainty is to be taken in to account in determining
+    compliance with CISPR limits. The material is also relevant to any EMC test when
+    interpretation of the results and conclusions reached will be impacted by the
+    uncertainty of the instrumentation used during the testing. Annex A contains the
+    background material used in providing the amount of measurement uncertainty found
+    in generating the CISPR values shown in Clause 4 and hence provides valuable background
+    material for those needing both initial and further information on measurement
+    uncertainty and how to take into account individual uncertainties in the measurement
+    chain. The annex however is not intended to be a tutorial of user manual or to
+    be copied when making uncertainty calculations. CISPR 16-1, CISPR 16-2, CISPR
+    16-3 and CISPR 16-4 have been reorganised into 14 parts, to accommodate growth
+    and easier maintenance. This first edition of CISPR 16-4-2 cancels and replaces
+    the first edition of CISPR 16-4 published in 2002. It contains the clauses of
+    CISPR 16-4 without technical changes.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-4-2:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44821&cs=159D0C6CB2254903DDC82FC8F6E7733E3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:57850&cs=1B8CC4A430011C7000EE9C1BA18662B42
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.10
+    text: Emission
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '55016'
+    partnumber: '4:2'

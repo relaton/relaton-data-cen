@@ -1,0 +1,119 @@
+---
+id: ENVISO149042002
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic fee collection (EFC)
+  type: title-main
+- language: en
+  script: Latn
+  content: Interface specification for clearing between operators (ISO/TS 14904:2002)
+  type: title-part
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics - Electronic fee collection (EFC)
+    - Interface specification for clearing between operators (ISO/TS 14904:2002)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:20570,6259&cs=1846AB67E8FBB3D93A6007127EE31873B
+docidentifier:
+- content: ENV ISO 14904:2002
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2002-05-26'
+- type: issued
+  at: '2002-12-15'
+- type: announced
+  at: '2003-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Prestandard specifies the interfaces for clearing between
+    operators and gives a framework of the common message structure and data elements
+    to be used on the interfaces.  Its objective is to make the transfer of payment
+    and Electronic fee Collection (EFC) related data possible both between different
+    payment systems and between different operators such as collection agents,  clearing
+    operators, or providers of public and private transport services.\r\nThis European
+    Prestandard supports:\r\na) different payment modes (e.g. pre-payment, post-payment);\r\nb)
+    a wide variety of transport and transport related services (tolling, parking,
+    ferry/bridge/tunnel, public transport, payment for route guidance etc.);\r\nc)
+    operator services (co-ordination between collectors of money and charge points
+    etc.);\r\nd) security and privacy.\r\nIt is not within the scope of this European
+    Prestandard to define administrative procedures and organisational structures.
+    The specification of a higher (e.g. pan-European) level inter-operable payment
+    system is outside the scope of this European Prestandard.\r\nNot described within
+    this European Prestandard are indirect (external) participants such as authorities,
+    enacting general or special legislation concerning the payment system and other
+    national regulations.\r\nThe models presented in this standard are generic. Simple
+    systems (closed systems) can be designed by selecting subsets of the interface
+    framework described herein.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV ISO 14904:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:13959&cs=11862E8B94672E07C0CC31C4A0F7B247D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14904'

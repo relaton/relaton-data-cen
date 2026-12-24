@@ -1,0 +1,118 @@
+---
+id: ENISO1648462014
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building automation and control systems (BACS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Data communication conformance testing (ISO 16484-6:2014)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Building automation and control systems (BACS) - Part 6: Data communication
+    conformance testing (ISO 16484-6:2014)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:40189,6228&cs=104D164CEDF645D634DA6898ED53B09E5
+docidentifier:
+- content: EN ISO 16484-6:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-04-06'
+- type: issued
+  at: '2014-05-21'
+- type: announced
+  at: '2014-08-31'
+- type: published
+  at: '2014-11-30'
+- type: obsoleted
+  at: '2014-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 16484-6:2014 defines a standard method for verifying that an implementation
+    of the BACnet protocol provides each capability claimed in its Protocol Implementation
+    Conformance Statement (PICS) in conformance with the BACnet standard.\r\nISO 16484-6:2014
+    provides a comprehensive set of procedures for verifying the correct implementation
+    of each capability claimed on a BACnet PICS, including support of each claimed
+    BACnet service, either as an initiator, executor, or both, support of each claimed
+    BACnet object-type, including both required properties and each claimed optional
+    property,support of the BACnet network layer protocol,support of each claimed
+    data link option, andsupport of all claimed special functionality."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16484-6:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:31011&cs=1A701E8FC1F281740ABABA5D46CA863B5
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16484-6:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:70626&cs=14C57783EBF2E3A1D5C1ACDEBA9FA9E0D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16484'
+    partnumber: '6'

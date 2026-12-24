@@ -1,0 +1,105 @@
+---
+id: EN600632015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Preferred number series for resistors and capacitors
+  type: title-main
+- language: en
+  script: Latn
+  content: Preferred number series for resistors and capacitors
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:53474,1258003&cs=1C72E7E1763F4CB2942BD7D6FBD96747E
+docidentifier:
+- content: EN 60063:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-05-01'
+- type: issued
+  at: '2015-05-22'
+- type: announced
+  at: '2015-08-01'
+- type: published
+  at: '2016-02-01'
+- type: obsoleted
+  at: '2018-05-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Capacitors and resistors for electronic equipment
+      identifier:
+      - type: number
+        content: '40'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 60063:2015 provides series of preferred values for the resistance of resistors and for the capacitance of capacitors. The definition of such series with a defined numeric resolution is a basic prerequisite for the marking and coding of capacitors and resistors with their respective capacitance or resistance values as described in IEC 60062. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - revision of the information on a relationship between an E Series and the tolerance of a resistance or capacitance value of a respective component;
+
+    - introduction of advice on a possible deduction from the marking of a component to an associated E Series and also to an associated tolerance;
+
+    - complete editorial revision.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60062
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60062,53474&cs=1857692C97D7BEEBAFB405CE45489398D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.040'
+    text: Resistors
+  - code: '31.060'
+    text: Capacitors
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60063'

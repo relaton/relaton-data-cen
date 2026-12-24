@@ -1,0 +1,154 @@
+---
+id: ENIEC6283212020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process measurement, control and automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital factory framework
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General principles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial-process measurement, control and automation - Digital factory
+    framework - Part 1: General principles'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:70784,1257871&cs=14FF8A2DC6B2D5D83A172E3F56313812B
+docidentifier:
+- content: EN IEC 62832-1:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-11-30'
+- type: issued
+  at: '2020-12-04'
+- type: announced
+  at: '2021-02-28'
+- type: published
+  at: '2021-08-30'
+- type: obsoleted
+  at: '2023-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 62832 defines the general principles of the Digital Factory
+    framework (DF framework), which is a set of model elements (DF reference model)
+    and rules for modelling production systems.\r\nThis DF framework defines:\r\n-
+    a model of production system assets;\r\n- a model of relationships between different
+    production system assets;\r\n- the flow of information about production system
+    assets.\r\nThe DF framework does not cover representation of building construction,
+    input resources (such as raw production material, assembly parts), consumables,
+    work pieces in process, nor end products.\r\nIt applies to the three types of
+    production processes (continuous control, batch control and discrete control)
+    in any industrial sector (for example aeronautic industries, automotive, chemicals,
+    wood).\r\nNOTE This document does not provide an application scenario for descriptions
+    based on ISO 15926 (all parts), because ISO 15926 (all parts) uses a different
+    methodology for describing production systems.\r\nThe representation of a production
+    system according to this document is managed throughout all phases of the production
+    system life cycle (for example design, construction, operation or maintenance).
+    The requirements and specification of software tools supporting the DF framework
+    are out of scope of this document."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62832 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62832-SPACE-series,70784&cs=14065F3C735D0C678BBF6B4F6B9F6EFE0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62832-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62832-2,70784&cs=11113189CD124EBE48F052F223401C9DE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62832-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62832-3,70784&cs=1CDDD0733182E038C6F3FD235EB56C511
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 11179-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-11179-6,70784&cs=1CF09130A73D24B277DBF50EC959A4254
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 6523 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-6523-SPACE-series,70784&cs=198A4FB4D11B912F38BBEAA4D81161838
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62832'
+    partnumber: '1'

@@ -1,0 +1,151 @@
+---
+id: ENISO1917812025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Training data markup language for artificial intelligence
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Conceptual model (ISO 19178-1:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Training data markup language for artificial
+    intelligence - Part 1: Conceptual model (ISO 19178-1:2025)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80117,6268&cs=1AE7A5A63666FFC8EE1F50657B2C8B311
+docidentifier:
+- content: EN ISO 19178-1:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-06-03'
+- type: issued
+  at: '2025-06-04'
+- type: announced
+  at: '2025-09-30'
+- type: published
+  at: '2025-12-31'
+- type: obsoleted
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    Within the context of training data for Earth Observation (EO) Artificial Intelligence Machine Learning (AI/ML), this document specifies a conceptual model that:
+    —     establishes a UML model with a target of maximizing the interoperability and usability of EO imagery training data;
+    —     specifies different AI/ML tasks and labels in EO in terms of supervised learning, including scene level, object level and pixel level tasks;
+    —     describes the permanent identifier, version, licence, training data size, measurement or imagery used for annotation;
+    —     specifies a description of quality (e.g. training data errors, training data representativeness, quality measures) and provenance (e.g. agents who perform the labelling, labelling procedure).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 19178-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84174&cs=1D7BD95563D7C292E64FE49FDD665845A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19101-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19101-1,80117&cs=185325F6C068AA1DAD2BD139D2F178040
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19103
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19103,80117&cs=15347404B164A49FBF395944671AF1215
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19115-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19115-1,80117&cs=12834D7A2165E06C85D62820319EB1E05
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19156
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19156,80117&cs=15668FC51D758C8EC6BC8E39A4175B4B8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19157-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19157-1,80117&cs=15F224F6123025E5F4CEB96D7BAB593B4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19178'
+    partnumber: '1'

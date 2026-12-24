@@ -1,0 +1,147 @@
+---
+id: ENISO218602024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health Informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference standards portfolio (RSP)
+  type: title-main
+- language: en
+  script: Latn
+  content: Clinical imaging (ISO 21860:2020)
+  type: title-part
+- language: en
+  script: Latn
+  content: Health Informatics - Reference standards portfolio (RSP) - Clinical imaging
+    (ISO 21860:2020)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78495,6232&cs=1063DB2485B0F132BBD11DABAF5E884CA
+docidentifier:
+- content: EN ISO 21860:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-02-12'
+- type: issued
+  at: '2024-02-21'
+- type: announced
+  at: '2024-05-31'
+- type: published
+  at: '2024-08-31'
+- type: obsoleted
+  at: '2024-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document establishes the Reference Standards Portfolio (RSP) for the clinical imaging domain (as defined in Clause 4).
+    An RSP lists the principle health information technology (HIT) standards that form the basis of implementing and deploying interoperable applications in the target domain.
+    An RSP includes a description of the domain, a normative list of standards, and an informative framework for mapping the standards to example deployment use cases.
+    The lists do not include standards that are specifically national in scope.
+    The primary target audience for this document is policy makers (governmental or organizational), regulators, project planners and HIT managers. This document will also be of interest to other stakeholders such as equipment and HIT vendors, clinical and health information management (HIM) professionals and standards developers.
+    The intended usage of this document is to inform decisions about selecting the standards that will form the basis of integration projects in geographic regions or healthcare organizations. For example:
+    —     What standards to use for capturing/encoding/exchanging certain types of information
+    —     What standards to use for interfaces between the devices and information systems that support information capture, management, exchange, processing and use
+    —     What standards to use for specific use cases/deployment scenarios
+    The selected standards, and/or corresponding RSP clauses, might be useful when drafting project specifications.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 21860 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84179&cs=18599F7D3E520C18F5CA66AEA3948809E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ANSI/HL7 CDA, R 2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ANSI%2FHL7-SPACE-CDA,-SPACE-R-SPACE-2,78495&cs=14C7FB99E7DC709251D44B343D87440C7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ANSI/HL7 V 2.3.1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ANSI%2FHL7-SPACE-V-SPACE-2.3.1,78495&cs=1209BBF0A440CEF265B1878F8AB16B195
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ANSI/HL7 V 2.5.1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ANSI%2FHL7-SPACE-V-SPACE-2.5.1,78495&cs=162F6E600B8D3825C2D48F32899D9B98D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:78495&cs=178DCD17CC2BBAB86410F47317186F154
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '21860'

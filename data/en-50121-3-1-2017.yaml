@@ -1,0 +1,179 @@
+---
+id: EN50121312017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-1: Rolling stock -- Train and complete vehicle'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Electromagnetic compatibility - Part 3-1: Rolling
+    stock -- Train and complete vehicle'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61982,1257173&cs=1EFF18E2DB66F0AEABCDFFE973B7BC0FD
+docidentifier:
+- content: EN 50121-3-1:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-10-24'
+- type: issued
+  at: '2017-01-13'
+- type: announced
+  at: '2017-04-24'
+- type: published
+  at: '2017-10-24'
+- type: obsoleted
+  at: '2019-10-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies the emission and immunity requirements
+    for all types of rolling stock. It covers traction stock, hauled stock and trainsets
+    including urban vehicles for use in city streets. This European standard specifies
+    the emission limits of the rolling stock to the outside world.\r\nThe scope of
+    this part of the standard ends at the interface of the rolling stock with its
+    respective energy inputs and outputs. In the case of locomotives, trainsets, trams
+    etc., this is the current collector (pantograph, shoe gear). In the case of hauled
+    stock, this is the AC or DC auxiliary power connector. However, since the current
+    collector is part of the traction stock, it is not entirely possible to exclude
+    the effects of this interface with the power supply line. The slow moving test
+    has been designed to minimize these effects.\r\nThere may be additional compatibility
+    requirements within the railway system identified in the EMC plan (e.g. as specified
+    in EN 50238).\r\nBasically, all apparatus to be integrated into a vehicle meet
+    the requirements of EN 50121-3-2. In exceptional cases, where apparatus meets
+    another EMC Standard, but full compliance with EN 50121-3-2 is not demonstrated,
+    EMC is ensured by adequate integration measures of the apparatus into the vehicle
+    system and/or by an appropriate EMC analysis and test which justifies deviating
+    from EN 50121-3-2.\r\nElectromagnetic interference concerning the railway system
+    as a whole is dealt with in EN 50121-2.\r\nThese specific provisions are to be
+    used in conjunction with the general provisions in EN 50121-1.\r\nThe frequency
+    range considered is from 0 Hz (DC) to 400 GHz. No measurements need to be performed
+    at frequencies where no requirement is specified."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-3-1:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44200&cs=11745FFE41D9958EF3277CA51095836B9
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-3-1:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:79749&cs=1B76558AC3B292E1CCCB3C252AF4C8F74
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN 50121-3-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:73241&cs=1A1003EA23531D9FD66FD7D3D885B7FAD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61978&cs=112533EE53B07AA2557A8892553C8D07F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61981&cs=17DC0DB61398F009CEE4A9C76E81C8B06
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-3-2:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61983&cs=1FE1E98064B6F7CB148933E1177D725E2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:61982&cs=1F3BB2A0123B996112E9F4392A6D51B32
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  - code: '45.140'
+    text: Metro, tram and light rail equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50121'
+    partnumber: '3:1'

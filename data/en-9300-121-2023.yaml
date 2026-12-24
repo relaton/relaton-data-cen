@@ -1,0 +1,216 @@
+---
+id: EN93001212023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: LOTAR
+  type: title-main
+- language: en
+  script: Latn
+  content: 'LOng Term Archiving and Retrieval of digital technical product documentation
+    such as 3D CAD and PDM data -- Part 121: Semantic representation of CAD 3D Explicit
+    Geometry with Product and Manufacturing Information'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - LOTAR - LOng Term Archiving and Retrieval of digital
+    technical product documentation such as 3D CAD and PDM data -- Part 121: Semantic
+    representation of CAD 3D Explicit Geometry with Product and Manufacturing Information'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67110,6378&cs=16A607C06EE91C923D450C41CC195CADC
+docidentifier:
+- content: EN 9300-121:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-12-22'
+- type: issued
+  at: '2023-11-01'
+- type: announced
+  at: '2024-02-29'
+- type: published
+  at: '2024-05-31'
+- type: obsoleted
+  at: '2024-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1 Introduction\r\nThis document defines the requirements for the long
+    term digital preservation of the Semantic Representation of Product and Manufacturing
+    Information (PMI) with their possible links to the 3D explicit shape and geometry
+    of single CAD parts. The goal is to preserve this 3D information, without loss,
+    with respect to the geometry produced by the original CAD system, following the
+    principles laid down in EN 9300 003 “Fundamentals and Concepts”. \r\nThe requirements
+    of EN 9300 110 concerning the preservation of the 3D explicit shape shall apply
+    within this Part.\r\nThe term “semantic representation” is defined in Clause 3
+    “Terms, definitions and abbreviations”.\r\n\r\n1.2 In scope\r\nThe following outlines
+    the total scope of EN 9300 121:\r\n- machine-interpretable PMI “Semantic Representation”
+    (Refer to clause 3 for definition);\r\n- the association of the above with 3D
+    geometric shapes;\r\n- the possible association of the above with Presentation
+    of 3D Product and Manufacturing Information (PMI), and 3D annotations as defined
+    in EN 9300 120.\r\nIn EN 9300 121, the technology used to preserve this 3D information
+    is based on semantic representation. The main use cases are Certification, Product
+    Liability and Design re-use.\r\nFor the purpose of this document, the semantic
+    definition is at the level that supports associative “Cross-highlighting” for
+    the purpose of human readability.\r\n\r\n1.3 Out of scope\r\nThe following is
+    outside the scope:\r\n- PMI presentation (defined in EN 9300 120);\r\n- User defined
+    attributes that are assigned to 3D geometric entities or at the part level. The
+    archiving of the UDA is defined in EN 9300 120.\r\n- How to preserve additional
+    information:\r\n- - property rights;\r\n- - form features;\r\n- - CAD Assemblies.\r\n-
+    The semantics of special Notes outside the scope of PMI: ITAR/EAR, proprietary,
+    and title block information, etc."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ASME Y14.41
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ASME-SPACE-Y14.41,67110&cs=155F3FFDEC88C6EBACED7E20C9FC976E2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ASME Y14.5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ASME-SPACE-Y14.5,67110&cs=13DD9E889F8E6B2866C7CC62AD530AB7D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CAx-IF Representation and Presentation of PMI
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CAx-IF-SPACE-Representation-SPACE-and-SPACE-Presentation-SPACE-of-SPACE-PMI,67110&cs=1E249224BBFEDEE21EE574BA4DCC77D8F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9300 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-9300-SPACE-series,67110&cs=1CB5FAF62988190E6AC73ACA7F0180BAE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10303-203
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10303-203,67110&cs=142A7E24FF4162DECC2BEC56C3F8536DF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10303-214
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10303-214,67110&cs=19FC6A2D51292FD1CB1C66FAC10C98A84
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10303-242
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10303-242,67110&cs=19EC7C1905896F31F31E3CA05D8E76EAB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10303-514
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10303-514,67110&cs=1D71BDE90492F108F13059A3CCA63ACC1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10303-519
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10303-519,67110&cs=189DCC6BB89917C44E686ED7E63910B42
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1101
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-1101,67110&cs=1A6BC8C55FADA04072C5DD836A35EB8B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16792
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-16792,67110&cs=16269A4322751AA1C0F1FB8D64CE93D21
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:67110&cs=1949847BC6C57BCAE489202B027FAA1A8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '9300'
+    partnumber: '121'

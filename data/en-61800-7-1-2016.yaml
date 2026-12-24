@@ -1,0 +1,209 @@
+---
+id: EN61800712016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adjustable speed electrical power drive systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-1: Generic interface and use of profiles for power drive systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Interface definition
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Adjustable speed electrical power drive systems - Part 7-1: Generic interface
+    and use of profiles for power drive systems - Interface definition'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:46752,1258337&cs=14FFCDCB7AD9C2A6CAAEDDE88DE000A85
+docidentifier:
+- content: EN 61800-7-1:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-12-25'
+- type: issued
+  at: '2016-02-12'
+- type: announced
+  at: '2016-03-25'
+- type: published
+  at: '2016-09-25'
+- type: obsoleted
+  at: '2018-12-25'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power electronics
+      identifier:
+      - type: number
+        content: 22X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 61800-7-1:2015 specifies a generic interface between power drive system(s) (PDS) and the application control program in a controller. The generic PDS interface is not specific to any particular communication network technology. Annexes of this part of IEC 61800 specify the mapping of the different drive profiles types onto the generic PDS interface. The functions specified in this part of IEC 61800 are not intended to ensure functional safety. This requires additional measures according to the relevant standards, agreements and laws. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) mapping of drive profile type 1 onto additional network technologies;
+
+    b) minor updates in the subclauses for profile types 1, 2 and 4, in relation with corresponding changes in the dedicated IEC 61800-7-20x parts.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-7-1:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47902&cs=1226720F4D0344924AEE095155E787FA9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-5-10,46752&cs=1D276610AE3AB71BA7EFF45B4ECA7F4A2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-5-2,46752&cs=173479FCACBA53BD85CE320BC7A65F4D2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-5-3,46752&cs=16EA7972E8A39FB1A4178FC82A3E5B412
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-6-10,46752&cs=185440A42BD345EA4C99384EE6BEF1532
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-6-2,46752&cs=11F916E57409B120A66448841598B59DB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-6-3,46752&cs=1F4C1A1C33EB382826040B353A4117E80
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-7 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61800-7-SPACE-series,46752&cs=13A2E7F9041DBDE17E44220FC455647AD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-7-201
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61800-7-201,46752&cs=13513773EDDCE256C8819ADA0FDDE51A1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-7-202:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:52407&cs=1FDB1F2133DA7E500506EDF3FD7AD2630
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-7-203
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61800-7-203,46752&cs=11A422E4B8F537D3C1FFB0D0DB2528C26
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-7-204:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42088&cs=16CA069D20D00D5D7337F45D4667F1966
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-7-304
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61800-7-304,46752&cs=104632BDC916D859481AEB35F18447EAF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61800'
+    partnumber: '7:1'

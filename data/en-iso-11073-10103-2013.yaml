@@ -1,0 +1,120 @@
+---
+id: ENISO11073101032013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Point-of-care medical device communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10103: Nomenclature -- Implantable device, cardiac (ISO/IEEE 11073-10103:2014,
+    Corrected version 2014-05-01)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Point-of-care medical device communication - Part
+    10103: Nomenclature -- Implantable device, cardiac (ISO/IEEE 11073-10103:2014,
+    Corrected version 2014-05-01)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:40287,6232&cs=1E0A52FB34507997F3FE09D53720500FD
+docidentifier:
+- content: EN ISO 11073-10103:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-12-14'
+- type: issued
+  at: '2013-12-18'
+- type: announced
+  at: '2014-03-31'
+- type: published
+  at: '2014-08-31'
+- type: obsoleted
+  at: '2014-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO/IEEE 11073-10103:2014 extends the base nomenclature provided in IEEE
+    11073 to support terminology for implantable cardiac devices. Devices within the
+    scope of this nomenclature are implantable devices such as pacemakers, defibrillators,
+    devices for cardiac resynchronization therapy, and implantable cardiac monitors.
+    The discrete terms necessary to convey a clinically relevant summary of the information
+    obtained during a device interrogation are defined in this nomenclature. To improve
+    workflow efficiencies, cardiology and electrophysiology practices require the
+    management of summary interrogation information from all vendor devices and systems
+    in a central system such as an Electronic Health Records (EHR) system or a device
+    clinic management system. To address this requirement, the Implantable Device,
+    Cardiac (IDC) Nomenclature defines a standard-based terminology for device data.
+    The nomenclature facilitates the transfer of data from the vendor proprietary
+    systems to the clinic EHR or device clinic management system.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEEE 11073-10103:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:81584&cs=12A4896941AEFD3A9C4474F790C274478
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11073'
+    partnumber: '10103'

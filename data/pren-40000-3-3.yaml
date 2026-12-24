@@ -1,0 +1,129 @@
+---
+id: prEN4000033
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cybersecurity requirements for platforms of smartcards and similar devices
+    including secure elements
+  type: title-main
+- language: en
+  script: Latn
+  content: Cybersecurity requirements for platforms of smartcards and similar devices
+    including secure elements
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:80922,3289823&cs=1BD927E63E70A9453987023D2426804C8
+docidentifier:
+- content: prEN 40000-3-3
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The products with digital elements in the scope of this document are the
+    platforms of smartcards and similar devices including secure elements, which consist
+    of a tamper-resistant MCU/MPU and optionally an application environment or operating
+    system. Platforms are designed to store and process sensitive data, and to protect
+    it against physical and logical attacks by attackers with significant resources
+    and skills, at AVA_VAN.4 (moderate attack potential) or AVA_VAN.5 (high attack
+    potential) levels. Although platforms do not delegate data processing to remote
+    entities, these can be involved in operations such as software update, configuration
+    or key provisioning. The platform ensures the authentication of the remote entities
+    before receiving/sending sensitive information and ensures this information is
+    protected during the exchange.\r\nPlatforms are intended for final products including,
+    but not limited to, electronic identity cards, removable UICCs, eUICC, payment
+    cards, physical access cards, digital tachograph cards or wrist bands with integrated
+    payment secure elements, trust anchors in connected digital products and critical
+    IT systems.\r\nThis document defines technical requirements for platforms, which
+    meet the essential requirements defined in Regulation (EU) 2024/2847 to the extent
+    described in Annex ZZ. It also defines the methods for assessing the technical
+    requirements.\r\nThe expression of the technical requirements and the assessment
+    methods use the Common Criteria (CC) formalism defined in the EN ISO/IEC 15408
+    series and EN ISO/IEC 18045:2023 supplemented by the EUCC state-of-the-art documents
+    \ for the technical domain smart cards and similar devices.\r\nThis document covers
+    platforms conformant with the Protection Profiles (PPs) PP0084, PP0117, PP0104
+    and PP TPM, and identifies the gaps of these specifications against the CRA essential
+    requirements. In this document, PP0104 also refers to the PP0104-based PP-Configuration
+    0107. The evaluation of platforms against PP0084, PP0117, PP0104 or PP TPM plus
+    the applicable additional technical requirements which cover their gaps allow
+    to demonstrate conformance with the CRA essential requirements. The technical
+    requirements and the mappings against PP0084, PP0117, PP0104 and PP TPM are defined
+    in Clause 7 and Annex B, respectively.\r\nThis document also covers platforms
+    consisting of a hardware layer and either an application environment, e.g. Java
+    Card platform, or firmware/software. Annex C contains an informative mapping of
+    Java Card platforms towards PP0099.\r\nPlatforms can have discrete, integrated
+    or embedded form factors, and employ technologies such as integrated circuits,
+    programmable macros or system-in-package or system-on-chip. These do not affect
+    the requirements or the assessment methods. Unless specified, clauses apply to
+    all platforms, from pure hardware to platforms consisting of hardware, firmware
+    and/or software.\r\nPlatforms are accompanied by guidance which contains all the
+    requirements and recommendations for the secure integration of the platform into
+    further intermediate or final products and the secure usage of the platform by
+    the external entities. The guidance covers all the non-platform aspects which
+    can impact the security of the platform assets.\r\nThe applications stored and/or
+    running on the platforms, which are an integral part of the final products, are
+    outside the scope of this document. prEN 18330:2026 applies to products composed
+    of a platform and a set of applications."
+status:
+  stage:
+    content: Enquiry stage
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '40000'
+    partnumber: '3:3'

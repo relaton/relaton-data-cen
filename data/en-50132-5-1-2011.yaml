@@ -1,0 +1,165 @@
+---
+id: EN50132512011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: CCTV surveillance systems for use in security applications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-1: Video transmission -- General video transmission performance
+    requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - CCTV surveillance systems for use in security applications
+    - Part 5-1: Video transmission -- General video transmission performance requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:56532,1257171&cs=1AD93A607F071B385E383A22BD5EB5144
+docidentifier:
+- content: EN 50132-5-1:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-10-31'
+- type: issued
+  at: '2011-12-23'
+- type: announced
+  at: '2012-04-30'
+- type: published
+  at: '2012-10-31'
+- type: obsoleted
+  at: '2014-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Alarm systems
+      identifier:
+      - type: number
+        content: '79'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard introduces general requirements on video transmission.
+    A detailed specification on analog video transmission over different media including
+    signal and performance requirements is already defined in prEN 50132-5-3. For
+    the growing number of surveillance applications based on IP video transmission
+    the requirements are defined in 2 standards. This standard covers in the following
+    clauses the general requirements for video transmissions on performance, security
+    and conformance to basic IP connectivity, based on available, well-known, international
+    standards. In areas where more detailed IP requirements are necessary additional
+    specifications are given, in order to reach compatibility. In this European Standard
+    no detailed and special CCTV protocols are defined. In Part 2 of this European
+    Standard, a detailed video IP protocol, messages and commands on top of the general
+    connectivity and performance requirements of Part 1 are defined. Part 2 defines
+    an IP protocol for full interoperability (e.g. PTZ control, eventing, etc.) of
+    video transmission devices used in surveillance applications. The first section
+    of this standard defines the minimum performance requirements on video transmission
+    for security applications in IP networks. In surveillance applications, the requirements
+    on timing, quality and availability are strict and defined in the last section
+    of this standard. Guidelines for network architecture on how these requirements
+    can be fulfilled are given. The second section of this European Standard defines
+    requirements on basic IP connectivity of video transmission devices to be used
+    in security applications. If a video transmission device is used in security,
+    certain basic requirements apply. First of all a basic understanding of IP connectivity
+    needs to be introduced which requests the device to be compliant to fundamental
+    network protocols. These could be requirements which may be applied to all IP
+    security devices even beyond IP video. For this reason, requirements are introduced
+    in a second step for compliance to basic streaming protocols, used in this standard
+    for video streaming and stream control. Since security applications need high
+    availability and reliability, general means for the transmission of the video
+    status and health check events need to be covered. Theses are defined in general
+    requirements on eventing and network device management. In security proper maintenance
+    and setup is essential for the functioning of the video transmission device: Locating
+    streaming devices and their capabilities is a basic requirement and covered in
+    "device discovery and description". '
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50132-5:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44205&cs=17EA379AA42AB2F983839BBADF75D021B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62676-1-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:54899&cs=1D1EB96CC78F304E44D9C159E5BD3C39D
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62676-2-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46494&cs=140F6429A818EEFF877939862CA66AD58
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:56532&cs=1DDBA5056487C1EACD019D4FEB363FED1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50132'
+    partnumber: '5:1'

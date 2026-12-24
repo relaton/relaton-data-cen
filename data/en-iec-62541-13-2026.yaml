@@ -1,0 +1,208 @@
+---
+id: ENIEC62541132026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 13: Aggregates'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 13: Aggregates'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77492,1257871&cs=1CCB4FCE6937BAE85D30D6917FA0C9355
+docidentifier:
+- content: EN IEC 62541-13:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-20'
+- type: issued
+  at: '2026-02-06'
+- type: announced
+  at: '2026-08-31'
+- type: published
+  at: '2027-02-28'
+- type: obsoleted
+  at: '2029-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62541-13:2025 is available as IEC 62541-13:2025 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 62541-13:2025 defines the information model associated with Aggregates. Programmatically produced aggregate examples are listed in Annex A. This third edition cancels and replaces the second edition published in 2020. This edition constitutes a technical revision.
+
+    This edition includes the following technical changes with respect to the previous edition:
+
+    a) Multiple fixes for the computation of aggregates
+
+    • The Raw status bit is always set for non-bad StatusCodes for the Start and End aggregates.
+
+    • Entries in the Interpolative examples Tables A2.2 Historian1, Historian2, and Historian3 have been changed from Good to Good, Raw status codes when the timestamp matches with the timestamp of the data source.
+
+    • Missing tables have been added for DurationInStateZero and DurationInStateNonZero.
+
+    • The value of zero has been removed for results with a StatusCode of bad.
+
+    • Data Type was listed as "Status Code" when it is "Double" for both Standard Deviation and both Variance Aggregates.
+
+    • Rounding Error in TimeAverage and TimeAverage2 have been corrected.
+
+    • The status codes have been corrected for the last two intervals and the value has been corrected in the last interval.
+
+    • The wording has been changed to be more consistent with the certification testing tool.
+
+    • UsedSlopedExtrapolation set to true for Historian2 and all examples locations needed new values or status' are modified.
+
+    • Values affected by percent good and percent bad have been updated.
+
+    • PercentGood/PercentBad are now accounted for in the calculation.
+
+    • TimeAverage uses SlopedInterpolation but the Time aggregate is incorrectly allowed to used Stepped Interpolation.
+
+    • Partial bit is now correctly calculated.
+
+    • Unclear sentence was removed.
+
+    • Examples have been moved to a CSV.
+
+    • The value and status code for Historian 3 have been updated.
+
+    • TimeAverage2 Historian1 now takes uncertain regions into account when calculating StatusCodes.
+
+    • TimeAverage2 Historian2 now takes uncertain regions into account when calculating StatusCodes.
+
+    • Total2 Historian1 now takes uncertain regions into account when calculating StatusCodes
+
+    • Total2 Historian2 now takes uncertain regions into account when calculating StatusCodes
+
+    • Maximum2 Historian1 now takes uncertain regions into account when calculating StatusCodes
+
+    • MaximumActualTime2 Historian1 now takes uncertain regions into account when calculating StatusCodes
+
+    • Minimum2 Historian1 now takes uncertain regions into account when calculating StatusCodes
+
+    • MinimumActualTime2 Historian1 now has the StatusCodes calculated while using the TreatUncertainAsBad flag.
+
+    • Range2 Historian1 now looks at TreatUncertainAsBad in the calculation of the StatusCodes.
+
+    • Clarifications have been made to the text defining how PercentGood/PercentBad are used. The table values and StatusCodes of the TimeAverage2 and Total2 aggregates have been corrected.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-13:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67647&cs=18830C339CEC79879BA03AD22F6014E01
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-1,77492&cs=18EEF3A6EFA55E87F447ECF701699F451
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-11,77492&cs=11E826B4B1CC340620FECE1AE486239EC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-3,77492&cs=167912CB2C560FDC16E48C98133AF7263
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,77492&cs=15710A990247FC89F60DD99DD95209913
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-5,77492&cs=1951A305EE9B59BAEDF00B0B1C9E1B372
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-8,77492&cs=1BB2485ABFEF9BC6CF8B963A883DC7A93
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '13'

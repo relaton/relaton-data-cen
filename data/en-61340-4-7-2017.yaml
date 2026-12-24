@@ -1,0 +1,114 @@
+---
+id: EN61340472017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrostatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-7: Standard test methods for specific applications'
+  type: title-main
+- language: en
+  script: Latn
+  content: Ionization
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrostatics - Part 4-7: Standard test methods for specific applications
+    - Ionization'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58977,1258339&cs=111AB1D590CF5E795E3656F50808F6413
+docidentifier:
+- content: EN 61340-4-7:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-02-10'
+- type: issued
+  at: '2017-03-17'
+- type: announced
+  at: '2017-05-10'
+- type: published
+  at: '2017-11-10'
+- type: obsoleted
+  at: '2020-02-10'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrostatics
+      identifier:
+      - type: number
+        content: '101'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |2
+    
+    	IEC 61340-4-7:2017 provides test methods and procedures for evaluating and selecting air ionization equipment and systems (ionizers).
+
+    	This document establishes measurement techniques, under specified conditions, to determine offset voltage (ion balance) and decay (charge neutralization) time for ionizers. This document does not include measurements of electromagnetic interference (EMI), or the use of ionizers in connection with ordnance, flammables, explosive items or electrically initiated explosive devices. As contained in this document, the test methods and test conditions can be used by manufacturers of ionizers to provide performance data describing their products. Users of ionizers are urged to modify the test methods and test conditions for their specific application in order to qualify ionizers for use, or to make periodic verifications of ionizer performance. The user will decide the extent of the data required for each application. This edition includes the following significant technical changes with respect to the previous edition:
+
+    	- the use of contacting plate voltage measurements in addition to the previous non-contacting plate voltage measurements has been added. Charged plate monitors (CPMs) using this technology have been in use in the industry for many years.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61340-4-7:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:73839&cs=13F16006FF7A5D579CAA86C7FB025EA83
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.200.99
+    text: Other standards related to thermodynamics
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61340'
+    partnumber: '4:7'

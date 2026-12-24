@@ -1,0 +1,179 @@
+---
+id: ENIEC61800532023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adjustable speed electrical power drive systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-3: Safety requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: Functional, electrical and environmental requirements for encoders
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Adjustable speed electrical power drive systems - Part 5-3: Safety requirements
+    - Functional, electrical and environmental requirements for encoders'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67388,1258337&cs=190EC9812081B18572B8E32192B8021E6
+docidentifier:
+- content: EN IEC 61800-5-3:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-03-30'
+- type: issued
+  at: '2023-10-20'
+- type: announced
+  at: '2024-01-20'
+- type: published
+  at: '2024-04-20'
+- type: obsoleted
+  at: '2026-10-20'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power electronics
+      identifier:
+      - type: number
+        content: 22X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61800-5-3:2021, which is a product standard, specifies requirements and makes recommendations for the design and development, integration and validation of safety-related encoder (Encoder(SR)) in terms of their functional safety considerations, electrical safety and environmental conditions. It applies to Encoder(SR), being sensors as part of a PDS(SR). This document can also be referred to and used for Encoder(SR) in any other safety-related application, for example safety-related position monitoring.
+
+    This document is applicable where functional safety of an encoder is claimed and the Encoder(SR) is operating mainly in the high demand or continuous mode. The requirements of IEC 61800-5-2:2016 for PDS(SR) apply to Encoder(SR) as applicable.
+
+    This document includes additional or different requirements for Encoder(SR). It sets out safety-related considerations of Encoder(SR) in terms of the framework of IEC 61508 (all parts), and introduces requirements for Encoder(SR) as subsystems of a safety-related system. It is intended to facilitate the realisation of the electrical/electronic/programmable electronic (E/E/PE) and mechanical parts of an Encoder(SR) in relation to the safety performance of safety sub-function(s) of an Encoder(SR).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-2-1,67388&cs=1C11563FC1C5D4318AB5299E887165679
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-47
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-2-47,67388&cs=16BBF5912EB883570B5D0AA550D51771B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-6-7:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57605&cs=13B442E72ABE3987CC8FD5A8A57E5EDE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47376&cs=121CC5F913A852F73F7EB066AAF28BAB6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-5-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60188&cs=1DF2DCCEE4F21901247EB87673E1FB599
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60335-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60335-1,67388&cs=136308DF8BABBBE5B8F7241A1E8C41BCC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-5-2:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63998&cs=163F451B5C7931BC547C6DC13D139B1BB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62368-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67625&cs=10354ED8061D89CB5981AFBF3776E8A45
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13849-2:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:32684&cs=1FEAA37DB7673F6682D8729C50B114DCC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 29.130.99
+    text: Other switchgear and controlgear
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61800'
+    partnumber: '5'

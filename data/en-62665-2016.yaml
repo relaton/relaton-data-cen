@@ -1,0 +1,118 @@
+---
+id: EN626652016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multimedia systems and equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Multimedia e-publishing and e-books technologies
+  type: title-main
+- language: en
+  script: Latn
+  content: Texture map for auditory presentation of printed texts
+  type: title-part
+- language: en
+  script: Latn
+  content: Multimedia systems and equipment - Multimedia e-publishing and e-books
+    technologies - Texture map for auditory presentation of printed texts
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:59583,1258737&cs=1E44AAD5BB25CEA9E55EB8B73E9735E7F
+docidentifier:
+- content: EN 62665:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-01-15'
+- type: issued
+  at: '2016-03-11'
+- type: announced
+  at: '2016-04-15'
+- type: published
+  at: '2016-10-15'
+- type: obsoleted
+  at: '2019-01-15'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62665:2015(E) this International Standard specifies:
+
+    - a text encoding scheme to generate a texture map,
+
+    - a physical shape and dimension of the texture map for printing,
+
+    - additional features for texture map printing and
+
+    - a texture map decoding and an auditory presentation of decoded texts. These specifications enable the interchange of documents and publications between visually impaired and non-impaired people. This  second edition cancels and replaces the first edition published in 2012 and constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition. Two different control codes are described by the different terms: "control codes for text" and "control codes for speech". Pack processing and LZSS processing are shown in their additional subclauses. An example of the header file "Speechio.h" is added. An example of error correction encoding is shown in additional Annex D.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62665:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43359&cs=130EA5919D6F8F3D7D7FC56A84E90BBA7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.60
+    text: Multimedia systems and teleconferencing equipment
+  - code: 35.240.20
+    text: IT applications in office work
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62665'

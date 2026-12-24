@@ -1,0 +1,136 @@
+---
+id: EN50600312016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data centre facilities and infrastructures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-1: Management and operational information'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Data centre facilities and infrastructures -
+    Part 3-1: Management and operational information'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:52397,1258297&cs=1EFEC73DF4E8FB9D90C91C0BF2F778413
+docidentifier:
+- content: EN 50600-3-1:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-01-26'
+- type: issued
+  at: '2016-03-25'
+- type: announced
+  at: '2016-07-26'
+- type: published
+  at: '2017-01-26'
+- type: obsoleted
+  at: '2019-01-26'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrotechnical aspects of telecommunication equipment
+      identifier:
+      - type: number
+        content: '215'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies processes for the management and operation
+    of data centres. The primary focus of this standard is the operational processes
+    necessary to deliver the expected level of resilience, availability, risk management,
+    risk mitigation, capacity planning, security and energy efficiency.\r\nThe secondary
+    focus is on management processes to align the actual and future demands of users.
+    Figure 2 shows an overview of related processes.\r\nThe transition from planning
+    and building to operation of a data centre is considered as part of the acceptance
+    test process in Clause 6.\r\n (...)\r\nNOTE 1\tOnly processes specific for data
+    centres are in the scope of this document. Business processes like people management,
+    financial management, etc. are out of scope.\r\nNOTE 2\tSpecific skill sets are
+    required of those working in and operating a data centre."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50600-3-1:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:79741&cs=164A470310113986FB4FB3D1A449E6316
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50600-2 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50600-2-SPACE-series,52397&cs=10E830466A28619554ED8FB64F691F8E6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:52397&cs=1EB7FB2679933DF7B4D7CDB41AA8C0DF1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  - code: '35.110'
+    text: Networking
+  - code: '35.160'
+    text: Microprocessor systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50600'
+    partnumber: '3:1'

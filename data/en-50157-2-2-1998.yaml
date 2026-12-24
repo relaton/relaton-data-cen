@@ -1,0 +1,112 @@
+---
+id: EN50157221998
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Domestic and similar electronic equipment interconnection requirements:
+    AV.link'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-2: Basic system oriented commands'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Domestic and similar electronic equipment interconnection requirements:
+    AV.link - Part 2-2: Basic system oriented commands'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42769,1258737&cs=108DD93F70BD6117D55593C5EA67F7788
+docidentifier:
+- content: EN 50157-2-2:1998
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1998-08-01'
+- type: issued
+  at: '1998-08-24'
+- type: announced
+  at: '1999-02-01'
+- type: published
+  at: '1999-08-01'
+- type: obsoleted
+  at: '1999-08-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: AV.link devices may communicate with each other in AV.link mode 2 by sending
+    and receiving basic system oriented commands. The AV.link mode 2 communication
+    takes place via the AV.link on contact 10 of the peri-television connector as
+    specified in EN 50049-1. By sending AV.link system oriented commands a device
+    may control some basic functions of other devices. For instance an AV.link television
+    may control some functions of an AV.link Video Cassette Recorder. This document
+    specifies the AV.link communication protocols and the basic AV.link commands within
+    mode 2
+status:
+  stage:
+    content: Published
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:42769&cs=1BBBB082C4F554BFC947D2DB8EDDFC3CD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.30
+    text: Audio systems
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50157'
+    partnumber: '2:2'

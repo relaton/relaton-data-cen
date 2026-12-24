@@ -1,0 +1,119 @@
+---
+id: CENTR153002006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Framework for formal modelling of healthcare security policies
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Framework for formal modelling of healthcare security
+    policies
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12629,6232&cs=1F8D8E7F2310E43F3DCCD4DF01160CF98
+docidentifier:
+- content: CEN/TR 15300:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-12-05'
+- type: issued
+  at: '2006-10-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This CEN report specifies the starting point for working on some formalising
+    tools that could be used by the healthcare actors to express, compare and validate
+    local and/or network security policies.\r\nDefining and validating a correct security
+    policy encompass different activities such as expressing correctly\r\n(i.e. without
+    any ambiguity), formulating correctly (i.e. without any misinterpretation) and
+    proving the correctness (i.e. without known failures or major lack) of the [to
+    be formally modelled] security policy.\r\nThis CEN report does NOT intend at all
+    to specify a UNIQUE or UNIVERSAL formal model that need to be used by the European
+    healthcare community: it only indicates, as a first working step, some ways that
+    could be followed to help that healthcare community to correctly and fruitfully
+    manipulate the security policy concept(s) and the formal modelling techniques.\r\nThis
+    CEN report does NOT intend to indicate an EXHAUSTIVE spectrum of all the published
+    formal security policy models: it only gives a readable and understandable flavour
+    of the most well-known formal models and also of the [maybe] most interesting
+    ones from the healthcare activity and needs point of view. This CEN report is,
+    in this very first version, divided in five parts:\r\no\tPart #1 - Introduction
+    to formal modelling: this clause summarises and justifies the following needs:\r\ni.\tneed
+    for policies, in general and for any context;\r\nii.\tneed for security policies,
+    in any data processing context;\r\niii.\tneed for models (or modelling facilities)
+    of security policies, in some generic system environments;\r\niv.\tneed for formal
+    models (or formal modelling facilities) of security policies, in some sensitive
+    areas;\r\nv.\tneed for healthcare-oriented formal models of security policies,
+    specialized to healthcare specificities.\r\no\tPart #2 - Historical security policies
+    and models: this clause explains and introduces the main objectives and concepts
+    of the security policy modelling activity that seems to be of"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12629&cs=198B96E36924FD633E9A72F425707148D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15300'

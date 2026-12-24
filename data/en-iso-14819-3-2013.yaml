@@ -1,0 +1,123 @@
+---
+id: ENISO1481932013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Traffic and travel information messages via traffic message coding
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Location referencing for Radio Data System -- Traffic Message
+    Channel (RDS-TMC) using ALERT-C (ISO 14819-3:2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - Traffic and travel information messages
+    via traffic message coding - Part 3: Location referencing for Radio Data System
+    -- Traffic Message Channel (RDS-TMC) using ALERT-C (ISO 14819-3:2013)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:36541,6259&cs=1B5AF7D74FC90068C5C1EB9EFF38D4A8C
+docidentifier:
+- content: EN ISO 14819-3:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-10-26'
+- type: issued
+  at: '2013-12-04'
+- type: announced
+  at: '2014-03-31'
+- type: published
+  at: '2014-06-30'
+- type: obsoleted
+  at: '2014-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 14819-3:2013 sets out ways of specifying places and positions in traffic
+    and travel information messages, including RDS-TMC messages (the Radio Data System
+    - Traffic Message Channel). It primarily addresses the needs of RDS-TMC ALERT-C
+    messages which are already being implemented. However, the modular approach used
+    is intended to facilitate future extension of the location referencing rules to
+    other traffic and travel messaging systems.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14819-3:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:20700&cs=19F2B088E52DD54F5C566A8C4EBE08BC5
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14819-3:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:68231&cs=1B58A5AF00C5E570AE6E8330F5E27C1CE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14819'
+    partnumber: '3'

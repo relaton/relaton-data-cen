@@ -1,0 +1,130 @@
+---
+id: EN610004192014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-19: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Test for immunity to conducted, differential mode disturbances and signalling
+    in the frequency range 2 kHz to 150 kHz at a.c. power ports
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-19: Testing and measurement
+    techniques - Test for immunity to conducted, differential mode disturbances and
+    signalling in the frequency range 2 kHz to 150 kHz at a.c. power ports'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55810,1258289&cs=1FA255C4E309FF58EAF649B49AA997BDC
+docidentifier:
+- content: EN 61000-4-19:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-06-11'
+- type: issued
+  at: '2014-08-22'
+- type: announced
+  at: '2014-09-11'
+- type: published
+  at: '2015-03-11'
+- type: obsoleted
+  at: '2017-06-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61000-4-19:2014 relates to the immunity requirements and test methods for electrical and electronic equipment to conducted, differential mode disturbances and signalling in the range 2 kHz up to 150 kHz at a.c. power ports. The object of this standard is to establish a common and reproducible basis for testing electrical and electronic equipment with the application of differential mode disturbances and signalling to a.c. power ports. This standard defines:
+
+    - test waveforms;
+
+    - range of test levels;
+
+    - test equipment;
+
+    - test setup;
+
+    - test procedures;
+
+    - and verification procedures. These tests are intended to demonstrate the immunity of electrical and electronic equipment operating at a mains supply voltage up to 280 V (from phase to neutral or phase to earth, if no neutral is used) and a frequency of 50 Hz or 60 Hz when subjected to conducted, differential mode disturbances such as those originating from power electronics and power line communication systems. The immunity to harmonics and interharmonics, including mains signalling, on a.c. power ports up to 2 kHz in differential mode is covered by IEC 61000-4-13. Emissions in the frequency range 2 kHz to 150 kHz often have both differential mode and common mode components. This standard provides immunity tests only for differential mode disturbances and signalling. It is recommended to perform common mode tests as well, which are covered by IEC 61000-4-16.
+    Key words: electromagnetic compatibility, EMC
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-13:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54747&cs=1918B39AA445DDE8C04CDCCDEA1ACC956
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-13:2002/A1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51226&cs=15AFE37308EF834AE687AD50095A65005
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '4:19'

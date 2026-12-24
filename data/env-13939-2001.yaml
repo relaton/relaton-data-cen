@@ -1,0 +1,123 @@
+---
+id: ENV139392001
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Medical Data Interchange: HIS/RIS-PACS and HIS/RIS'
+  type: title-main
+- language: en
+  script: Latn
+  content: Modality Interface
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Medical Data Interchange: HIS/RIS-PACS and HIS/RIS
+    - Modality Interface'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12545,6232&cs=19CF9AE567B5FAAE61EBE72F602400CBF
+docidentifier:
+- content: ENV 13939:2001
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2000-10-19'
+- type: issued
+  at: '2001-12-12'
+- type: announced
+  at: '2002-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tThis European Prestandard specifies information objects and services
+    to be used when transferring information between medical imaging modalities and
+    information systems in a healthcare environment.\r\n\r\n1.2\tThis European Prestandard
+    does not specify the information or usage domains of particular modalities or
+    information systems as these vary according to local and national practices.\r\n\r\n1.3\tThis
+    European Prestandard only applies to information sent between a modality and an
+    information system in the form of a worklist, in response to a request from that
+    modality.  It provides:\r\n\r\n\t- a description of the content of the messages
+    that transfer the worklist information and\r\n\t- a communication mechanism to
+    transfer these messages. \r\n\r\n1.4\tThis European Prestandard is applicable
+    only to character-based (i.e. alphanumeric) information.  It does not apply to
+    information presented as images or graphics.\r\n\r\n1.5\tThis European Prestandard
+    does not cover information objects and services to be used when transferring administrative,
+    request, report and diagnostic service plan information between  DISs (of imaging
+    departments) to or from HIS.  This is covered by  CEN/TC 251/PT3-022.\r\n\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12052:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12608&cs=1FCEF2BB8A0AE7D7204A989E38CA7EBE9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12545&cs=1261CFCB79DCCFEABB2C77691D48AF0C3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13939'

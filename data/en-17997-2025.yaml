@@ -1,0 +1,164 @@
+---
+id: EN179972025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Braking
+  type: title-main
+- language: en
+  script: Latn
+  content: Definition of ETCS brake curve parameters for Gamma trains
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Braking - Definition of ETCS brake curve parameters
+    for Gamma trains
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:70583,6237&cs=199CFA1CE31978D3DA9CB95C4B3E98A8A
+docidentifier:
+- content: EN 17997:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-11-25'
+- type: issued
+  at: '2025-01-15'
+- type: announced
+  at: '2025-04-30'
+- type: published
+  at: '2025-07-31'
+- type: obsoleted
+  at: '2025-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Railway applications
+      identifier:
+      - type: number
+        content: '256'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the methodology to define the train related braking
+    model and required emergency and service brake on-board parameters to enable speed
+    and distance monitoring for trains equipped and operated on railway lines using
+    ETCS Baseline 3. \nThis document is only applicable for ETCS Gamma braking model
+    trains (i.e. the train is said to be a “gamma” train). This document does not
+    specify the way these parameters are transferred to and can be used by the ETCS
+    on-board system (e.g. during start of mission - SoM). \nThe ETCS “conversion models”
+    are not covered by this document and are described in EN 16834:2019, Annex F.
+    The ETCS “conversion models” are intended for use with trains where the braking
+    performance is expressed using braked weight percentages (“lambda” train). \nAny
+    trackside related input parameters, including national values, are not covered
+    in this document. Information can be found in the SUBSET-026 (see [11]).\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 17997 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84156&cs=12289C388B824B183163903FF1E7BD7BA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15595:2018+A1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:78271&cs=1889747EA9DC3094E9F547983100FFE9B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16834:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:36337&cs=18BC820CFABFB7D3E55A37BC5853DCBE2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17343:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:73256&cs=127ACA22C9AAF564B824895DD6761EAE3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50126-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50126-2,70583&cs=195DF9CCF6D1DBD82036DE5C74887C17C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 24478:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:79316&cs=1C5C15C12950393685A1E51716D771949
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:70583&cs=113AD5F0D3E010C9718F4FF41B3ED7540
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17997'

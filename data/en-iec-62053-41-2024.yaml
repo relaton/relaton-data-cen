@@ -1,0 +1,153 @@
+---
+id: ENIEC62053412024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 41: Static meters for DC energy (classes 0,5 and 1)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment - Particular requirements - Part 41: Static
+    meters for DC energy (classes 0,5 and 1)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71580,1257151&cs=1660C82B6B435269454527BA357A63355
+docidentifier:
+- content: EN IEC 62053-41:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-06-19'
+- type: issued
+  at: '2024-08-09'
+- type: announced
+  at: '2024-09-19'
+- type: published
+  at: '2025-03-19'
+- type: obsoleted
+  at: '2027-06-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 62053 applies only to static watt-hour meters of accuracy
+    classes 0,5 and 1 for the measurement of DC electrical energy in DC systems, and
+    it applies to their type tests only.\r\nNOTE 1 For other general requirements,
+    such as safety, dependability, etc., see the relevant parts of IEC 62052 or IEC
+    62059.\r\nThis document applies to electricity metering equipment designed to:\r\n-
+    measure and control electrical energy on electrical networks with two poles where
+    one of the poles is connected to earth and with voltage up to 1 500 V DC;\r\nNOTE
+    2 There are DC networks with other configurations or with more than 2 poles (for
+    example networks with earth and both a positive and a negative pole).\r\n- have
+    all functional elements, including add-on modules, enclosed in, or forming a single
+    meter case with the exception of indicating displays;\r\n- operate with integrated
+    or detached indicating displays, or without an indicating display;\r\n- be installed
+    in a specified matching socket or rack;\r\n- optionally, provide additional functions
+    other than those for measurement of electrical energy.\r\nThey may be used for
+    measuring DC electrical energy, amongst others, in the following application areas:\r\n-
+    in EV (electrical vehicle) charging stations or in EV charging infrastructures,
+    if the measurement is placed on the DC side;\r\n- in information technology (IT)
+    server farms;\r\n- in DC supply points for communication equipment;\r\n- in low
+    voltage DC networks for residential or commercial areas, if the measurement is
+    placed on the DC side;\r\n- in solar PV (photovoltaic) systems where DC power
+    generation is measured;\r\n- in DC supply points for public transport networks
+    (e.g. trolleybus, etc.).\r\nMeters designed for operation with low power instrument
+    transformers, LPITs as defined in the IEC 61869 series, may be tested for compliance
+    with this document only if such meters and their LPITs are tested together and
+    meet the requirements for directly connected meters.\r\nNOTE 3 Modern electricity
+    meters typically contain additional functions such as measurement of voltage magnitude,
+    current magnitude, power, etc.; measurement of power quality parameters; load
+    control functions; delivery, time, test, accounting, recording functions; data
+    communication interfaces and associated data security functions. The relevant
+    standards for these functions may apply in addition to the requirements of this
+    document. However, the requirements for such functions are outside the scope of
+    this document."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62053-41
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:84193&cs=18D79511261C6A5DE0D4C795012B4D9E2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-19:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55810&cs=1795C181A072880D8882CA945BB423936
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62052-11:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63672&cs=168EC325DB360FFE909768B662CF2C320
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62053'
+    partnumber: '41'

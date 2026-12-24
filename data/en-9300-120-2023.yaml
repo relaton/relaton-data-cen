@@ -1,0 +1,243 @@
+---
+id: EN93001202023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: LOTAR
+  type: title-main
+- language: en
+  script: Latn
+  content: 'LOng Term Archiving and Retrieval of digital technical product documentation
+    such as 3D CAD and PDM data -- Part 120: CAD 3D explicit geometry with graphic
+    product and manufacturing information'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - LOTAR - LOng Term Archiving and Retrieval of digital
+    technical product documentation such as 3D CAD and PDM data -- Part 120: CAD 3D
+    explicit geometry with graphic product and manufacturing information'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67109,6378&cs=109E06A7E247F93852FE1E2C7315A8447
+docidentifier:
+- content: EN 9300-120:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-12-22'
+- type: issued
+  at: '2023-11-01'
+- type: announced
+  at: '2024-02-29'
+- type: published
+  at: '2024-05-31'
+- type: obsoleted
+  at: '2024-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1 Introduction\r\nThis document defines the requirements for the long
+    term digital preservation of the presentation of Product and Manufacturing Information
+    (PMI) with their possible links to the 3D explicit shape and geometry of single
+    CAD parts. The goal is to preserve this 3D information with respect to the geometry
+    and related PMI produced by the original CAD system, following the principles
+    laid down in EN 9300 003 “Fundamentals and Concepts”.\r\nThe requirements of EN
+    9300 110 “CAD mechanical 3D explicit geometry information” about the preservation
+    of the 3D explicit shape shall apply within this document.\r\nThe meaning of terms
+    \"Presentation\" and \"Representation\", defined in the EN 9300 100 “Common concepts
+    for Long term archiving and retrieval of CAD 3D mechanical information” is required
+    to understand this EN 9300 document.\r\n\r\n1.2 In scope\r\nThe following outlines
+    the total scope of this document:\r\n- the Presentation of 3D geometrical dimension
+    and tolerance, and 3D annotation attributes;\r\n- their possible semantic links
+    with 3D Geometric shape;\r\n- User Defined Attributes: that are assigned to 3D
+    geometric entities or at the part level.\r\nFor the purpose of this document,
+    the semantic definition is at the level that supports associative “Cross-highlighting”,
+    to illustrate the portion of the geometry to which a PMI element applies.\r\nIn
+    this version, the technology used to preserve this 3D information is based on
+    polyline and tessellated presentation. Polyline presentation is a conversion to
+    lines and curves of all 3D annotations by the STEP interfaces of the CAD system,
+    including validation properties.  Tessellated presentation is a conversion to
+    tessellated curves and tessellated faces. The main use cases are the Certification
+    and Product Liability of static information, however, re-use is also possible
+    after the deletion of previous PMI and creation of new PMI (refer to clause 3
+    for definition).\r\n\r\n1.3 Out of scope\r\nThe following is outside the scope:\r\n-
+    machine-interpretable PMI “Representation”;\r\n- how to preserve additional information:\r\n-
+    - property rights;\r\n- -form features;\r\n- -machining features;\r\n- CAD Assemblies.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ASME Y14.41
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ASME-SPACE-Y14.41,67109&cs=113F20454B7C3137596BA55B6BEB369C5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CAx-IF PMI Polyline Presentation
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CAx-IF-SPACE-PMI-SPACE-Polyline-SPACE-Presentation,67109&cs=1BAF9F92473BF0FB797910F79326E275C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CAx-IF Representation and Presentation of PMI
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CAx-IF-SPACE-Representation-SPACE-and-SPACE-Presentation-SPACE-of-SPACE-PMI,67109&cs=1FC56D249857236384059CA394271932C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CAx-IF User Defined Attributes
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CAx-IF-SPACE-User-SPACE-Defined-SPACE-Attributes,67109&cs=112240BC324EA268189A67DDA02FEFAC6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9300 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-9300-SPACE-series,67109&cs=1C1213ABF3A68631ACC34BB8060EE9D8B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10303-101
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10303-101,67109&cs=142B4F6C809BC2602C350BF6E8403646E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10303-203
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10303-203,67109&cs=143EB0FEE09FCD990AE64D6D207449A3F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10303-214
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10303-214,67109&cs=1FC81D0B20EE099E815A3347F2FD43602
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10303-242
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10303-242,67109&cs=118C67F16515CF726CAF2E32278CF4A97
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10303-42
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10303-42,67109&cs=1908254ADB943D9658047A59E8565F40D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10303-514
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10303-514,67109&cs=10D3AA57B49F64F36C9174860DA3B0323
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10303-519
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10303-519,67109&cs=12BA3ACF9C0AA52FBBEB6A5A7AD745783
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1101
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-1101,67109&cs=1CD0DE02AE44CC220B6F64F6353312B04
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16792
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-16792,67109&cs=1A2D6A134999F20B475B64A42CD1AD331
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:67109&cs=1E346140F13442D667E2F7CE1D3C81652
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '9300'
+    partnumber: '120'

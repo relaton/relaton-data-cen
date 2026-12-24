@@ -1,0 +1,133 @@
+---
+id: EN153202007
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification card systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Surface transport applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Interoperable Public Transport Applications -- Framework
+  type: title-part
+- language: en
+  script: Latn
+  content: Identification card systems - Surface transport applications - Interoperable
+    Public Transport Applications -- Framework
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:24579,6205&cs=1A5BEDE442F6EFC88A5306A61CD905DC7
+docidentifier:
+- content: EN 15320:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-09-08'
+- type: issued
+  at: '2007-12-05'
+- type: announced
+  at: '2008-03-31'
+- type: published
+  at: '2008-06-30'
+- type: obsoleted
+  at: '2008-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies sets of data presented at an interface,
+    the card sub-system interface, in a structured form as well as the rules for dealing
+    with that data to enable products such as tickets to be written to a Machine Readable
+    Card in a manner which will minimise the amount of data to be held on the card
+    while allowing an authorised party to be able to access and interpret the data
+    easily and efficiently.\r\nThis is the basis for practical interoperability and
+    as such, this European Standard forms the foundation of interoperability across
+    systems subject to commercial agreements and interchange of details concerning
+    how this European Standard has been physically interpreted. As part of this capability,
+    the design of the data environment allows for the addition of new sets of data
+    to represent new or modified transport products without compromising the ability
+    of existing terminals to continue to handle all sets of data held on the card,
+    whether or not they are to be interpreted and possibly used.\r\nAssociated with
+    the data is the set of processes which applies to the data within the application.
+    The inclusion of process in the standard means that similar data will be treated
+    in a similar way by all external services and terminals leading to true interoperability
+    that can be achieved and maintained through this European Standard. In addition,
+    acknowledgement that the application specifies both data and process also implies
+    that it needs to consider security both at the level of access rights to data
+    and the security of the overall environment in which it operates.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 15320 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:58753&cs=1DEC4AB24C03D4E789C81E3326B9FC04A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:24579&cs=15EDC995C5E6241DAA8B58BC0ECBA2F03
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15320'

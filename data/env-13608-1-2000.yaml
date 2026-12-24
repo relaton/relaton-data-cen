@@ -1,0 +1,121 @@
+---
+id: ENV1360812000
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security for healthcare communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Concepts and terminology'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Security for healthcare communication - Part 1: Concepts
+    and terminology'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12573,6232&cs=18C0F3EC4EF8F9D2D2FEC2BA2ABED6B13
+docidentifier:
+- content: ENV 13608-1:2000
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1999-07-29'
+- type: issued
+  at: '2000-05-24'
+- type: announced
+  at: '2000-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Prestandard specifies a methodology for defining, expressing
+    and selecting a communication protection profile specification, and thus provides:
+    1. a standard way of expressing HC user security needs in relation to communication;
+    2. a standard method of successive refinement of policy statements, hereby helping
+    to identify standardised security components that can be utilised to meet these
+    security needs. Security aspects contained within the communication protection
+    profile include integrity, confidentiality, and availability, and also legal accountability
+    seen as synonymous with auditability.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 13608-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:25998&cs=1D30687AA4ED88C5B966F0765078383DA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12573&cs=1F033F49FA6056E6FBD4986570AEEE47B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  - code: '35.040'
+    text: Information coding
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13608'
+    partnumber: '1'

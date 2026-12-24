@@ -1,0 +1,180 @@
+---
+id: ENIEC630022021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interoperability specifications and communication method for external power
+    supplies used with computing and consumer electronics devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Interoperability specifications and communication method for external power
+    supplies used with computing and consumer electronics devices
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71829,1258737&cs=1F40A7C35AF0D1EAE58A364E9F8C7F745
+docidentifier:
+- content: EN IEC 63002:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-07-01'
+- type: issued
+  at: '2021-08-06'
+- type: announced
+  at: '2021-10-01'
+- type: published
+  at: '2022-04-01'
+- type: obsoleted
+  at: '2024-07-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This International Standard defines common charging interoperability guidelines
+    for power sources (external power supplies (EPS) and other Sources) used with
+    computing and consumer electronics devices that implement the IEC 62680-1-3: USB
+    Type-C®1 Cable and Connector Specification.\r\nThis document defines normative
+    requirements for an EPS to ensure interoperability, in particular it specifies
+    the data communicated from a power source to a device (Figure 1) and certain safety
+    elements of the EPS, cable, and device. While the requirements focus of this document
+    is on the EPS (External Power Supply) and the behavior at its USB Type-C connector
+    interface, it is also important to comprehend cable assembly and device capabilities
+    and behaviors in order to assure end-to-end charging interoperability. The scope
+    does not apply to all design aspects of an EPS. An EPS compliant with this standard
+    is also expected to follow other applicable global standards and regulatory compliance
+    requirements for aspects such as product safety, EMC and energy efficiency.\r\n[Figure
+    1]\r\nThis International Standard provides recommendations for the behavior of
+    a device when used with a power source compliant with this document. This International
+    Standard specifies the minimum hardware specification for an EPS implementing
+    IEC 62680-1-3: USB Type-C. This document also specifies the data objects used
+    by a charging system utilizing IEC 62680-1-2: USB Power Delivery Specification
+    to understand the identity, design and performance characteristics, and operating
+    status of an external power supply. IEC 62680-1-2 and IEC 62680-1-3 focus on power
+    delivery applications ranging to 100W for a variety of computing and consumer
+    electronic devices including notebook computers, tablets, smartphones, small form-factor
+    desktops, monitor displays and other related multimedia devices.\r\nFuture updates
+    to IEC 62680-1-2 and IEC 62680-1-3 specifications will extend to enable power
+    delivery applications that require more than 100W while remaining within the technical
+    limitations of the USB Type-C cable and connector solution.\r\nThis document relies
+    on established mechanical and electrical specifications, and communication protocols
+    specified by IEC 62680-1-2 and IEC 62680-1-3. These specifications support methods
+    for establishing the best performing interoperability between untested combinations
+    of EPS and devices with the aim of improving consumer satisfaction.\r\nInformation
+    describing the USB charging interoperability model, overview of USB Type-C and
+    USB Power Delivery specifications, and factors for charging performance are also
+    provided to support implementation of this standard."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 63002:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:61600&cs=1C6BFD4D652099584182CFCFF0A204A8F
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63002:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:78674&cs=17042D2BC53F408E8C1285BB8B9B93363
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60950-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60950-1,71829&cs=1C7A595C44FA088C4663AE19C6C15B013
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60990
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60990,71829&cs=179FE8CEFFF26CF3410251FC6D3FD1E6A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62680-1-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62680-1-1,71829&cs=1259D1468965C6D3087191B8FD03679AC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62368-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67625&cs=10354ED8061D89CB5981AFBF3776E8A45
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62680-1-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62680-1-3,71829&cs=1F5C71329538745A7F6F7E67B229B0EB2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63002'

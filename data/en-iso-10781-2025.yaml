@@ -1,0 +1,109 @@
+---
+id: ENISO107812025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health Informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: HL7 Electronic Health Records-System Functional Model, Release 2.1 (EHR
+    FM) (ISO 10781:2023)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health Informatics - HL7 Electronic Health Records-System Functional Model,
+    Release 2.1 (EHR FM) (ISO 10781:2023)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:75788,6232&cs=1EB04D4182C0BA14439AE4C1B2AC2F416
+docidentifier:
+- content: EN ISO 10781:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-08-07'
+- type: issued
+  at: '2025-08-06'
+- type: announced
+  at: '2025-11-30'
+- type: published
+  at: '2026-02-28'
+- type: obsoleted
+  at: '2026-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides a reference list of functions that may be present
+    in an Electronic Health Record System (EHR-S). The function list is described
+    from a user perspective with the intent to enable consistent expression of system
+    functionality. This EHR-S Functional Model, through the creation of Functional
+    Profiles for care settings and realms, enables a standardized description and
+    common understanding of functions sought or available in a given setting (e.g.
+    intensive care, cardiology, office practice in one country or primary care in
+    another country).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10781:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38179&cs=1684C896FA1CB60072F0F3A353586F3B9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '10781'

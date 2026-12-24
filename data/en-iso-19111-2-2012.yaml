@@ -1,0 +1,121 @@
+---
+id: ENISO1911122012
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spatial referencing by coordinates
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Extension for parametric values (ISO 19111-2:2009)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Spatial referencing by coordinates - Part 2:
+    Extension for parametric values (ISO 19111-2:2009)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:37057,6268&cs=1E5709171B9E7E0E5FCA86A6C0919583F
+docidentifier:
+- content: EN ISO 19111-2:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-03-09'
+- type: issued
+  at: '2012-04-04'
+- type: announced
+  at: '2012-07-31'
+- type: published
+  at: '2012-10-31'
+- type: obsoleted
+  at: '2012-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 19111-2:2009 specifies the conceptual schema for the description of
+    spatial referencing using parametric values or functions. It applies the schema
+    of ISO 19111 to combine a position referenced by coordinates with a parametric
+    value to form a spatio‑parametric coordinate reference system (CRS). The spatio‑parametric
+    CRS can optionally be extended to include time.\r\nThe intended users of ISO 19111-2:2009
+    are producers and users of environmental information.\r\nParameters which are
+    attributes of spatial locations or features, but which are not involved in their
+    spatial referencing, are not addressed by ISO 19111-2:2009."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19111:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:70083&cs=1AC57A466AB98E0B1F1C506746F6BF9D0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:37057&cs=1CA889C3F2ED53D98A706574E8B08BB87
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19111'
+    partnumber: '2'

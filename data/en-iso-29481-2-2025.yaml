@@ -1,0 +1,128 @@
+---
+id: ENISO2948122025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building information models
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information delivery manual
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Interaction framework (ISO 29481-2:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Building information models - Information delivery manual - Part 2: Interaction
+    framework (ISO 29481-2:2025)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:79109,1991542&cs=13EDB33805E6EBAD5E7F5B4DDF0260308
+docidentifier:
+- content: EN ISO 29481-2:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-12-20'
+- type: issued
+  at: '2025-12-24'
+- type: announced
+  at: '2026-03-31'
+- type: published
+  at: '2026-06-30'
+- type: obsoleted
+  at: '2026-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Information Modelling (BIM)
+      identifier:
+      - type: number
+        content: '442'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies a methodology for describing and managing interactions and a format for digital communication between actors in any use case associated with the management of an asset during all life cycle stages.
+    It provides:
+    —     a methodology that describes an interaction framework for a use case;
+    —     an appropriate way to map responsibilities and interactions that provides a process context for information flow;
+    —     a format in which the interaction framework is specified and executed.
+    This document is intended to promote secure, verifiable, traceable and high-quality digital IDM communication between actors during all phases of the life cycle of assets, facilitate interoperability between software applications used, and to provide a basis for data- and process-driven information exchange and traceability of communication.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 29481-2:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:62043&cs=1CF40726F80D3C57295BC25463D3F8B54
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14533-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14533-2,79109&cs=18B3FA11ADE5DDDB1AD9FD3EE616185E1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 29481-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-29481-1,79109&cs=131B8C05101586309E86F6CA2CA77AC2F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '29481'
+    partnumber: '2'

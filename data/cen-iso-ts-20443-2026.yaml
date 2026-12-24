@@ -1,0 +1,248 @@
+---
+id: CENISOTS204432026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Identification of medicinal products
+  type: title-main
+- language: en
+  script: Latn
+  content: Implementation for ISO 11615 data elements and structures for the unique
+    identification and exchange of regulated medicinal product information (ISO/TS
+    20443:2026)
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Identification of medicinal products - Implementation
+    for ISO 11615 data elements and structures for the unique identification and exchange
+    of regulated medicinal product information (ISO/TS 20443:2026)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77424,6232&cs=107BD45BC71B9325C37CC79CCC92BC946
+docidentifier:
+- content: CEN ISO/TS 20443:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-11-09'
+- type: issued
+  at: '2026-12-09'
+- type: announced
+  at: '2027-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document provides technical and business-oriented requirements and recommendations for implementing ISO 116152) within systems that create, exchange, and process IDMP compliant medicinal product information. It focuses on the data elements, structures, and message specifications required to construct and interpret well‑formed IDMP messages for regulatory and industry use. The scope covers interactions involving:
+
+    regulatory authorities;
+    pharmaceutical companies and marketing authorisation holders;
+    clinical trial sponsors;
+    other authorised stakeholders and global data sources.
+
+    This document applies to the exchange of medicinal product information needed to ensure unique, consistent, and traceable identification of medicinal products. Furthermore, to support successful information exchange, the use of the non-normative HL7®3) CPM (Common Product Model), the HL7® SPL (Structured Product Labeling), and HL7® FHIR®4) are described. References to the use of other relevant standards for medicinal product information are included in this document to support successful information exchange.
+    The document does not cover the governance, creation, or maintenance of identifier repositories, nor region specific regulatory procedures (e.g. marketing authorisation workflows), or internal business processes and system design for individual organizations, or training materials or domain-specific regulatory interpretations. Regional implementation guides can be consulted for jurisdiction‑specific requirements.
+
+
+    2)Third edition under preparation. Stage at the time of balloting: ISO/DIS 11615:2026.
+     3)HL7 is the registered trademark of Health Level Seven International. This information is given for the convenience of users of this document and does not constitute an endorsement by ISO of the product named.
+
+
+     4)FHIR is a trademark of HL7®. This information is given for the convenience of users of this document and does not constitute an endorsement by ISO of the product named.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 20443:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61072&cs=1B344B2E881BC8C63B6F27EBCECD24167
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11238
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11238,77424&cs=113C1307EC422383058857E325E01C0C7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11239
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11239,77424&cs=1E82A592139991C34F11D4A33F84C15C6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11240
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11240,77424&cs=1040B9494308EC4BA5C4D8FF1CEBDA000
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11615
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11615,77424&cs=18B8B74C9A2D94EC466F99E043B81B3FD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11616
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11616,77424&cs=11A05C58A842605E8FA3113E09F45ADF5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 12639
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-12639,77424&cs=12CD734213F8E8913A8FBA96EE54E4699
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 21090
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-21090,77424&cs=1DC67E540CCFF5C07914E2DEC744C66F5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3166-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3166-1,77424&cs=1353A2D855ECE7AB294FD49F806146B3F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639,77424&cs=173D7B8999258E4213BB47D401ED7A761
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8601-1,77424&cs=154A0DBE074A2F2463CEE35CE7280FF3C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8601-2,77424&cs=1F10CFEDCC94F8E266F4CA82AAFD60BED
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/HL7 27953-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FHL7-SPACE-27953-1,77424&cs=1DF18F378551F7428C9E50393ED52B36E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/HL7 27953-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FHL7-SPACE-27953-2,77424&cs=17B6A66173F056B3D25FCF9A8BEEAF8E0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 19844
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-19844,77424&cs=1CD453113C1543EB41DE0FA6AA499F102
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 20440
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-20440,77424&cs=173AC2114FB84F6DB0923957F26738607
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 20451
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-20451,77424&cs=196FF82C0389DD874795D993CFF2C961F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '20443'

@@ -1,0 +1,113 @@
+---
+id: prEN16605rev
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space
+  type: title-intro
+- language: en
+  script: Latn
+  content: Galileo Timing Receiver
+  type: title-main
+- language: en
+  script: Latn
+  content: Functional and Performance Requirements and associated Tests
+  type: title-part
+- language: en
+  script: Latn
+  content: Space - Galileo Timing Receiver - Functional and Performance Requirements
+    and associated Tests
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:84052,887985&cs=1D6E3DE57A73C3B6D77F01249F5B1E2B9
+docidentifier:
+- content: prEN 16605 rev
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document is intended to stablish and define functional and performance
+    requirements and associated tests for Galileo Timing Receivers. This document
+    covers the following topics related to Galileo Timing Receivers:\r\n- GNSS constellations
+    and frequencies processed: Galileo plus additionally GPS, with nominal mode being
+    dual-frequency processing,\r\n- Time scales processed, including at least Galileo
+    System Time and Universal Time Coordinate,\r\n- User dynamics, with two operation
+    modes: static users with well-known and static antenna position and dynamics users
+    with moving antenna,\r\n- Holdover devices,\r\n- Nominal and back-up modes, including
+    single-frequency modes, single-constellation modes and holdover mode.\r\n- Processing
+    of timing integrity information disseminated by the Galileo System,\r\n- Time
+    Receiver Autonomous Integrity Monitoring processing,\r\n- Anti-jamming and anti-spoofing
+    capabilities, including Automatic Gain Control monitoring and Galileo Open Service
+    Navigation Message Authentication processing,\r\n- Robustness to multipath.\r\nIn
+    addition, this document gives guidelines for the installation and maintenance
+    of the receiver, including antenna, cabling and receiver installation, initial
+    and periodic receiver calibration, and periodic maintenance.\r\nOn top of the
+    functional requirements, performance requirements this document defines in terms
+    of different key performance indicators such as:\r\n- Accuracy, availability,
+    continuity and integrity requirements,\r\n- T-RAIM performances, including time
+    to alert,\r\n- Holdover performances including maximum degradation of the timing
+    solution with time and maximum holdover time,\r\nThis document also gives a simple
+    test suite to verify the most fundamental requirements of the Galileo Timing Receivers."
+status:
+  stage:
+    content: Under Drafting
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16605:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:76688&cs=18313120B4909549E1B7BA6EB2880D430
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

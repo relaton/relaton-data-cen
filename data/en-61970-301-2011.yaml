@@ -1,0 +1,121 @@
+---
+id: EN619703012011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 301: Common information model (CIM) base'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    301: Common information model (CIM) base'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:44264,1258723&cs=10C83949D0156BD9324D5F37CCDF0C27B
+docidentifier:
+- content: EN 61970-301:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-09-30'
+- type: issued
+  at: '2011-11-18'
+- type: announced
+  at: '2011-12-31'
+- type: published
+  at: '2012-06-30'
+- type: obsoleted
+  at: '2014-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61970-301:2011 deals with the common information model (CIM), an abstract
+    model that represents all the major objects in an electric utility enterprise
+    typically involved in utility operations. The object classes represented in the
+    CIM are abstract in nature and may be used in a wide variety of applications.
+    The use of the CIM goes far beyond its application in an EMS. This standard should
+    be understood as a tool to enable integration in any domain where a common power
+    system model is needed to facilitate interoperability and plug compatibility between
+    applications and systems independent of any particular implementation. Major changes
+    from the second edition include the following:  - Addition of regulation control
+    models;  - new ''OperationalLimits'' package for equipment ratings;  - addition
+    of partial ownership specification;  - enhancement of LoadResponseCharacteristic;  -
+    change from non-SI units to SI units.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-301:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:49023&cs=1232154C8D05E8744EDA9FFB7837B32F4
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-301:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48030&cs=1329DBD633E8B083FC8A2A39CEF9B3851
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61970'
+    partnumber: '301'

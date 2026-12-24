@@ -1,0 +1,106 @@
+---
+id: CENTS1805512024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Harmonized track and trace events
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Forward flow'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Postal services - Harmonized track and trace events - Part 1: Forward
+    flow'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78206,6301&cs=1047BAD6A5E3559F98CD4BD6115D9B89F
+docidentifier:
+- content: CEN/TS 18055-1:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-10-13'
+- type: issued
+  at: '2024-11-20'
+- type: announced
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    The scope of this document is the forward flow of E-Commerce items. Starting point is arrival at a lo-gistic service provider, end point is the final delivery, or at least the attempt to final delivery.
+    The returns flows, either caused by unsuccessful delivery, "return to sender" or as a service for recipi-ents to send a received shipment back, are not covered by the forward events. To keep this document unambiguous and easy to understand, these return flows are excluded. Return flows may be covered in a separate technical specification.
+    Not in scope are the logistical flows within the facilities of the producers and sellers of the items. These fall outside the responsibility of the CEN/TC 331 domain.
+    Excluded as well, are all events necessary for an LSP to track items within its own facilities. It is up to the LSP how to run its business, and internal standards are in place for the management of internal process-es. Internal events are considered to be of no interest to a recipient, with the exception of some of the last mile events which are mentioned later in this document.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:78206&cs=1BF807F5DB2A40F7702CE87EB8519E29F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.240'
+    text: Postal services
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18055'
+    partnumber: '1'

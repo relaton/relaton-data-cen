@@ -1,0 +1,117 @@
+---
+id: CENTS173802019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Urban-ITS
+  type: title-main
+- language: en
+  script: Latn
+  content: "'Controlled Zone' management for UVARs using C-ITS"
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Urban-ITS - 'Controlled Zone' management
+    for UVARs using C-ITS
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68185,6259&cs=17B48F1C1B8CDE560A27F9D92C5763DF9
+docidentifier:
+- content: CEN/TS 17380:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-08-26'
+- type: issued
+  at: '2019-10-16'
+- type: announced
+  at: '2020-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document provides information and specifications enabling management
+    of road traffic in controlled zones applying geofencing. Specifically, this document
+    provides \r\n-\ta \"Controlled Zone Data Dictionary\" (CZDD) for management of
+    controlled zones providing an extendible toolkit that regulators can use e.g.
+    to inform potential CZ users, e.g. vehicles, about \r\n   -\tthe CZ area, i.e.
+    the geographical boundaries of the CZ;\r\n   -\tCZ access conditions including
+    exempts; \r\n   -\ttime windows indicating when these CZ access conditions are
+    applicable, allowing the potential CZ users to select an appropriate routing,
+    either by pre-trip planning or ad hoc re-routing,\r\n   -\tand illustrations and
+    guidelines on how to use this toolkit.\r\nThe toolkit is designed in compliance
+    with the general ITS station and communications architecture specified in ISO
+    21217, and optionally applicable C-ITS protocols and procedures, e.g. ISO 22418:2018
+    [8] on \"Service Announcement\", EN ISO 18750 on the \"Local Dynamic Map\", and
+    EN ISO 17419 [5] on globally unique identifiers.\r\nEnforcement is out of scope
+    of this document.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:68185&cs=1CCA5C6D3988B3A0F77D7962638EEF52D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17380'

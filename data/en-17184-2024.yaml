@@ -1,0 +1,139 @@
+---
+id: EN171842024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: eSafety
+  type: title-main
+- language: en
+  script: Latn
+  content: eCall High level application protocols (HLAP) using IP Multimedia Subsystem
+    (IMS) over packet switched networks
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - eSafety - eCall High level application
+    protocols (HLAP) using IP Multimedia Subsystem (IMS) over packet switched networks
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77131,6259&cs=1589EA49C8ABE35842503760AFE568102
+docidentifier:
+- content: EN 17184:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-10-06'
+- type: issued
+  at: '2024-11-27'
+- type: announced
+  at: '2025-02-28'
+- type: published
+  at: '2025-05-31'
+- type: obsoleted
+  at: '2025-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    In respect of pan European eCall (operating requirements defined in EN 16072), this document defines
+    the high level application protocols, procedures and processes required to provide the eCall service via
+    a packet switched wireless communications network using IMS (IP Multimedia Subsystem) and
+    wireless access (such as LTE, NR and their successors).
+    This document assumes support of eCall using IMS over packet switched networks by an IVS and a
+    PSAP and further assumes that all PLMNs available to an IVS at the time an eCall or test eCall is
+    initiated are packet switched networks. Support of eCall where eCall using IMS over packet switched
+    networks is not supported by an IVS or PSAP is out of scope of this document.
+    At some moment in time packet switched networks will be the only Public Land Mobile Networks
+    (PLMN) available. However as long as GSM/UMTS PLMNs are available (Teleservice 12/TS12)
+    ETSI TS 122 003 will remain operational. Both the use of such PLMNs and the logic behind choosing the
+    appropriate network in a hybrid situation (where both packet-switched and circuit-switched networks
+    are available) are out of scope of this document.
+    NOTE 1 The objective of implementing the pan-European in-vehicle emergency call system (eCall) is to
+    automate the notification of a traffic accident, wherever in Europe, with the same technical standards and the same quality of services objectives by using a PLMN (such as ETSI prime medium) which supports the European harmonized 112/E112 emergency number (TS12 ETSI TS 122 003 or IMS packet switched network) and to provide a means of manually triggering the notification of an emergency incident.
+    NOTE 2 HLAP requirements for third party services supporting eCall can be found in EN 16102.
+    This document makes reference to those provisions but does not duplicate them.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 17184:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:72820&cs=122F4F66DE1A28188F3DC83FD23010693
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17184:2024+A1:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:83297&cs=1E7301A41171E1CFDE934E462C2E8335B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:77131&cs=126F90D0F745F4D88828068AF35E715C8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17184'

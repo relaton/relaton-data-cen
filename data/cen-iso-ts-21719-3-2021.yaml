@@ -1,0 +1,149 @@
+---
+id: CENISOTS2171932021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Personalization of on-board equipment (OBE)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Using integrated circuit(s) cards (ISO/TS 21719-3:2021)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic fee collection - Personalization of on-board equipment (OBE)
+    - Part 3: Using integrated circuit(s) cards (ISO/TS 21719-3:2021)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73134,6259&cs=195E198785097730C7BC8D14D360C3B1A
+docidentifier:
+- content: CEN ISO/TS 21719-3:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-11-09'
+- type: issued
+  at: '2021-12-08'
+- type: announced
+  at: '2022-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies:
+
+    personalization interface;
+    physical systems: on-board equipment (OBE), personalization equipment (PE) and integrated circuit(s) cards (ICCs);
+    electronic fee collection (EFC) personalization functions between the PE and the OBE in accordance with ISO/TS 21719-1 when using an ICC;
+    data and security elements that are transferred between the PE and the OBE using the ICC.
+
+    It is outside the scope of this document to define:
+
+    conformance procedures and test specifications;
+    setting-up of operating organizations (e.g. toll service provider, personalization agent, trusted third party, etc.);
+    legal issues;
+    the exact commands and security functionality within ISO/IEC 7816-4 used by the PE and the OBE, respectively, to interface an ICC.
+
+    NOTE         Some of the issues that are outside the scope of this document are the subject of separate standards prepared by CEN/TC 278 and ISO/TC 204.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 14443-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-14443-3,73134&cs=19BA33444420E9D8AEE74CBD312F51CD9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 14443-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-14443-4,73134&cs=1960EAED71A307A13261FCAEF3C975298
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15693 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-15693-SPACE-series,73134&cs=1BAD2DB5956270B1536E0BA1287FA6FDF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7816-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7816-3,73134&cs=1B27A1E28934E362D6F2FDA3398B50E56
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7816-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7816-4,73134&cs=13F56BA4422644EEA210BB4271755BA48
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '21719'
+    partnumber: '3'

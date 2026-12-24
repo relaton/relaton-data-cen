@@ -1,0 +1,121 @@
+---
+id: ENIEC6074952024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Steady-state temperature humidity bias life test'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 5:
+    Steady-state temperature humidity bias life test'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76380,3289823&cs=19E06A5864A36D4244E2E989C90266104
+docidentifier:
+- content: EN IEC 60749-5:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-01-23'
+- type: issued
+  at: '2024-01-26'
+- type: announced
+  at: '2024-04-23'
+- type: published
+  at: '2024-10-23'
+- type: obsoleted
+  at: '2027-01-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60749-5:2023 is available as IEC 60749-5:2023 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 60749-5:2023 provides a steady-state temperature and humidity bias life test to evaluate the reliability of non-hermetic packaged semiconductor devices in humid environments. This test method is considered destructive. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) The specification of the test equipment is changed to require the need to minimize relative humidity gradients and maximize air flow between semiconductor devices under test;
+
+    b) The specification of the test equipment fixtures is changed to require the avoidance of condensation on devices under test and on electrical fixtures connecting the devices to the test equipment;
+
+    c) replacement of references to “virtual junction” with “die”.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-5:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:63047&cs=1A1CA9BAF7C733A4FD496981960FD6407
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-4,76380&cs=1578964F5E99BCC716423252BA67CE55D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60749'
+    partnumber: '5'

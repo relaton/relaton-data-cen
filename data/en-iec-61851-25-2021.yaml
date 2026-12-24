@@ -1,0 +1,152 @@
+---
+id: ENIEC61851252021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric vehicle conductive charging system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 25: DC EV supply equipment where protection relies on electrical
+    separation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electric vehicle conductive charging system - Part 25: DC EV supply equipment
+    where protection relies on electrical separation'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66404,1258145&cs=10792EDCB4C0ECBAE03AC7E8A60BA51CA
+docidentifier:
+- content: EN IEC 61851-25:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-01-08'
+- type: issued
+  at: '2021-01-22'
+- type: announced
+  at: '2021-04-08'
+- type: published
+  at: '2021-10-08'
+- type: obsoleted
+  at: '2024-01-08'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical systems for electric road vehicles
+      identifier:
+      - type: number
+        content: 69X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document applies to the DC EV supply equipment for charging electric
+    road vehicles with a rated supply voltage of up to 480 V AC or up to 600 V DC,
+    with rated output voltage not exceeding 120 V DC and output currents not exceeding
+    100 A DC.\r\nThis document provides the requirements for the DC EV supply equipment
+    where the secondary circuit is protected from the primary circuit by electrical
+    separation.\r\nRequirements for bi-directional power flow are not covered in this
+    document.\r\nThis document also provides the requirements for the control and
+    the communication between DC EV supply equipment and an EV.\r\nThis document also
+    applies to DC EV supply equipment supplied from on-site storage systems.\r\nThe
+    aspects covered in this document include:\r\n- characteristics and operating conditions
+    of the DC EV supply equipment;\r\n- specification of the connection between the
+    DC EV supply equipment and the EV;\r\n- requirements for electrical safety for
+    the DC EV supply equipment.\r\nAdditional requirements can apply to equipment
+    designed for specific environments or conditions, for example:\r\n- DC EV supply
+    equipment located in hazardous areas where flammable gas or vapour and/or combustible
+    materials, fuels or other combustible, or explosive materials are present;\r\n-
+    DC EV supply equipment designed to be installed at an altitude of more than 2
+    000 m;\r\n- DC EV supply equipment intended to be used on-board ships.\r\nRequirements
+    for electrical devices and components used in DC EV supply equipment are not included
+    in this document and are covered by their specific product standards.\r\nThis
+    document does not apply to:\r\n- safety aspects related to maintenance;\r\n- charging
+    of trolley buses, rail vehicles, industrial trucks and vehicles designed primarily
+    for use off-road;\r\n- equipment on the EV;\r\n- EMC requirements for equipment
+    on the EV while connected, which are covered in IEC 61851-21-1;\r\n- charging
+    the RESS off-board the EV.\r\nNOTE In the following countries electrical separation
+    can only be handled by skilled people: CH"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-30:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43462&cs=175A2EF04945395801CAB0132BBB6042B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61140:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43881&cs=12550317C8FD3709609A0FFD3B6C21FF6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61180:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55806&cs=1165268B08926DCE5B624840B0637E346
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61851-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53160&cs=13E3BD29F31C54BDCD4C3E28C8DFAECCB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61851'
+    partnumber: '25'

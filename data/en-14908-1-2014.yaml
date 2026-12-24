@@ -1,0 +1,135 @@
+---
+id: EN1490812014
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Data Communication in Building Automation, Controls and Building Management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control Network Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Protocol Stack'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Open Data Communication in Building Automation, Controls and Building
+    Management - Control Network Protocol - Part 1: Protocol Stack'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:32388,6228&cs=15610F26DDE7061001D084CF7AEFB4B90
+docidentifier:
+- content: EN 14908-1:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-04-12'
+- type: issued
+  at: '2014-04-30'
+- type: announced
+  at: '2014-07-31'
+- type: published
+  at: '2014-10-31'
+- type: obsoleted
+  at: '2014-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard applies to a communication protocol for networked
+    control systems in commercial Building Automation, Controls and Building Management.
+    The protocol provides peer-to-peer communication for networked control and is
+    suitable for implementing both peer-to-peer and master-slave control strategies.
+    This specification describes services in layers 2 to 7. In the layer 2 (data link
+    layer) specification, it also describes the MAC sub-layer interface to the physical
+    layer. The physical layer provides a choice of transmission media. The interface
+    described in this specification supports multiple transmission media at the physical
+    layer. In the layer 7 specification, it includes a description of the types of
+    messages used by applications to exchange application and network management data.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-1:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:22675&cs=1D2112C0C3699F41C3B41FB88EA067888
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-14908-5,32388&cs=15F1AC0CBCE8241FD637FA1C2B89E88CD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:32388&cs=19EB061F5A490E755EBF8FB22E48A8BEF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.140.01
+    text: Installations in buildings in general
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14908'
+    partnumber: '1'

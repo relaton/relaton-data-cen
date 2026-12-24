@@ -1,0 +1,138 @@
+---
+id: CENTS1314982013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Road vehicle scheduling and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Physical layer for IP communication'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Road vehicle scheduling and control systems - Part
+    8: Physical layer for IP communication'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38483,6259&cs=1CA55F44C9A8A56FF6817050FE17AA9F6
+docidentifier:
+- content: CEN/TS 13149-8:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-05-18'
+- type: issued
+  at: '2013-10-30'
+- type: announced
+  at: '2014-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification specifies the physical layer of an onboard
+    data transmission bus between the different equipment for service operations and
+    monitoring of the fleet. This applies to equipment installed on board vehicles
+    that are operating as part of a public transport network, i.e. in operation under
+    public service contracts. This equipment includes operation aid systems, automatic
+    passenger information systems, fare collection systems, etc.\r\nEquipment directly
+    related to the safety-related functioning of the vehicle (propulsion management,
+    brake systems, door opening systems, etc...) are excluded from the scope of this
+    Technical Specification and are dealt with in other standardization bodies. Interfaces
+    to such equipment or safety-critical networks can be provided through dedicated
+    gateways.\r\nPart 8 covers the link between equipment inside vehicles consisting
+    of one carriage only, e.g. buses and trolleybuses, as well as a set of carriages,
+    e.g. trams and trains.\r\nFor the described application, three communication systems
+    are standardised under EN 13149. There is no ranking between the three communication
+    systems.\r\n- Parts 1, 2 and 3 describe the WORLDFIP communication system;\r\n-
+    Parts 4, 5 and 6 describe the CANopen communication system;\r\n- Parts 7, 8 and
+    9 describe the IP-based communication system.\r\nPart 7  of the 13149 series specifies
+    the Network and System Architecture for onboard equipment. It describes basic
+    principles of communications including a general description of the network topology,
+    addresses schematics, basic network services, a system overview and basic device
+    architecture.\r\nPart 8 of the 13149 series specifies the Physical Layer for IP-communication
+    networks onboard PT vehicles. This part specifies the cables, connectors and other
+    equipment including pin assignment and environmental requirements.\r\nPart 9  of
+    the 13149 series specifies in detail the Profiles of basic and generic Services
+    and Devices as well as profiles of specific services and devices.\r\nThis part
+    8-1 specifies wired communication networks onboard PT vehicles which are based
+    on the Ethernet specification IEEE 802.3 — 10 Base T and 100 Base Tx."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 13149-8:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:78050&cs=172BF07FE6D0C2E1F3C1DAF95F9513A60
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:38483&cs=17B598215B5A597DABFE4F7DC3943CDFC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13149'
+    partnumber: '8'

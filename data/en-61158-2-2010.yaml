@@ -1,0 +1,127 @@
+---
+id: EN6115822010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Physical layer specification and service definition'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 2:
+    Physical layer specification and service definition'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:46887,1257871&cs=1A51B030B86CFF2655E83A5EC530CCBA8
+docidentifier:
+- content: EN 61158-2:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-09-01'
+- type: issued
+  at: '2010-10-08'
+- type: announced
+  at: '2010-12-01'
+- type: published
+  at: '2011-06-01'
+- type: obsoleted
+  at: '2013-09-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61158-2:2010(E) specifies the requirements for fieldbus component
+    parts. It also specifies the media and network configuration requirements necessary
+    to ensure agreed levels of:  - data integrity before data-link layer error checking;  -
+    interoperability between devices at the physical layer.  This fifth edition cancels
+    and replaces the fourth edition published in 2007. This edition constitutes a
+    technical revision. It includes the following significant technical changes with
+    respect to the previous edition:  - for Type 18, Table 157 reduced tolerance to
+    5%;  - for Type 18, in 32.5.3.1 removed minimum cable length;  - for Type 18,
+    in 32.5.4. and R.2.2 cable reference removed;  - for Type 18, Table 160 and 161
+    terminating resistor value changed to 680 Ohm.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-2:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:54523&cs=1144BE60967F8234EF3D035867AD3B74A
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58159&cs=1BAE81E49D2A1E9CD15FE2FA4644EA5FD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '2'

@@ -1,0 +1,118 @@
+---
+id: ENISOIEC291462023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: A framework for access management (ISO/IEC 29146:2016, including Amd 1:2022)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - A framework for access management
+    (ISO/IEC 29146:2016, including Amd 1:2022)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76150,2307986&cs=196D2DBD5580FC82C942C6B16BB6BA5A5
+docidentifier:
+- content: EN ISO/IEC 29146:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-03-24'
+- type: issued
+  at: '2023-04-05'
+- type: announced
+  at: '2023-07-31'
+- type: published
+  at: '2023-10-31'
+- type: obsoleted
+  at: '2023-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO/IEC 29146:2016 defines and establishes a framework for access management (AM) and the secure management of the process to access information and Information and Communications Technologies (ICT) resources, associated with the accountability of a subject within some context.
+    This International Standard provides concepts, terms and definitions applicable to distributed access management techniques in network environments.
+    This International Standard also provides explanations about related architecture, components and management functions.
+    The subjects involved in access management might be uniquely recognized to access information systems, as defined in ISO/IEC 24760.
+    The nature and qualities of physical access control involved in access management systems are outside the scope of this International Standard.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 29146:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:82555&cs=1C07CA5528E01BF1810853644670B9029
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:76150&cs=175CBAD68D057FE7BD9B40FDC38DAFB26
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '29146'

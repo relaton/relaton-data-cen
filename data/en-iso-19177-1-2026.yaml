@@ -1,0 +1,107 @@
+---
+id: ENISO1917712026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Geospatial application programming interface (API) for tiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Core (ISO 19177-1:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Geospatial application programming interface
+    (API) for tiles - Part 1: Core (ISO 19177-1:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80124,6268&cs=1A29382D44B6EB818F31E63D231AD2C5D
+docidentifier:
+- content: EN ISO 19177-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-18'
+- type: issued
+  at: '2026-03-25'
+- type: announced
+  at: '2026-06-30'
+- type: published
+  at: '2026-09-30'
+- type: obsoleted
+  at: '2026-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the behaviour of web application programming interfaces
+    (APIs) that provide access to tiles of one or more geospatial data resources (collections)
+    that the web API offers. \nThis document describes how to:\n\ndiscover which resources
+    offered by the web API can be retrieved as tiles;\nget metadata about the available
+    tile sets (including according to which tile matrix set each tile set is partitioned
+    and the limits of that tile set within a common potentially global tile matrix
+    set);\nrequest a tile.\n\nThe core conformance class is defined in a way that
+    can be easily included in a web API, even if that API does not conform to the
+    OGC API  –  Common Standard. A web API can combine some requirements classes of
+    this document with those of other OGC API standards (including OGC API  –  Common)
+    to extend the scope of the web API by adding functionality."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19177'
+    partnumber: '1'

@@ -1,0 +1,129 @@
+---
+id: EN60728732005
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-3: Hybrid Fibre Coax Outside Plant Status Monitoring'
+  type: title-main
+- language: en
+  script: Latn
+  content: Power supply to Transponder Interface Bus (PSTIB) Specification
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 7-3: Hybrid Fibre Coax Outside Plant Status Monitoring - Power supply to
+    Transponder Interface Bus (PSTIB) Specification'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:51324,1258287&cs=1DA0F995926F33E9EE5164C68CC0D7B28
+docidentifier:
+- content: EN 60728-7-3:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-12-01'
+- type: issued
+  at: '2005-02-02'
+- type: announced
+  at: '2005-06-01'
+- type: published
+  at: '2005-12-01'
+- type: obsoleted
+  at: '2007-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cable networks for television signals, sound signals and interactive
+          services
+      identifier:
+      - type: number
+        content: '209'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies requirements for the Hybrid Fibre Coax (HFC) Outside Plant (OSP)
+    Power Supplies (PS). This standard is part of a series developed to support the
+    design and implementation of interoperable management systems for evolving HFC
+    cable networks. The purpose of the standards is to support the design and implementation
+    of interoperable management systems for evolving HFC cable networks. The Power
+    Supply to Transponder Interface Bus (PSTIB) specification describes the physical
+    (PHY) interface and related messaging and protocols implemented at the Data Link
+    Layer (DLL), layers 1 and 2 respectively in the 7-layer ISO-OSI reference model,
+    that support communications between compliant transponders and the managed OSP
+    power supplies and other related power equipment to which they interface.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-7-3:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55783&cs=1E04E0C31ECD776D3579E3304D956CD69
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:51324&cs=1E24AC0D11A2E0389270639A41C30C46F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.040'
+    text: Telecommunication systems
+  - code: 33.100.20
+    text: Immunity
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60728'
+    partnumber: '7:3'

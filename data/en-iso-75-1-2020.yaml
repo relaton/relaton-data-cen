@@ -1,0 +1,160 @@
+---
+id: ENISO7512020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of temperature of deflection under load
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General test method (ISO 75-1:2020)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Plastics - Determination of temperature of deflection under load - Part
+    1: General test method (ISO 75-1:2020)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68757,6230&cs=1B7ADD35423C17F8D516602FD9AB727A6
+docidentifier:
+- content: EN ISO 75-1:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-02-22'
+- type: issued
+  at: '2020-03-11'
+- type: announced
+  at: '2020-06-30'
+- type: published
+  at: '2020-09-30'
+- type: obsoleted
+  at: '2020-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Plastics
+      identifier:
+      - type: number
+        content: '249'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    1.1  This document gives a general test method for the determination of the temperature of deflection under load (flexural stress under three-point loading) of plastics. Different types of test specimen and different constant loads are defined to suit different types of material.
+    1.2  ISO 75-2 gives specific requirements for plastics (including filled plastics and fibre-reinforced plastics in which the fibre length, prior to processing, is up to 7,5 mm) and ebonite, while ISO 75-3 gives specific requirements for high-strength thermosetting laminates and long-fibre-reinforced plastics in which the fibre length, prior to processing, is greater than 7,5 mm.
+    1.3  The methods specified are suitable for assessing the relative behaviour of different types of material at elevated temperature under load at a specified rate of temperature increase. The results obtained do not necessarily represent maximum applicable temperatures because, in practice, essential factors, such as time, loading conditions and nominal surface stress, can differ from the test conditions. True comparability of data can only be achieved for materials having the same room-temperature flexural modulus.
+    1.4  The methods specify preferred dimensions for the test specimens.
+    1.5  Data obtained using the test methods described are not intended to be used to predict actual end-use performance. The data are not intended for design analysis or prediction of the endurance of materials at elevated temperatures.
+    1.6  This method is commonly known as the heat deflection temperature or heat distortion temperature (HDT) test, although there is no official document using this designation.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 75-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:36089&cs=1D21CAECB8BDE6384CA98C8F5A9C00DB0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60584-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60584-1,68757&cs=1DCD2D238E2A1FF51D0D1D8A9A5738719
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60751
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60751,68757&cs=119EDC94B2EF87EDEEDFAE9D80B3E6DA7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-16012,68757&cs=178C8746A48AAE922A629020397C1DBE3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 291
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-291,68757&cs=153EB1B5687C1D1207624CC3AF821A310
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 75-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-75-2,68757&cs=1F861A70365144650313F12B69E657E85
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 75-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-75-3,68757&cs=1C5D9CBA0ACD1FFE7669CD4ECC63CADB1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '75'
+    partnumber: '1'

@@ -1,0 +1,124 @@
+---
+id: ENIEC6320380122022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wearable electronic devices and technologies
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 801-2: Smart body area network (SmartBAN)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Low complexity medium access control (MAC) for SmartBAN
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wearable electronic devices and technologies - Part 801-2: Smart body
+    area network (SmartBAN) - Low complexity medium access control (MAC) for SmartBAN'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73211,2350495&cs=110AEB7D6896C8CA96BD6F15A802CCAF3
+docidentifier:
+- content: EN IEC 63203-801-2:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-12-09'
+- type: issued
+  at: '2022-12-16'
+- type: announced
+  at: '2023-03-09'
+- type: published
+  at: '2023-09-09'
+- type: obsoleted
+  at: '2025-12-09'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Wearable Electronic Devices and Technologies
+      identifier:
+      - type: number
+        content: '124'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 63203-801 specifies low complexity Medium Access Control
+    (MAC) for SmartBAN.\r\nAs the use of wearables and connected body sensor devices
+    grows rapidly in the Internet of Things (IoT), Wireless Body Area Networks (BAN)
+    facilitate the sharing of data in smart environments such as smart homes, smart
+    life etc. In specific areas of digital healthcare, wireless connectivity between
+    the edge computing device or hub coordinator and the sensing nodes requires a
+    standardized communication interface and protocols.\r\nThe present document describes
+    the MAC specifications:\r\n- Channel Structure,\r\n- MAC Frame Formats,\r\n- MAC
+    functions."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 63203-801-2:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:79507&cs=1B0A4ABD4C0B9D518F5631C6E514AFE4A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63203-801-1:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:73214&cs=15A475D97C702A09EC9234414DD21C559
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63203'
+    partnumber: '801'

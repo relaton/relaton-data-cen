@@ -1,0 +1,123 @@
+---
+id: CENTS16931132026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic invoicing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 13: Functional specification and guidance for the eInvoice Registry
+    of CIUS and  Extensions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic invoicing - Part 13: Functional specification and guidance
+    for the eInvoice Registry of CIUS and  Extensions'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:82144,1883209&cs=1349540ED7E3B334DCF52C97AD1813F52
+docidentifier:
+- content: CEN/TS 16931-13:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-04-06'
+- type: issued
+  at: '2026-05-20'
+- type: announced
+  at: '2026-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronic Invoicing
+      identifier:
+      - type: number
+        content: '434'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines the purpose, governance and functional requirements of the eInvoicing Registry for CIUS and Extension Specifications. This document is not to be confused with other business / project focused Technical Specifications. It follows CEN rules and will be published as a CEN document with normative statements.
+    A key part of this document is to provide a functional specification, which will describe the various functions of eInvoice Registry Services.
+    The Registry is intended to serve as a structured, transparent and publicly accessible repository that facilitates the discovery, registration and management of eInvoicing Specifications that either restrict the conditional elements of the Core Invoice Model and/or extend it in conformance with Part 5 Extension Methodology.
+    The scope of this document includes:
+    - Definition of Registry Services - the structure and capabilities of the Registry including the types of artefacts it stores or references, e.g. CIUS, Extension Specifications, Validation Artefacts and Services, and Code Lists;
+    - Governance Model - the roles and responsibilities of entities involved in managing and maintaining the Registry;
+    - Submission and Verification Processes - how Specifications are submitted, reviewed and verified for inclusion in the Registry;
+    - Functional Specification - the required functionality, processes and procedures that enable the Registry to operate efficiently.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16931-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-16931-5,82144&cs=12E9FC915B5AAADDEF4FB32C8AA218EE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16931-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16931-1,82144&cs=1AD1CAED794F4360298A6564A48FCCB43
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:82144&cs=1A702A6BDDB08C9B0181811B176785C2A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16931'
+    partnumber: '13'

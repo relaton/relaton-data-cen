@@ -1,0 +1,125 @@
+---
+id: ENIEC60938212024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fixed inductors for electromagnetic interference suppression
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-1: Blank detail specification'
+  type: title-main
+- language: en
+  script: Latn
+  content: Inductors for which safety tests are required
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fixed inductors for electromagnetic interference suppression - Part 2-1:
+    Blank detail specification - Inductors for which safety tests are required'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75875,1258385&cs=10033D2A314636E627CB77FBD76708E79
+docidentifier:
+- content: EN IEC 60938-2-1:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-01-10'
+- type: issued
+  at: '2024-01-19'
+- type: announced
+  at: '2024-04-10'
+- type: published
+  at: '2024-10-10'
+- type: obsoleted
+  at: '2027-01-10'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Capacitors and EMI suppression components
+      identifier:
+      - type: number
+        content: 40XA
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60938-2-1:2023 is applicable to the drafting of detail specifications for fixed inductors for which safety tests are required for use in electronic equipment.
+
+    A blank detail specification is a supplementary document to the sectional specification and contains requirements for style, layout and minimum content of detail specifications. Detail specifications not complying with these requirements shall not be considered as being in accordance with IEC specifications nor shall they so be described.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) it combines IEC 60938-2-1:1999 and IEC 60938-2-2:1999 into one Blank detail specification (BDS);
+
+    b) test schedule for quality conformance inspection is moved to an informative annex (Annex B).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60938-2-1:1999
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47478&cs=10C4779A2202816BB714C5D3188435730
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60938-2:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:70973&cs=1D069CBFF654C4A98459E622F23E6777C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60938'
+    partnumber: '2'

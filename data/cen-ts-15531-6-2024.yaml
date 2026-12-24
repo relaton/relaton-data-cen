@@ -1,0 +1,122 @@
+---
+id: CENTS1553162024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service interface for real-time information relating to public transport
+    operations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Functional service interfaces: Control Actions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Service interface for real-time information relating
+    to public transport operations - Part 6: Functional service interfaces: Control
+    Actions'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:75560,6259&cs=1665FC896B8715C7160174DEA2C831A43
+docidentifier:
+- content: CEN/TS 15531-6:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-04-15'
+- type: issued
+  at: '2024-06-05'
+- type: announced
+  at: '2024-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies an additional SIRI functional service to exchange
+    information about Control Actions, between monitoring systems and servers containing
+    real-time public transport vehicle or journey time data. These include the control
+    centres of transport operators, as well as information systems that deliver passenger
+    travel information services. As for Transmodel, public transport modes include
+    new modes of transport (vehicle sharing, vehicle pooling, etc.).\r\nThis document
+    describes the SIRI Control Action service, one of a modular set of services for
+    the exchange of Real-time information. The Control Action service (SIRI-CA) is
+    concerned with the exchange of information about decision made concerning the
+    real-time management of the operation of a transport system as performed by operators
+    while operating the services."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15531-1:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:71755&cs=1EE418321FB4EC982D143718DB0D27C1D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:75560&cs=1025B097BCAACFFB1CE3C8C1070C11403
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15531'
+    partnumber: '6'

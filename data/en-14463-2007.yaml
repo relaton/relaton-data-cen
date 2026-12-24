@@ -1,0 +1,142 @@
+---
+id: EN144632007
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: A syntax to represent the content of medical classification systems
+  type: title-main
+- language: en
+  script: Latn
+  content: ClaML
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - A syntax to represent the content of medical classification
+    systems - ClaML
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:26971,6232&cs=11C4B25A1DD24E4794773F5F568A9A3F9
+docidentifier:
+- content: EN 14463:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-10-07'
+- type: issued
+  at: '2007-11-14'
+- type: announced
+  at: '2008-02-29'
+- type: published
+  at: '2008-05-31'
+- type: obsoleted
+  at: '2008-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tMain purposes\r\nThe main purpose of this European Standard is to
+    support the safe transfer of the majority of hierarchical healthcare classification
+    systems between organisations and dissimilar software products. It is intended
+    to serve as the core representation, from which all publication forms can be derived.
+    The Standard shall therefore be in depth enough to uniquely identify and describe
+    the structure and the relevant elements in those systems. This Standard does not
+    intend to prescribe the meaning of structuring elements in classification systems.
+    This Standard is not meant to be a direct format for printing or viewing the contents
+    of a classification system. Views and prints shall be derived from this representation
+    by post processing.\r\n1.2\tTarget groups of this European Standard\r\nThis European
+    Standard is applicable to:\r\na)\tdevelopers of first and second generation [2]
+    classification systems and terminologies, to assist in the construction, maintenance
+    and publication (both in paper and electronic formats) of a particular system;\r\nb)\tdevelopers
+    of information systems to assist in the inclusion of mechanisms for unambiguous
+    loading of classification systems in their applications;\r\nc)\torganisations
+    responsible for updating classification systems;\r\nd)\tinstitutions receiving
+    updated classification systems.\r\n1.3\tTopics considered outside the scope of
+    this European Standard\r\nThis European Standard is not intended to:\r\na)\tprovide
+    a normative syntax on how a classification system shall be constructed;\r\nb)\tdefine
+    link types between elements in a classification system; this is left to the developers
+    of classification systems;\r\nc)\tprovide a representation for direct viewing
+    or printing.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 14463:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:21965&cs=18B63D35B73DA5516EAB870A176C6E195
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13120:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:32452&cs=158552853307E453281CEECD0ABD66DF5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:26971&cs=1241F39DC881262B2AE69043F8EDF7DB1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14463'

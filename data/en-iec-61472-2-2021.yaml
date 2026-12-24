@@ -1,0 +1,112 @@
+---
+id: ENIEC6147222021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Live working
+  type: title-intro
+- language: en
+  script: Latn
+  content: Minimum approach distances
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Method of determination of the electrical component distance for
+    AC systems from 1,0 kV to 72,5 kV'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Live working - Minimum approach distances - Part 2: Method of determination
+    of the electrical component distance for AC systems from 1,0 kV to 72,5 kV'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67946,1257169&cs=1F64D091272F5F083C55B17832C4907F4
+docidentifier:
+- content: EN IEC 61472-2:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-04-13'
+- type: issued
+  at: '2021-04-23'
+- type: announced
+  at: '2021-07-13'
+- type: published
+  at: '2022-01-13'
+- type: obsoleted
+  at: '2024-04-13'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Equipment and tools for live working
+      identifier:
+      - type: number
+        content: '78'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 61472-2:2021 specifies a method for determining the electrical component of the minimum approach distances for live working, for AC systems 1 kV up to and including 72,5 kV. This document addresses system overvoltages and the working air distances between equipment and/or workers at different potentials.
+
+    The withstand voltage and minimum approach distances determined by the method described in this document can be used only if the following working conditions prevail:
+
+    	workers are trained for, and skilled in, working live lines or close to live conductors or equipment;
+    	the operating conditions are adjusted so that the statistical overvoltage does not exceed the value selected for the determination of the required withstand voltage;
+    	transient overvoltages are the determining overvoltages;
+    	tool insulation has no continuous film of moisture present on the surface;
+    	no lightning is observed within 10 km of the work site;
+    	allowance is made for the effect of the conducting components of tools.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 29.260.99
+    text: Other electrical equipment for working in special conditions
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61472'
+    partnumber: '2'

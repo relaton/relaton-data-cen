@@ -1,0 +1,116 @@
+---
+id: ENISO2610122024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods for the qualification of the acoustic environment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Determination of the environmental correction (ISO 26101-2:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Acoustics - Test methods for the qualification of the acoustic environment
+    - Part 2: Determination of the environmental correction (ISO 26101-2:2024)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:74819,6192&cs=1E3678285C463A89CFF174FC9851B2C06
+docidentifier:
+- content: EN ISO 26101-2:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-06-02'
+- type: issued
+  at: '2024-06-12'
+- type: announced
+  at: '2024-09-30'
+- type: published
+  at: '2024-12-31'
+- type: obsoleted
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Acoustics
+      identifier:
+      - type: number
+        content: '211'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies methods for qualifying an environment that approximates to an acoustic free field near one or more reflecting planes. The goal of the qualification is to determine the environmental correction  , which is used to correct for reflected sound when determining the sound power level or sound energy level of a noise source from sound pressure levels measured on a surface enveloping the noise source (machinery or equipment) in such an environment.
+    In practice, the   value determined will be a function of both the reflected sound from the test environment and the shape and size of the measurement surface used for the   determination. For the purposes of this document and the documents that refer to it, the differences between   values determined with different measurement surfaces are assumed to be included in the stated measurement uncertainty for the test method.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 26101-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-26101-1,74819&cs=1ED6F6252E6AC8CD767E748F62CC4914A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6926
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-6926,74819&cs=126191EA8BD0CA16CD0771AD452F568E4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '26101'
+    partnumber: '2'

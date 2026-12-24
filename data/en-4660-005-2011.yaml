@@ -1,0 +1,132 @@
+---
+id: EN46600052011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Modular and Open Avionics Architectures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 005: Software'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Modular and Open Avionics Architectures - Part 005:
+    Software'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:34892,6378&cs=10252C40BBC0E0839D1215C14A1F8E4F1
+docidentifier:
+- content: EN 4660-005:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-06-26'
+- type: issued
+  at: '2011-05-04'
+- type: announced
+  at: '2011-08-31'
+- type: published
+  at: '2011-11-30'
+- type: obsoleted
+  at: '2011-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The purpose of this European Standard is to establish uniform requirements
+    for design and development of software architecture for modular avionics systems
+    as defined per ASAAC.\r\n1.1\tSoftware Architecture Overview\r\nThe ASAAC Software
+    Architecture is based on a three-layer stack as shown by a simplified Figure 2.\r\nEach
+    layer is described in terms of it dependency/independency on both the aircraft
+    system and the underlying hardware.\r\n1.2\tSoftware Architectural Components\r\nFigure
+    3 provides an overview of the software architectural components and software interfaces.\r\n1.2.1\tFunctional
+    Applications\r\nThe term \"Functional Applications\" relates to all functions
+    that handle the processing of operational data, e.g.\r\n-\tRadar Applications,\r\n-\tMission
+    Management,\r\n-\tStores Management,\r\n-\tVehicle Management System,\r\n-\tCommunication,
+    Navigation and Identification.\r\n1.2.2\tApplication Management (AM)\r\nAM is
+    responsible for the non-standardised system management, i.e. the AM performs the
+    non-generic system management. As an example, the AM may perform the mission/moding
+    management. The interface between the AM and GSM is the System Management Logical
+    Interface (SMLI) (see 4.1.2).\r\n1.2.3\tOperating System (OS)\r\nA Real-Time OS
+    provides the particular part of OSL functionality that controls the real-time
+    behaviour of the Processing Element and its associated resources (see Clause 0).\r\n1.2.4\tGeneric
+    System Management (GSM)\r\nThe GSM is responsible for the management of the core
+    processing (see 4.1.1 and 5.2.1). This functionality is divided into four areas:\r\n-\tHealth
+    Monitoring,\r\n-\tFault Management,\r\n-\tConfiguration Management,\r\n-\tSecurity
+    Management.\r\n1.2.5\tRun-Time Blueprints (RTBP)\r\nThe RTBP contain the information
+    (e.g. process description, routing information, fault management data) required
+    to configure and manage the core processing on which it is hosted (see 5.3).\r\n(...)"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4660-005:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:60019&cs=12D7DE5A6FE43BA12863BB4DDEB0EB40D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:34892&cs=19783C8BEB8B58C0D9E43B61B2E3235F6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '4660'
+    partnumber: '005'

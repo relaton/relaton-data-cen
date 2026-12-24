@@ -1,0 +1,123 @@
+---
+id: EN622711102005
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 110: Inductive load switching'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 110: Inductive load switching'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:43505,1258623&cs=1179E91944EEE1C40013DCB75BB6AB7C2
+docidentifier:
+- content: EN 62271-110:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-10-01'
+- type: issued
+  at: '2005-10-28'
+- type: announced
+  at: '2006-01-01'
+- type: published
+  at: '2006-07-01'
+- type: obsoleted
+  at: '2008-10-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: High-voltage switchgear and controlgear
+      identifier:
+      - type: number
+        content: 17AC
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Applicable to a.c. circuit-breakers designed for indoor or outdoor installation,
+    for operation at frequencies of 50 Hz and 60 Hz on systems having voltages above
+    1000 V and applied for inductive current switching with or without additional
+    short-circuit current breaking duties. The standard is applicable to circuit-breakers
+    in accordance with EN 62271-100 that are used to switch high-voltage motor currents
+    and shunt reactor currents and also to high-voltage contactors used to switch
+    high-voltage motor currents. Switching unloaded transformers, i.e. breaking transformer
+    magnetizing current, is not considered in this standard. The reasons for this
+    are as follows: a) due to the non-linearity of the transformer core, it is not
+    possible to correctly model the switching of transformer magnetizing current using
+    linear components in a test laboratory. Tests conducted using an available transformer,
+    such as a test transformer, will only be valid for the transformer tested and
+    cannot be representative for other transformers; b) as detailed in the guide for
+    application of EN 62271-100 and EN 60694, the characteristics of this duty are
+    usually less severe than any other inductive current switching duty. It should
+    be noted that such a duty may produce severe overvoltages within the transformer
+    winding(s) depending on the circuit-breaker re ignition behaviour and transformer
+    winding resonance frequencies. Short-line faults, out-of-phase current making
+    and breaking and capacitive current switching are not applicable to circuit-breakers
+    applied to switch shunt reactors or motors. These duties are therefore not included
+    in this standard.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62271-110:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47687&cs=12B564A597D1A19B2392D7043741EE785
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.10
+    text: Emission
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62271'
+    partnumber: '110'

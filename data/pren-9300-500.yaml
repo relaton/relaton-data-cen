@@ -1,0 +1,120 @@
+---
+id: prEN9300500
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: LOTAR
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Long Term Archiving and Retrieval of digital technical product documentation
+    such as requirements, architecture, simulation, and analytical data -- Part 500:
+    Fundamentals and Concepts for Long Term Archiving to enable Model-based Systems
+    Engineering'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - LOTAR - Long Term Archiving and Retrieval of digital
+    technical product documentation such as requirements, architecture, simulation,
+    and analytical data -- Part 500: Fundamentals and Concepts for Long Term Archiving
+    to enable Model-based Systems Engineering'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:79717,6378&cs=1A172826D0AAD3979C4AA25ED6C133942
+docidentifier:
+- content: prEN 9300-500
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tIn Scope\r\nThe EN 9300-5xx series specifies the methods for long
+    term archiving and retrieval of MBSE data represented as digital models. The characterization
+    of models that are considered in scope of this document and the MBSE process use
+    cases include:\r\n-\tproduct or system design requirements models;\r\n-\tfunctional
+    architecture models;\r\n-\tlogical architecture models (system structure, arrangement,
+    connectivity, software allocations and controls, and part relationships);\r\n-\tnumerically-based
+    system analysis and simulation models, generally regulated 1D control loop models
+    featuring system components and transport elements (tubing, piping, signalling,
+    software);\r\n-\tverification and validation of requirements;\r\n-\tprotocol dependent
+    signal or communication networks;\r\n-\tmulti-model linking and system parametric
+    models;\r\n-\tsystem trade study models;\r\n-\tthe solution architecture models
+    and data that are needed to implement the system and generate system engineering
+    data for downstream designs.\r\n1.2\tOut of Scope\r\nThe EN 9300-5xx series does
+    not address the original product model design process, or a specific configuration
+    management process for the LOTAR archive. It does not address models depicting
+    part specific technical data (physical materials or detail part standards). It
+    is assumed that these archiving processes are within the scope of other parts
+    of the EN 9300 series such as the 1xx series for CAD, the 2xx series for Product
+    Data Management (PDM) data, or by applying existing alternative industry standards,
+    or existing company business procedures.\r\nTypical models and capabilities considered
+    out of scope of this document include:\r\n-\tphysical spatial models or composite
+    structures (as described by other LOTAR Parts);\r\n-\tFinite Element and CFD models
+    (as described by other LOTAR Parts);\r\n-\tProduct Data Management models (as
+    described by other LOTAR Parts);\r\n-\telectrical circuit boards, or physical
+    wiring parts or systems (described by other LOTAR Parts or standards);\r\n-\tthe
+    software development process and software models that are outside of the context
+    of software parts, behaviours, or functions that represent software code within
+    a model;\r\n-\thow to preserve property and access rights, or government acquisition-regulatory
+    controls;\r\n-\tnew standards, or major revisions to existing MBSE standards that
+    were not available or applicable prior to the publication of this document."
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '9300'
+    partnumber: '500'

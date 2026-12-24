@@ -1,0 +1,116 @@
+---
+id: EN617012012
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Salt mist corrosion testing of photovoltaic (PV) modules
+  type: title-main
+- language: en
+  script: Latn
+  content: Salt mist corrosion testing of photovoltaic (PV) modules
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:51891,1258463&cs=150F807F9E7F7E0ACF6A45DB0B4658CE5
+docidentifier:
+- content: EN 61701:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-01-19'
+- type: issued
+  at: '2012-03-16'
+- type: announced
+  at: '2012-04-19'
+- type: published
+  at: '2012-10-19'
+- type: obsoleted
+  at: '2015-01-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Solar photovoltaic energy systems
+      identifier:
+      - type: number
+        content: '82'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61701:2011 describes test sequences useful to determine the resistance
+    of different PV modules to corrosion from salt mist containing Cl- (NaCl, MgCl2,
+    etc.). All tests included in the sequences, except the bypass diode functionality
+    test, are fully described in IEC 61215, IEC 61646, IEC 62108, IEC 61730-2 and
+    IEC 60068-2-52. This Standard can be applied to both flat plate PV modules and
+    concentrator PV modules and assemblies. Salt mist test is based on IEC 60068-2-52
+    rather than IEC 60068-2-11 as in edition 1 since the former standard is much more
+    widely used in the electronic component field. According to this change the new
+    edition 2 includes a cycling testing sequence that combines in each cycle a salt
+    fog exposure followed by humidity storage under controlled temperature and relative
+    humidity conditions. This testing sequence is more suitable to reflect the corrosion
+    processes that happen in PV modules subjected to permanent or temporary corrosive
+    atmospheres.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61701:1999
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52758&cs=14973BFE378CD82E307F0F153B9678A72
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61701:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67984&cs=1F966516E1DA22EFD5507E9986B2A8BB4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61701'

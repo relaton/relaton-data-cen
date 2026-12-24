@@ -1,0 +1,151 @@
+---
+id: EN1724952025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: eSafety
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: eCall for UNECE category L1 and L3 powered two-wheel vehicles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - eSafety - Part 5: eCall for UNECE category
+    L1 and L3 powered two-wheel vehicles'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76998,6259&cs=127D8E54BD0B6DF019CA792A31AC30809
+docidentifier:
+- content: EN 17249-5:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-01-06'
+- type: issued
+  at: '2025-03-05'
+- type: announced
+  at: '2025-06-30'
+- type: published
+  at: '2025-09-30'
+- type: obsoleted
+  at: '2025-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    In respect of operating requirements specified in EN 16072, this document specifies adaptations to enable the provision of eCall for powered two-wheel vehicles.
+    As with the existing provisions for eCall for category M1/N1 vehicles, these are specified within the paradigm of being OEM-fit equipment supplied with new vehicles.
+    This document includes only the requirements for category L1 and L3 P2WV (vehicle based) with the exception of L1e-A (powered cycle), although other documents can subject other ‘L’ subcategories to use this document. Other documents can be prepared for other UNECE category ‘L’ variants.
+    The requirements herein relate only to the provision of pan-European eCall and does not provide requirements for third party service provision of eCall. Other than in the 112-eCall using IMS over packet switched networks paradigm, which involves a direct call from the vehicle to the most appropriate PSAP, third party service provision involves the support of an intermediary third-party service provider before the call is forwarded to the PSAP.
+    The provision of eCall for vehicles via the aftermarket (post sales and registration), and the operational requirements for any such aftermarket solution, will be the subject of other work.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 17249-5:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:72482&cs=1951E187206F82C435714598CD0F5308B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15722:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:67105&cs=12AD9D669B6352C0905D3E7B8892B3B24
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16072
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16072,76998&cs=178BBA5EF2FFF10D9AE92C081AA84E308
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17240
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-17240,76998&cs=1D09F3AC403B454114271A55C399C2D9F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17870:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:74676&cs=1A3B699622502B1CD7E42DEA29FD6FF56
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:76998&cs=1D2DAB95856ED1DB2EDBC59BC99B88175
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17249'
+    partnumber: '5'

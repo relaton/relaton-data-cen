@@ -1,0 +1,127 @@
+---
+id: ENISOIEC2476012026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: A framework for identity management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Core concepts and terminology (ISO/IEC 24760-1:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information security, cybersecurity and privacy protection - A framework
+    for identity management - Part 1: Core concepts and terminology (ISO/IEC 24760-1:2025)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:83055,2307986&cs=1DB8CC08133773763B8EEC1BEEE03FF63
+docidentifier:
+- content: EN ISO/IEC 24760-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-09-07'
+- type: issued
+  at: '2026-09-16'
+- type: announced
+  at: '2026-12-31'
+- type: published
+  at: '2027-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document:
+
+    defines terms for identity management and specifies core concepts of identity and identity management, and their relationships;
+    is applicable to any information system where information relating to identity is processed or stored;
+    is considered to be a horizontal document for the following reasons:
+    it applies concepts such as distinguishing the term “identity” from the term “identifier” on the implementation of systems for the management of identity information and on the requirements for the implementation and operation of a framework for identity management, 
+    it provides an important contribution to assess identity management systems with regard to their privacy-friendliness and their ability to assure the relevant attributes of an identity, and consequently it provides a foundation and a common understanding for any other standard addressing identity, identity information, and identity management.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 24760-1:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:73708&cs=19B0C148FBF70C17B13B8E5F62836423A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 24760-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-24760-2,83055&cs=129964DA167E109AEE41BD6A3D507534D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:83055&cs=184E0266073F8CDA8623A5FC1687D7322
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '24760'
+    partnumber: '1'

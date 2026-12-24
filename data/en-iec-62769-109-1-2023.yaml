@@ -1,0 +1,156 @@
+---
+id: ENIEC6276910912023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field device integration (FDI)®
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 109-1: Profiles'
+  type: title-main
+- language: en
+  script: Latn
+  content: HART® and WirelessHART®
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field device integration (FDI)® - Part 109-1: Profiles - HART® and WirelessHART®'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75019,1257871&cs=14AC304D3923CDBCFA20151843C49333E
+docidentifier:
+- content: EN IEC 62769-109-1:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-05-23'
+- type: issued
+  at: '2023-05-26'
+- type: announced
+  at: '2023-08-23'
+- type: published
+  at: '2024-02-23'
+- type: obsoleted
+  at: '2026-05-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62769-109-1:2023 is available as IEC 62769-109-1:2023 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.
+
+
+
+    IEC 62769-109-1:2023 specifies an FDI®[1] profile of IEC 62769 for IEC 61784‑1_CP 9/1 (HART®)[2] and IEC 61784‑1_CP 9/2 (WirelessHART®)[3].
+
+
+
+    [1] FDI is a registered trademark of the non-profit organization Fieldbus Foundation, Inc. This information is given for the convenience of users of this document and does not constitute an endorsement by IEC of the trademark holder or any of its products. Compliance does not require use of the trade name. Use of the trade name requires permission of the trade name holder.
+
+
+
+    [2] HART is the trade name of the non-profit consortium FieldComm Group. This information is given for the convenience of users of this technical report and does not constitute an endorsement by IEC of the trademark holder or any of its products. Compliance does not require use of the trade name. Use of the trade name requires permission of the trade name holder.
+
+
+
+    [3] WirelessHART is the trade name of the non-profit consortium FieldComm Group. This information is given for the convenience of users of this technical report and does not constitute an endorsement by IEC of the trademark holder or any of its products. Compliance does not require use of the trade name. Use of the trade name requires permission of the trade name holder.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-109-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67993&cs=10E6A4AD2E2860D1EDA1A52A7434A9976
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-100
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62541-100,75019&cs=19492BB205C73CE4DC282FA0083368C1A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62769-4,75019&cs=1B10D8827DCF56F9F148732D82D3F5DC4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62769-5,75019&cs=17B0A4F2751FF655BE0FEBE0523B61EC6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62769-7,75019&cs=1F3C20AA9428F7873841649CC07F5D5D2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62769'
+    partnumber: '109'

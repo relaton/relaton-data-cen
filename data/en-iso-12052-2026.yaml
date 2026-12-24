@@ -1,0 +1,105 @@
+---
+id: ENISO120522026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital imaging and communication in medicine (DICOM) including workflow
+    and data management (ISO 12052:2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Digital imaging and communication in medicine (DICOM)
+    including workflow and data management (ISO 12052:2026)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77422,6232&cs=11688BC6FE2F5EF3928A83BF06F22A12A
+docidentifier:
+- content: EN ISO 12052:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-02-28'
+- type: issued
+  at: '2026-03-04'
+- type: announced
+  at: '2026-06-30'
+- type: published
+  at: '2026-09-30'
+- type: obsoleted
+  at: '2026-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    Within the field of health informatics, the DICOM (digital imaging and communication in medicine) standard addresses the exchange of digital images, and information related to the production and management of those images, between both medical imaging equipment and systems concerned with the management and communication of that information, such as Picture Archiving anc Communication System (PACS), Hospital Information System (HIS) and Radiology Information System (RIS).
+    This document is equivalent to part 1 of DICOM. As such, it normatively describes the content of DICOM (Clause 6) and the requirements to make a claim of conformance (Clause 5).
+    The DICOM standard is applicable to diagnostic medical imaging as practiced in radiology, cardiology, pathology, dentistry, ophthalmology and related disciplines, and image-based therapies such as interventional radiology, radiotherapy and surgery. It is also applicable to a wide range of image and non-image related information exchanged in clinical, research, veterinary, and other medical environments.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12052:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:64135&cs=1C4E5AD3FDF4CBE5E4B3D4BA97F829A5D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12052'

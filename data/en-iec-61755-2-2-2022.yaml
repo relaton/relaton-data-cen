@@ -1,0 +1,161 @@
+---
+id: ENIEC61755222022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Connector optical interfaces for single-mode fibres
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-2: Connection parameters of dispersion unshifted physically contacting
+    fibres -- Angled'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Connector
+    optical interfaces for single-mode fibres - Part 2-2: Connection parameters of
+    dispersion unshifted physically contacting fibres -- Angled'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63618,1258371&cs=1A34E69FAC7333821833ED980C134DCD4
+docidentifier:
+- content: EN IEC 61755-2-2:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-10-19'
+- type: issued
+  at: '2022-10-21'
+- type: announced
+  at: '2023-01-19'
+- type: published
+  at: '2023-07-19'
+- type: obsoleted
+  at: '2023-10-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic interconnect, passive and connectorised components
+      identifier:
+      - type: number
+        content: 86BXA
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61755-2-2:2022 defines a set of prescribed conditions for a single-mode fibre optic connection that is maintained in order to satisfy the requirements of attenuation and return loss (RL) performance in a randomly mated pair of angled polished physically contacting (APC) fibres. The model uses a Gaussian distribution of light intensity over the specified mode field diameter (MFD) for determination of attenuation performance grades, based on MFD mismatch and the amount of lateral and angular fibre core offsets. Attenuation and RL performance grades are defined in IEC 61755-1. This second edition cancels and replaces the first edition published in 2006. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - addition of normative references and visual requirements;
+
+    - reconsideration of the whole parts of the text to avoid misuse of the standard.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61755-2-2:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53697&cs=1B9BD2D553FBE4A005E2B894F6E82441F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61300-3-34
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61300-3-34,63618&cs=1A5D0FD09EB5AA77D62DA89CE63F0E4EB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61300-3-45
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61300-3-45,63618&cs=136ADE95EC002D8AEFDD6BD29A3C7A9D8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61300-3-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61300-3-6,63618&cs=13F6ACBD95CBEFAAA4A4BC7C8B96C720C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60793-2-50
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60793-2-50,63618&cs=16E7C782193F22B9DBCF7E4E3930E0C1B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61300-3-35
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61300-3-35,63618&cs=162954E0DFDC886BD95D9F5EC220069E7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61755-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61755-1,63618&cs=12FFDD9D72A9AB5A0E0FCD557FA774493
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61755'
+    partnumber: '2'

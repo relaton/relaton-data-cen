@@ -1,0 +1,125 @@
+---
+id: EN45330022006
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fibre optic systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Handbook -- Part 002: Test and measurement'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Fibre optic systems - Handbook -- Part 002: Test and
+    measurement'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:26519,6378&cs=1FB5310456F1F4B8BB664881695131AE0
+docidentifier:
+- content: EN 4533-002:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-04-28'
+- type: issued
+  at: '2006-07-12'
+- type: announced
+  at: '2006-10-31'
+- type: published
+  at: '2007-01-31'
+- type: obsoleted
+  at: '2007-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "Insertion loss is the most frequent measurement performed on a fibre optic
+    link. The avionic system designer will want to know or predict the insertion loss
+    of a link to determine its performance. Aircraft manufacturers will want to measure
+    the insertion loss of harness components during assembly and before it is delivered
+    to the customer to highlight faults and to provide a record of the performance
+    of the harness at the beginning of its lifetime (footprinting). The insertion
+    loss will be measured at intervals during the lifetime of the aircraft to discover
+    or identify faults and any gradual degradation in performance of the harness.\r\nThere
+    is, however, one problem. It is difficult to collect reliable and consistent measurements
+    of the insertion loss on any multi-mode fibre optic harness where the distance
+    between components is relatively small (less than 100 metres). The reason is that
+    the insertion loss of a component or a harness depends on the power distribution
+    of the light injected into it. This leads to very large differences in the measured
+    value of the insertion loss [1] depending on the power distribution of the source
+    used to make the measurement. \r\nThis Part of EN 4533 will explain the measurement
+    problem and the techniques used to overcome them in greater detail.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4533-002:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41671&cs=136091E5507BC640B5054CAC83B0CA7B3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:26519&cs=181A6B47A6DAA722FF3724D15EDE533CB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '4533'
+    partnumber: '002'

@@ -1,0 +1,173 @@
+---
+id: CLCIECTS633942024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines on functional safety of safety-related control system
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery - Guidelines on functional safety of safety-related
+    control system
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77782,1257239&cs=1F489DED47775075151408E4487A892F6
+docidentifier:
+- content: CLC IEC/TS 63394:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-01-22'
+- type: issued
+  at: '2024-02-02'
+- type: announced
+  at: '2024-07-22'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: 'Safety of machinery: electrotechnical aspects'
+      identifier:
+      - type: number
+        content: 44X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "In the context of the safety of machinery, the sector standard IEC 62061
+    as well as ISO 13849 1 provide requirements to manufacturers of machines for the
+    design, development and integration of safety-related control systems (SCS) or
+    safety-related parts of control systems (SRP/CS), depending on technology used
+    (mechanical, pneumatic, hydraulic or electrical technologies) to perform safety
+    function(s). This document does not replace ISO 13849-1 and IEC 62061. This document
+    gives additional guidance to the application of IEC 62061 or ISO 13849-1. This
+    document:\r\n\tgives guidelines and specifies additional requirements for specific
+    safety functions based on the methodology of ISO 12100, which are relevant in
+    machinery and respecting typical boundary conditions of machinery;\r\n\tconsiders
+    safety functions which are designed for high demand mode of operation yet are
+    rarely operated, called rarely activated safety functions;\r\nNOTE 1 IEC 62061:2021
+    completely covers high demand. However, other safety functions related to the
+    protection of the machine itself and indirectly of persons are considered more
+    in detail in this document.\r\n\tgives additional information for the calculation
+    of failure rates using other (non-electronic) technologies based e.g. on Weibull
+    distribution, because all the formula defined in IEC 62061 and ISO 13849-1 are
+    based on exponential distribution.\r\nTherefore, the basis for these guidelines
+    and additional requirements is\r\n\ta typical classification of safety functions;\r\n\ta
+    consideration of typical architectures used for designing safety functions;\r\n\ta
+    consideration of modes of operation of safety functions;\r\n\tthe derivation
+    and evaluation of PFH formulas for subsystems considering the used technology.\r\n\r\nNOTE
+    2 These guidelines can also be used for application of ISO 13849-1 for the design
+    process of SRP/CS.\r\nThis document does not address low demand mode of operation
+    according to IEC 61508.\r\nThis document does not take into account either layer
+    of protection analysis (LOPA) or basic process control system (BPCS), according
+    to IEC 61511 as a risk reduction measure.\r\nThis document considers all lifecycle
+    phases of the machine regarding functional safety, and SCS or SRP/CS.\r\n\r\nNOTE
+    3 The user of the machine needs information from the machine manufacturer for
+    the safe operation of the machine, e.g. useful lifetime of components, maintenance
+    information, testing of safety functions if necessary."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62061:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64505&cs=1DA02BF5DB065DBCDEA21A2E5ED45330E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12100:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:32299&cs=15316C815FB428BE617D55468BF254769
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13850:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:38596&cs=1C9338DB165838667E487E7D174A1ABCF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13851:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62366&cs=1B2B67CD912D7A8158FE69DCCB5EF7CA2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14118:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59185&cs=10902AFEB036A11C04C335A8D7434A2CD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:77782&cs=1AF1AB018A74B7CB1FF9C69F3A95186C0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 25.040.99
+    text: Other industrial automation systems
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63394'

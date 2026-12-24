@@ -1,0 +1,225 @@
+---
+id: CENTS172682018
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: ITS spatial data
+  type: title-main
+- language: en
+  script: Latn
+  content: Data exchange on changes in road attributes
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - ITS spatial data - Data exchange on changes
+    in road attributes
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:65889,6259&cs=1868FA3FB7DA96D1B5279A64108B671AC
+docidentifier:
+- content: CEN/TS 17268:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-07-29'
+- type: issued
+  at: '2018-12-12'
+- type: announced
+  at: '2019-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines the content specification for the exchange of road-related
+    spatial data, and especially updates thereof. Based on the content specification,
+    this document defines also a physical exchange format (structure and encoding)
+    for the actual data exchange. In addition, it defines web services that are needed
+    to make the coded data on updates available. Exchange of dynamic information is
+    not in the scope of this document.\r\nAlthough the focus of this document is on
+    providing information on updates, the technology described in this document in
+    principle also enables the exchange of full datasets, either concerning the whole
+    road network in a coverage area, including all geometry and all attributes, or
+    a subset, concerning for instance all instances of one or more specific attributes.\r\nNOTE\tThis
+    specification does not support the provision of updates concerning geometry. The
+    provision of geometry associated with attribution change is supported, in the
+    context of providing the location of attribute change."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN/TS 16157-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:79234&cs=1F3267F96BC5FD39083A52A2C6D84A733
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14823
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-14823,65889&cs=13D402B2D2DA44AA1B6F2D01AF65F9CC9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14825
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-14825,65889&cs=1314C34CB2F2DFE530B3EE8DAA326F95D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19107
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-19107,65889&cs=19393A8AA4FB4D2D1BBC41B8AA02A5E35
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19108
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-19108,65889&cs=1159B01261D411EF614BCAA0F90B655E9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19109
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-19109,65889&cs=1491F28E3CB57DE818B8FE9710BADC0E4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19111
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-19111,65889&cs=16289FB23BD0C68662D33F2AA5FA22432
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19115-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:33544&cs=13B72913C3954BCF00F7EB64CBCEDCAF4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19115-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-19115-2,65889&cs=158FBFFB5B315481C3EE369E1BEA85B0E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19136
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-19136,65889&cs=1F717ED45A8A8640C1813559CE12ED556
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19148
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-19148,65889&cs=1AD4A43B787E86FD94FE2F768C941029E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17572-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17572-3,65889&cs=1DA3548A8739A6EB562BFAFAFA5E39312
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19103
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19103,65889&cs=1A4EAF130A80B2D8C73546A042AC39FCC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 19115-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-19115-3,65889&cs=1243B5133772AE6C478CF204ABC63EB05
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:65889&cs=1BCB3D958468C53C84CC719F5E56CE5A6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17268'

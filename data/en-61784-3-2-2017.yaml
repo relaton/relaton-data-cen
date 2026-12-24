@@ -1,0 +1,138 @@
+---
+id: EN61784322017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-2: Functional safety fieldbuses -- Additional specifications for
+    CPF 2'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 3-2: Functional safety
+    fieldbuses -- Additional specifications for CPF 2'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58949,1257871&cs=122E4980E2BD02B3FF585306AC7B125EC
+docidentifier:
+- content: EN 61784-3-2:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-08-17'
+- type: issued
+  at: '2017-11-10'
+- type: announced
+  at: '2018-02-10'
+- type: published
+  at: '2018-05-10'
+- type: obsoleted
+  at: '2020-11-10'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61784 3-2:2016 specifies a safety communication layer (services and
+    protocol) based on CPF 2 of IEC 61784-1, IEC 61784-2 and IEC 61158 Type 2. It
+    identifies the principles for functional safety communications defined in IEC
+    61784-3 that are relevant for this safety communication layer. This safety communication
+    layer is intended for implementation in safety devices only. This third edition
+    cancels and replaces the second edition published in 2010. This edition constitutes
+    a technical revision. The main changes with respect to the previous edition are
+    listed below (and highlighted in yellow in this document):\n\n- Added detailed
+    requirements for use of FSCP 2/1 in conjunction with CP 16/3 (see 4.1, 6.4.3,
+    6.5.3, 8.2, 8.13, and miscellaneous references when referencing CPF 2 networks);\n\n-
+    Defined object class section keywords for safety to EDS file definition in 8.10.2.1;\n\n-
+    New sections on safety CRC overview in 7.1.2.1 and Rollover counts for EF format
+    in 7.4;\n\n- Corrections to PFH calculations in 9.5.2;\n\n- Change from MACID
+    to NodeID as general reference to network identifier. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3-2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58155&cs=125CF96C4E0CF02267A279D3222103ACA
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-3-2:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69469&cs=1A7B9E01BC0A2095D8E51BDE6BCEB00E3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:58949&cs=1F5E1AA635BC8B0CAECAB07536E53557D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61784'
+    partnumber: '3:2'

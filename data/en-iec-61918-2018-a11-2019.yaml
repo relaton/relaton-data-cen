@@ -1,0 +1,134 @@
+---
+id: ENIEC619182018A112019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Installation of communication networks in industrial premises
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial communication networks - Installation of communication networks
+    in industrial premises
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68147,1257871&cs=1914154D208E5C215D0AB7B03AE731D7C
+docidentifier:
+- content: EN IEC 61918:2018/A11:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-04-03'
+- type: issued
+  at: '2019-05-10'
+- type: announced
+  at: '2019-10-03'
+- type: published
+  at: '2020-04-03'
+- type: obsoleted
+  at: '2022-04-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies basic requirements for the installation of media
+    for communication networks within and between the automation islands, of industrial
+    sites. This standard covers balanced and optical fibre cabling. It also covers
+    the cabling infrastructure for wireless media, but not the wireless media itself.
+    Additional media are covered in the IEC 61784-5 series.\r\nThis document is a
+    companion standard to the communication networks of the industrial automation
+    islands and especially to the communication networks specified in the IEC 61158
+    series and the IEC 61784 series.\r\nIn addition, this document covers the connection
+    between the generic telecommunications cabling specified in ISO/IEC 11801-3 and
+    the specific communication cabling of an automation island, where an automation
+    outlet (AO) replaces the telecommunication outlet (TO) of ISO/IEC 11801-3.\r\nNOTE
+    If the interface used at the AO does not conform to that specified for the TO
+    of ISO/IEC 11801-3, the cabling no longer conforms to ISO/IEC 11801-3 although
+    certain features, including performance, of generic cabling may be retained.\r\nThis
+    document provides guidelines that cope with the critical aspects of the industrial
+    automation area (safety, security and environmental aspects such as mechanical,
+    liquid, particulate, climatic, chemicals and electromagnetic interference).\r\nThis
+    document does not recognise implementations of power distribution with or through
+    Ethernet balanced cabling systems that are not specified in IEEE 802.3af and in
+    IEEE 802.3at.\r\nThis document deals with the roles of planner, installer, verifier,
+    and acceptance test personnel, administration and maintenance personnel and specifies
+    the relevant responsibilities and/or gives guidance."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61918
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:84284&cs=19091A74FFF40ECC0C7DDFDCCF150A9B9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:68147&cs=165F3D13D47F7D6953B09FEDC16702ACB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '33.020'
+    text: Telecommunications in general
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61918'

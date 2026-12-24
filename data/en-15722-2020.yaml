@@ -1,0 +1,153 @@
+---
+id: EN157222020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: ESafety
+  type: title-main
+- language: en
+  script: Latn
+  content: ECall minimum set of data
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - ESafety - ECall minimum set of data
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67105,6259&cs=1D5AC0E99BA4FE5E3ECC30F03C03E4486
+docidentifier:
+- content: EN 15722:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-05'
+- type: issued
+  at: '2020-08-26'
+- type: announced
+  at: '2020-11-30'
+- type: published
+  at: '2021-02-28'
+- type: obsoleted
+  at: '2021-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the standard data concepts that comprise the \"Minimum
+    Set of Data\" (MSD) to be transferred from a vehicle to a 'Public Safety Answering
+    Point' (PSAP) in the event of a crash or emergency via an 'eCall' communication
+    transaction.\r\nOptional additional data concepts may also be transferred as part
+    of the MSD.\r\nThe communications media protocols and methods for the transmission
+    of the eCall message are not specified in this document."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15722:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41808&cs=193894231ED0E7768DE0BB9364F935A79
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 15722 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84577&cs=12EE3F858AD2082FC339020424D4E2CC4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16062
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16062,67105&cs=1A5C117533C34245E8D24C59C531A7F63
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16102
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16102,67105&cs=1474803CDF5E9BA1C1A2AFFB88E6AFAA1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-2,67105&cs=18AF66DC317B8D55278B8E75ACC49EAF4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:67105&cs=1DA3927AA3C4D4BFD0D3059CD07CC6277
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: '13.200'
+    text: Accident and disaster control
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15722'

@@ -1,0 +1,150 @@
+---
+id: CLCTS5023822020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Compatibility between rolling stock and train detection systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Compatibility with track circuits'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Compatibility between rolling stock and train detection
+    systems - Part 2: Compatibility with track circuits'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68079,1257173&cs=104F50675D36B14BE6FBAD89EF8EA4CBB
+docidentifier:
+- content: CLC/TS 50238-2:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-06-15'
+- type: issued
+  at: '2020-07-10'
+- type: announced
+  at: '2020-12-15'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines, for the purpose of ensuring compatibility between
+    rolling stock and track circuits, the limits for interference current emissions
+    from rolling stock. The measurement and evaluation methods for verifying conformity
+    of rolling stock to these limits are presented in a dedicated annex.\r\nThe interference
+    limits are only applicable to rolling stock that is intended to run on lines exclusively
+    equipped with preferred track circuits listed in this document. The rolling stock
+    test methodology (infrastructure conditions, test configurations, operational
+    conditions, etc.) presented in this document is applicable to establish compatibility
+    with any track circuits.\r\nThis document gives guidance on the derivation of
+    interference current limits specified for rolling stock and defines measurement
+    methods and evaluation criteria in a dedicated annex.\r\nThis document defines:\r\na)\ta
+    set of interference current limits for RST (Rolling Stock) applicable for each
+    of the following types of traction system:\r\n1)\tDC (750 V, 1,5 kV and 3 kV);\r\n2)\t16,7
+    Hz AC;\r\n3)\t50 Hz AC;\r\nb)\tmethodology for the demonstration of compatibility
+    between rolling stock and track circuits;\r\nc)\tmeasurement method to verify
+    interference current limits and evaluation criteria.\r\nNOTE 1 \tThe basic parameters
+    of track circuits associated with the interference current limits for RST are
+    not in the scope of this document.\r\nNOTE 2\t Any phenomena linked to traction
+    power supply and associated protection (over voltage, short-circuit current, under-
+    and over-voltage if regenerative brakes are used) is part of the track circuit
+    design and outside the scope of this document.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 50238-2:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47858&cs=11EC727F550AD9C7EC32275ED4CDF8054
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 50238-2:2015/AC:2016-07
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:62982&cs=12DF52EFE084BD93D89CF2AA9A963BD76
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 50238-2:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:78559&cs=1671FB71D0C4503FDF36BC89235F92B5F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:68079&cs=1AEE5E60AFAB1B1655203CB82A6E0BCF8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50238'
+    partnumber: '2'

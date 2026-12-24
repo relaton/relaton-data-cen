@@ -1,0 +1,122 @@
+---
+id: CENTS167352015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Extensible Common Structure and Representation for Postal Rates
+  type: title-main
+- language: en
+  script: Latn
+  content: EPR
+  type: title-part
+- language: en
+  script: Latn
+  content: Postal services - Extensible Common Structure and Representation for Postal
+    Rates - EPR
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:39778,6301&cs=10C1EFD2EF35C53BE41691FA9B5D6180A
+docidentifier:
+- content: CEN/TS 16735:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-09-30'
+- type: issued
+  at: '2015-03-18'
+- type: announced
+  at: '2015-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification defines a uniform structure and meaning for
+    the information that fully represents postal rates for a broad variety of postal
+    products in all mail categories. The postal rates definition is viewed as an important
+    interface between posts and their customers and as such will benefit from standardization.
+    Such representation of postal rates allows automated systems to uniformly use
+    postal rates as they are introduced for new products or updated for existing postal
+    products by postal operators. A postal rate file (PRF) is an XML document, which
+    fully describes postal products rates. It contains all necessary and sufficient
+    information for both postal operators and their customers to efficiently create,
+    respectively acquire, update and process postal product rates. The structure,
+    types and constraints of XML elements in an XML document are defined by an XML
+    schema. The Extensible Postal Rates (EPR) schema is the XML schema that governs
+    Postal Rate Files.\r\nThis Technical Specification contains a complete description
+    of the EPR schema, its hierarchical structure, information types and semantics
+    of its elements.\r\nThis Technical Specification neither defines nor constraints
+    how postal rates are created by postal operators but rather provide a powerful
+    and flexible tool that supports efficient rates definition, management and distribution.\r\nThis
+    Technical Specification does not define communication protocols that can be used
+    by posts to distribute postal rates files to their customers. Suitable communication
+    protocols are typically well known and already standardized (for example: Web
+    Services, File Transport Protocol, email, etc.). The standard also does not define
+    valuation of postal products as applied by postal operators and their customers."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:39778&cs=1211EE15F0DAEDB9B938FAB883ED83635
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.240'
+    text: Postal services
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16735'

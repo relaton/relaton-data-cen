@@ -1,0 +1,102 @@
+---
+id: prENISOIEC197883
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology for learning, education and training
+  type: title-intro
+- language: en
+  script: Latn
+  content: Metadata for learning resources
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Basic application profile (ISO/DIS 19788-3:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology for learning, education and training - Metadata
+    for learning resources - Part 3: Basic application profile (ISO/DIS 19788-3:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80776,580446&cs=12FDFF041AA176CEAB3AB3DF5ED6C32E9
+docidentifier:
+- content: prEN ISO/IEC 19788-3
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Technologies supporting education and learning processes
+      identifier:
+      - type: number
+        content: '353'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    The primary purpose of ISO/IEC 19788 is to specify metadata elements and their attributes for the description of learning resources. This includes the rules governing the identification of data elements and the specification of their attributes.
+    ISO/IEC 19788 provides data elements for the description of learning resources and resources directly related to learning resources.
+    ISO/IEC 19788-3:2011 is designed to help implementers with a starting point for adopting ISO/IEC 19788, defining an application profile that specifies, through adding constraints to the use of some data elements, how the ISO/IEC 19788-2 element set can be used.
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 19788-3:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:39848&cs=16ED20D4E254D14C6891B8992FC237CD4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  - code: 35.240.90
+    text: IT applications in education
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19788'
+    partnumber: '3'

@@ -1,0 +1,132 @@
+---
+id: CLCTS5023832022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Compatibility between rolling stock and train detection systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Compatibility with axle counters'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Compatibility between rolling stock and train detection
+    systems - Part 3: Compatibility with axle counters'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71559,1257173&cs=1694F577C7E89D9C94710C0F846B1D199
+docidentifier:
+- content: CLC/TS 50238-3:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-12-21'
+- type: issued
+  at: '2022-01-14'
+- type: announced
+  at: '2022-06-21'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "For the purpose of demonstrating compatibility between rolling stock and
+    axle counter detectors, this document defines the interference limits and evaluation
+    methods to verify rolling stock emissions. Wheel sensors and crossing loops are
+    not covered by this document.\r\nThis document gives recommended individual limits
+    to be applied to establish compatibility between RST and all selected types of
+    axle counter detectors, including any covered by national standards.\r\nThe list
+    of selected types of axle counters and their limits for compatibility are drawn
+    on the basis of established performance criteria. It is expected that the trend
+    for newly signalled interoperable lines will be fitted with types that meet the
+    compatibility limits published in the TSI CCS Interfaces Document (ERA/ERTMS/033281).\r\nTo
+    ensure adequate operational availability, it is essential that the rolling stock
+    complies with the defined limits; otherwise, the established availability of the
+    valid output function of axle counter detectors may be compromised.\r\nNOTE\tThe
+    influences from metal parts or inductively coupled resonant circuits on the vehicle,
+    eddy current brakes or magnetic brakes, are not covered by this document but are
+    considered on the basis of national technical specifications.\r\nFor wheel sensors
+    and wheel detectors in other applications than axle counters but utilizing the
+    same rail sensors and detectors, transient and continuous interference can be
+    considered as equivalent to axle counter detectors or axle counter sensors."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 50238-3:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:63470&cs=19CD0036EC6CF2B2A0D22E0565A2B57A2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:71559&cs=109D439C879DACBEC54539D5B3746D4B2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50238'
+    partnumber: '3'

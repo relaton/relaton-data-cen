@@ -1,0 +1,143 @@
+---
+id: ENISO2401412015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperable fare management system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Architecture (ISO 24014-1:2015)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Interoperable fare management system - Part 1: Architecture
+    (ISO 24014-1:2015)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:39290,6259&cs=140E5E364C6B2A0399EC3AEC8490A3D5C
+docidentifier:
+- content: EN ISO 24014-1:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-07-10'
+- type: issued
+  at: '2015-11-11'
+- type: announced
+  at: '2016-02-29'
+- type: published
+  at: '2016-05-31'
+- type: obsoleted
+  at: '2016-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 24014-1:2015 provides the basis for the development of multi-operator/multi-service
+    Interoperable public surface (including subways) transport Fare Management Systems
+    (IFMSs) on a national and international level.\r\nISO 24014-1:2015 is applicable
+    to bodies in public transport and related services which agree that their systems
+    need to interoperate.\r\nWhile ISO 24014-1:2015 does not imply that existing interoperable
+    fare management systems need to be changed, it applies so far as it is practically
+    possible to extensions of these.\r\nISO 24014-1:2015 covers the definition of
+    a conceptual framework which is independent of organisational and physical implementation.
+    Any reference within this part of ISO 24014 to organisational or physical implementation
+    is purely informative.\r\nThe objective of this part of ISO 24014 is to define
+    a reference functional architecture for IFMSs and to identify the requirements
+    that are relevant to ensure interoperability between several actors in the context
+    of the use of electronic tickets.\r\nThe IFMS includes all the functions involved
+    in the fare management process such as\r\n- management of application,\r\n- management
+    of products,\r\n- security management, and\r\n- certification, registration, and
+    identification.\r\nThis part of ISO 24014 defines the following main elements:\r\n-
+    identification of the different set of functions in relation to the overall fare
+    management system;\r\n- a generic model of IFMS describing the logical and functional
+    architecture and the interfaces within the system and with other IFMSs;\r\n- use
+    cases describing the interactions and data flows between the different set of
+    functions;\r\n- security requirements.\r\nISO 24014-1:2015 excludes consideration
+    of the following:\r\n- the physical medium and its management;\r\n- the technical
+    aspects of the interface between the medium and the medium access device;\r\n-
+    the data exchanges between the medium and the medium access device;\r\nNOTE The
+    data exchanges between the Medium and the Medium Access Device are proposed by
+    other standardization committees.\r\n? the financial aspects of fare management
+    systems (e.g. customer payments, method of payment, settlement, apportionment,
+    reconciliation)."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 24014-1:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:24548&cs=1AD61446A0DA3D1E9B9E7FCBD156F8536
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 24014-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:63714&cs=1A71B093C4A1578C6E128021360106E20
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '24014'
+    partnumber: '1'

@@ -1,0 +1,120 @@
+---
+id: EN6225822011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor die products
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Exchange data formats'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor die products - Part 2: Exchange data formats'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:51523,3289823&cs=12F879A1B5606128F56528714280CCE7A
+docidentifier:
+- content: EN 62258-2:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-06-29'
+- type: issued
+  at: '2011-07-08'
+- type: announced
+  at: '2011-09-29'
+- type: published
+  at: '2012-03-29'
+- type: obsoleted
+  at: '2014-06-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of EN 62258 has been developed to facilitate the production,
+    supply and use of semiconductor die products, including but not limited to - singulated
+    bare die, - minimally or partially encapsulated die and wafers. This standard
+    specifies the data formats that may be used for the exchange of data covered by
+    other parts in the EN 62258 series as well as definitions of all parameters used
+    according to the principles and methods of EN 61360-1, EN 61360-2 and EN 61360-4.
+    It introduces a Device Data Exchange (DDX) format, with the prime goal of facilitating
+    the transfer of adequate geometric data between the die manufacturer and the CAD/CAE
+    user and formal information models that allow data exchange in other formats such
+    as STEP physical file format, fin accordance with ISO 10303-21 and XML. The data
+    format has been kept intentionally flexible to permit usage beyond this initial
+    scope. This standard reflects the DDX data format: version 1.2.1.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62258-2:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42816&cs=1D538DAB308A9A58418C342BAC958D72D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62258-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62258-1,51523&cs=110C7C195EB75453C1A66B79A7DBB423B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62258'
+    partnumber: '2'

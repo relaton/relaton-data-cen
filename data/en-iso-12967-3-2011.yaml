@@ -1,0 +1,131 @@
+---
+id: ENISO1296732011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Computational viewpoint (ISO 12967-3:2009)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Service architecture - Part 3: Computational viewpoint
+    (ISO 12967-3:2009)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:35362,6232&cs=13711854F52AE06227AD5CA07F59270CD
+docidentifier:
+- content: EN ISO 12967-3:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-03-10'
+- type: issued
+  at: '2011-03-30'
+- type: announced
+  at: '2011-06-30'
+- type: published
+  at: '2011-09-30'
+- type: obsoleted
+  at: '2011-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 12967-3:2009 specifies the fundamental characteristics of the computational
+    model to be implemented by a specific architectural layer of the information system
+    (i.e. the middleware) to provide a comprehensive and integrated interface to the
+    common enterprise information and to support the fundamental business processes
+    of the healthcare organization, as defined in ISO 12967-1. The computational model
+    is specified without any explicit or implicit assumption about the physical technologies,
+    tools or solutions to be adopted for its physical implementation in the various
+    target scenarios. The specification is nevertheless formal, complete and non-ambiguous
+    enough to allow implementers to derive an efficient design of the system in the
+    specific technological environment which will be selected for the physical implementation.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12967-3:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:27410&cs=1E7D75D8CC3CE452AF6E0CEA9C1BED143
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12967-3:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:62491&cs=1A80C05CF35D00FD8FC7E1E41CB4E2000
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:35362&cs=163484D2E7D1D3F605871E8EF1EFC5588
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12967'
+    partnumber: '3'

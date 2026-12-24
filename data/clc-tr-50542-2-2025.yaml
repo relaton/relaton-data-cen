@@ -1,0 +1,117 @@
+---
+id: CLCTR5054222025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Driver's cab Train Display Controller (TDC)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Display systems FIS'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Driver''s cab Train Display Controller (TDC) -
+    Part 2: Display systems FIS'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:78558,1257173&cs=1455B4DCBA7466C1EDA99F5A721E94700
+docidentifier:
+- content: CLC/TR 50542-2:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-04-16'
+- type: issued
+  at: '2025-04-18'
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The scope of this document is the definition of the functional interface
+    between TDC and DMIs.\r\n[Figure 1]\r\nThe DMIs are those defined and considered
+    in CLC/TR 50542 1:2025.\r\nThe TDC is defined in CLC/TR 50542 1:2025.\r\nNOTE
+    1\tThe conversion of physical signals into numerical representation is out of
+    scope.\r\nNOTE 2\tThe term DMI is used in this clause as synonym for display."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 50542-2:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60247&cs=1C56325195C724755BB2B4B5A8E4DBB07
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:78558&cs=1D8B47B5689AFC115E34A076DF063A5E9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50542'
+    partnumber: '2'

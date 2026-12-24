@@ -1,0 +1,145 @@
+---
+id: ENIEC630022025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interoperability specifications and communication method for external power
+    supplies used with computing and consumer electronics devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Interoperability specifications and communication method for external power
+    supplies used with computing and consumer electronics devices
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:78674,1258737&cs=1392726B6A24CEC8CCC7596CD249B06C5
+docidentifier:
+- content: EN IEC 63002:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-07-22'
+- type: issued
+  at: '2025-08-22'
+- type: announced
+  at: '2026-02-28'
+- type: published
+  at: '2026-08-31'
+- type: obsoleted
+  at: '2028-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63002:2025 defines common charging interoperability guidelines for power sources (external power supplies (EPSs) and other Sources) used with computing and consumer electronics devices that implement IEC 62680‑1‑3 (USB Type-C® Cable and Connector Specification). This document defines normative requirements for an EPS to ensure interoperability; in particular, it specifies the data communicated from a power source to a device and certain safety elements of the EPS, cable, and device. While the requirements focus of this document is on the EPS and the behaviour at its USB Type-C connector interface, it is also important to comprehend cable assembly and device capabilities and behaviours in order to assure end-to-end charging interoperability. This document does not apply to all design aspects of an EPS. This document does not specify regulatory compliance requirements for aspects such as product safety, EMC, or energy efficiency. This document provides recommendations for the behaviour of a device when used with a power source compliant with this document. It specifies the minimum hardware specification for an EPS implementing IEC 62680‑1‑3. This document also specifies the data objects used by a charging system utilizing IEC 62680‑1‑2 to understand the identity, design and performance characteristics, and operating status of an external power supply. IEC 62680‑1‑2 focuses on power delivery applications ranging to 240 W for a variety of computing and consumer electronics devices including notebook computers, tablets, smartphones, small form-factor desktops, monitor displays and other multimedia devices. This document relies on established mechanical and electrical specifications, and communication protocols specified by IEC 62680‑1‑2 and IEC 62680‑1‑3. These specifications support methods for establishing the best performing interoperability between untested combinations of EPS and devices with the aim of improving consumer satisfaction. Information describing the USB charging interoperability model, overview of USB Type-C and USB Power Delivery specifications, and factors for charging performance are also provided to support implementation of this document. This third edition cancels and replaces the second edition published in 2021. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) power range is increased to 240 W;
+
+    b) AVS mode is introduced;
+
+    c) Annex A updates issues of arbitrary combinations of AC adapter and device;
+
+    d) Annex B describes new safeguards for EPR mode;
+
+    e) Annex C and Annex D are updated.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63002:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:71829&cs=1CCC61F37C246D9F1B9DB8DC5DBA0BD75
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60990
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60990,78674&cs=1945D319D9665762B0BEE35CF9EAE7FEE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62368-1:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74334&cs=19086ABB57EBFD512B7AFDB08F6675F6C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62680-1-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62680-1-2,78674&cs=104D781B8790819BDB6DDB4144AFE92F9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62680-1-3:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:79494&cs=10A3B65A1E3CA2E19D9E0C709E4AC2B49
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63002'

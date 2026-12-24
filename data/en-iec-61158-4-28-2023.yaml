@@ -1,0 +1,145 @@
+---
+id: ENIEC611584282023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-28: Data-link layer protocol specification -- Type 28 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-28:
+    Data-link layer protocol specification -- Type 28 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74169,1257871&cs=12A9C3E6CCE3B15DA3017505B675C47CA
+docidentifier:
+- content: EN IEC 61158-4-28:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-04-11'
+- type: issued
+  at: '2023-04-14'
+- type: announced
+  at: '2023-07-11'
+- type: published
+  at: '2024-01-11'
+- type: obsoleted
+  at: '2026-04-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1 General\r\nThis document of IEC 61158 describes basic packet communication
+    services and models in an automation control industrial field environment. The
+    Type 28 data-link layer provides time critical and non-time-critical communication
+    services. Time-critical refers to the requirement to complete specified functions
+    between devices in a defined time window in an industrial field environment. Failure
+    to complete specified functions within the time window may lead to failure or
+    harm in industrial production.\r\nThis document defines in an abstract way the
+    externally visible service provided by the Type 28 fieldbus data-link layer in
+    terms of\r\na) function description;\r\nb) primitive actions and events with primitive
+    sequence diagram;\r\nc) the form of externally service interface and related parameters.\r\nThe
+    purpose of this document is to define the services provided to:\r\n- the Type
+    28 fieldbus application layer at the boundary between the application and data
+    link layers of the fieldbus reference model;\r\n- systems management at the boundary
+    between the data-link layer and systems management of the fieldbus reference model.\r\nType
+    28 DL-service provides both a connected and a connectionless subset of those services
+    provided by OSI data-link protocols as specified in ISO/IEC 8886.\r\n1.2 Specifications\r\nThe
+    principal objective of this document is to specify the characteristics of conceptual
+    data-link layer services suitable for time-critical communications and thus supplement
+    the OSI Basic Reference Model in guiding the development of data-link protocols
+    for time-sensitive communications. A secondary objective is to provide migration
+    paths from previously-existing industrial communications protocols.\r\nThis specification
+    may be used as the basis for formal DL-Programming-Interfaces. Nevertheless, it
+    is not a formal programming interface, and any such interface will need to address
+    implementation issues not covered by this specification, including:\r\na) the
+    sizes and octet ordering of various multi-octet service parameters; and\r\nb)
+    the correlation of paired request and confirm, or indication and response primitives.\r\n1.3
+    Conformance\r\nThis document does not specify individual implementations or products,
+    nor does it constrain the implementations of data-link entities within industrial
+    automation systems.\r\nThere is no conformance of equipment to this data-link
+    layer service definition standard. Instead, conformance is achieved through implementation
+    of the corresponding data-link protocol that fulfills the Type 28 data-link layer
+    services defined in this document."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72141&cs=146025C3534624FEB15889C7F7EBDF411
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-3-28:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:75753&cs=1A7D6948166BABF6B8D34081B91573305
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '4'

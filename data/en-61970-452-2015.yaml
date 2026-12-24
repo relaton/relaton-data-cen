@@ -1,0 +1,115 @@
+---
+id: EN619704522015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 452: CIM model exchange specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    452: CIM model exchange specification'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:44098,1258723&cs=197BFC97C27A2351F46937D6B31CF3D19
+docidentifier:
+- content: EN 61970-452:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-05-14'
+- type: issued
+  at: '2015-05-22'
+- type: announced
+  at: '2015-08-14'
+- type: published
+  at: '2016-02-14'
+- type: obsoleted
+  at: '2018-05-14'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61970-452:2015(E) rigorously defines the subset of classes, class attributes,
+    and roles from the CIM necessary to execute state estimation and power flow applications.
+    These requirements are based on prior industry practices for exchanging power
+    system model data for use primarily in planning studies. This standard is intended
+    for two distinct audiences, data producers and data recipients, and may be used
+    from these two perspectives.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-452:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53419&cs=1B132FD573DEF0A7AC9A6105E4D521E48
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-452:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:62772&cs=1468FB81B832BCCAC5E606C0223C99276
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61970'
+    partnumber: '452'

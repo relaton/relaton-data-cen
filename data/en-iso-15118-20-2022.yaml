@@ -1,0 +1,167 @@
+---
+id: ENISO15118202022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vehicle to grid communication interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 20: 2nd generation network layer and application layer requirements
+    (ISO 15118-20:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Vehicle to grid communication interface - Part 20: 2nd
+    generation network layer and application layer requirements (ISO 15118-20:2022)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69074,6282&cs=1E373789E1E578E395D28F084BA8BCAC2
+docidentifier:
+- content: EN ISO 15118-20:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-04-12'
+- type: issued
+  at: '2022-05-18'
+- type: announced
+  at: '2022-08-31'
+- type: published
+  at: '2022-11-30'
+- type: obsoleted
+  at: '2022-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Road vehicles
+      identifier:
+      - type: number
+        content: '301'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the communication between the electric vehicle (EV), including battery electric vehicle (BEV) and plug-in hybrid electric vehicle (PHEV), and the electric vehicle supply equipment (EVSE). The application layer messages defined in this document are designed to support the electricity power transfer between an EV and an EVSE.
+    This document defines the communication messages and sequence requirements for bidirectional power transfer.
+    This document furthermore defines requirements of wireless communication for both conductive charging and wireless charging as well as communication requirements for automatic connection device and information services about charging and control status.
+    The purpose of this document is to detail the communication between an electric vehicle communication controller (EVCC) and a supply equipment communication controller (SECC). Aspects are specified to detect a vehicle in a communication network and enable an Internet Protocol (IP) based communication between the EVCC and the SECC.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50696:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:64494&cs=10843E40A877FB8BF6E084E8953728860
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63119-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-63119-2,69074&cs=13E8F8398746C8807766A246FF24656D2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61980-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61980-2,69074&cs=101C8B2ABD2A6A688F6BE1F46B73F0E6A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 8200
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-8200,69074&cs=1AED26FDB7243BF8343D98491A9249FCF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 8415
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-8415,69074&cs=1B3E53EAA08B6CB26CDD25F290E0CD296
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15118-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-15118-8,69074&cs=1BC2A67D51AF1F9B02F08ED6B96A0B1CD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3780
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3780,69074&cs=1A4577411580A2343BAC547944B64EF64
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4217,69074&cs=155810F584247ABF43E4F383C94642880
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15118'
+    partnumber: '20'

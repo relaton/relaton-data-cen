@@ -1,0 +1,126 @@
+---
+id: EN61326252013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical equipment for measurement, control and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-5: Particular requirements -- Test configurations, operational
+    conditions and performance criteria for devices with field bus interfaces according
+    to IEC 61784-1'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical equipment for measurement, control and laboratory use - EMC
+    requirements - Part 2-5: Particular requirements -- Test configurations, operational
+    conditions and performance criteria for devices with field bus interfaces according
+    to IEC 61784-1'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:56939,1257871&cs=13F57F2CE21C0AE48045415C35AC2ECE3
+docidentifier:
+- content: EN 61326-2-5:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-11-06'
+- type: issued
+  at: '2013-01-11'
+- type: announced
+  at: '2013-02-06'
+- type: published
+  at: '2013-08-06'
+- type: obsoleted
+  at: '2015-11-06'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61326-2-5:2012 treats the particular features for EMC testing of field
+    devices with field bus interfaces. This part of IEC 61326 covers only the field
+    bus interface of the equipment. This second edition cancels and replaces the first
+    edition published in 2005. This edition constitutes a technical revision. The
+    main technical changes are: Update with respect to IEC 61326-1:2012.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61326-2-5:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45732&cs=15B5C5FBBF34B7E29C83646691DD981F0
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61326-2-5:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:68570&cs=1530F1118F13C6470C333FCB1629CB225
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61326'
+    partnumber: '2:5'

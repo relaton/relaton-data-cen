@@ -1,0 +1,104 @@
+---
+id: CR126601998
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Processing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Query and update: spatial aspects'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Processing - Query and update: spatial aspects'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:14291,6268&cs=14B493D867BD7C801B8ACA8E52E0942FD
+docidentifier:
+- content: CR 12660:1998
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1998-07-01'
+- type: issued
+  at: '1998-11-18'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard defines the requirements of query and update of
+    geographic information. It identifies the spatial operators that a standard data
+    manipulation language shall use to process geographic information, and identifies
+    the minimum requirements that the server and client shall agree to ensure that
+    the integrity of the client database is maintained.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:14291&cs=18BC5940A47847F03599757C3D0C98F94
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12660'

@@ -1,0 +1,138 @@
+---
+id: ENISO64162017
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydrometry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of discharge by the ultrasonic transit time (time of flight)
+    method (ISO 6416:2017)
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydrometry - Measurement of discharge by the ultrasonic transit time (time
+    of flight) method (ISO 6416:2017)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:35462,6299&cs=1AAAADB9F33F003186594CC9EC5B70C13
+docidentifier:
+- content: EN ISO 6416:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-08-22'
+- type: issued
+  at: '2017-11-29'
+- type: announced
+  at: '2018-02-28'
+- type: published
+  at: '2018-05-31'
+- type: obsoleted
+  at: '2018-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Hydrometry
+      identifier:
+      - type: number
+        content: '318'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 6416 describes the establishment and operation of an ultrasonic (transit-time) gauging station for the continuous measurement of discharge in a river, an open channel or a closed conduit. It also describes the basic principles on which the method is based, the operation and performance of associated instrumentation and procedures for commissioning.
+    It is limited to the "transit time of ultrasonic pulses" technique, and is not applicable to systems that make use of the "Doppler shift" or "correlation" or "level-to-flow" techniques.
+    ISO 6416 is not applicable to measurement in rivers with ice.
+    NOTE       ISO 6416 focuses on open channel flow measurement. IEC 60041 covers the use of the technique for full pipe flow measurement.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6416:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:15321&cs=134C8AC024A5D50C2E9A355FA6834B997
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 6416 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:85280&cs=1579071471B12FA7959C47FE6B1B7187B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4373
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4373,35462&cs=1717496A01D8802A7E8DF15B3F85D5737
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 772
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-772,35462&cs=14E6BE822EE4D4FD8FA7667432B032801
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 25377
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-25377,35462&cs=1EF999B710590390185E36F8FD14ED8F9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.120.20
+    text: Flow in open channels
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '6416'

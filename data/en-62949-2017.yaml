@@ -1,0 +1,121 @@
+---
+id: EN629492017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Particular safety requirements for equipment to be connected to information
+    and communication networks
+  type: title-main
+- language: en
+  script: Latn
+  content: Particular safety requirements for equipment to be connected to information
+    and communication networks
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61542,1257189&cs=111E97053F473C5A0622EDBBF5C6C0208
+docidentifier:
+- content: EN 62949:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-02-24'
+- type: issued
+  at: '2017-06-09'
+- type: announced
+  at: '2017-09-09'
+- type: published
+  at: '2017-12-09'
+- type: obsoleted
+  at: '2019-06-20'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Safety of electronic equipment within the fields of Audio/Video,
+          Information Technology and Communication Technology
+      identifier:
+      - type: number
+        content: 108X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 62949:2017 applies to the interface of equipment designed and intended to be connected as a communication terminal to an information and communication technology (ICT) network termination.
+
+    This document does not apply to:
+
+    - equipment covered by IEC 62368-1; or
+
+    - interfaces to other networks.
+
+    This document specifies the safety requirements of the interface to the ICT network only. Requirements additional to those specified in this document may be necessary for equipment intended for operation while exposed, for example, to extremes of temperature, to excessive dust, moisture, or vibration, to flammable gases, to corrosive or explosive atmospheres and electro medical applications with physical connections to the patient. The following requirements are not covered by this document:
+
+    - functional safety of equipment;
+
+    - functional reliability of equipment;
+
+    - communication facilities with remote supply using hazardous voltage;
+
+    - protection of equipment connected to ICT networks from functional damage.
+
+    Key words: Audio/video, Communication Terminal. ICT Network, External Circuits
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 41003:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48214&cs=14954E64A8D2AA0729715B19ED4B3173C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62949'

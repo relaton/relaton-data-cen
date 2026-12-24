@@ -1,0 +1,121 @@
+---
+id: ENISO191232007
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Schema for coverage geometry and functions (ISO 19123:2005)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Schema for coverage geometry and functions (ISO
+    19123:2005)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:26736,6268&cs=154B20FB4BBCF934976493974DA1BF7F1
+docidentifier:
+- content: EN ISO 19123:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-02-25'
+- type: issued
+  at: '2007-03-21'
+- type: announced
+  at: '2007-06-30'
+- type: published
+  at: '2007-09-30'
+- type: obsoleted
+  at: '2007-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 19123:2005 defines a conceptual schema for the spatial characteristics
+    of coverages. Coverages support mapping from a spatial, temporal or spatiotemporal
+    domain to feature attribute values where feature attribute types are common to
+    all geographic positions within the domain. A coverage domain consists of a collection
+    of direct positions in a coordinate space that may be defined in terms of up to
+    three spatial dimensions as well as a temporal dimension. Examples of coverages
+    include rasters, triangulated irregular networks, point coverages and polygon
+    coverages. Coverages are the prevailing data structures in a number of application
+    areas, such as remote sensing, meteorology and mapping of bathymetry, elevation,
+    soil and vegetation. \nISO 19123:2005 defines the relationship between the domain
+    of a coverage and an associated attribute range. The characteristics of the spatial
+    domain are defined whereas the characteristics of the attribute range are not
+    part of ISO 19123:2005."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19123-1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:62226&cs=16A9D4552D99AEE078BA580148FC7538F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:26736&cs=18A6C79730136E5FA554483E7D684E9F3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19123'

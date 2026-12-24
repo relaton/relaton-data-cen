@@ -1,0 +1,105 @@
+---
+id: CENTS152312006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open data communication in building automation, controls and building management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mapping between Lonworks and BACnet
+  type: title-main
+- language: en
+  script: Latn
+  content: Open data communication in building automation, controls and building management
+    - Mapping between Lonworks and BACnet
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:24099,6228&cs=117041A09513B9B9EFBA3F03CC7E6A9D5
+docidentifier:
+- content: CEN/TS 15231:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-08-22'
+- type: issued
+  at: '2006-05-24'
+- type: announced
+  at: '2006-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The LONWORKS communication system is widely used in building automation
+    systems for field-level and application-level functions for residential and non-residential
+    controls in lighting, sun protection, HVAC, energy management and security applications.
+    The BACnet communication system as well is also used in building automation systems
+    for management-level and application-level functions. This technical specification
+    defines the methods for combining BACnet networks with LONWORKS networks, and
+    standardizes the interface between BACnet and LONWORKS systems.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:24099&cs=1F06FDCB8610102E6391AC410DC8FED6B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15231'

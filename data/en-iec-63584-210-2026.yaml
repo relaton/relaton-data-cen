@@ -1,0 +1,102 @@
+---
+id: ENIEC635842102026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Charge Point Protocol 2.1
+  type: title-main
+- language: en
+  script: Latn
+  content: Open Charge Point Protocol 2.1
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:82180,1258145&cs=19D1109EF9E8D96A0FECB9EC041B967DF
+docidentifier:
+- content: EN IEC 63584-210:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-01'
+- type: issued
+  at: '2026-01-23'
+- type: announced
+  at: '2026-07-31'
+- type: published
+  at: '2027-01-31'
+- type: obsoleted
+  at: '2029-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical systems for electric road vehicles
+      identifier:
+      - type: number
+        content: 69X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63584-210:2025 is the OCPP version 2.1. Version 2.1 is an extension
+    of OCPP 2.0.1. OCPP 2.1 has its own JSON schemas, but the schemas are OCPP 2.0.1
+    schemas that have been extended with optional fields that are used by OCPP 2.1
+    functionality. With the minor exceptions mentioned below, all application logic
+    developed for OCPP 2.0.1 will continue to work in OCPP 2.1 without any changes.
+    The new features of OCPP 2.1, of course, require new application logic.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 63584-210:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:83302&cs=12F5E043D8624429B1FBD46CEA34455DF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63584'
+    partnumber: '210'

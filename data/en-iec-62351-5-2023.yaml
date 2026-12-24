@@ -1,0 +1,224 @@
+---
+id: ENIEC6235152023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data and communications security
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Security for IEC 60870-5 and derivatives'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power systems management and associated information exchange - Data and
+    communications security - Part 5: Security for IEC 60870-5 and derivatives'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72385,1258723&cs=1F2A668727AE70FBE13E4665C19A21B2A
+docidentifier:
+- content: EN IEC 62351-5:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-02-17'
+- type: issued
+  at: '2023-02-24'
+- type: announced
+  at: '2023-05-17'
+- type: published
+  at: '2023-08-17'
+- type: obsoleted
+  at: '2026-02-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 62351 defines the application authentication mechanism
+    (A-profile) specifying messages, procedures and algorithms for securing the operation
+    of all protocols based on or derived from IEC 60870-5: Telecontrol Equipment and
+    Systems - Transmission Protocols.\r\nThis Standard applies to at least those protocols
+    listed in Table 1.\r\n[Table 1]\r\nThe initial audience for this International
+    Standard is intended to be the members of the working groups developing the protocols
+    listed in Table 1.\r\nFor the measures described in this standard to take effect,
+    they must be accepted and referenced by the specifications for the protocols themselves.
+    This document is written to enable that process. The working groups in charge
+    of take this standard to the specific protocols listed in Table 1 may choose not
+    to do so.\r\nThe subsequent audience for this specification is intended to be
+    the developers of products that implement these protocols.\r\nPortions of this
+    standard may also be of use to managers and executives in order to understand
+    the purpose and requirements of the work.\r\nThis document is organized working
+    from the general to the specific, as follows:\r\n- Clauses 2 through 4 provide
+    background terms, definitions, and references.\r\n- Clause 5 describes the problems
+    this specification is intended to address.\r\n- Clause 6 describes the mechanism
+    generically without reference to a specific protocol.\r\n- Clauses 7 and 8 describe
+    the mechanism more precisely and are the primary normative part of this specification.\r\n-
+    Clause 9 define the interoperability requirements for this authentication mechanism.\r\n-
+    Clause 10 describes the requirements for other standards referencing this specification\r\nUnless
+    specifically labelled as informative or optional, all clauses of this specification
+    are normative."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60870-5 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60870-5-SPACE-series,72385&cs=18B95C3B6194BE60CE95DB455C331B8C7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62351-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62351-3,72385&cs=14EDA4BAFE0DC05A1856F0FCFA977E2E0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62351-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62351-7,72385&cs=1A9ED8A6471ACDC07735AECF0C8E59BAC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62351-8,72385&cs=11E1B7F513AFF72BDA755F22743F6E84D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62351-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62351-1,72385&cs=1D5E82AA0CD698A4FE0C512A766C28A46
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62351-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62351-2,72385&cs=1D990020C0E3F9D0AD1C5156FAFA39FB4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2104
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2104,72385&cs=103D9FCF6F4E5F1C93EAE1B3D1FE54EBD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 3394
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-3394,72385&cs=1487A5E26D6B60A547DE7B0961534E647
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5116
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5116,72385&cs=1DD0528DD73799EB2741A59448A4C325A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5869
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5869,72385&cs=12BBD8A8D2006C515E753BD75166D1787
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 7693
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-7693,72385&cs=193A6B440CF361B35B7A3668E0C0C97E1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 7748
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-7748,72385&cs=1D0BAB3FB151997EE73FB8ECA73A409CD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62351-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:prEN-SPACE-IEC-SPACE-62351-14,72385&cs=1385D4357F4332AA92082CB436BDFFBC7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62351'
+    partnumber: '5'

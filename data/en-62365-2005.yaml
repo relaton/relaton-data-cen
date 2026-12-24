@@ -1,0 +1,118 @@
+---
+id: EN623652005
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital audio
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital input-output interfacing
+  type: title-main
+- language: en
+  script: Latn
+  content: Transmission of digital audio over asynchronous transfer mode (ATM) networks
+  type: title-part
+- language: en
+  script: Latn
+  content: Digital audio - Digital input-output interfacing - Transmission of digital
+    audio over asynchronous transfer mode (ATM) networks
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:49838,1258737&cs=1BB8BF1C1B9F832ADABF241BA461D314B
+docidentifier:
+- content: EN 62365:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-08-01'
+- type: issued
+  at: '2005-09-23'
+- type: announced
+  at: '2006-02-01'
+- type: published
+  at: '2006-08-01'
+- type: obsoleted
+  at: '2008-08-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies a means to carry multiple channels of audio in linear PCM or
+    EN 60958-4 format over an ATM layer service conforming to ITU-T Recommendation
+    I.150. It includes a means to convey, between parties, information concerning
+    the digital audio signal when setting up audio calls across the ATM network.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62365:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51379&cs=161D186C8D0B814DD8F28AF50B331FCE0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:49838&cs=1EF307A49DE565F4EE067DA60DAECCCEA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62365'

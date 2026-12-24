@@ -1,0 +1,151 @@
+---
+id: ENIEC60079452025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Explosive atmospheres
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 45: Electrical ignition systems for internal combustion engines'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Explosive atmospheres - Part 45: Electrical ignition systems for internal
+    combustion engines'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74444,1257157&cs=182C3F21701599D7A660DA99C1D81523C
+docidentifier:
+- content: EN IEC 60079-45:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-10-01'
+- type: issued
+  at: '2025-10-17'
+- type: announced
+  at: '2026-04-30'
+- type: published
+  at: '2026-10-31'
+- type: obsoleted
+  at: '2028-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical apparatus for potentially explosive atmospheres
+      identifier:
+      - type: number
+        content: '31'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60079-45:2025 is intended to enhance the safety of personnel by providing minimum requirements for electrical ignition systems for spark-ignited reciprocating internal combustion engines, parts of which provide Equipment Protection Level (EPL) Gc.
+
+    This document provides minimum construction and test requirements, in addition to manufacturer installation and maintenance recommendations, for the safe operation of ignition systems and components for spark-ignited reciprocating internal combustion engines providing EPL Gc for equipment Group IIB+H2, IIB or IIA. These requirements apply to systems rated for normal operation with secondary voltages less than or equal to 60 kV.
+
+    This document applies only to the ignition systems or the individual ignition system components used on reciprocating internal combustion engines that are stationary when in operation and mobile machinery where the internal combustion engine can be potential source of ignition. Applications addressed by the scope of this document include but are not limited to gas compressors, electric power generators, forklift trucks, and pumps.
+
+    This document does not apply to:
+
+    a) Engine ignition systems that utilize a breaker point or magneto type ignition systems as these would not be suitable for use in a hazardous area.
+
+    b) Road vehicles.
+
+    c) Low voltage parts and electrical installation that are not included in the ignition system, such as various sensors and thermocouples, throttle actuator(s), fuel control valve(s), human machine interface (HMI), respective harness and wiring and all the other items that might belong to the integrated control system besides the ignition system.
+
+    This document supplements and modifies the general requirements of IEC 60079-0 and the requirements of ISO/IEC 80079-41. Where a requirement of this document conflicts with IEC 60079 0 or ISO/IEC 80079-41, the requirement of this document takes precedence.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60079-1,74444&cs=119B0F9D7C3DC8CE39C3FC7FB0629C7C6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60079-7,74444&cs=14C8F989067E6F6D96BF6A65BCE7348BC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60079-0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60079-0,74444&cs=1FD9554B4218AC588D58D5B75B440A131
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60079-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60079-11,74444&cs=19A54CD727FA44A0F9C6561935B098BA3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11565
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11565,74444&cs=1CFAD1DCB75C6EA4156A110E89CAFA72D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  - code: 43.060.50
+    text: Electrical and electronic equipment. Control systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60079'
+    partnumber: '45'

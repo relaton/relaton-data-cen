@@ -1,0 +1,126 @@
+---
+id: EN6196812013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application integration at electric utilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: System interfaces for distribution management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Interface architecture and general recommendations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application integration at electric utilities - System interfaces for
+    distribution management - Part 1: Interface architecture and general recommendations'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:49776,1258723&cs=17F901248918E0867CB4407AD131323BA
+docidentifier:
+- content: EN 61968-1:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-12-04'
+- type: issued
+  at: '2013-01-11'
+- type: announced
+  at: '2013-03-04'
+- type: published
+  at: '2013-09-04'
+- type: obsoleted
+  at: '2015-12-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61968-1:2012 is the first part in a series that, taken as a whole,
+    define interfaces for the major elements of an interface architecture for distribution
+    management. This International Standard identifies and establishes recommendations
+    for standard interfaces based on an Interface Reference Model (IRM). Subsequent
+    clauses of this standard are based on each interface identified in the IRM. This
+    set of standards is limited to the definition of interfaces. They provide for
+    interoperability among different computer systems, platforms, and languages. Methods
+    and technologies used to implement functionality conforming to these interfaces
+    are recommended in IEC 61968-100. This edition includes the following significant
+    technical changes with respect to the previous one:  - update of IRM table which
+    has been out of date;  - addition of missing Advanced Metering Infrastructure
+    (AMI) related functions;  - alignment with newly released IEC documents;  - alignment
+    with IEC 61968-100; update of annexes.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-1:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55067&cs=1DB05B0DA59090D8705C95C47A56374F1
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61968-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:68142&cs=1D2B4194E0AE63F0820DCE587A7EBA81C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61968'
+    partnumber: '1'

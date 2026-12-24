@@ -1,0 +1,100 @@
+---
+id: prENISO93082
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Enumeration of Escherichia coli and coliform bacteria
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Most probable number method (ISO/DIS 9308-2:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Water quality - Enumeration of Escherichia coli and coliform bacteria
+    - Part 2: Most probable number method (ISO/DIS 9308-2:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80233,6211&cs=109A98EA4B7D2BCA68C13B87CDEB23D90
+docidentifier:
+- content: prEN ISO 9308-2
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Water analysis
+      identifier:
+      - type: number
+        content: '230'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 9308-2:2012 specifies a method for the enumeration of E. coli and coliform bacteria in water. The method is based on the growth of target organisms in a liquid medium and calculation of the "Most Probable Number" (MPN) of organisms by reference to MPN tables. This method can be applied to all types of water, including those containing an appreciable amount of suspended matter and high background counts of heterotrophic bacteria. However it must not be used for the enumeration of coliform bacteria in marine water. When using for the enumeration of E. coli in marine waters, a 1→10 dilution in sterile water is typically required, although the method has been shown to work well with some marine waters that have a lower than normal concentration of salts. In the absence of data to support the use of the method without dilution, a 1→10 dilution is used.
+    This method relies upon the detection of E. coli based upon expression of the enzyme b‑D‑glucuronidase and consequently does not detect many of the enterohaemorhagic strains of E. coli, which do not typically express this enzyme. Additionally, there are a small number of other E. coli strains that do not express b‑D‑glucuronidase.
+    The choice of tests used in the detection and confirmation of the coliform group of bacteria, including E. coli, can be regarded as part of a continuous sequence. The extent of confirmation with a particular sample depends partly on the nature of the water and partly on the reasons for the examination. The test described in ISO 9308-2:2012 provides a confirmed result with no requirement for further confirmation of positive wells.
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 9308-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:39328&cs=180D413022E197A42D51D7AD24FF83FB8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 07.100.20
+    text: Microbiology of water
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '9308'
+    partnumber: '2'

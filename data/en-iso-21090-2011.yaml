@@ -1,0 +1,221 @@
+---
+id: ENISO210902011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health Informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Harmonized data types for information interchange (ISO 21090:2011)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health Informatics - Harmonized data types for information interchange
+    (ISO 21090:2011)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:29048,6232&cs=16FEAE1B43365EA77FA6F7E7258A4887F
+docidentifier:
+- content: EN ISO 21090:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-02-12'
+- type: issued
+  at: '2011-02-15'
+- type: announced
+  at: '2011-05-31'
+- type: published
+  at: '2011-08-31'
+- type: obsoleted
+  at: '2011-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 21090:2011
+    - provides a set of datatype definitions for representing and exchanging basic concepts that are commonly encountered in healthcare environments in support of information exchange in the healthcare environment;
+    - specifies a collection of healthcare-related datatypes suitable for use in a number of health-related information environments;
+    - declares the semantics of these datatypes using the terminology, notations and datatypes defined in ISO/IEC 11404, thus extending the set of datatypes defined in that standard;
+    - provides UML definitions of the same datatypes using the terminology, notation and types defined in Unified Modelling Language (UML) version 2.0;
+    - specifies an XML (Extensible Mark-up Language) based representation of the datatypes.
+    The requirements which underpin the scope reflect a mix of requirements gathered primarily from HL7 Version 3 and ISO/IEC 11404, and also from CEN/TS 14796, ISO 13606 (all parts) and past ISO work on healthcare datatypes.
+    ISO 21090:2011 can offer a practical and useful contribution to the internal design of health information systems, but is primarily intended to be used when defining external interfaces or messages to support communication between them.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FIPS PUB 180-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FIPS-SPACE-PUB-SPACE-180-1,29048&cs=15F50BD404524A58B5D7D3393782C6362
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FIPS PUB 180-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FIPS-SPACE-PUB-SPACE-180-2,29048&cs=1C98E096131C704E5E879392406004B4B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4217,29048&cs=143D5812B74EA7EDBE8F345D4E1C76A4C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8601,29048&cs=19E8F497517C00D9B9FE0D68BEBF02C88
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-SPACE-series,29048&cs=1BAD33DF1A96D41DABDCF48775EB778D2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 22220
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-22220,29048&cs=18B4477F532D0EFF58823849BDD102768
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 1738
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-1738,29048&cs=198A58CDC5F2535B63E14EED3F57F78E3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 1950
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-1950,29048&cs=1D79C3FEF475EC419B149065FF5BCB7A2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 1951
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-1951,29048&cs=1993987AA90235905F1C64CA49465EA9E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 1952
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-1952,29048&cs=1792CCBF7083EA0719A3DE05D7BBE88EC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 2045
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-2045,29048&cs=1FF7C416122CCCBE1422B8E7DD547B285
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 2046
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-2046,29048&cs=121594AAD3E703CC211E8CD31FBECE53E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 2396
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-2396,29048&cs=178C3CA9FB6282DF0A9B2C59F9685799E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 3066
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-3066,29048&cs=1A6C7C528B9A87D9C9881227E8A11742C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 3966
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-3966,29048&cs=1009F3418840BFDDD185CE4BA4AA9DB14
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '21090'

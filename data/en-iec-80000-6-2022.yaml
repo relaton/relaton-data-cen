@@ -1,0 +1,128 @@
+---
+id: ENIEC8000062022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quantities and units
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Electromagnetism'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Quantities and units - Part 6: Electromagnetism'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67259,1257957&cs=18E3556A8495354BCE7A8715238DBA3FD
+docidentifier:
+- content: EN IEC 80000-6:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-12-21'
+- type: issued
+  at: '2022-12-23'
+- type: announced
+  at: '2023-03-21'
+- type: published
+  at: '2023-09-21'
+- type: obsoleted
+  at: '2025-12-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Quantities and units
+      identifier:
+      - type: number
+        content: '25'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 80000-6:2022 gives names, symbols, and definitions for quantities and units of electromagnetism. Where appropriate, conversion factors are also given. International Standard IEC 80000-6 has been prepared by IEC technical committee 25: Quantities and units, and their letter symbols in close cooperation with ISO/TC 12, Quantities and units.
+
+    This standard is based on classical electromagnetism, i.e. mainly Maxwell’s equations. No reference is made to quantum field theories.
+
+    IEC 80000-6:2022 cancels and replaces the first edition published in 2008. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    1) With the new definitions in SI, some previously exact values for quantities now must be determined experimentally while other quantities are given as exact values;
+
+    2) Item 6-2.2, elementary charge added;
+
+    3) Item 6-11.4, induced voltage, added;
+
+    4) Index of entries added;
+
+    5) Editorial alignment to other parts of the IEC and ISO 80000 series.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 80000-6:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51561&cs=1D64E00F279B5CA07CF69826D55AF3698
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 80000-6:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:82693&cs=1FC0EA950245EFCF9FFFF54CEF4AFBC75
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  - code: 17.220.01
+    text: Electricity. Magnetism. General aspects
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '80000'
+    partnumber: '6'

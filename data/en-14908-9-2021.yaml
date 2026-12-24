@@ -1,0 +1,122 @@
+---
+id: EN1490892021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Data Communication in Building Automation, Controls and Building Management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control Network Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Wireless Communication in ISM bands'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Open Data Communication in Building Automation, Controls and Building
+    Management - Control Network Protocol - Part 9: Wireless Communication in ISM
+    bands'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:70558,6228&cs=183863A56AC9C6D490AE022B0AECF2E49
+docidentifier:
+- content: EN 14908-9:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-07-08'
+- type: issued
+  at: '2021-09-01'
+- type: announced
+  at: '2021-12-31'
+- type: published
+  at: '2022-03-31'
+- type: obsoleted
+  at: '2022-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies an adaptation layer for the control network protocol (CNP), as described in EN 14908 1 to utilize wireless communication network. This document defines the services of the wireless communication provided to CNP layer for delivering data and commands towards and from sensors, actuators, etc. which are wirelessly connected as part of the EN 14908 1 network.
+    In addition, this document defines the requirements for the radio communication applicable for CNP layer operation.
+    For the radio communication different frequency bands can be utilized. Annex A defines requirement for operation in different frequency bands.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:32388&cs=13BCFC4607B16E41AF5A411C8F3E45F19
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:70558&cs=1B96DF2794C7F779F3B34351A7D6F4385
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.140.01
+    text: Installations in buildings in general
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14908'
+    partnumber: '9'

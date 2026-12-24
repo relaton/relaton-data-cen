@@ -1,0 +1,105 @@
+---
+id: ENISO191122019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spatial referencing by geographic identifiers (ISO 19112:2019)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Spatial referencing by geographic identifiers
+    (ISO 19112:2019)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:62228,6268&cs=16F7BB4AD877397D51E741F954D941F18
+docidentifier:
+- content: EN ISO 19112:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-04-26'
+- type: issued
+  at: '2019-03-20'
+- type: announced
+  at: '2019-06-30'
+- type: published
+  at: '2019-09-30'
+- type: obsoleted
+  at: '2019-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines the conceptual schema for spatial references based on geographic identifiers. It establishes a general model for spatial referencing using geographic identifiers and defines the components of a spatial reference system. It also specifies a conceptual scheme for a gazetteer.
+    Spatial referencing by coordinates is addressed in ISO 19111. However, a mechanism for recording complementary coordinate references is included in this document.
+    This document enables producers of data to define spatial reference systems using geographic identifiers and assists users in understanding the spatial references used in datasets. It enables gazetteers to be constructed in a consistent manner and supports the development of other standards in the field of geographic information.
+    This document is applicable to digital geographic data, and its principles may be extended to other forms of geographic data such as maps, charts and textual documents.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19112:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:24044&cs=17ACADB7B9A5CDD5D0396A7634218348C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19112'

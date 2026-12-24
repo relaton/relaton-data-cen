@@ -1,0 +1,147 @@
+---
+id: EN1660350122020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: SpaceWire
+  type: title-main
+- language: en
+  script: Latn
+  content: Links, nodes, routers and networks
+  type: title-part
+- language: en
+  script: Latn
+  content: Space engineering - SpaceWire - Links, nodes, routers and networks
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:41877,887985&cs=10D867B79243027C5668712347FDB1343
+docidentifier:
+- content: EN 16603-50-12:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-12-29'
+- type: issued
+  at: '2020-03-18'
+- type: announced
+  at: '2020-06-30'
+- type: published
+  at: '2020-09-30'
+- type: obsoleted
+  at: '2020-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Standard specifies the physical interconnection media and data communication
+    protocols to enable the reliable sending of data at high­speed (between 2 Mb/s
+    and 400 Mb/s) from one unit to another. SpaceWire links are full­duplex, point­to­point,
+    serial data communication links.\rThe scope of this Standard is the physical connectors
+    and cables, electrical properties, and logical protocols that comprise the SpaceWire
+    data link. SpaceWire provides a means of sending packets of information from a
+    source node to a specified destination node. SpaceWire does not specify the contents
+    of the packets of information.\rThis Standard covers the following protocol levels:\r•\tPhysical
+    level: Defines connectors, cables, cable assemblies and printed circuit board
+    tracks.\r•\tSignal level: Defines signal encoding, voltage levels, noise margins,
+    and data signalling rates.\r•\tCharacter level: Defines the data and control characters
+    used to manage the flow of data across a link.\r•\tExchange level: Defines the
+    protocol for link initialization, flow control, link error detection and link
+    error recovery.\r•\tPacket level: Defines how data for transmission over a SpaceWire
+    link is split up into packets.\r•\tNetwork level: Defines the structure of a SpaceWire
+    network and the way in which packets are transferred from a source node to a destination
+    node across a network. It also defines how link errors and network level errors
+    are handled.\rThis Standard may be tailored for the specific characteristics and
+    constraints of a space project in conformance with ECSS-S-ST-00. \r"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-70-08C
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ECSS-Q-ST-70-08C,41877&cs=189699470439CD9B9E488C5CE9C818F26
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-70-26C
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ECSS-Q-ST-70-26C,41877&cs=1676432CB3430172DF1AF2DAF14EDCBD5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16601-00-01
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16601-00-01,41877&cs=155E88A21464AB408B4B86FCF516C4BB3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:41877&cs=1B56B711EB46AAC6D4A4E0E9CD9C79825
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16603'
+    partnumber: '50:12'

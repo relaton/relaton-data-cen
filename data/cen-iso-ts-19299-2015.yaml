@@ -1,0 +1,126 @@
+---
+id: CENISOTS192992015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security framework (ISO/TS 19299:2015)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Security framework (ISO/TS 19299:2015)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:40745,6259&cs=1E7440CE51A57BD87088290DC82E8D703
+docidentifier:
+- content: CEN ISO/TS 19299:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+  at: '2015-10-14'
+- type: announced
+  at: '2016-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The overall scope of ISO/TS 19299:2015 is an information security framework
+    for all organizational and technical entities of an EFC scheme and in detail for
+    the interfaces between them, based on the system architecture defined in ISO 17573.
+    The security framework describes a set of requirements and associated security
+    measures for stakeholders to implement and thus ensure a secure operation of their
+    part of an EFC system as required for a trustworthy environment according to its
+    security policy.\r\nThe scope of ISO/TS 19299:2015 comprises the following:\r\ndefinition
+    of a trust model; \r\nBasic assumptions and principles for establishing trust
+    between the stakeholders.\r\nsecurity requirements; \r\nsecurity measures - countermeasures;
+    \r\nSecurity requirements to support actual EFC system implementations.\r\nsecurity
+    specifications for interface implementation; \r\nThese specifications represent
+    an add-on for security to the corresponding standards.\r\nkey management; \r\nCovering
+    the (initial) setup of key exchange between stakeholders and several operational
+    procedures like key renewal, certificate revocation, etc.\r\nsecurity profiles;
+    \r\nimplementation conformance statement provides a checklist to be used by an
+    equipment supplier, a system implementation, or an actor of a role declaring his
+    conformity to ISO/TS 19299:2015; \r\ngeneral information security objectives of
+    the stakeholders which provide a basic motivation for the security requirements;
+    \r\nthreat analysis on the EFC system model and its assets using two different
+    complementary methods, an attack-based analysis, and an asset-based analysis;
+    \r\nsecurity policy examples; \r\nrecommendations for privacy-focused implementation;
+    \r\nproposal for end-entity certificates. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16439:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:33981&cs=1E0DFDD190158002EC077F42F1C760C92
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19299:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:69611&cs=16B5A7153C82481147F5A39D7583BD804
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19299'

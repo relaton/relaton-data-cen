@@ -1,0 +1,145 @@
+---
+id: EN172402024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: ESafety
+  type: title-main
+- language: en
+  script: Latn
+  content: ECall end to end conformance testing for IMS packet switched based systems
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - ESafety - ECall end to end conformance
+    testing for IMS packet switched based systems
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77130,6259&cs=1186CF8799C8A21CDD770ADF45C600CE7
+docidentifier:
+- content: EN 17240:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-10-06'
+- type: issued
+  at: '2024-12-04'
+- type: announced
+  at: '2025-03-31'
+- type: published
+  at: '2025-06-30'
+- type: obsoleted
+  at: '2025-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines the key actors in the eCall chain of service provision
+    using IMS over packet switched networks (such as LTE/4G) as: \n1) In-vehicle system
+    (3.20) (IVS)/vehicle, \n2) Mobile network Operator (MNO), \n3) Public safety answering
+    point (3.27) (PSAP), \nand to provide conformance tests for actor groups 1) -
+    3). \nNOTE 1 Conformance tests are not appropriate nor required for vehicle occupants
+    (3.36), although they are the recipient of the service. \nNOTE 2 Third party eCall
+    systems (TPS eCall) are not within the scope of this deliverable. This is because
+    the core TPS-eCall (3.32) standard (EN 16102) does not specify the communications
+    link between the vehicle and the TPS service provider (3.29). \nNOTE 3 These conformance
+    tests are based an the appropriate conformance tests from EN 16454 which was published
+    before Internet Protocol multimedia Systems (IMS) packet switched networks were
+    available. This deliverable therefore replicates the appropriate tests from EN
+    16454 (and acknowledge their source); adapt and revise Conformance Test Protocols
+    (CTP) from EN 16454 to an IMS paradigm; or provide new additional tests that are
+    required for the IMS paradigm. Some 14 112-eCall (Pan European eCall) tests provided
+    in EN 16454 are specific to GSM/UMTS circuit switched communications and not appropriate
+    for the IMS paradigm and are therefore excluded from this deliverable. \nThis
+    document therefore provides a suite of ALL conformance tests for IVS equipment,
+    MNO's, and PSAPS, required to ensure and demonstrate compliance to CEN/TS 17184.
+    \nNOTE 4 Because in the event of non-viability or non-existence of an IMS supporting
+    network at any particular time/location, IMS-eCall systems revert to CS networked
+    eCall systems eCall via GSM/UMTS, IVS and PSAPs need to support, and prove compliance
+    to both IMS and CS switched networks. \nThe Scope covers conformance testing (and
+    approval) of new engineering developments, products and systems, and does not
+    imply testing associated with individual installations in vehicles or locations.\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 17240:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:64791&cs=1C65A4F201E352D2F00FD115BE7AFD24F
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17240:2024+A1:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:83298&cs=1FB7BD4661702103934B555E5150D5D41
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:77130&cs=1CC4654832D12C6F61D7E3CDA511E8E3F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17240'

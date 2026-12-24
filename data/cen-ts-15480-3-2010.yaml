@@ -1,0 +1,126 @@
+---
+id: CENTS1548032010
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification card systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: European Citizen Card
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: European Citizen Card Interoperability using an application interface'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Identification card systems - European Citizen Card - Part 3: European
+    Citizen Card Interoperability using an application interface'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:27318,6205&cs=1465CDCCF9E7406AE547043F79AC39C67
+docidentifier:
+- content: CEN/TS 15480-3:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-07-12'
+- type: issued
+  at: '2010-12-08'
+- type: announced
+  at: '2011-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ECC part 3 will provide an Interoperability Model, which will enable an
+    eService compliant with technical requirements, to interoperate with different
+    implementations of the European Citizen Card.\r\nThis Interoperability model will
+    be developed as follows:\r\n-\tstarting from the ECC part 2, part 3 of the ECC
+    series will provide additional technical specifications for a middleware architecture
+    based on ISO/IEC 24727. This middleware will provide an API to an eService as
+    per ISO/IEC 24727-3;\r\n-\ta set of additional API provide the middleware stack
+    with means to facilitate ECC services;\r\n-\ta standard mechanism for the validation
+    of the e-ID credential stored in the ECC and retrieved by the service.\r\nIn order
+    to support the ECC services over an ISO/IEC 24727 middelware configuration, this
+    part of the standard specifies the following:\r\n-\ta set of mandatory requests
+    to be supported by the middleware implementation based on ISO/IEC 24727;\r\n-\tdata
+    set content for interoperability to be personalized in the ECC;\r\n-\ttwo middleware
+    architecture solutions: one based on a stack of combined ISO/IEC 24727 configurations
+    and the other based on Web Service configuration;\r\n-\ta Global Profile featuring
+    the guidelines for card-applications to fit in ISO/IEC 24727 framework.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15480-3:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:39810&cs=1B5D0FA880D650E71DDBE18304E37CDBB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:27318&cs=1994AB5211A93E08DFCDC6C794C3C9AD0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15480'
+    partnumber: '3'

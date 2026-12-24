@@ -1,0 +1,142 @@
+---
+id: ENISO282582013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital exchange of soil-related data (ISO 28258:2013)
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality - Digital exchange of soil-related data (ISO 28258:2013)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38009,2046877&cs=17B61C8E3D6BD7265331B12F1E38315ED
+docidentifier:
+- content: EN ISO 28258:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-08-24'
+- type: issued
+  at: '2013-10-02'
+- type: announced
+  at: '2014-01-31'
+- type: published
+  at: '2014-04-30'
+- type: obsoleted
+  at: '2014-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Environmental characterization of solid matrices
+      identifier:
+      - type: number
+        content: '444'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 28258:2013 describes how to digitally exchange soil-related data. It aims to facilitate the exchange of valid, clearly described and specified soil-related data between individuals and organizations via digital systems, and enables any soil data producer, holder or user to find and transfer data in an unambiguous way.
+    It contains definitions of features, several parameter specifications and encoding rules that allow consistent and retrievable data exchange. It also allows the explicit geo-referencing of soil data by building on other International Standards, thus facilitating the use of soil data within geographical information systems (GIS). Because soil data are of various origins and are obtained according to a huge variety of description and classification systems, ISO 28258:2013 provides no attribute catalogue, but a flexible approach to the unified encoding of soil data by implementing the provisions of ISO 19156 observations and measurements (OM) for use in soil science.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 28258 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61185&cs=1A418B8BCC78094811EC68970B9770E90
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11074
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11074,38009&cs=11C23DCED23CECEC5D363E14F10D5D151
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15903
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-15903,38009&cs=1FA174B14A6A72ED539495FB344A01DAC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19109
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19109,38009&cs=1A54E5323B23A4616CEDD09B483075C8A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19118
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19118,38009&cs=1117015E7358FE98A6E9259F4A2838CA7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19136
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19136,38009&cs=13F4A4D34EDC1572441FF4D2D9154D508
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 13.080.01
+    text: Soil quality and pedology in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '28258'

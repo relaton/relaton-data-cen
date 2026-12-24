@@ -1,0 +1,129 @@
+---
+id: CENISOASTMTR529062022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Additive manufacturing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Non-destructive testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Intentionally seeding flaws in metallic parts (ISO/ASTM/TR 52906:2022)
+  type: title-part
+- language: en
+  script: Latn
+  content: Additive manufacturing - Non-destructive testing - Intentionally seeding
+    flaws in metallic parts (ISO/ASTM/TR 52906:2022)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:74350,1961493&cs=1F1CE793CA4FB772AD47452127EEC3817
+docidentifier:
+- content: CEN ISO/ASTM/TR 52906:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-04-28'
+- type: issued
+  at: '2022-05-18'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Additive Manufacturing
+      identifier:
+      - type: number
+        content: '438'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document is intended to serve as a best practice for the identification and “seeding” of nondestructively detectable flaw replicas of metal alloy PBF and DED processes. Three seeding categories are described:
+    a) process flaws through CAD design;
+    b) build parameter manipulation;
+    c) subtractive manufacturing.
+    These include flaws present within as-deposited materials, post heat-treated or HIP processed material, and those flaws made detectable because of post-processing operations. Geometrical aspects or measurement are not the subjects of this document.
+    WARNING — This document does not purport to address all of the safety concerns, if any, associated with its use. It is the responsibility of the user of this document to establish appropriate safety and health practices and determine the applicability of regulatory limitations prior to use.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ASTM B 243
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ASTM-SPACE-B-SPACE-243,74350&cs=13907F4F8BED6DD82DAB87C06E7277B76
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ASTM E 1316
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ASTM-SPACE-E-SPACE-1316,74350&cs=1DA6136A6E68B60C895DFE8DCFB23DA65
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ASTM E 7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ASTM-SPACE-E-SPACE-7,74350&cs=1CD0E0EF68FA1E7E174C9BADE6C6B55B9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/ASTM 52900
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FASTM-SPACE-52900,74350&cs=17BC30BF7FC0171E4EF65A1CE23EB4D87
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '52906'

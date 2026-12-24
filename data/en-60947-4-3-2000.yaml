@@ -1,0 +1,129 @@
+---
+id: EN60947432000
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-3: Contactors and motor-starters'
+  type: title-main
+- language: en
+  script: Latn
+  content: AC semiconductor controllers and contactors for non-motor loads
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 4-3: Contactors and motor-starters
+    - AC semiconductor controllers and contactors for non-motor loads'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:53622,1929958&cs=1CA7B0AA61EFA58F330C74FD979067B5D
+docidentifier:
+- content: EN 60947-4-3:2000
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1999-12-01'
+- type: issued
+  at: '2000-01-12'
+- type: announced
+  at: '2000-03-01'
+- type: published
+  at: '2000-09-01'
+- type: obsoleted
+  at: '2002-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Low-voltage switchgear and controlgear
+      identifier:
+      - type: number
+        content: 121A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of EN 60947 applies to a.c. semiconductor non-motor load controllers
+    and contactors intended for performing electrical  opertions by changing the state
+    of a.c. electric circuits between the ON-state and the OFF-state. As controllers,
+    they may be used to reduce the amplitude of the r.m.s. a.c. voltage on the load
+    terminals from that of the applied voltage - either continuously or for a specified
+    period of time. The half-wave period of the a.c. wave form remains unchanged from
+    that of the applied voltage. They may include a series mechanicall switching device
+    and are intended to be connected to circuits, the rated voltage of which does
+    not exceed 1000 V a.c. The semiconductor controllers and contactors dealt with
+    in this standard are not normally intended to interrupt short-circuit currents.
+    Therefore, suitable short-circuit protection should form part of the installation
+    but not necessarily of the controller itself. In this context, this standard gives
+    requirements for semiconductor controllers and contactors associated with separate
+    short-circuit protective devices.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 419.2 S1:1987
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47292&cs=1F3DA652759F86F4862E59D524972E373
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-4-3:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50686&cs=162120D9B082FD311B3452E15AC9BBD37
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60947'
+    partnumber: '4:3'

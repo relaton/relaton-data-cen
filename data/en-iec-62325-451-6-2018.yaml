@@ -1,0 +1,174 @@
+---
+id: ENIEC6232545162018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Framework for energy market communications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 451-6: Publication of information on market, contextual and assembly
+    models for European-style markets'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Framework for energy market communications - Part 451-6: Publication of
+    information on market, contextual and assembly models for European-style markets'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65439,1258723&cs=1F661751419D4D06C01E49289C1D4C455
+docidentifier:
+- content: EN IEC 62325-451-6:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-06-12'
+- type: issued
+  at: '2018-08-17'
+- type: announced
+  at: '2018-09-12'
+- type: published
+  at: '2019-03-12'
+- type: obsoleted
+  at: '2021-06-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 62325-451-6:2018 specifies a UML package for the market information publication business process and its associated document contextual models, assembly models and XML schemas for use within the European-style electricity markets. This standard is based on the European-style market contextual model (IEC 62325‑351). The relevant aggregate core components (ACCs) defined in IEC 62325-351 have been contextualised into aggregated business information entities (ABIEs) to satisfy the requirements of the European-style market publication business process.
+
+     This new edition includes the following significant technical changes with respect to the previous edition:
+
+    	Addition of a new model allowing to publish information about the transmission capacity allocation participants.
+    	Updates allowing to publish information about implicit transmission allocations on third countries borders, to publish outage related to consumption units and to publish information for resource object that can either consume or generate.
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-6:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60476&cs=1C0171EA3C2A8685AD504F159EF66BD23
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 61970-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTS-SPACE-61970-2,65439&cs=19F1631348C6BF939A5CA26D1E8AF6350
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-351:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61216&cs=1FB32F877FDAAEA73EB39F1D758DFA7F5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-450:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:49737&cs=17E4F2E32EBFD7812F5D8FE8FD1EDEF3F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62325-451-1,65439&cs=106A644523F30C1181E8C17CB156F48BB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62325-451-3,65439&cs=19380019A4CD88686C5B1E587EF0C0BA4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62325-451-5,65439&cs=1FC91CA606D98A86AD064A1C587A6267D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62361-100
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62361-100,65439&cs=100398589A7C90F09AE00DC1AB8CB0B20
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62325-301
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62325-301,65439&cs=10D53A889EC5CEE8988CB5605FC620B5B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62325'
+    partnumber: '451'

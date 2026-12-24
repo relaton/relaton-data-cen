@@ -1,0 +1,135 @@
+---
+id: CENTS1521332006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: After-theft systems for the recovery of stolen vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Interface and system requirements for short range communication'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road transport and traffic telematics - After-theft systems for the recovery
+    of stolen vehicles - Part 3: Interface and system requirements for short range
+    communication'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:25517,6259&cs=177F6950323280671CC5D409EF6E81996
+docidentifier:
+- content: CEN/TS 15213-3:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-09-05'
+- type: issued
+  at: '2006-11-01'
+- type: announced
+  at: '2007-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification focuses on Short Range (SR) Interface/Systems
+    Requirements.  SR systems use an interface that allows Detection Equipment to
+    operate some ATSVR functions in the direct line of sight of vehicles. \r\nSR systems
+    enable LEAs in a particular country, to permit LEA personnel to perform actions
+    on vehicles that are within their immediate vicinity.  Such actions can include
+    identification of vehicle data or influencing the vehicle from a remote site.\r\nStandards
+    for Automatic Vehicle Identification (AVI) and Automatic Equipment Identification
+    (AEI) are being developed by CEN/TC 278 WG12 in parallel with ISO/TC 204 WG 4.
+    This ATSVR specification does not prejudice those standards and does not seek
+    to establish parameters for future AVI/AEI standards. DSRC and AVI Standards are
+    seen as basic technology blocks for types of short range ATSVR.\r\nThis part of
+    CEN/TS 15213 describes the structure, bit arrangements, number representation
+    and coding of message elements that are typically transmitted as data. There is
+    no requirement to make the messages as short or as effective as possible. Emphasis
+    is placed on making them as clear and unambiguous as possible. \r\nFor Short Range
+    Communications, where there is very little time available for the transfer of
+    data between passing vehicles and detection equipment, only a subset of the message
+    elements described in this document can be transmitted. Therefore, in these cases,
+    the data lengths are reduced to an absolute minimum. \r\nData elements such as
+    times, dates, or geographical coordinates need not be transmitted because the
+    ATSVR consists of various equipment elements that communicate and interact through
+    various interfaces in accordance with standard procedures and protocols facilitating
+    the recovery of stolen vehicles.  These processes may involve a human operator.\r\nATSVR
+    elements include the OBE installed in the vehicles, a range of Detecting Equipment
+    and one or more System Operating Centres....."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15213-3:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38490&cs=14482980DB2138D1494BA95DA193B3DF5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:25517&cs=1043F210C71EA5482D9895672A78F6C33
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15213'
+    partnumber: '3'

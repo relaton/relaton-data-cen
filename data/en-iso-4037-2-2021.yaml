@@ -1,0 +1,173 @@
+---
+id: ENISO403722021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiological protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: X and gamma reference radiation for calibrating dosemeters and doserate
+    meters and for determining their response as a function of photon energy
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Dosimetry for radiation protection over the energy ranges from
+    8 keV to 1,3 MeV and 4 MeV to 9 MeV (ISO 4037-2:2019)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radiological protection - X and gamma reference radiation for calibrating
+    dosemeters and doserate meters and for determining their response as a function
+    of photon energy - Part 2: Dosimetry for radiation protection over the energy
+    ranges from 8 keV to 1,3 MeV and 4 MeV to 9 MeV (ISO 4037-2:2019)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72274,1222800&cs=1B96FAE2963CEB34E2BD71A2C410CB7A2
+docidentifier:
+- content: EN ISO 4037-2:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-01-18'
+- type: issued
+  at: '2021-02-10'
+- type: announced
+  at: '2021-05-31'
+- type: published
+  at: '2021-08-31'
+- type: obsoleted
+  at: '2021-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Nuclear energy, nuclear technologies, and radiological protection
+      identifier:
+      - type: number
+        content: '430'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the procedures for the dosimetry of X and gamma reference radiation for the calibration of radiation protection instruments over the energy range from approximately 8 keV to 1,3 MeV and from 4 MeV to 9 MeV and for air kerma rates above 1 µGy/h. The considered measuring quantities are the air kerma free-in-air, Ka, and the phantom related operational quantities of the International Commission on Radiation Units and Measurements (ICRU)[2], H*(10), Hp(10), H'(3), Hp(3), H'(0,07) and Hp(0,07), together with the respective dose rates. The methods of production are given in ISO 4037-1.
+    This document can also be used for the radiation qualities specified in ISO 4037-1:2019, Annexes A, B and C, but this does not mean that a calibration certificate for radiation qualities described in these annexes is in conformity with the requirements of ISO 4037.
+    The requirements and methods given in this document are targeted at an overall uncertainty (k = 2) of the dose(rate) of about 6 % to 10 % for the phantom related operational quantities in the reference fields. To achieve this, two production methods of the reference fields are proposed in ISO 4037-1.
+    The first is to produce "matched reference fields", which follow the requirements so closely that recommended conversion coefficients can be used. The existence of only a small difference in the spectral distribution of the "matched reference field" compared to the nominal reference field is validated by procedures, which are given and described in detail in this document. For matched reference radiation fields, recommended conversion coefficients are given in ISO 4037-3 only for specified distances between source and dosemeter, e.g., 1,0 m and 2,5 m. For other distances, the user has to decide if these conversion coefficients can be used.
+    The second method is to produce "characterized reference fields". Either this is done by determining the conversion coefficients using spectrometry, or the required value is measured directly using secondary standard dosimeters. This method applies to any radiation quality, for any measuring quantity and, if applicable, for any phantom and angle of radiation incidence. The conversion coefficients can be determined for any distance, provided the air kerma rate is not below 1 µGy/h.
+    Both methods require charged particle equilibrium for the reference field. However this is not always established in the workplace field for which the dosemeter shall be calibrated. This is especially true at photon energies without inherent charged particle equilibrium at the reference depth d, which depends on the actual combination of energy and reference depth d. Electrons of energies above 65 keV, 0,75 MeV and 2,1 MeV can just penetrate 0,07 mm, 3 mm and 10 mm of ICRU tissue, respectively, and the radiation qualities with photon energies above these values are considered as radiation qualities without inherent charged particle equilibrium for the quantities defined at these depths.
+    This document is not applicable for the dosimetry of pulsed reference fields.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 29661
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-29661,72274&cs=19C8672A55F9E47F4EE16DBB29AAE8642
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4037-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4037-1,72274&cs=1280525B9803D30080B6CE6CEFCE08B6A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4037-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4037-3,72274&cs=1F736AC08A5ADC51CA87F4B4ED9165EE8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4037-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4037-4,72274&cs=10E976B0D256DE494842693465CE9C691
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 80000-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-80000-10,72274&cs=1B5EFAD125A28168C30849E036439F290
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC Guide 98-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-Guide-SPACE-98-3,72274&cs=1512C802750B7E218FCE96A33B4EB369D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC Guide 99
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-Guide-SPACE-99,72274&cs=195F13D5A6726ACE84553E02F02B9B719
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:72274&cs=1229C610A7A02CAD832C6CE42E7010F45
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '4037'
+    partnumber: '2'

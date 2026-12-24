@@ -1,0 +1,134 @@
+---
+id: ENISOIEC291462026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: A framework for access management (ISO/IEC 29146:2024)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - A framework for access management
+    (ISO/IEC 29146:2024)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:82555,2307986&cs=1F96FBEFE398B088A4168358640589354
+docidentifier:
+- content: EN ISO/IEC 29146:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-03-20'
+- type: issued
+  at: '2026-03-25'
+- type: announced
+  at: '2026-06-30'
+- type: published
+  at: '2026-09-30'
+- type: obsoleted
+  at: '2026-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines and establishes a framework for access management (AM) and the secure management of the process to access information and information and communications technologies (ICT) resources, associated with the accountability of a subject within some contexts.
+    This document provides concepts, terms and definitions applicable to distributed access management techniques in network environments.
+    This document also provides explanations about related architecture, components and management functions.
+    The subjects involved in access management can be uniquely recognized to access information systems, as defined in the ISO/IEC 24760 series.
+    The nature and qualities of physical access control involved in access management systems are outside the scope of this document.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 29146:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:76150&cs=11C390B6B1AF228A8F7A7DE8194A63817
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 24760-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-24760-1,82555&cs=1C27FF1E84B0B83EEEC8F82C4F673115D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 29115
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-29115,82555&cs=1504739B9E0DF88A3074428C4256981DA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:82555&cs=124C0EF98E7BB725811BB17FFAC29856C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '29146'

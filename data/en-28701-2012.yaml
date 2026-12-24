@@ -1,0 +1,131 @@
+---
+id: EN287012012
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification of Fixed Objects in Public Transport (IFOPT)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Public transport - Identification of Fixed
+    Objects in Public Transport (IFOPT)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:37596,6259&cs=17A9F9BE0FFB137AAAD13080B99B5D030
+docidentifier:
+- content: EN 28701:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-09-09'
+- type: issued
+  at: '2012-12-19'
+- type: announced
+  at: '2013-03-31'
+- type: published
+  at: '2013-06-30'
+- type: obsoleted
+  at: '2013-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard defines a model and identification principles for
+    the main fixed objects related to public access to Public Transport (e.g. stop
+    points, stop areas, stations, connection links, entrances, etc.), in particular:\r\n-\tto
+    identify the relevant functions which need a unique identification of fixed objects
+    especially for the Passenger Information domain in a multi-modal, multi-operator
+    context;\r\n-\tto identify the main fixed objects related to the Public Transport
+    system, choosing a certain viewpoint, i.e. considering a certain level of detail
+    (\"granularity\") of the given description taking into account the needs of the
+    identified functions;\r\n-\tto give a typology of these objects together with
+    definitions;\r\n-\tto present relationships between the identified Public Transport
+    objects;\r\n-\tto unambiguously describe these objects through their main properties
+    (attributes);\r\n-\tto describe how to locate these objects in space through coordinates
+    and through the link to topographic objects with a clear separation between the
+    \"Public Transport layer\" and the \"topographic layer\" described in its turn
+    by geographic objects;\r\n-\tto enable the assignment of data administration (responsibility
+    for data maintenance) of each fixed object.\r\nGeospatial location referencing
+    techniques of PT objects (e.g. use of satellites, roadside equipment for positioning)
+    or representation techniques on maps (projections) are outside the scope of this
+    standard.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 28701:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:27144&cs=10890E979BC251FC5775A0D1739EE8CE7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:37596&cs=186F746211D87402ECF782E6D20EFDA5A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '28701'

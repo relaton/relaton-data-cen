@@ -1,0 +1,145 @@
+---
+id: EN1296712007
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Enterprise viewpoint'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Service architecture - Part 1: Enterprise viewpoint'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:25186,6232&cs=14340C543A33DD1D810C59FB2D5D13619
+docidentifier:
+- content: EN 12967-1:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-09-16'
+- type: issued
+  at: '2007-10-24'
+- type: announced
+  at: '2008-01-31'
+- type: published
+  at: '2008-04-30'
+- type: obsoleted
+  at: '2008-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European standard provides guidance for the description, planning
+    and development of new systems as well as for the integration of existing information
+    systems, both within one enterprise and across different healthcare organisations
+    through an architecture integrating the common data and business logic into a
+    specific architectural layer (i.e. the middleware), distinct from individual applications
+    and accessible throughout the whole information system through services, as shown
+    in Figure 2\r\n \r\nFigure 2\r\nThe architectural principles are formalised according
+    to the ISO/IEC 10746 (all parts) criteria and are therefore structured through
+    the following three viewpoints:\r\na)\tEnterprise viewpoint that specifies a set
+    of fundamental common requirements at enterprise level with respect to the organisational
+    purposes, scopes and policies that must be supported by the information and functionalities
+    of the middleware. It also provides guidance on how one individual enterprise
+    (e.g. a regional healthcare authority, a large hospital or any other where this
+    model is applicable) may specify and document additional specific business requirements,
+    with a view of achieving a complete specification, adequate for the characteristics
+    of that enterprise. \r\nb)\tInformation viewpoint that specifies the fundamental
+    semantics of the information model to be implemented by the middleware to integrate
+    the common enterprise data and to support the enterprise requirements formalised
+    in the Enterprise viewpoint. It also provides guidance on how one individual enterprise
+    may extend the standard model with additional concepts, needed to support local
+    requirements in terms of information to be put in common.\r\nc)\tComputational
+    viewpoint that specifies the scope and characteristics of the services that must
+    be provided by the middleware for allowing the access to the common data as well
+    as the execution of the business logic supporting the enterprise processes identified
+    in the Information and Ent"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12967-1:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12508&cs=1C3FE2894C2F44C53A41C5BA09BF4A41B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12967-1:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:35360&cs=155E9DC93AB77CA4FF9C5178CBB4D4600
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:25186&cs=13A5C4D84769F49515842FF630F928544
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12967'
+    partnumber: '1'

@@ -1,0 +1,133 @@
+---
+id: EN156242021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Braking
+  type: title-main
+- language: en
+  script: Latn
+  content: Empty-loaded changeover devices
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Braking - Empty-loaded changeover devices
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67620,6237&cs=14A22A04E6C7DE7D7F72263271010CF45
+docidentifier:
+- content: EN 15624:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-12-20'
+- type: issued
+  at: '2021-02-10'
+- type: announced
+  at: '2021-05-31'
+- type: published
+  at: '2021-08-31'
+- type: obsoleted
+  at: '2021-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Railway applications
+      identifier:
+      - type: number
+        content: '256'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document is applicable to empty-loaded changeover devices. The purpose
+    of such devices is the generation of a load-related signal which causes the brake
+    performance to be adjusted to the current vehicle mass.\r\nThe manually operated
+    empty-loaded changeover devices change their output signal according to the position
+    of the handles which together with the associated changeover plates serve as interfaces.
+    The changeover plates read the required information for the operation of the empty-loaded
+    changeover devices, i.e. brake weights for each position and the relevant changeover
+    mass of the vehicle.\r\nAutomatic empty-loaded changeover devices sense a certain
+    load threshold of the vehicle to automatically adjust the output signal when the
+    mass of a vehicle reaches a defined value. This threshold is the changeover mass.
+    Below this mass the vehicle’s brake system provides a reduced brake force. For
+    the changeover mass or more the high brake force applies.\r\nThis document specifies
+    the requirements for the design, testing and quality assurance of empty-loaded
+    changeover devices."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15624:2008+A1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:35702&cs=164A0911C80BB1CEF0DB98E5F8F73D765
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15624:2021+A1:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:80284&cs=117F0BA6C0DD1CB8753DC1208A549D7CB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:67620&cs=166955DCB84D143861DAB125E952F1EA0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '45.040'
+    text: Materials and components for railway engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15624'

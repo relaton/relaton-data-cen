@@ -1,0 +1,122 @@
+---
+id: ENISO1742712018
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cooperative ITS
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Roles and responsibilities in the context of co-operative ITS
+    architecture(s) (ISO 17427-1:2018)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - Cooperative ITS - Part 1: Roles and responsibilities
+    in the context of co-operative ITS architecture(s) (ISO 17427-1:2018)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:60137,6259&cs=17091D6AC351F549D7FAEA078F727EC19
+docidentifier:
+- content: EN ISO 17427-1:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-06-17'
+- type: issued
+  at: '2018-07-18'
+- type: announced
+  at: '2018-10-31'
+- type: published
+  at: '2019-01-31'
+- type: obsoleted
+  at: '2019-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document contains a detailed description of the (actor invariant) roles (3.22) and responsibilities (3.21) required to deploy and operate Cooperative-ITS (C-ITS) (3.8). The organization/organization of actors / roles described in this document are designed to be appropriate for any fully operational system that uses the C-ITS concepts and techniques in order to achieve its service provision. This document is presented in terms of an organizational or enterprise viewpoint (3.10) as defined in ISO/IEC 10746-1.
+    This document is for all types of road traffic of all classes, and for any other actors involved in the provision of applications and services which use C-ITS techniques to achieve service provision. The description of roles is technology agnostic and, in terms of C-ITS, agnostic in respect of communication modes and embraces vehicle-vehicle communications, vehicle-infrastructure communications and infrastructure-infrastructure communications.
+    This document provides a methodology for the identification of service specific roles and their corresponding responsibilities based on a process oriented approach. Additionally, the methodology is used to identify the roles and responsibilities for C-ITS in general. Both the methodology as well as the roles and responsibilities for C-ITS are deduced from ISO/IEC 10746-1, ISO/IEC 10746-2, ISO/IEC 10746-3, the reference model of Open Distributed Processing. Open Distributed Processing offers five viewpoints of which the enterprise viewpoint corresponds with the organizational architecture and its roles and responsibilities.
+    To limit the scope of the document to the core of C-ITS, the roles are separated into external and internal. Considered to be internal are all roles that are highly relevant for the purpose of achieving service provision by means of C-ITS. Considered to be external are all roles involved in C-ITS, but not set up only for the purpose of C-ITS.
+    This document provides a description of a high-level architectural viewpoint on C-ITS. It is designed to be used as a blueprint when implementing service provision systems that use C-ITS, and the corresponding organizational structures. The characteristics of C-ITS entail a huge number of data/ information exchanges. Therefore the implementation stringently respects privacy and data protection as it is defined in ISO/TR 12859 and in national laws and regulations (where instantiated). Privacy and data protection affects all roles defined in this document due to these characteristics and all actors occupying roles in C-ITS respects the corresponding standards and regulations.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 17427:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:35913&cs=187903D5DEF1083E1A99ACD9677E72A5C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14817-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14817-2,60137&cs=1FD442D22ECD1308457E933EEC68CFCC3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17427'
+    partnumber: '1'

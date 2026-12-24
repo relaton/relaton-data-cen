@@ -1,0 +1,132 @@
+---
+id: ENIEC63522252025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical relays
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 25: Magnetic interference'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical relays - Tests and measurements - Part 25: Magnetic interference'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75361,1258113&cs=1B7865FE7FBD106D3C29AE64749DF2FAB
+docidentifier:
+- content: EN IEC 63522-25:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-04-03'
+- type: issued
+  at: '2025-04-18'
+- type: announced
+  at: '2025-10-31'
+- type: published
+  at: '2026-04-30'
+- type: obsoleted
+  at: '2028-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical relays
+      identifier:
+      - type: number
+        content: '94'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63522-25:2025 Used for testing along with the appropriate severities and conditions for measurements and tests designed to assess the ability of DUTs to perform under expected conditions of transportation, storage and all aspects of operational use.
+
+    This document defines a standard test method to check the magnetic interference between relays under operating conditions and their influence on other relays in the neighbourhood.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60060-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60060-1,75361&cs=11D231E03CA64093A23459A90801B9C98
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63522-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-63522-4,75361&cs=1FB7A5F7748E4FFFF4F5D3AD03F60597A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63522-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-63522-7,75361&cs=1CE7872537841F1A278486C6AB9383A44
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN IEC 63522-0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FprEN-SPACE-IEC-SPACE-63522-0,75361&cs=1054168986F7A6C63048124404DDFB390
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63522'
+    partnumber: '25'

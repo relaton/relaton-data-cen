@@ -1,0 +1,259 @@
+---
+id: EN6136012017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard data element types with associated classification scheme
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Definitions -- Principles and methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Standard data element types with associated classification scheme - Part
+    1: Definitions -- Principles and methods'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62335,1257891&cs=12F6EB3F66AA5F28C33F410D5C4336C56
+docidentifier:
+- content: EN 61360-1:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-08-31'
+- type: issued
+  at: '2017-12-01'
+- type: announced
+  at: '2018-03-01'
+- type: published
+  at: '2018-06-01'
+- type: obsoleted
+  at: '2020-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Product properties and classes and their identification
+      identifier:
+      - type: number
+        content: 3D
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61360-1:2017 specifies principles for the definition of the properties and associated attributes and explains the methods for representing verbally defined concepts with appropriate data constructs available from IEC 61360-2. It also specifies principles for establishing a hierarchy of classification from a collection of classes, each of which represents a technical concept in the electrotechnical domain or a domain related to electrotechnology. This fourth edition cancels and replaces the third edition published in 2009. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - support of advanced constructs such as
+
+     · conditions and constraints,
+
+     · blocks,
+
+     · cardinality,
+
+     · polymorphism,
+
+     · generic and restricted enumerations, and
+
+     · mapping;
+
+    - extended list of data types;
+
+    - harmonization with IEC 62656-1;
+
+    - support of IEC TS 62720 and of coded units;
+
+    - harmonization of semantic and administrative data among the various information objects;
+
+    - use of UML for data modelling;
+
+    - enhanced definitions and descriptions;
+
+    - introduction of examples of higher level constructs such as block, cardinality, or polymorphism as guidance for the user of the IEC 61360 series.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61360-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47716&cs=12BEB8A0B8BE341D838F809CFAC19E6C5
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61360-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:75796&cs=183D5E92DBEA9D2DA2EE02A6E687D7B58
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62656-1:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53175&cs=1CAABD16919530E2D78E8525F15D11083
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 80000 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-80000-SPACE-series,62335&cs=13180D85C1024A8027B2A2B912E1BEA8D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 3166 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-3166-SPACE-series,62335&cs=16BC1F5D97152474D2B1DB4546A6C782F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62720
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62720,62335&cs=1E8C050B26A6B9A619CF652507DB68EDE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2045
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2045,62335&cs=1ADEAAAF22D176F7CAAB5C23C817D5801
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2046
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2046,62335&cs=12C1D6472BBDFB6E39F9DF3E228D8F4C3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2047
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2047,62335&cs=153EF84F97CE801C56B1A59464B18681E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10303-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10303-11,62335&cs=1FC6F869853E968A0B4DB395A84A528B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 2382 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-2382-SPACE-series,62335&cs=1C3C383FD1D7E78EAC9FDED1231BC1C93
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639-1,62335&cs=1D40AD8DD04C9A483AFF7960A8BFB59A8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10646,62335&cs=1E05181C10A7A20B24FA57538A9BD1D02
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 11179-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-11179-3,62335&cs=1E11D6D28D6176DA9A801C0CEA721F229
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19505-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19505-1,62335&cs=13639797A0FB3117FB0BD993CAF139952
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-646,62335&cs=1DF811E7A1244908BB04A6298D079AD3C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 29002-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-29002-5,62335&cs=180FAC3A4D9E7DE4DB4BDD50C6BF80506
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61360'
+    partnumber: '1'

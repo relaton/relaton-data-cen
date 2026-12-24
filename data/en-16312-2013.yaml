@@ -1,0 +1,178 @@
+---
+id: EN163122013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic Vehicle and Equipment Registration (AVI/AEI)
+  type: title-main
+- language: en
+  script: Latn
+  content: Interoperable application profile for AVI/AEI and Electronic Register Identification
+    using dedicated short range communication
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Automatic Vehicle and Equipment Registration
+    (AVI/AEI) - Interoperable application profile for AVI/AEI and Electronic Register
+    Identification using dedicated short range communication
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:35912,6259&cs=1BCE581FB96973D1CC09F2F85A2C98341
+docidentifier:
+- content: EN 16312:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-10-27'
+- type: issued
+  at: '2013-01-30'
+- type: announced
+  at: '2013-04-30'
+- type: published
+  at: '2013-07-31'
+- type: obsoleted
+  at: '2013-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The scope for this European Standard is limited to:\r\n-\tphysical systems:
+    ERT, ERR and the DSRC interface between them (all functions and information flows
+    related to these parts);\r\n-\tDSRC-link requirements;\r\n-\tERI session over
+    the DSRC interface;\r\n-\tdata elements to be used by ERT and ERR used in ERI
+    session;\r\n-\tsecurity mechanisms for ERT and ERR used in ERI session.\r\nIt
+    is outside the scope of this European Standard to define:\r\n-\tcontractual and
+    procedural interoperability requirements;\r\n-\tprovisions for electronic payments
+    such as EFC;\r\n-\tconformance procedures and test specification;\r\n-\tsetting-up
+    of operating organisations (e.g. application service provider, issuing, trusted
+    third party etc.);\r\n-\tlegal issues;\r\n-\tuse of other communication technologies
+    (e.g. RFID such as ISO 18000 series); and\r\n-\tother interfaces or functions
+    in ERI-systems than those specified above (i.e. information flows and data exchange
+    between ERI Application providers or personalisation, initialisation and customisation
+    of the OBU).\r\nSome of these issues are subject to separate standards prepared
+    by CEN/TC 278, ISO/TC 204 or ETSI ERM.\r\nThe following figure shows the scope
+    of this European Standard from a DSRC-stack perspective. \r\nNOTE\tFor interlayer
+    management, see EN 15509:2007, Annex G.\r\nThis European Standard defines an Application
+    Profile based on the ISP-concept. The base standards that this Application Profile
+    is based upon are:\r\n-\tEN ISO 14906:2011 and ISO 17264:2009 on ERI application
+    interface definition for DSRC (this implies indirect references to EN ISO 14816
+    on Numbering and data structures);\r\n-\tEN 12834: on DSRC application layer (L7);\r\n-\tEN
+    13372 on DSRC profiles (this implies indirect references to the DSRC L1, L2 and
+    L7 standards: \r\nEN 12253, EN 12795 and EN 12834);\r\n-\tEN 15509:2007: Interoperable
+    Application Profile for EFC using CEN DSRC;\r\n-\tISO 24534 on ERI application.\r\n\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 19061
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40452&cs=1E98A063DA03A29ADE5837ECD7C7E4638
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12834
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12834,35912&cs=1423AF1434207107C6F41E6B0116CBEC9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13372
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-13372,35912&cs=1B1AC3EC0E8AAA8D59A419339138A0831
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14816
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-14816,35912&cs=1D2B004E65B0AFB3E303502306804BF6B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17264:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:31237&cs=1DA611CFC58DC226AE9313674889CCF00
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9646-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9646-7,35912&cs=172E7A30A6827F8A0B98B1652C28D1E23
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:35912&cs=1FB9AD5DA8E5891060DFCB8FDB4DC6AE3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16312'

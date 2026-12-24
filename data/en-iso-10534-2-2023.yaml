@@ -1,0 +1,111 @@
+---
+id: ENISO1053422023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of acoustic properties in impedance tubes
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Two-microphone technique for normal sound absorption coefficient
+    and normal surface impedance (ISO 10534-2:2023, Corrected version 2025-08)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Acoustics - Determination of acoustic properties in impedance tubes -
+    Part 2: Two-microphone technique for normal sound absorption coefficient and normal
+    surface impedance (ISO 10534-2:2023, Corrected version 2025-08)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72693,6108&cs=1A8C4F6978709A86AE139464AC99D5361
+docidentifier:
+- content: EN ISO 10534-2:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-10-02'
+- type: issued
+  at: '2023-10-11'
+- type: announced
+  at: '2024-01-31'
+- type: published
+  at: '2024-04-30'
+- type: obsoleted
+  at: '2024-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Acoustic properties of building elements and of buildings
+      identifier:
+      - type: number
+        content: '126'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This test method covers the use of an impedance tube, two microphone locations and a frequency analysis system for the determination of the sound absorption coefficient of sound absorbing materials for normal incidence sound incidence. It can also be applied for the determination of the acoustical surface impedance or surface admittance of sound absorbing materials. As an extension, it can also be used to assess intrinsic properties of homogeneous acoustical materials such as their characteristic impedance, characteristic wavenumber, dynamic mass density and dynamic bulk modulus.
+    The test method is similar to the test method specified in ISO 10534-1 in that it uses an impedance tube with a sound source connected to one end and the test sample mounted in the tube at the other end. However, the measurement technique is different. In this test method, plane waves are generated in a tube by a sound source, and the decomposition of the interference field is achieved by the measurement of acoustic pressures at two fixed locations using wall-mounted microphones or an in-tube traversing microphone, and subsequent calculation of the complex acoustic transfer function and quantities reported in the previous paragraph. The test method is intended to provide an alternative, and generally much faster, measurement technique than that of ISO 10534-1.
+    Normal incidence absorption coefficients coming from impedance tube measurements are not comparable with random incidence absorption coefficients measured in reverberation rooms according to ISO 354. The reverberation room method will (under ideal conditions) determine the sound absorption coefficient for diffuse sound incidence. However, the reverberation room method requires test specimens which are rather large. The impedance tube method is limited to studies at normal and plane incidence and requires samples of the test object which are of the same size as the cross-section of the impedance tube. For materials that are locally reacting only, diffuse incidence sound absorption coefficients can be estimated from measurement results obtained by the impedance tube method (see Annex E).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10534-2:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:3867&cs=1C286DEC482AB15894A31679832B887C1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '10534'
+    partnumber: '2'

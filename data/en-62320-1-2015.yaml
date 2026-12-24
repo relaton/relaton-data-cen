@@ -1,0 +1,199 @@
+---
+id: EN6232012015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic identification system (AIS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: AIS Base Stations -- Minimum operational and performance requirements,
+    methods of testing and required test results'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems - Automatic
+    identification system (AIS) - Part 1: AIS Base Stations -- Minimum operational
+    and performance requirements, methods of testing and required test results'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58473,1258049&cs=1D70F73C1765FC3C83AC54B32707BD884
+docidentifier:
+- content: EN 62320-1:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-02-24'
+- type: issued
+  at: '2015-02-27'
+- type: announced
+  at: '2015-05-24'
+- type: published
+  at: '2015-11-24'
+- type: obsoleted
+  at: '2018-02-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Maritime navigation and radiocommunication equipment and systems
+      identifier:
+      - type: number
+        content: '80'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62320-1:2015(E) specifies the minimum operational and performance requirements, methods of testing and required test results for AIS Base Stations, compatible with the performance standards adopted by IMO Resolution MSC.74 (69), Annex 3, Universal AIS. It incorporates the technical characteristics of non-shipborne, fixed station AIS equipment, included in recommendation ITU-R M.1371 and IALA Recommendation A-124. Where applicable, it also takes into account the ITU Radio Regulations. This standard takes into account other associated IEC international standards and existing national standards, as applicable. This standard is applicable for AIS Base Stations. It does not include specifications for the display of AIS data on shore. This second edition cancels and replaces the first edition published in 2007 and its Amendment 1:2008. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - incorporation of the technical characteristics included in Recommendation ITU R M.1371 5;
+
+    - the BCE, BCF and CAB sentences replaced with BCG, BCL and RST;
+
+    - comment blocks replaced with TAG blocks;
+
+    - scheduled broadcast of Message 26 added;
+
+    - Message 27 control added;
+
+    - transmitter intermodulation attenuation harmonised with ITU;
+
+    - 12,5 kHz channel operation removed;
+
+    - transmission of Message 24A, Message 25 and Message 26 added;
+
+    - 90 % channel load test with VSI and TAG blocks enabled added.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62320-1:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58204&cs=16D34E19CD808DD9A26C93FE1846B9849
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62320-1:2007/A1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50395&cs=1156D3925D8A12AE97AE7C7DDA3CE25DA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61108-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61108-1,58473&cs=161266E6FD60784DB9B28AFE2DBB4F980
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61993-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61993-2,58473&cs=1D40CC9935E3FC1CD8DAB89A5ADD813FC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62320-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62320-2,58473&cs=11A646335DA2881DE5AB6C0EFBCF29609
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IALA Recommendation A-124
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IALA-SPACE-Recommendation-SPACE-A-124,58473&cs=184D11F6AA0BA87C49D1932A94E9D8CDC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IMO Resolution MSC.74(69)
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IMO-SPACE-Resolution-SPACE-MSC.74%2869%29,58473&cs=1344447FD3E0AA3C4B2ED24791C8C9A38
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-R Recommendation M.1084-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-R-SPACE-Recommendation-SPACE-M.1084-4,58473&cs=1C068DEFE22E7FD9A901D9D2E65207F2C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-R Recommendation M.1371-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-R-SPACE-Recommendation-SPACE-M.1371-1,58473&cs=1003EED78DD4F4A6C7F7F596D6C335BEB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RTCM 10402 version 2.4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RTCM-SPACE-10402-SPACE-version-SPACE-2.4,58473&cs=19EE9A68623441802CDF3E708EC8F7D02
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62320'
+    partnumber: '1'

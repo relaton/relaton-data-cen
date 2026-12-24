@@ -1,0 +1,127 @@
+---
+id: ENISOIEEE11073104712025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Device interoperability
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10471: Personal Health Device Communication -- Device Specialization
+    -- Independent Living Activity Hub (ISO/IEEE 11073-10471:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Device interoperability - Part 10471: Personal Health
+    Device Communication -- Device Specialization -- Independent Living Activity Hub
+    (ISO/IEEE 11073-10471:2024)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78939,6232&cs=189FDF8780CD9CF5F11B7263BA44D9000
+docidentifier:
+- content: EN ISO/IEEE 11073-10471:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-09-30'
+- type: issued
+  at: '2025-10-01'
+- type: announced
+  at: '2026-01-31'
+- type: published
+  at: '2026-04-30'
+- type: obsoleted
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Within the context of the ISO/IEEE 11073 family of standards for device
+    communication, this standard establishes a normative definition of the communication
+    between independent living activity hubs and managers (e.g., cell phones, personal
+    computers, personal health appliances, and set top boxes) in a manner that enables
+    plug-and-play interoperability. It leverages appropriate portions of existing
+    standards, including ISO/IEEE 11073 terminology and information models. It specifies
+    the use of specific term codes, formats, and behaviors in telehealth environments
+    restricting ambiguity in base frameworks in favor of interoperability. This standard
+    defines a common core of communication functionality for independent living activity
+    hubs. In this context, independent living activity hubs are defined as devices
+    that communicate with simple situation monitors (binary sensors), normalize information
+    received from the simple environmental monitors, and provide this normalized information
+    to one or more managers. This information can be examined, for example, to determine
+    when a person’s activities/behaviors have deviated significantly from what is
+    normal for them such that relevant parties can be notified. Independent living
+    activity hubs will normalize information from the following simple situation monitors
+    (binary sensors) for the initial release of the proposed standard: fall sensor,
+    motion sensor, door sensor, bed/chair occupancy sensor, light switch sensor, smoke
+    sensor, (ambient) temperature threshold sensor, personal emergency response system
+    (PERS), and enuresis sensor (bed-wetting).'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11073-10471:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:33769&cs=1609FF8FDB2274AFC92BC36A9F2362DC7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11073'
+    partnumber: '10471'

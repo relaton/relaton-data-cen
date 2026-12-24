@@ -1,0 +1,137 @@
+---
+id: EN1360622007
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic health record communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Archetypes interchange specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Electronic health record communication - Part 2:
+    Archetypes interchange specification'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:26090,6232&cs=1AC71DCCFC50E8E729BCF32ACD38F7CF4
+docidentifier:
+- content: EN 13606-2:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-06-21'
+- type: issued
+  at: '2007-08-01'
+- type: announced
+  at: '2007-11-30'
+- type: published
+  at: '2008-02-29'
+- type: obsoleted
+  at: '2008-02-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This work item consists of the revision of the four part standard ENV
+    13606 to a full European standard (EN). \r\nThis standard specifies the information
+    architecture required for interoperable communications between systems and services
+    that need or provide EHR data. This standard is not intended to specify the internal
+    architecture or database design of such systems. \r\nThe subject of the record
+    or record extract to be communicated is an individual person, and the scope of
+    the communication is predominantly with respect to that person’s care. \r\nUses
+    of healthcare records for other purposes such as administration, management, research
+    and epidemiology, which require aggregations of individual people’s records, are
+    not the focus of this standard but such secondary uses could also find the standard
+    useful.  \r\nPart 2 of this standard defines an Archetype Model to be used to
+    represent Archetypes when communicated between repositories, and between archetype
+    services. It defines an optional serialised representation, which may be used
+    as an exchange format for communicating individual archetypes. Such communication
+    might, for example, be between archetype libraries or between an archetype service
+    and an EHR persistence or validation service.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 13606-2:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12580&cs=12E6E5C502528396FCF7BEA9741DA7054
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13606-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:39213&cs=13F696EBCF227F424C9B04B6BFB9DB6F3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:26090&cs=1EDF06AA98A4C98CA774B54945CAEE788
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13606'
+    partnumber: '2'

@@ -1,0 +1,129 @@
+---
+id: FprENISO24194
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solar energy
+  type: title-intro
+- language: en
+  script: Latn
+  content: Collector fields
+  type: title-main
+- language: en
+  script: Latn
+  content: Check of performance (ISO/FDIS 24194:2026)
+  type: title-part
+- language: en
+  script: Latn
+  content: Solar energy - Collector fields - Check of performance (ISO/FDIS 24194:2026)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:79754,6293&cs=12FEC6C68118402318FCD830C04BAB4F9
+docidentifier:
+- content: FprEN ISO 24194
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Thermal solar systems and components
+      identifier:
+      - type: number
+        content: '312'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies three procedures to check the performance of solar
+    thermal collector fields. This document is applicable to most collector types
+    addressed by ISO 9806. This includes glazed liquid heating flat plate collectors,
+    evacuated tube collectors, and tracking, concentrating collectors. However, certain
+    limitations apply in comparison to ISO 9806, specifically concerning wind and
+    infrared sensitive collectors (WISC), hybrid collectors, and air collectors:\n\nWISC
+    collectors are included only when both wind speed data measured on the collector
+    plane and longwave radiation data are available. \n\nNOTE            Such data
+    is rarely available in practical applications.\n\nHybrid collectors (“collectors
+    co-generating thermal and electrical power” in ISO 9806, commonly PVT) are excluded.
+    The reason is that their thermal performance in real-world operation depends on
+    the operation of the electrical part: If the electrical part is switched off,
+    limited, or curtailed for any reason, while the thermal part remains active, this
+    would lead to an overestimation of the thermal power output, based on performance
+    parameters determined under MPP conditions (maximum electrical power generation),
+    as specified in ISO 9806.\nSolar air heating collectors (SAHC) are excluded due
+    to the complexity of accurately assessing their performance: Testing and evaluating
+    SAHC performance is complex, because it requires accounting for the enthalpy difference
+    in the primary loop. Additionally, their thermal efficiency is highly dependent
+    on mass flow rate, and their performance is tested at three different air mass
+    flow rates, resulting in three separate parameter sets. For the ISO 24194 Power
+    Check, this makes it challenging to select the appropriate parameters for estimating
+    thermal power output.\n\nThis document specifies procedures for performance check
+    of the thermal power output of the collector field as well as on the daily yield
+    and annual yield of the collector field. For the three procedures, this document
+    specifies how to compare a measured output with the calculated one.\nThe document
+    is applicable to collector fields of all sizes."
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 24194:2022/A1:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:77097&cs=1FF66DEE4D2BFA309DC309769A889D74C
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 24194:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:73358&cs=1DFBABDE577EE09E3FD97C35A497388E7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '24194'

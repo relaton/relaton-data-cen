@@ -1,0 +1,143 @@
+---
+id: ENIEC6226462022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Enterprise-control system integration
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Messaging service model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Enterprise-control system integration - Part 6: Messaging service model'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72277,1257871&cs=1E4BB53FE633B7AF6461591756CC792EB
+docidentifier:
+- content: EN IEC 62264-6:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-12-29'
+- type: issued
+  at: '2022-03-11'
+- type: announced
+  at: '2022-06-11'
+- type: published
+  at: '2022-09-11'
+- type: obsoleted
+  at: '2025-03-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines a technology independent model for a set of abstract
+    services that is\r\nlocated above the application layer of the OSI model, and
+    that is used for exchanging\r\ntransaction messages based on the transaction models
+    defined in IEC 62264-5. The model,\r\nwhich is called the Messaging Service Model
+    (MSM), is intended for interoperability between\r\nmanufacturing operations domain
+    applications and applications in other domains.\r\n\r\nNOTE It is recognized that
+    other sets of services not defined in accordance with this document are possible
+    for the\r\nexchange of MOM information and are not deemed invalid as a result
+    of this document."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62264-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62264-1,72277&cs=182DBF96DA9BE21B2DF64AD60B472A732
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62264-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62264-2,72277&cs=14680A7AB9F2D417A815A0D6B3A0CC19D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62264-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62264-4,72277&cs=1CA4444C0AAFDFFA46464FF54F09347E3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62264-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62264-5,72277&cs=11C527EEC7DA953F75761DCD425626FB4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:72277&cs=1ACF0256BCD00BAEEB3DDCB17A4C109FA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62264'
+    partnumber: '6'

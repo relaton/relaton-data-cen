@@ -1,0 +1,128 @@
+---
+id: EN50157211998
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Domestic and similar electronic equipment interconnection requirements:
+    AV.link'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-1: Signal quality matching and automatic selection of source devices'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Domestic and similar electronic equipment interconnection requirements:
+    AV.link - Part 2-1: Signal quality matching and automatic selection of source
+    devices'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:50690,1258737&cs=18519749CA29D943CB888520028332969
+docidentifier:
+- content: EN 50157-2-1:1998
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1998-08-01'
+- type: issued
+  at: '1998-08-24'
+- type: announced
+  at: '1999-02-01'
+- type: published
+  at: '1999-08-01'
+- type: obsoleted
+  at: '1999-08-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies an extension (with the possibility to start with
+    only two devices as a point-to-point interconnection (only a Display unit combined
+    with a low end VTR) and than building it up) towards a chain configuration (serial
+    interconnection of devices) with respect to the existing CENELEC standard EN 50049-1
+    which specifies only the characteristics of the point-to-point interconnection
+    system for audiovisual equipment. This standard defines the interconnection characteristics
+    of peritelevision devices which are configured in the chain principle. This standard
+    makes use of a control signal at contact 10 which gives the possibility for automatic
+    source de-selection and quality matching of AV-signals. This standard describes
+    the AVC-signals in line with EN 50049-1. This standard gives system and device
+    oriented requirements which have to be fulfilled if use is made of the logo related
+    to this standard to ensure the customer a certain signal quality is achieved.
+    The AV.link logo is defined in EN 50157-1. This standard gives the possibility
+    to have a bi-directional interconnection of Y/C signals. This standard gives the
+    possibility to have a bi-directional control of the aspect ratio of 16:9 and 4:3
+status:
+  stage:
+    content: Published
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50157-2-1:1996
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45446&cs=1E70B086E4B8FA7382F3987B39BCD6FEB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:50690&cs=11A326C90E79976564D4C317044B8A02B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.30
+    text: Audio systems
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50157'
+    partnumber: '2:1'

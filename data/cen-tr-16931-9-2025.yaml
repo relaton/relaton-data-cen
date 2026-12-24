@@ -1,0 +1,120 @@
+---
+id: CENTR1693192025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic invoicing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: VAT reporting and gap analysis with current eInvoicing standardization
+    deliverables'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic invoicing - Part 9: VAT reporting and gap analysis with current
+    eInvoicing standardization deliverables'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:82145,1883209&cs=199778E0AC2AA03E80E4BE076398F9600
+docidentifier:
+- content: CEN/TR 16931-9:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-12-07'
+- type: issued
+  at: '2025-12-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronic Invoicing
+      identifier:
+      - type: number
+        content: '434'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The European Commission will in its project \"VAT in the digital age\"
+    (ViDA) mandate that VAT reporting on intra-EU transactions is performed in near
+    real-time and based on EN 16931-1. This Technical Report defines the impact of
+    this legislation on the various deliverables of CEN/TC 434, with a focus on the
+    subset to be sent to tax authorities and how EN 16931-1 needs to be changed. The
+    ViDA package applies to all EU member states and specific territories where the
+    VAT legislation applies (e.g. Northern Ireland in respect to goods).\r\nThis document
+    does not define the content of the common electronic message based on the electronic
+    invoice to be sent to the authorities. The definition of that common electronic
+    message (DRR message) is a task of the European Commission, possibly with help
+    of CEN. As the DRR message is not an invoice, but a VAT report, it is not to be
+    regarded as a Core Invoice Usage Specification (CIUS). The DRR message therefore
+    needs not to obey the rules for developing a CIUS. For example, not all mandatory
+    elements in the invoice need to be part of the DRR message."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TR 16931-9:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:79760&cs=1D36FDE1683757D440C7FD70F74602AF2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:82145&cs=1C1E7028C7F5D55CE1B22D371F070F35F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16931'
+    partnumber: '9'

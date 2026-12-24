@@ -1,0 +1,244 @@
+---
+id: EN625912016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wireless communication network and communication profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: WirelessHART™
+  type: title-part
+- language: en
+  script: Latn
+  content: Industrial communication networks - Wireless communication network and
+    communication profiles - WirelessHART™
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58991,1257871&cs=152934E0DEF657CD80255355E2D27EC1B
+docidentifier:
+- content: EN 62591:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-05-04'
+- type: issued
+  at: '2016-09-16'
+- type: announced
+  at: '2016-12-16'
+- type: published
+  at: '2017-03-16'
+- type: obsoleted
+  at: '2019-09-16'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62591:2016 specifies a wireless communication network in addition to the Type 20 in IEC 61158-3-20, IEC 61158-4-20, IEC 61158-5-20, IEC 61158-6-20 and a Communication Profile CP 9/2 in addition to IEC 61784-1, CPF 9. It specifies the following:
+
+    - Physical layer service definition and protocol specification,
+
+    - Data-link layer service and protocol,
+
+    - Application layer service and protocol,
+
+    - Network management,
+
+    - Security,
+
+    - Communication profile,
+
+    - Wireless procedures and Gateway. This second edition cancels and replaces the first edition published in 2010. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - enhancements to the performance statistics using key performance indicators (KPI);
+
+    - "Stale Data" detection was added (see services Read stale data setpoints, Write stale data timer and Write stale data count setpoint).;
+
+    - gateway commands were added;
+
+    - a Quarantined State was added;
+
+    - CCA Modes were extended to be more in-line with IEEE 802.15.4;
+
+    - clarifications on whitelist and blacklist management were added;
+
+    - clarifications on join (e.g. only require a single neighbor) were added;
+
+    - clarifications on use of join links, table management, and defaults were added;
+
+    - corrections and updates were made. The reader's attention is drawn to the fact that Annex M lists all of the "in-some-country" clauses on differing practices of a less permanent nature relating to the subject of this standard.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62591:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57102&cs=178EF223FC6735F529DDC68FE7F43FF8A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-2,58991&cs=17F9EBBE9D4BD5A1C6FB378F6280ADFA4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-3-20:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59093&cs=15838039BA047907BE6846B63F9A48816
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-20:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59104&cs=15F1E8611D1CE45241114FBFD681E585F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-20:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59119&cs=1010FAD04D5FC5C65FB7E4CAA9E3B0350
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-20:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59139&cs=1EC21579A580638915E5A93A5E3A8C23C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61784-2,58991&cs=11A3761E0B6A505A7DDECAA18709FBFB6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10731,58991&cs=12524B774A275B42A831FBFCFE278B95E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-1,58991&cs=1C3FEEFAC7891DECCFD5B7DCE487EC999
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-3,58991&cs=1E1D5DC73E6F98D271498EC9FA7AAEA9C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-SPACE-series,58991&cs=16CE0907ACE227CBBACDF7B0F7D659B9F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-1,58991&cs=1CB8BF37669322136944C7F9D0E56C35B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9545
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9545,58991&cs=1774F1A9F685966E8503612B002CF296C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC/IEEE 60559
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC%2FIEEE-SPACE-60559,58991&cs=18159984AE19FBF78DD173DCD9DA70033
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62591'

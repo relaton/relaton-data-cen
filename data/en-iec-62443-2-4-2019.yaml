@@ -1,0 +1,130 @@
+---
+id: ENIEC62443242019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security for industrial automation and control systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-4: Security program requirements for IACS service providers'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Security for industrial automation and control systems - Part 2-4: Security
+    program requirements for IACS service providers'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66772,1257871&cs=1B963CCCE8B2E271E3A32C666FFF1ED88
+docidentifier:
+- content: EN IEC 62443-2-4:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-04-03'
+- type: issued
+  at: '2019-04-19'
+- type: announced
+  at: '2019-10-03'
+- type: published
+  at: '2020-04-03'
+- type: obsoleted
+  at: '2022-04-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 62443 specifies a comprehensive set of requirements for
+    security capabilities\r\nfor IACS service providers that they can offer to the
+    asset owner during integration and\r\nmaintenance activities of an Automation
+    Solution. Because not all requirements apply to all\r\nindustry groups and organizations,
+    Subclause 4.1.4 provides for the development of Profiles\r\nthat allow for the
+    subsetting of these requirements. Profiles are used to adapt this document\r\nto
+    specific environments, including environments not based on an IACS.\r\n\r\nNOTE
+    1 The term “Automation Solution” is used as a proper noun (and therefore capitalized)
+    in this part of\r\nIEC 62443 to prevent confusion with other uses of this term.\r\n\r\nCollectively,
+    the security capabilities offered by an IACS service provider are referred to
+    as its\r\nSecurity Program. In a related specification, IEC 62443-2-1 describes
+    requirements for the\r\nSecurity Management System of the asset owner.\r\n\r\nNOTE
+    2 In general, these security capabilities are policy, procedure, practice and
+    personnel related.\r\n\r\nFigure 2 illustrates how the integration and maintenance
+    capabilities relate to the IACS and\r\nthe control system product that is integrated
+    into the Automation Solution. Some of these\r\ncapabilities reference security
+    measures defined in IEC 62443-3-3 that the service provider\r\nmust ensure are
+    supported in the Automation Solution (either included in the control system\r\nproduct
+    or separately added to the Automation Solution)."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-2-4:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:72947&cs=182E5E083F418861DA0E3E92D94B2D778
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:66772&cs=1CEB2B50234239AAFA673998823E9CD0F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62443'
+    partnumber: '2'

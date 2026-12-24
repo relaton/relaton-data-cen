@@ -1,0 +1,168 @@
+---
+id: EN93000022018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: LOTAR -LOng Term Archiving and Retrieval of digital technical product documentation
+    such as 3D, CAD and PDM data
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 002: Requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - LOTAR -LOng Term Archiving and Retrieval of digital
+    technical product documentation such as 3D, CAD and PDM data - Part 002: Requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:63947,6378&cs=1096E5D46E4D102AFE9AC5B6BC70A0231
+docidentifier:
+- content: EN 9300-002:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-06-05'
+- type: issued
+  at: '2018-06-20'
+- type: announced
+  at: '2018-09-30'
+- type: published
+  at: '2018-12-31'
+- type: obsoleted
+  at: '2018-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document is a part of the EN 9300 Series. This document addresses
+    requirements for the long term archiving of digital product information, applicable
+    to the international aerospace industry.\r\nData shall be available to meet regulatory,
+    legal, contractual and business requirements.\r\nInitially, this document sums
+    up the main business requirements for long term archiving of digital product data.
+    Although these requirements are not in themselves normative, when making data
+    available over an extended period, it is a fundamental principle that the contextual
+    data needed to interpret the data is also available.\r\nThis document uses the
+    OAIS reference model to provide comparability with other approaches to keeping
+    information available. However, OAIS is a standard reference model for comparison,
+    not a standard for implementation. Consequently, this document defines requirements
+    for processes (and associated technologies) intended to make data available for
+    the life of a product, and does so in terms of the OAIS model.\r\nIn dealing with
+    traditional media, the differences between substantial change and unimportant
+    “surface” change are generally self-evident. For example, the yellowing of paper
+    over time, or the encrustation of a gravestone with lichen do not lose the information
+    contained, whereas the loss of pages of a document, or the erosion of the stone
+    do so, and archiving focusses on the preservation of the medium. For digital product
+    data, the medium is unimportant, but the content can be corrupted. The subject
+    of the (many) remaining parts of this standard is the identification of the information
+    that shall be uncorrupted if digital product data is to be usable in the future,
+    and the consequent refinement of processes and procedures to insure this.\r\nThis
+    document addresses, archiving of digital product data required for product definition,
+    such as in three dimensional representations a tolerances, material properties,
+    manufacturing data, etc. specification call-outs, product structure and configuration
+    control data, etc. Other parts of the EN 9300 standards will cover more specifically
+    the long term archiving of, for example, composites, electrical systems, product
+    analyses and product simulation information.\r\nThis document also addresses managing
+    the evolution of technologies required to ensure the availability and usability
+    of the data for the required archiving period.\r\nThis document is not intended
+    to incorporate company specific requirements and does not dictate specific organizational
+    structures within a company. This document does not specify a design or an implementation
+    of an archive system. Actual implementations may distribute responsibilities or
+    break out functionality differently.\r\nThis document assumes that all requirements
+    for configuration management of the product data are in place and therefore are
+    not specifically described in this document.\r\nIf an organization chooses to
+    implement requirements beyond those outlined in this requirements document, those
+    additional requirements shall not conflict or negatively impact the requirements
+    contained in this document.\r\nPurpose:\r\nThis document establishes legal and
+    other business requirements for processes intended to preserve digital data. Data
+    needs to be stored and maintained so that data is retrievable and usable for the
+    required archiving period. In addition, for some business requirements, data needs
+    to be authentically preserved and accessed.\r\nThis standard is intended to allow
+    for different implementations based on a company’s specific business environment."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 9300-002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:81316&cs=125A72BC65B6FD36693568A9F8559CE10
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9300 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-9300-SPACE-series,63947&cs=1680F1B54ED6832428FFE8768AE546830
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:63947&cs=139FB3B70E4F2F402E51662F867B7F78F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '9300'
+    partnumber: '002'
