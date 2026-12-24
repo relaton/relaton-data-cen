@@ -1,5 +1,6 @@
 # frozen_string_literal: true
 
+require "cgi"
 require "uri"
 require "relaton/core"
 
@@ -16,12 +17,11 @@ module CenFetcher
   # A search returns at most 1000 rows — the page warns "Your search returned
   # more than 1000 rows" — so the catalogue is enumerated by partitioning on
   # the form's own facets (the committee `TC_CODE_LIST`, the deliverable type
-  # `HEAD_LIST`, the ICS `ICS_LIST`) and, where a facet alone still
-  # truncates, on the printed reference prefix (`ref` is a SQL LIKE pattern:
-  # `%` matches any part of the designation).
+  # `HEAD_LIST`) and, where a facet alone still truncates, on the printed
+  # reference prefix (`ref` is a SQL LIKE pattern: `%` matches any part of
+  # the designation).
   module Search
     DOMAIN = "https://standards.cencenelec.eu".freeze
-    PAGE_LIMIT = 1000
     ALL_STATUSES = %w[S1 S2 S3 S4 S5 S6 S7].freeze
     TRUNCATED_TEXT = "more than 1000 rows".freeze
 
@@ -105,6 +105,8 @@ module CenFetcher
       def new_agent
         Relaton::Core::HttpAgent.new.tap do |a|
           a.user_agent_alias = "Mac Safari"
+          a.open_timeout = 30
+          a.read_timeout = 120
         end
       end
 
@@ -117,7 +119,7 @@ module CenFetcher
         begin
           attempts += 1
           yield
-        rescue Relaton::Core::HttpError, StandardError => e
+        rescue StandardError => e
           raise unless attempts < @retries
 
           warn "portal request failed (#{e.class}: #{e.message}), " \
@@ -141,18 +143,28 @@ module CenFetcher
       end
 
       def form_action(page)
-        form = page.at_xpath("//form[@id='wwvFlowForm']")
-        raise "no wwvFlowForm on #{page.uri}" unless form
+        m = form_html(page).match(/\baction\s*=\s*"([^"]*)"/i)
+        raise "no wwvFlowForm on #{page.uri}" unless m
 
-        URI.join(page.uri.to_s, form[:action]).to_s
+        URI.join(page.uri.to_s, CGI.unescapeHTML(m[1])).to_s
       end
+
+      def form_html(page)
+        m = page.body.match(
+          /<form\b[^>]*\bid="wwvFlowForm"[^>]*>.*?<\/form>/mi,
+        )
+        raise "no wwvFlowForm on #{page.uri}" unless m
+
+        m[0]
+      end
+
+      # a form control in document order
+      CONTROL_TOKEN = /<input\b[^>]*>|<select\b[^>]*>.*?<\/select>|<textarea\b[^>]*>.*?<\/textarea>/mi
 
       # The form controls in document order, as [name, value] pairs.
       #
       # `ref` fills the control whose id is STAND_REF; `facets` overrides the
-      # named controls (selects come back with their first option selected —
-      # the "- Committee -" placeholder — so an un-overridden select submits
-      # the placeholder, exactly what the portal's own form posts).
+      # named controls.
       #
       # Every status checkbox is sent: the initial search page checks S1..S6
       # (leaving S7 Withdrawn unchecked) and the result page renders them all
@@ -160,20 +172,25 @@ module CenFetcher
       # STATUS_CHOICE key when any is missing. The portal lists all statuses
       # either way, but sending the full set keeps the two page states
       # equivalent.
+      #
+      # The controls are read from the page's HTML text with string scanning
+      # rather than XPath: on Ruby 4.0 a Moxml XPath `document_order` over a
+      # wide result page leaks a whole document's wrappers (the strong
+      # wrapper registry `Context::WEAK_WRAPPERS` is off there), which turns a
+      # few hundred searches into gigabytes of live objects.
       def form_fields(page, ref, facets)
-        form = page.at_xpath("//form[@id='wwvFlowForm']")
-        raise "no wwvFlowForm on #{page.uri}" unless form
-
-        fields = form.xpath(".//input|.//select|.//textarea").filter_map do |el|
-          name = el[:name]
+        fields = []
+        form_html(page).scan(CONTROL_TOKEN) do |token|
+          name = html_attr(token, "name")
           next if name.nil? || name.empty?
 
-          value = field_value el
-          value = facets[el[:id]] if el[:id] && facets.key?(el[:id])
-          value = ref if el[:id] == "STAND_REF"
+          id = html_attr(token, "id")
+          value = field_value token
+          value = facets[id] if id && facets.key?(id)
+          value = ref if id == "STAND_REF"
           next if value.nil?
 
-          [name, value]
+          fields << [name, value]
         end
         complete_statuses fields
         fields
@@ -192,57 +209,89 @@ module CenFetcher
         fields.insert(j, *missing.map { |status| ["f21", status] })
       end
 
-      # Mirrors Relaton::Cen::HitCollection#field_value.
-      def field_value(el)
-        case el.name
-        when "select"
-          opts = el.xpath("./option")
-          sel = opts.find { |o| o[:"selected"] } || opts.first
-          sel && (sel[:value] || sel.text)
-        when "textarea"
-          el.text
+      # Mirrors Relaton::Cen::HitCollection#field_value, except that a select
+      # always submits its first option (the blank placeholder), never the
+      # option the page shows as `selected`.
+      #
+      # The result page renders the previous search's chosen option as
+      # `selected` (e.g. the HEAD_LIST value a facet split submitted). Taken
+      # from the page, that option would leak into every later search that
+      # does not override that facet — after one HEAD_LIST split every
+      # unfiltered search would inherit the last HEAD value and silently
+      # return its subset. The facets this client sends are always explicit,
+      # so the page's selection is never the state we want.
+      def field_value(token)
+        if token.match?(/\A<select\b/i)
+          first = token.match(/<option\b[^>]*>([^<]*)/i)
+          return nil unless first
+
+          value = html_attr(first[0], "value")
+          value.nil? ? first[1].strip : value
+        elsif token.match?(/\A<textarea\b/i)
+          token[%r{\A<textarea\b[^>]*>(.*?)</textarea>}mi, 1] || ""
         else
-          case el[:type].to_s.downcase
-          when "checkbox", "radio" then el[:"checked"] ? (el[:value] || "on") : nil
+          case html_attr(token, "type").to_s.downcase
+          when "checkbox", "radio"
+            token.match?(/\bchecked\b/i) ? (html_attr(token, "value") || "on") : nil
           when "submit", "button", "image", "reset", "file" then nil
-          else el[:value].to_s
+          else html_attr(token, "value") || ""
           end
         end
       end
 
       def select_options(id)
-        select = @page.at_xpath("//select[@id='#{id}']")
+        select = @page.body[/<select\b[^>]*\bid="#{Regexp.escape(id)}"[^>]*>.*?<\/select>/mi]
         raise "no #{id} select on #{@page.uri}" unless select
 
-        select.xpath("./option").filter_map do |o|
-          value = (o[:value] || o.text).to_s
+        opts = []
+        select.scan(/<option\b[^>]*>([^<]*)/i) do |(text)|
+          value = html_attr(Regexp.last_match[0], "value") || text.strip
           next if value.empty?
 
-          [value, o.text.to_s.strip]
+          opts << [value, CGI.unescapeHTML(text).strip]
         end
+        opts
       end
 
       def parse_result(page)
-        rows = page.xpath("//table[@class='dashlist']/tbody/tr").filter_map do |tr|
-          link = tr.at_xpath("td[2]/strong/a")
-          next unless link
+        body = page.body
+        rows = []
+        table = body[/<table\b[^>]*class="dashlist"[^>]*>.*?<\/table>/mi]
+        if table
+          tbody = table[/<tbody\b[^>]*>(.*?)<\/tbody>/mi, 1] || table
+          tbody.scan(/<tr\b[^>]*>(.*?)<\/tr>/mi) do |(tr)|
+            link = tr.match(
+              %r{<strong\b[^>]*>.*?<a\b[^>]*\bhref="([^"]*)"[^>]*>(.*?)</a>}mi,
+            )
+            next unless link
 
-          Row.new(
-            code: link.text.strip,
-            url: URI.join(page.uri.to_s, link[:href]).to_s,
-            committee: clean_text(tr.at_xpath("td[1]")),
-            status: clean_text(tr.at_xpath("td[3]")),
-          )
+            tds = tr.scan(/<td\b[^>]*>(.*?)<\/td>/mi).map(&:first)
+            rows << Row.new(
+              code: clean_html(link[2]),
+              url: URI.join(page.uri.to_s, CGI.unescapeHTML(link[1])).to_s,
+              committee: clean_html(tds[0]),
+              status: clean_html(tds[2]),
+            )
+          end
         end
-        count = page.at_xpath("//input[@class='list-num']")&.[](:value).to_i
-        Result.new(rows: rows, count: count,
-                   truncated: page.body.include?(TRUNCATED_TEXT))
+        Result.new(rows: rows, count: list_num(body),
+                   truncated: body.include?(TRUNCATED_TEXT))
       end
 
-      def clean_text(node)
-        return "" unless node
+      def list_num(body)
+        tag = body[/<input\b[^>]*class="list-num"[^>]*>/i]
+        tag ? html_attr(tag, "value").to_i : 0
+      end
 
-        node.text.to_s.gsub(/\s+/, " ").strip
+      def clean_html(html)
+        CGI.unescapeHTML(html.to_s.gsub(/<[^>]+>/, " "))
+           .gsub(/\s+/, " ").strip
+      end
+
+      def html_attr(token, name)
+        m = token.match(/\b#{Regexp.escape(name)}\s*=\s*"([^"]*)"/i) ||
+            token.match(/\b#{Regexp.escape(name)}\s*=\s*'([^']*)'/i)
+        m && CGI.unescapeHTML(m[1])
       end
     end
   end
