@@ -1,0 +1,118 @@
+---
+id: EN5037012005
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Product family standard for machine tools
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Emission'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Product family standard for machine
+    tools - Part 1: Emission'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:52019,1258289&cs=1154EC264A130CD8B67B7725A48AF258F
+docidentifier:
+- content: EN 50370-1:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-02-01'
+- type: issued
+  at: '2005-04-26'
+- type: announced
+  at: '2005-08-01'
+- type: published
+  at: '2006-02-01'
+- type: obsoleted
+  at: '2008-02-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard deals with the electromagnetic emission (radio frequency
+    protection) of machine tools, excluding electro discharge machines (EDM), designed
+    exclusively for industrial and similar purposes that use electricity, the rated
+    voltage of the machine tool not exceeding 1 000 V AC or 1 500 V DC between lines.
+    Machine tools may incorporate motors, heating elements or their combination, may
+    contain electric or electronic circuitry, and may be powered by the mains, or
+    any other electrical power source. This standard does not cover fixed installations
+    as defined in the Guide to the Application of Directive 89/336/EEC, published
+    by the European Commission. Emission requirements in the frequency range 9 kHz
+    to 400 GHz are covered. No measurements need to be performed at frequencies where
+    no requirements are specified.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:52019&cs=1FB0B8CEBF84CB531F084C68CCFF18FEA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.080.01
+    text: Machine tools in general
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50370'
+    partnumber: '1'

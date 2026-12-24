@@ -1,0 +1,165 @@
+---
+id: EN50065432023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-3: Low voltage decoupling filter'
+  type: title-main
+- language: en
+  script: Latn
+  content: Incoming filter
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz - Part 4-3: Low voltage decoupling filter - Incoming filter'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69659,2798242&cs=1D969078F8BCAF1C19B6621A97C61D45A
+docidentifier:
+- content: EN 50065-4-3:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-10-03'
+- type: issued
+  at: '2023-03-24'
+- type: announced
+  at: '2023-06-24'
+- type: published
+  at: '2023-09-24'
+- type: obsoleted
+  at: '2026-03-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Mains communicating systems
+      identifier:
+      - type: number
+        content: '219'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document applies to incoming filters used to control the coupling
+    of signals between the utility area and the consumer area, as illustrated in Figure
+    1.\r\nThis document defines:\r\n- the minimum impedance in the relevant frequency
+    band(s) at both utility port and consumer port,\r\n- the minimum attenuation of
+    unwanted signals transmitted from the utility side to the consumer side and vice
+    versa.\r\nThis document applies to incoming filters designed for single or multiphase
+    installations.\r\n\r\n[Figure 1 - The application of incoming filter]"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-4-3:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42582&cs=18B3609CB1F2C51439528FE57C3DD8F51
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-2-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50065-2-1,69659&cs=1F8C0CD887AD04223FC141511934D4984
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-2-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50065-2-2,69659&cs=18FB7543E2F66CD2D5F9415782CB14818
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-2-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50065-2-3,69659&cs=1680A54954403EC4A83F2A931A965B903
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-4-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50065-4-2,69659&cs=1A84853352A495FF9F84635E9D9017155
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-4-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50065-4-7,69659&cs=1086CE8D8BDB6E00A27EC1E6E32FCCD47
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:69659&cs=1DA1B030026A2A51C5701899F32683E42
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.160'
+    text: Electric filters
+  - code: 33.040.30
+    text: Switching and signalling systems
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50065'
+    partnumber: '4:3'

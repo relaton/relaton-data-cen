@@ -1,0 +1,174 @@
+---
+id: EN61158592014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-9: Application layer service definition -- Type 9 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 5-9:
+    Application layer service definition -- Type 9 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:59114,1257871&cs=1B7701A1C24062C41D0386356DE54B422
+docidentifier:
+- content: EN 61158-5-9:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-09-22'
+- type: issued
+  at: '2014-10-10'
+- type: announced
+  at: '2014-12-22'
+- type: published
+  at: '2015-06-22'
+- type: obsoleted
+  at: '2017-09-22'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61158-5-9:2014 defines the services provided to the FAL user at the
+    boundary between the user and the application layer of the fieldbus reference
+    model, and Systems Management at the boundary between the application layer and
+    Systems Management of the fieldbus reference model. This standard specifies the
+    structure and services of the IEC fieldbus application layer, in conformance with
+    the OSI Basic Reference Model (ISO/IEC 7498-1) and the OSI application layer structure
+    (ISO/IEC 9545). This second edition cancels and replaces the first edition published
+    in 2007 and constitutes a technical revision. The main changes are: Correct download
+    state machine event service.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-9:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53078&cs=1E16FF6A228DB965CD0B7B6A930142D93
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10731,59114&cs=15A020BE1F7EF446A28F0A23CAD7C5353
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-646,59114&cs=10D1FD4451FB0A4BBB1C11F29AF61EE7A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-1,59114&cs=15CC1639428ADFE3164C352626C827FC7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8822
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8822,59114&cs=1EAE880BF893402EC9D3EC6F050623CD8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-1,59114&cs=1F3800CE44AE77B72C2FFECD5391D987D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9545
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9545,59114&cs=1E41F36274BA7BFBF49D7CB783D1B5297
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC/IEEE 60559
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC%2FIEEE-SPACE-60559,59114&cs=189A1D6B35D51E2468A63E0974E22669E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '5:9'

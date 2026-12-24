@@ -1,0 +1,112 @@
+---
+id: ENISO149122006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas analysis
+  type: title-intro
+- language: en
+  script: Latn
+  content: Conversion of gas mixture composition data (ISO 14912:2003)
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas analysis - Conversion of gas mixture composition data (ISO 14912:2003)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:25704,6219&cs=1C3D78DA1A77E230CD4E80E4C933680DB
+docidentifier:
+- content: EN ISO 14912:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-07-21'
+- type: issued
+  at: '2006-08-23'
+- type: announced
+  at: '2006-11-30'
+- type: published
+  at: '2007-02-28'
+- type: obsoleted
+  at: '2007-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Test gases, test pressures, appliance categories and gas appliance
+          types
+      identifier:
+      - type: number
+        content: '238'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 14912:2003 defines the following quantities commonly used to express the composition of gas mixtures: mole fraction, mass fraction and volume fraction, as well as mole concentration, mass concentration and volume concentration.
+    Relating to these quantities of composition, ISO 14912:2003 provides methods for the conversion between different quantities and the conversion between different state conditions. Conversion between different quantities means calculating the numerical value of an analyte content in terms of one of the quantities listed above from the numerical value of the same analyte content, at the same pressure and temperature of the gas mixture, given in terms of another of these quantities. Conversion between different state conditions means calculating the numerical value of an analyte content, in terms of one of the quantities listed above, under one set of state conditions from the numerical value of the same quantity under another set of state conditions, i.e. pressure and temperature, of the gas mixture. Gas mixture composition can be converted simultaneously between different quantities of composition and different state conditions by combination of the two types of conversion.
+    ISO 14912:2003 is only applicable to homogeneous and stable gas mixtures. Therefore any state conditions (pressure and temperature) considered need to be well outside from the condensation region of the gas mixture and that of each of the specified analytes.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14912:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:76596&cs=1D12DE7DE27671086366123ED92672FDA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:25704&cs=13C2EDC801E0FA558B8144C6FA2D7E8FC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 71.040.40
+    text: Chemical analysis
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14912'

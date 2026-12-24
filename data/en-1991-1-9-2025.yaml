@@ -1,0 +1,132 @@
+---
+id: EN1991192025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Eurocode 1
+  type: title-intro
+- language: en
+  script: Latn
+  content: Actions on structures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-9: Atmospheric icing'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Eurocode 1 - Actions on structures - Part 1-9: Atmospheric icing'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:64984,6231&cs=1FA2A616CC6D1228AC835E83D3AF8BE4E
+docidentifier:
+- content: EN 1991-1-9:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-12-29'
+- type: issued
+  at: '2025-02-26'
+- type: announced
+  at: '2025-05-31'
+- type: published
+  at: '2027-09-30'
+- type: obsoleted
+  at: '2028-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Structural Eurocodes
+      identifier:
+      - type: number
+        content: '250'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    1.1	Scope of EN 1991-1-9
+    (1) EN 1991 1 9 gives principles and rules to determine the values of loads due to atmospheric icing to be used for following types of structures:
+    -	masts;
+    -	towers;
+    -	antennas and antenna structures;
+    -	cables, stays, guy ropes and similar structures;
+    -	rope ways (cable railways);
+    -	structures for ski-lifts;
+    -	buildings or parts of them exposed to potential icing;
+    -	special types of structures, such as towers for transmission lines and wind turbines.
+    NOTE	Atmospheric icing on electrical overhead lines is covered by EN 50341-1.
+    (2) EN 1991-1-9 specifies values for:
+    -	dimensions and weight of accreted ice;
+    -	shapes of accreted ice.
+    (3) EN 1991-1-9 covers types of icing, ice loads acting on structures, and falling ice considerations.
+    NOTE	For wind actions on iced structures, see EN 1991-1-4.
+    1.2	Assumptions
+    The assumptions given in EN 1990:2023, 1.2 apply.
+    EN 1991-1-9 is intended to be used with EN 1990 (all parts), the other parts of EN 1991 and EN 1992 (all parts) to EN 1999 (all parts) for the design of structures.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1991-1-9:2025+A1:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84827&cs=1AA9D252AADC88D667CF7780B24908C85
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:64984&cs=11DB696E64A1A5795C5C009A77C3BE7F3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '1991'
+    partnumber: '1:9'

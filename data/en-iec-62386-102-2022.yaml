@@ -1,0 +1,146 @@
+---
+id: ENIEC623861022022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital addressable lighting interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 102: General requirements -- Control gear'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Digital addressable lighting interface - Part 102: General requirements
+    -- Control gear'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72971,2317905&cs=1FCBD3F4519BC5040828FCAD980C60C93
+docidentifier:
+- content: EN IEC 62386-102:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-12-21'
+- type: issued
+  at: '2022-12-23'
+- type: announced
+  at: '2023-03-21'
+- type: published
+  at: '2023-09-21'
+- type: obsoleted
+  at: '2025-12-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Lighting
+      identifier:
+      - type: number
+        content: '34'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 62386-102:2022 is applicable to control gear for control by digital signals of electronic lighting equipment. This third edition cancels and replaces the second edition published in 2014 and Amendment 1:2018. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    	the scope has been updated;
+    	references have been updated;
+    	memory bank reading of multi-byte values has been added;
+    	memory bank 0 and common memory bank requirements have been updated;
+    	reserved memory banks have been updated;
+    	non-volatile memory (NVM) save time has been added, and SAVE PERSISTENT VARIABLES removed;
+    	version number has been updated;
+    	bus unit configuration has been added.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62386-102:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55378&cs=1B7A1AB654B386D203221FC3D17D0D8FE
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62386-102:2014/A1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:63368&cs=180134A6BF23013E6199CED6676D03548
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62386 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62386-SPACE-series,72971&cs=1AF5C8F91A435AAF4044999C1CB0C3EA4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62386-101:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72974&cs=18AC074EE12C63212C584D8E92C6AC759
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62386-103:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72980&cs=1CE3F80AB67511D6CCB4F13FBABCE6642
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62386'
+    partnumber: '102'

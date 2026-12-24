@@ -1,0 +1,130 @@
+---
+id: EN50065412001
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-1: Low voltage decoupling filters'
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic specification
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz - Part 4-1: Low voltage decoupling filters - Generic specification'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:45205,2798242&cs=119C828967473A0DCB90B3993B4437864
+docidentifier:
+- content: EN 50065-4-1:2001
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2000-08-01'
+- type: issued
+  at: '2001-07-27'
+- type: announced
+  at: '2000-10-01'
+- type: published
+  at: '2002-02-01'
+- type: obsoleted
+  at: '2003-04-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Mains communicating systems
+      identifier:
+      - type: number
+        content: '219'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard applies to decoupling filters  installed on the low voltage
+    mains network and operating in the frequency range 3 kHz to 148,5 kHz on low voltage
+    mains network. \r\nIt does not apply to general purpose filters for EMI suppression.\r\nIt
+    does not apply to protocol dependant devices except physical layer (frequency).\r\nIt
+    does not apply to filters incorporated in household equipment for example: washing
+    machines and coffee machines.\r\nIt specifies the impedance and the transfer function
+    definitions, requirements and test methods of the decoupling filter and some other
+    requirements for example Voltage Drop, Leakage Current and Form Factor.\r\nThe
+    impedance and the transfer function are referred to the decoupling filter mains
+    power ports (ref. Figure 1).\r\nThe use of the decoupling filter is considered
+    optional; additional rules or obligations may exist that are outside the scope
+    of this standard.\r\nThe safety requirements related to decoupling filters are
+    not covered in this standard. They are covered in an other part of the EN 50065
+    set of standards\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-4-1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69657&cs=1B4F037A593A963493A2F9716D818DAB4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:45205&cs=176383FF7DB62322AC6E305F04439DC83
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.160'
+    text: Electric filters
+  - code: 33.040.30
+    text: Switching and signalling systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50065'
+    partnumber: '4:1'

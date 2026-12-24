@@ -1,0 +1,122 @@
+---
+id: EN62056312000
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data exchange for meter reading, tariff and load control
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 31: Use of local area networks on twisted pair with carrier signalling'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering - Data exchange for meter reading, tariff and load
+    control - Part 31: Use of local area networks on twisted pair with carrier signalling'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:48148,1257151&cs=1A623C3829D8EF502467A8CACCF2FB52C
+docidentifier:
+- content: EN 62056-31:2000
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1999-12-01'
+- type: issued
+  at: '2000-01-31'
+- type: announced
+  at: '2000-04-01'
+- type: published
+  at: '2000-10-01'
+- type: obsoleted
+  at: '2002-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Describes two new architectures for local bus data exchange with stations
+    either energized or not. For non-energized stations, the bus supplies energy for
+    data exchange. The first architecture completes the base protocol (EN 61142) with
+    remote transfer services. The second architecture allows operation of DLMS services
+    using the same physical medium and the same physical layer. This complete compatibility
+    guarantees the possibility of using EN 61142 and IEC 62056-31 equipment on the
+    same bus.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61142:1993
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52701&cs=12093C820E731FFADDCC85E630BB68FB3
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-3-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58028&cs=1A57E09D76F6B0CB9E38F3D079B5CF0E1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  - code: '91.140'
+    text: Installations in buildings
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62056'
+    partnumber: '31'

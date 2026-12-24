@@ -1,0 +1,111 @@
+---
+id: CLCTS52056842015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8-4: Narrow-band OFDM PRIME PLC communication profile for neighbourhood
+    networks'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS/COSEM suite - Part 8-4:
+    Narrow-band OFDM PRIME PLC communication profile for neighbourhood networks'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58173,1257151&cs=11A0A1038C6B69EA7344D05E5B4E00951
+docidentifier:
+- content: CLC/TS 52056-8-4:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-11-11'
+- type: issued
+  at: '2015-04-24'
+- type: announced
+  at: '2015-07-24'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification is part of the EN 62056 / 52056 DLMS/COSEM
+    suite and it specifies the DLMS/COSEM communication profiles for power line carrier
+    neighbourhood networks using the modulation specified in ITU-T G.9904:2012.\r\nThere
+    are three profiles specified:\r\n- a profile using the EN 61334-4-32:1996 LLC
+    layer;\r\n- a profile using TCP-UDP/IPv4;\r\n- a profile using TCP-UDP/IPv6."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:58173&cs=1E2EF8B143BADA8CB58047DCB5DBAE7B3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '52056'
+    partnumber: '8:4'

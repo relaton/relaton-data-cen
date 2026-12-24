@@ -1,0 +1,142 @@
+---
+id: ENISO51362009
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of sound power radiated into a duct by fans and other air-moving
+    devices
+  type: title-main
+- language: en
+  script: Latn
+  content: In-duct method (ISO 5136:2003)
+  type: title-part
+- language: en
+  script: Latn
+  content: Acoustics - Determination of sound power radiated into a duct by fans and
+    other air-moving devices - In-duct method (ISO 5136:2003)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:32572,6192&cs=1719CE658E9F179A37D7D9412A673F933
+docidentifier:
+- content: EN ISO 5136:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-07-20'
+- type: issued
+  at: '2009-08-05'
+- type: announced
+  at: '2009-11-30'
+- type: published
+  at: '2010-02-28'
+- type: obsoleted
+  at: '2010-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Acoustics
+      identifier:
+      - type: number
+        content: '211'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 5136 specifies a method for testing ducted fans and other air-moving devices to determine the sound power radiated into an anechoically terminated duct on the inlet and/or outlet side of the equipment.
+    The method is applicable to fans which emit steady, broad-band, narrow-band and discrete-frequency sound and to air temperatures between - 50 °C and + 70 °C. The test duct diameter range is from 0,15 m to 2 m. Test methods for small (d < 0,15 m) and large (d > 2 m) test ducts are described in the informative annexes H and I, respectively.
+    The maximum mean flow velocity at the microphone head for which the method is suitable, depends on the type of microphone shield used, and is as follows:
+    foam ball 15 m/s; nose cone 20 m/s; sampling tube 40 m/s.
+    Above these values the suppression of turbulent pressure fluctuations by the microphone shield may be insufficient.
+    The method described in ISO 5136 is applicable to a sound source in which a fan is connected to ducts on at least one side. It is also applicable to other fan/attenuator combinations or equipment incorporating fans which can be considered as "black boxes".
+    Examples of fans and other equipment covered by ISO 5136 are
+    ducted centrifugal fans, ducted axial flow fans, ducted mixed-flow fans, ducted air-handling units, ducted dust-collection units, ducted air-conditioning units, and ducted furnaces.
+    ISO 5136 is also applicable to other aerodynamic sources such as boxes, dampers and throttle devices provided that a quiet air flow delivered by an auxiliary fan is available, and the signal-to-noise ratio of sound pressures to turbulent pressure fluctuations in the test duct is at least 6 dB.
+    It is not applicable to non-ducted fans or equipment.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 5136:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:9790&cs=1A3B840DCD8E1584E02D08A74D557080D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61260
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61260,32572&cs=1AF0355AC9548BAA70B9F39635F9F7738
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 266
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-266,32572&cs=115D28273BBC8E0C23ADBACCEDB4459D8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:32572&cs=112DFEA5731B3CB4710DFD32811F883B6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: '23.120'
+    text: Ventilators. Fans. Air-conditioners
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '5136'

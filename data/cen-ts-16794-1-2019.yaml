@@ -1,0 +1,186 @@
+---
+id: CENTS1679412019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication between contactless readers and fare media
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Implementation requirements for ISO/IEC 14443'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Communication between contactless readers and fare
+    media - Part 1: Implementation requirements for ISO/IEC 14443'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:66331,6259&cs=1E382B90FD878BBA133FF113BA8204B6C
+docidentifier:
+- content: CEN/TS 16794-1:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-06-17'
+- type: issued
+  at: '2019-10-23'
+- type: announced
+  at: '2020-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document constitutes the 3rd edition of CEN/TS 16794-1. It sets out
+    the technical requirements to be met by contactless Public Transport (PT) devices
+    in order to be able to interface together using the ISO/IEC 14443 series contactless
+    communications protocol.\r\nThis document applies to PT devices:\r\n-\tPT readers
+    which are contactless fare management system terminals acting as a PCD contactless
+    reader based on the ISO/IEC 14443 series;\r\n-\tPT objects which are contactless
+    fare media acting as a PICC contactless object based on the ISO/IEC 14443 series.\r\nThis
+    edition addresses interoperability of consumer-market NFC mobile devices, compliant
+    to NFC Forum specifications, with above mentioned PT devices, aligns with the
+    4th edition of the ISO/IEC 14443 series and maintains the possibility for PT readers
+    to comply with the requirements from EMV Contactless Interface Specification [1]
+    and the present document.\r\nAn interface–oriented test approach is used to evaluate
+    the conformity of PT devices and is defined in CEN/TS 16794-2.\r\nApplication-to-application
+    exchanges executed once contactless communication has been established at RF level
+    fall outside the scope of this document. In line with the rules on independence
+    between OSI protocol layers, this document works on the assumption that application-to-application
+    exchanges are not contingent on the type of contactless communication established
+    or the parameters used for the low-level protocol layers that serve as the platform
+    for these application-to-application exchanges."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16794-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61206&cs=18F915F480A47057FB6FFD1956C081BCE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16794-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-16794-2,66331&cs=12BBFAC0B5899CF046C64A6F9AF89D872
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EMV L1 PS Contactless Interface
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EMV-SPACE-L1-SPACE-PS-SPACE-Contactless-SPACE-Interface,66331&cs=13430148E90F3D8F7D096F04CAC82389F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10373-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10373-6,66331&cs=19A1675D9CC1390E75C1AB9850316DD08
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 14443 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-14443-SPACE-series,66331&cs=101CA655E9C7269A3CE569233F6F5FA6A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: NFC ACTIVITY
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:NFC-SPACE-ACTIVITY,66331&cs=1F4C26F302E469C6F02DC248FB381867D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: NFC ANALOG
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:NFC-SPACE-ANALOG,66331&cs=153087262B697DBD32E48D66DABE86BFF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: NFC DIGITAL
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:NFC-SPACE-DIGITAL,66331&cs=19ECCC09454CAA78F54FE4F04858FDCC9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:66331&cs=159894230B364E190C2724434C54FA8A7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16794'
+    partnumber: '1'

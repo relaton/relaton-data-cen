@@ -1,0 +1,125 @@
+---
+id: ENISO31042023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Transparent and opaque liquids
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of kinematic viscosity and calculation of dynamic viscosity
+    (ISO 3104:2023)
+  type: title-part
+- language: en
+  script: Latn
+  content: Petroleum products - Transparent and opaque liquids - Determination of
+    kinematic viscosity and calculation of dynamic viscosity (ISO 3104:2023)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72744,6003&cs=1B2D609B5A4970B87F0A8BA4F58972DCB
+docidentifier:
+- content: EN ISO 3104:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-10-14'
+- type: issued
+  at: '2023-11-22'
+- type: announced
+  at: '2024-02-29'
+- type: published
+  at: '2024-05-31'
+- type: obsoleted
+  at: '2024-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Gaseous and liquid fuels, lubricants and related products of petroleum,
+          synthetic and biological origin
+      identifier:
+      - type: number
+        content: '19'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies Procedure A, using manual glass viscometers, and Procedure B, using glass capillary viscometers in an automated assembly, for the determination of the kinematic viscosity, ν, of both transparent and opaque products. The scope includes liquid petroleum products, fatty acid methyl ester (FAME), paraffinic diesel, hydrotreated vegetable oil (HVO), gas to liquid (GTL) and biofuel diesel mixtures up to 50 % FAME. The kinematic viscosity is determined by measuring the time for a volume of liquid to flow under gravity through a calibrated glass capillary viscometer. The dynamic viscosity, η, is obtained by multiplying the measured kinematic viscosity by the density, ρ, of the liquid. The range of kinematic viscosities covered in this test method is from 0,2 mm2/s to 300 000 mm2/s over the temperature range –20 °C to +150 °C.
+    NOTE       The result obtained from this document is dependent upon the behaviour of the sample and is intended for application to liquids for which primarily the shear stress and shear rates are proportional (Newtonian flow behaviour). If, however, the viscosity varies significantly with the rate of shear, different results can be obtained from viscometers of different capillary diameters. The procedure and precision values for residual fuel oils, which under some conditions exhibit non-Newtonian behaviour, have been included.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 3104:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:59558&cs=1C336DA0EF7DB93CF5F9C136A7EEADEC2
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 3104 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84820&cs=1296C93B9285756ACEECEE8511DF61200
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3696
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3696,72744&cs=1C063835F2A7221922369E36F09EC6B05
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '3104'

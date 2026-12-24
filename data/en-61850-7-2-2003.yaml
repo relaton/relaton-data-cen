@@ -1,0 +1,111 @@
+---
+id: EN61850722003
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems in substations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-2: Basic communication structure for substation and feeder equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: Abstract communication service interface (ACSI)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems in substations - Part 7-2: Basic communication
+    structure for substation and feeder equipment - Abstract communication service
+    interface (ACSI)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58153,1258723&cs=1907CC0835DFD2E112BC70BCD60668346
+docidentifier:
+- content: EN 61850-7-2:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2003-04-01'
+- type: issued
+  at: '2003-06-05'
+- type: announced
+  at: '2003-08-01'
+- type: published
+  at: '2004-02-01'
+- type: obsoleted
+  at: '2006-04-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to the ACSI communication in substations and feeder applications.
+    The ACSI provides the abstract interface describing communications between a client
+    and a remote server; and the abstract interface for fast and reliable system-wide
+    event distribution between an application in one device and many remote applications
+    in different devices and for transmission of sampled measured values.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57530&cs=1A419BE1E61F9D39E35FED45A271F5AE5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61850'
+    partnumber: '7:2'

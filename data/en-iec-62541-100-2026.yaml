@@ -1,0 +1,194 @@
+---
+id: ENIEC625411002026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 100: Devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 100: Devices'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77442,1257871&cs=1D371559B172A93B250A099DE965558C4
+docidentifier:
+- content: EN IEC 62541-100:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-21'
+- type: issued
+  at: '2026-02-06'
+- type: announced
+  at: '2026-08-31'
+- type: published
+  at: '2027-02-28'
+- type: obsoleted
+  at: '2029-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62541-100:2025 defines the information model associated with Devices. This document describes three models which build upon each other as follows:
+
+    • The (base) Device Model is intended to provide a unified view of devices and their hardware and software parts irrespective of the underlying device protocols.
+
+    • The Device Communication Model adds Network and Connection information elements so that communication topologies can be created.
+
+    • The Device Integration Host Model finally adds additional elements and rules required for host systems to manage integration for a complete system. It enables reflecting the topology of the automation system with the devices as well as the connecting communication networks.
+
+    This document also defines AddIns that can be used for the models in this document but also for models in other information models. They are:
+
+    • Locking model – a generic AddIn to control concurrent access,
+
+    • Software update model – an AddIn to manage software in a Device.
+
+    This second edition cancels and replaces the first edition published in 2015. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a a ComponentType that can be used to model any HW or SW element of a device has been defined and a SoftwareType has been added as subtype of ComponentType;
+
+    b the new OPC UA interface concept and defined interfaces for Nameplate, DeviceHealth, and SupportInfo has been added.
+
+    c) a new model for Software Update (Firmware Update) has been added;
+
+    d) a new entry point for documents where each document is represented by a FileType instance has been specified;
+
+    e) a model that provides information about the lifetime, related limits and semantic of the lifetime of things like tools, material or machines has been added.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-100:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56627&cs=1785094D26731CD4C4E53A33F650F0871
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-1,77442&cs=1E8CE5FE5C5E08594A6469FC45B7DFCA1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-3,77442&cs=1D365AB185D8A378CF9012F13B77CB902
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,77442&cs=12876CC0D6913328B2DFE18E05AC2B180
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-5,77442&cs=1F1DC3923B904488802C861B87DD29B43
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-6,77442&cs=1A5D8F9787517D71319EEFB725540A97F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-7,77442&cs=1F205009425CC5195E54DCF8D55CD704F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-8,77442&cs=168061E039783F88356407B83B9783BAD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-9,77442&cs=162CDD2A5687C0D04ECCF3890FB5743EE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '100'

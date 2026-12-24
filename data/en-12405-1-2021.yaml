@@ -1,0 +1,383 @@
+---
+id: EN1240512021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas meters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Conversion devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Volume conversion'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Gas meters - Conversion devices - Part 1: Volume conversion'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67706,6218&cs=152E25936948ED0EFEED77BA0F1CB173E
+docidentifier:
+- content: EN 12405-1:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-07-18'
+- type: issued
+  at: '2021-10-06'
+- type: announced
+  at: '2022-01-31'
+- type: published
+  at: '2022-04-30'
+- type: obsoleted
+  at: '2022-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Gas meters
+      identifier:
+      - type: number
+        content: '237'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the requirements and tests for the construction,
+    performance, safety and conformity of gas-volume electronic conversion devices
+    associated to gas meters, used to measure volumes of fuel gases of the 1st and
+    2nd families according to EN 437.\r\nThis document is intended for type testing,
+    the detailed relevant provisions of which are given in Annex A.\r\nOnly three
+    kinds of conversion are treated in this document:\r\n-\tconversion as a function
+    of temperature only (called T conversion);\r\n-\tconversion as a function of the
+    pressure and of the temperature with constant compression factor (called PT conversion);\r\n-\tconversion
+    as a function of the pressure, the temperature and taking into account the compression
+    factor (called PTZ conversion).\r\nThis document is not relevant to temperature
+    conversion integrated into gas meters which only indicate the converted volume.\r\nGas-volume
+    conversion devices consist of a calculator and a temperature transducer or a calculator,
+    a temperature transducer and a pressure transducer locally installed.\r\nFor application
+    of this document, a conversion device may be, as a choice of the manufacturer,
+    considered as a complete instrument (Type 1) or made of separate elements (Type
+    2), according to the definitions given in 3.1.20.1 and 3.1.20.2.\r\nIn this last
+    case, the provisions concerning pressure transducers, temperature sensors and
+    temperature transducers are given in Annexes B, C and D respectively.\r\nAny conversion
+    device can provide an error curve correction for a gas meter.\r\nNOTE\tWhen rendering
+    an account to an end user the readings from the conversion device can be used
+    in conjunction with the readings from a gas meter conforming to EN 1359, EN 12480,
+    or EN 12261, as appropriate, or to any other appropriate and relevant international
+    or national standard for gas meters, without prejudice of national regulations.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12405-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:64356&cs=1429AF93B9CA2B1FC7E9E6CE7BE5E5B0E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16723-1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:59781&cs=1B0D5D1F1F98399DB70BB2231BE1DFFAF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:44504&cs=157771B057F4A66DB3EB3CC04CBE0C544
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011:2016/A11:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:70804&cs=17A2700A18C2827DD250260C5DA03A78A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011:2016/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:60347&cs=1F1C6573C64F80624B73898CC2ACBD254
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-1:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:57980&cs=18FB2F9799171723448AFFDC43266BED7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-2:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:42921&cs=126A1B69BF5D66CB4AC1AB143ADC8B88E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-30:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:43462&cs=112756BA3B4F11E551BFA6FE16DAB3EF9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-31:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:43561&cs=1023C3BAA9FA3D53A9449D4619C71FD35
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-64:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:48496&cs=16BB40E6289759DCA5ECE9AFCE26E4225
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-64:2008/A1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:63683&cs=1174B74C5510F1272C7380981E8CCD732
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-78:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:48057&cs=18DA9DF7AAF01FB60F52B77357E859D19
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-11:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:47397&cs=1A2289E99BA7EEE5434CEEE0410C0EB61
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:43271&cs=1CE71ACB4D28FDABA59E863650BFC5EE3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:45146&cs=10DB8F24281A5DC8A3ADD708AB02CB0DB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-5:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:51139&cs=1B3A37EE432BC7412BB595AD88E56AF48
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-6:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:47731&cs=18026E4BD351F8537D145CE4495B2B005
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-7:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:43563&cs=1E53073DE8902FB4BC9E68112CF8AD2BF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:46983&cs=1FC685EF792626DD2EA4426FF7A6CA52C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991/A1:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:44848&cs=1AB9E57F27A2CD57BDF15DF494AF3FA4E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991/A2:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:43747&cs=179BA115A898C3600FC958934E7CF3D2A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60730-1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:47124&cs=1C14EF22C939E35E7074F61D298A08CE2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60730-1:2016/A1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:59847&cs=17E67A99A181EB689618E7BA6F49CA901
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-29:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:55651&cs=1AE112C9D210AF923CC2EB2A290A8EBB5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:50407&cs=10E52EBAA05ADEFEA15FEBCA61D6F7D06
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-4:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:56570&cs=1F9F14A12CA0F5FB1BCD447CF8F68BBAD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:56414&cs=10E8DFD9BB1AD5561925C822708E247FA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:2014/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:63418&cs=11AD4CEBBEFF94686D3EEB92776B48677
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-8:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:48510&cs=173D72E800075FAE4A5E3EBB01C19C2A8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60079-0:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:63177&cs=1C39DB8D177536EF737B32A43E742B73B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12213-2:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:32316&cs=10DCC653296E47EDB56F52D8D60230C99
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12213-3:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:32317&cs=1834F2527BC9792A693D1986E1278860C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:67706&cs=1E98EE14D76B627793273FA6A07A20042
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.140.40
+    text: Gas supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12405'
+    partnumber: '1'

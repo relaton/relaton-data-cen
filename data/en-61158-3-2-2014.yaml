@@ -1,0 +1,126 @@
+---
+id: EN61158322014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-2: Data-link layer service definition -- Type 2 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 3-2:
+    Data-link layer service definition -- Type 2 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:59086,1257871&cs=166B47962FBA0DA86CE21BFE6579EB496
+docidentifier:
+- content: EN 61158-3-2:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-09-17'
+- type: issued
+  at: '2014-10-17'
+- type: announced
+  at: '2014-12-17'
+- type: published
+  at: '2015-06-17'
+- type: obsoleted
+  at: '2017-09-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61158-3-2:2014 defines the services provided to the Type 2 fieldbus
+    application layer at the boundary between the application and data-link layers
+    of the fieldbus reference model and systems management at the boundary between
+    the data-link layer and systems management of the fieldbus reference model. Type
+    2 DL-service provides both a connected and a connectionless subset of those services
+    specified in ISO/IEC 8886. This second edition cancels and replaces the first
+    edition published in 2007. It constitutes a technical revision. The main changes
+    are: Correction of references for fixed tag usage in 4.6.3.6. and update of core
+    bibliographic references (original source documents from consortium)'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-3-2:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47432&cs=14F406A5C7364E8DA256427877D1322F8
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-3-2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:72127&cs=1A71268AC5389FA87C5C7959EE977848F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '3:2'

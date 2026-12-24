@@ -1,0 +1,139 @@
+---
+id: EN606011102008
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-10: General requirements for basic safety and essential performance'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Collateral Standard: Requirements for the development of physiologic closed-loop
+    controllers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Part 1-10: General requirements for basic
+    safety and essential performance - Collateral Standard: Requirements for the development
+    of physiologic closed-loop controllers'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55793,1257161&cs=177E2B9EBC599F12C90ECCBD4F8459510
+docidentifier:
+- content: EN 60601-1-10:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-03-01'
+- type: issued
+  at: '2008-04-24'
+- type: announced
+  at: '2008-06-01'
+- type: published
+  at: '2008-12-01'
+- type: obsoleted
+  at: '2011-03-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical equipment in medical practice
+      identifier:
+      - type: number
+        content: '62'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies requirements for the development (analysis, design, verification
+    and validation) of a physiologic closed-loop controller (PCLC) as part of a physiologic
+    closed-loop control system (PCLCS) in medical electrical equipment and medical
+    electrical systems to control a physiologic variable.[]This collateral standard
+    applies to various types of PCLC, e.g. linear and non-linear, adaptive, fuzzy,
+    neural networks.[]This collateral standard applies to a closed-loop controller
+    that sets the controller output variable in order to adjust (i.e., change or maintain)
+    the measured physiologic variable by relating it to the reference variable.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 60601-1-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:83306&cs=1F3F3FE7CFCD801FD95A365955157D3DF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1-8:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44177&cs=14174CAB05A5A7046A07388427D9A57B0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42463&cs=15078DF503CF799C4AEB4B6166369116F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62304:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54121&cs=121AD9F11EAF78CADEB088EFC025A47B6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '11.040'
+    text: Medical equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60601'
+    partnumber: '1:10'

@@ -1,0 +1,131 @@
+---
+id: ENIEC6266822019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Process management for avionics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Counterfeit prevention
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Managing electronic components from non-franchised sources'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Process management for avionics - Counterfeit prevention - Part 2: Managing
+    electronic components from non-franchised sources'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67897,1258481&cs=1C66D31207D48210A7D76704721334CC1
+docidentifier:
+- content: EN IEC 62668-2:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-08-13'
+- type: issued
+  at: '2019-09-20'
+- type: announced
+  at: '2019-11-13'
+- type: published
+  at: '2020-05-13'
+- type: obsoleted
+  at: '2022-08-13'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Process management for avionics
+      identifier:
+      - type: number
+        content: '107'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62668-2:2019, defines requirements for avoiding the use of counterfeit, recycled and fraudulent components when these components are not purchased from the original component manufacturer (OCM) or are purchased from outside of franchised distributor networks for use in the aerospace, defence and high performance (ADHP) industries. This practice is used, as derogation, only when there are no reasonable or practical alternatives.
+
+    NOTE: Typically this document is used in conjunction with IEC 62239-1 and IEC 62668-1, enabling ADHP industries to manage and avoid the use of counterfeit, recycled and fraudulent components in their supply chains.
+
+    Although developed for the ADHP industry, this document can be used by other high-performance and high-reliability industries, at their discretion.
+
+    This first edition cancels and replaces the second edition of IEC TS 62668-2 published in 2016. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the second edition of IEC TS 62668-2:
+
+    a) updates to the risk assessment process, including reference to SAE AS6081;
+
+    b) updates to the test methods, including reference to the SAE AS6171 test methods published and in development;
+
+    c) updates in line with IEC 62668-1 for definitions and references to DFARS.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62239-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62239-1,67897&cs=171202CC2067DD11A237030A912903AB9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62668-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:66820&cs=1F6A0E11026F97710A0D61015179CF283
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.100.50
+    text: Production. Production management
+  - code: '31.020'
+    text: Electronic components in general
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62668'
+    partnumber: '2'

@@ -1,0 +1,109 @@
+---
+id: ENISO2154922014
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Patient healthcard data
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Common objects (ISO 21549-2:2014)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Patient healthcard data - Part 2: Common objects
+    (ISO 21549-2:2014)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38537,6232&cs=1B3E17F8E0DB9FFD4B67341D6508E9721
+docidentifier:
+- content: EN ISO 21549-2:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-12-13'
+- type: issued
+  at: '2014-02-19'
+- type: announced
+  at: '2014-05-31'
+- type: published
+  at: '2014-08-31'
+- type: obsoleted
+  at: '2014-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 21549-2:2014 establishes a common framework for the content and the structure of common objects used to construct data held on patient healthcare data cards. It is also applicable to common objects referenced by other data objects.
+    ISO 21549-2:2014 is applicable to situations in which such data is recorded on or transported by patient healthcards compliant with the physical dimensions of ID-1 cards defined by ISO/IEC 7810.
+    ISO 21549-2:2014 specifies the basic structure of the data, but does not specify or mandate particular data-sets for storage on devices.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 21549-2:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:22071&cs=1936E13A29B6A8CBF34C2BF1B9D6AD5BB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '21549'
+    partnumber: '2'

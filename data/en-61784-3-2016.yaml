@@ -1,0 +1,141 @@
+---
+id: EN6178432016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Functional safety fieldbuses -- General rules and profile definitions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 3: Functional safety
+    fieldbuses -- General rules and profile definitions'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58948,1257871&cs=1F158024412C93DE6522A8C62BC0DD1C3
+docidentifier:
+- content: EN 61784-3:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-06-17'
+- type: issued
+  at: '2016-08-19'
+- type: announced
+  at: '2016-09-17'
+- type: published
+  at: '2017-03-17'
+- type: obsoleted
+  at: '2019-06-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61784-3:2016 is available as IEC 61784-3:2016
+    RLV which contains the International Standard and its Redline
+    version, showing all changes of the technical content compared to
+    the previous edition.
+
+
+    IEC 61784-3:2016 series explains some common principles that can be used in the transmission of safety-relevant messages among participants within a distributed network which use fieldbus technology in accordance with the requirements of IEC 61508 series  for functional safety. These principles are based on the black channel approach. They can be used in various industrial applications such as process control, manufacturing automation and machinery. This part and the IEC 61784-3-x parts specify several functional safety communication profiles based on the communication profiles and protocol layers of the fieldbus technologies in IEC 61784-1, IEC 61784-2 and the IEC 61158 series. These functional safety communication profiles use the black channel approach, as defined in IEC 61508. These functional safety communication profiles are intended for implementation in safety devices exclusively. This third edition cancels and replaces the second edition published in 2010. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - clarifications and additional explanations for requirements, updated references;
+
+    - deletion of technical overviews of profiles (Clauses 6 to 13), and associated dedicated subclauses for terms, definitions, symbols and abbreviations;
+
+    - addition of profiles for Communication Profile Families 8, 17 and 18 (Clauses 10, 14, 15);
+
+    - clarifications of models in Annex A;
+
+    - Annex B changed from informative to normative;
+
+    - addition of a new informative Annex E describing models for explicit and implicit FSCP mechanisms;
+
+    - addition of a new informative Annex F introducing an extended model for estimation of the total residual error rate;
+
+    - updates in parts for CPF 1, CPF 2, CPF 3, CPF 8, CPF 13 (details provided in the parts);
+
+    - addition of a new part for CPF 17.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43192&cs=18A8098F7EA732B8404C81AB5A7C49BF6
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-3:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67814&cs=1E2A79C10359CB9971B7B46DE2C558850
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61784'
+    partnumber: '3'

@@ -1,0 +1,223 @@
+---
+id: EN611586142014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6-14: Application layer protocol specification -- Type 14 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 6-14:
+    Application layer protocol specification -- Type 14 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:59137,1257871&cs=1F1B2FEC39146BEDC4C1F1C5548C5F034
+docidentifier:
+- content: EN 61158-6-14:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-09-23'
+- type: issued
+  at: '2014-10-24'
+- type: announced
+  at: '2014-12-23'
+- type: published
+  at: '2015-06-23'
+- type: obsoleted
+  at: '2017-09-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61158-6-14:2014 defines the protocol provided to define the wire-representation of the service primitives defined in IEC 61158-5-14, and define the externally visible behavior associated with their transfer. This standard specifies the protocol of the Type 14 fieldbus application layer, in conformance with the OSI Basic Reference Model (ISO/IEC 7498-1) and the OSI application layer structure (ISO/IEC 9545). This third edition cancels and replaces the second edition published in 2010 and constitutes a technical revision. The main changes are:
+
+    - corrections of editorial errors;
+
+    - specification changes for CPF4;
+
+    - update of the requirements for all conformance classes;
+
+    - update of the requirements for all conformance services.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-14:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44750&cs=1C9BFA70CCD4A848488C5CD5BF7C98212
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-3-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-3-14,59137&cs=13BD34BBA93B295F74123E42715669A9E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-4-14,59137&cs=1DCD5659E0BF64D751B91B7B1CD188812
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-5-14,59137&cs=1B020EDA9E53478689BB10812E03D11E7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-6-SPACE-series,59137&cs=1C3C88DB3D28116C971FAC089499DA3BC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE 754
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-754,59137&cs=185EDA3A1520A733885CF5FA9D2A926F6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10731,59137&cs=11008403306D1C0C8216B344367E10318
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 2375
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-2375,59137&cs=1D8B6500DB5BF02C2532DAC92D799E62F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-646,59137&cs=1EAC8BB17A1085DC2F8018C96C3D642ED
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-1,59137&cs=1E2FD980EE67A23CB99A43F4C34B8EFE1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8802-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8802-3,59137&cs=1FD8F7756FAE2BDA6D3E3C27E4A539695
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8822
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8822,59137&cs=165B184361D7897713EAEF23E27010E58
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9545
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9545,59137&cs=173F4F74FBC6D6CEE02EFE423A79F9CA9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC/IEEE 60559
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC%2FIEEE-SPACE-60559,59137&cs=1AE652058587474065E465F6AA7753F64
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '6:14'

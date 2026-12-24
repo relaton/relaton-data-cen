@@ -1,0 +1,136 @@
+---
+id: EN50289192017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication cables
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specifications for test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-9: Electrical test methods -- Unbalance attenuation (transverse
+    conversion loss TCL transverse conversion transfer loss TCTL)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication cables - Specifications for test methods - Part 1-9: Electrical
+    test methods -- Unbalance attenuation (transverse conversion loss TCL transverse
+    conversion transfer loss TCTL)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61098,1257241&cs=12FC70E0AE27422A5CE43D5DDB6CDE12D
+docidentifier:
+- content: EN 50289-1-9:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-12-16'
+- type: issued
+  at: '2017-03-17'
+- type: announced
+  at: '2017-03-16'
+- type: published
+  at: '2017-09-16'
+- type: obsoleted
+  at: '2019-12-16'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication cables
+      identifier:
+      - type: number
+        content: 46X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard details the test methods to determine the attenuation
+    of converted differential-mode signals into common-mode signals, and vice versa,
+    due to balance characteristics of cables used in analogue and digital communication
+    systems by using the transmission measurement method. The unbalance attenuation
+    is measured in, respectively converted to, standard operational conditions. If
+    not otherwise specified, e.g. by product specifications, the standard operational
+    conditions are a differential-mode which is matched with its nominal characteristic
+    impedance (e.g. 100 Ω) and a common-mode which is loaded with 50 Ω. The difference
+    between the (image) unbalance attenuation (matched conditions in the differential
+    and common-mode) to the operational (Betriebs) unbalance attenuation (matched
+    conditions in differential-mode and 50 Ω reference load in the common-mode) is
+    small provided the common-mode impedance Zcom is in the range of 25 Ω to 75 Ω.\r\nFor
+    cables having a nominal impedance of 100 Ω, the value of the common-mode impedance
+    Zcom is about 75 Ω for up to 25 pair- count unscreened pair cables, 50 Ω for common
+    screened pair cables and more than 25 pair- count unscreened pair cables, and
+    25 Ω for individually screened pair cables. The impedance of the common-mode circuit
+    Zcom can be measured more precisely either with a time domain reflectometer (TDR)
+    or a network analyser. The two conductors of the pair are connected together at
+    both ends and the impedance is measured between these conductors and the return
+    path.\r\nThis European Standard is bound to be read in conjunction with EN 50289
+    1 1, which contains essential provisions for its application."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50289-1-9:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52198&cs=1BB7766E14F042B082CA8503F523361B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:61098&cs=158F8113C03E3799F12F33A5F91A1B605
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.120.20
+    text: Wires and symmetrical cables
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50289'
+    partnumber: '1:9'

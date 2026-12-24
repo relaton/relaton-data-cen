@@ -1,0 +1,226 @@
+---
+id: ENIEC6248832021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power line communication systems for power utility applications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Digital Power Line Carrier (DPLC) terminals and hybrid ADPLC terminals'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power line communication systems for power utility applications - Part
+    3: Digital Power Line Carrier (DPLC) terminals and hybrid ADPLC terminals'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67563,1258723&cs=10FEE085435155F63FB74CED15720C4E4
+docidentifier:
+- content: EN IEC 62488-3:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-05-31'
+- type: issued
+  at: '2021-06-04'
+- type: announced
+  at: '2021-08-31'
+- type: published
+  at: '2022-02-28'
+- type: obsoleted
+  at: '2024-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 62488 applies to power line carrier terminals and networks
+    used to transmit information over power networks including extra high, high and
+    medium voltage (EHV/HV/MV) power lines using both digital and optionally analogue
+    modulation systems in a frequency range between 16 kHz and 1 MHz (see also IEC
+    62488-1).\r\nIn many countries, power line carrier (PLC) channels represent a
+    significant part of the utilityowned telecommunication system. A circuit normally
+    routed via a PLC channel can also be routed via a channel using a different transmission
+    medium such as point to point radio, optical fibre or open wire circuit.\r\nIt
+    is therefore important that the input and output interfaces that are used between
+    terminals in the communication system are standardised.\r\nThe issues requiring
+    consideration of DPLC and/or APLC devices as parts of a telecommunication network
+    can be found in IEC 62488-1.\r\nFigure 1 shows the correspondence between the
+    elements needed to implement PLC systems and the related International Standards."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55032:2015/A1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67276&cs=1836DCB713172F4951B51B5B0A0FFC359
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60038
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60038,67563&cs=1D33ADEB1F15930D345766F2867DBCCB6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60255-27:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51689&cs=13104282768F182DEA5997BED4DD3B98A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46983&cs=1F6A89AE9BE57E1C7CE4875E391556EEC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60834-1:1999
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50223&cs=1DAC470353AABC9EB7C9B8FFB85E9FA69
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-2,67563&cs=1F3C8298E08E11B7BBEA19F391140C9C2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-4,67563&cs=15F356D28121E4DC8C435366D9D8C8FCC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-5,67563&cs=1E6EF887EF1DC82F410597B0B1436F0EB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-6-5:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:58378&cs=1DC97DBFCAD53EE2B04FED354FEAEB91E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62488-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42186&cs=1A4D76DF31A32700BE22B822059CDBD47
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62488-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62452&cs=11CC7912336AD79DC18EF8B895B4C0689
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60721-3-3:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:65908&cs=1A029F6621CAA762D8A61EDB146548689
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61000-4-3,67563&cs=1B67144D76F4E1C946883B43432D8A46E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-6-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61000-6-2,67563&cs=16B6D5A315A891FB86878A787A067D000
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-6-4:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63297&cs=1AB2FB886350EF61A4DB12CFA351B957B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62488'
+    partnumber: '3'

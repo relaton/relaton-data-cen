@@ -1,0 +1,108 @@
+---
+id: CENTS173952019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: eSafety
+  type: title-main
+- language: en
+  script: Latn
+  content: eCall for automated and autonomous vehicles
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - eSafety - eCall for automated and autonomous
+    vehicles
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68518,6259&cs=105985278333E87DF08861C9803C47C05
+docidentifier:
+- content: CEN/TS 17395:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-09-23'
+- type: issued
+  at: '2019-11-27'
+- type: announced
+  at: '2020-02-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification defines additional data to be sent in the
+    event that an eCall is triggered, as part of the MSD, in the case where the vehicle
+    is an automated vehicle or an autonomous vehicle, to identify :\r\n1) The vehicle
+    is an automated/autonomous vehicle\r\n2) The number of persons on board at the
+    time of the incident\r\n3) Whether or not the vehicle has rolled over\r\n4) Whether
+    the pedestrian airbag has been deployed\r\n5) Whether it is (a) driver initiated
+    automation or (b) centrally controlled automation\r\n6) And if (b) coordinates
+    to contact the vehicle controller."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:68518&cs=11BFCF4251EBC3C86BE669565EAF38199
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17395'

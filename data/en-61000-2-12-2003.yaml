@@ -1,0 +1,139 @@
+---
+id: EN610002122003
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-12: Environment'
+  type: title-main
+- language: en
+  script: Latn
+  content: Compatibility levels for low-frequency conducted disturbances and signalling
+    in public medium-voltage power supply systems
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 2-12: Environment - Compatibility
+    levels for low-frequency conducted disturbances and signalling in public medium-voltage
+    power supply systems'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:47071,1258289&cs=198D48C2465FC100183416F4C3F6EC2B3
+docidentifier:
+- content: EN 61000-2-12:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2003-06-01'
+- type: issued
+  at: '2003-07-03'
+- type: announced
+  at: '2003-09-01'
+- type: published
+  at: '2004-03-01'
+- type: obsoleted
+  at: '2006-06-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of EN 61000 is concerned with conducted disturbances in the
+    frequency range from 0 kHz to 9 kHz, with an extension up to 148,5 kHz specifically
+    for mains signalling systems. Compatibility levels are specified for electromagnetic
+    disturbances of the types which can be expected in public medium voltage power
+    supply systems, for guidance in: a) the limits to be set for disturbance emission
+    into public power supply systems (including the planning levels defined in 3.1.5);
+    b) the immunity limits to be set by product committees and others for the equipment
+    exposed to the conducted disturbances present in public power supply systems.
+    The disturbance phenomena considered are: voltage fluctuations and flicker, harmonics
+    up to and including order 50, inter-harmonics up to the 50th harmonic, voltage
+    distortions at higher frequencies (above 50th harmonic), voltage dips and short
+    supply interruptions, voltage unbalance, transient overvoltages, power frequency
+    variation, d.c. components, mains signalling. The medium-voltage systems covered
+    by this standard are public distribution systems supplying either: a) private
+    installations in which equipment is connected directly or through transformers,
+    or b) substations feeding public low-voltage distribution systems.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-2:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47660&cs=1843AB64D04222DA00B4EBD93905D4772
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-4:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56172&cs=170ADAE7C5A90231CF71633ACABDC23AC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-7:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51499&cs=174ED97E1DBA6301082E5E63D55692173
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '2:12'

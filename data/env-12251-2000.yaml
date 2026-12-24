@@ -1,0 +1,122 @@
+---
+id: ENV122512000
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Secure user identification for health care
+  type: title-main
+- language: en
+  script: Latn
+  content: Management and security of authentication by passwords
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Secure user identification for health care - Management
+    and security of authentication by passwords
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12570,6232&cs=13D8F566AEC267391A19272A9649327D6
+docidentifier:
+- content: ENV 12251:2000
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2000-01-07'
+- type: issued
+  at: '2000-08-23'
+- type: announced
+  at: '2000-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Prestandard is designed to improve the authentication of
+    individual users of health care IT system, by strengthening the automatic software
+    procedures associated with the management of user identifiers and passwords, without
+    resorting to additional hardware facilities. This European Prestandard applies
+    to all information systems (hereafter called systems) within the health care\r\nenvironment
+    that handle or store sensitive person identifiable health information, using passwords
+    as the only means of authenticating the entered user identifier, i.e., verifying
+    the claimed identity of a user. Systems that fall within the scope of this European
+    Prestandard include for example electronic patient record systems, patient administrative
+    systems and laboratory systems, containing personal health information. This European
+    Prestandard does not apply to systems outside the health care environment. Neither
+    does it apply to systems within the health care environment that use other means
+    of identification and authentication, such as smart cards, biometric methods or
+    other technical facilities."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12251:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:23359&cs=1235DFACBE34F4B29F4F4F46286F1B77A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12570&cs=1BAD1993D4EF54819FC6B5226A7181CDD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12251'

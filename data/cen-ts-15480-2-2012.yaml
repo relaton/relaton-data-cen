@@ -1,0 +1,220 @@
+---
+id: CENTS1548022012
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification card systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: European Citizen Card
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Logical data structures and security services'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Identification card systems - European Citizen Card - Part 2: Logical
+    data structures and security services'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:35139,6205&cs=142D5CECA5E8761229037A740EAA5C06C
+docidentifier:
+- content: CEN/TS 15480-2:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-01-09'
+- type: issued
+  at: '2012-06-13'
+- type: announced
+  at: '2012-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification specifies the logical characteristics and
+    security features at the card/system interface for the European Citizen Card.\r\nThe
+    European Citizen Card is a smart card with Identification, Authentication and
+    electronic Signature (IAS) services. Therefore:\r\n-\tthe supported services are
+    specified;\r\n-\tthe supported data structures as well as the access to these
+    structures are specified;\r\n-\tthe command set is defined.\r\nThis Technical
+    Specification aims to ensure the interoperability at card/system interface in
+    the usage phase.\r\nIn order to reach the interoperability objective, IAS services
+    are compliant with EN 14890 Part 1 and Part 2. As the EN documents offer options,
+    this specification fully defines a complete profile. \r\nThis Technical Specification
+    also considers ICAO Doc 9303.\r\nThis Technical Specification does not mandate
+    the use of a particular technology, and is intended to allow both native and Java
+    card technologies.\r\nThis specification encompasses mandatory and optional features.
+    Optional features make up a toolbox of modular options from which issuers can
+    pick up the necessary protocols to fulfil the requirements for use. Mandatory
+    features shall be implemented for a smart card to be compliant with this Technical
+    Specification. Mandatory features required for compliancy to ECC specification
+    are given in Annex C, the optional features are given in Annex D. Two IAS-enabled
+    smart cards issued by two different issuers, and compliant with this Technical
+    Specification but implementing different application profiles out of this Technical
+    Specification, can interoperate with a terminal provided that such a terminal
+    supports both application profiles. Therefore, interoperability requires a specific
+    agreement between issuers/governments in order to determine which cross-border
+    services are to be shared, and consequently, which protocols are to be supported
+    by the terminals in each country.\r\nAll the APDU commands described in this Technical
+    Specification are in accordance with ISO/IEC 7816 Part 4 or Part 8. They are fully
+    described here in order to provide the settings adopted by this specification
+    and to prevent any ambiguity in case of several possible interpretations of the
+    standards.\r\nFor physical, electrical and transport protocol characteristics,
+    refer to CEN/TS 15480-1.\r\n\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15480-2:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:25082&cs=115C50575BE3F3B43EB78C9AE9FDD16D7
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN/TS 15480-2 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41801&cs=1F2D816250E7F08AD0000E58A748CA661
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ANSI X 9.63
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ANSI-SPACE-X-SPACE-9.63,35139&cs=1A6B6FA3DFFA0BBF5F83092CD77B565B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: BASI/TR 03110
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:BASI%2FTR-SPACE-03110,35139&cs=19FFCD7A6D17D0FC92E15A4100F872E69
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: BASI/TR 03111
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:BASI%2FTR-SPACE-03111,35139&cs=1F819F6398EF199701C5E2E2B148913E1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 14443-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-14443-4,35139&cs=1B02B89427AE82D694DBF8300F9DA3B44
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19794-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19794-2,35139&cs=1C1E6749DAFCD4E1D63C9E128B0644C5F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7816-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7816-11,35139&cs=12A158356107006CD41354178CB20F58C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7816-15
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7816-15,35139&cs=1FA5B6C7E289C9FF5AB8982A724383197
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7816-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7816-3,35139&cs=1A9DF9BD86E38B46BF63AC987AC2204C0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9796-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9796-2,35139&cs=1717E27AF637E03FF33CEEA77FBD2347B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:35139&cs=15504091ED31AA181AECDF5CAF19E5F04
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15480'
+    partnumber: '2'

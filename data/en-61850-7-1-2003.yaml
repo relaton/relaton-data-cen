@@ -1,0 +1,110 @@
+---
+id: EN61850712003
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems in substations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-1: Basic communication structure for substation and feeder equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: Principles and models
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems in substations - Part 7-1: Basic communication
+    structure for substation and feeder equipment - Principles and models'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:53404,1258723&cs=128B299CCE241E4C96093AC14DD17DC4B
+docidentifier:
+- content: EN 61850-7-1:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2003-09-01'
+- type: issued
+  at: '2003-09-25'
+- type: announced
+  at: '2003-12-01'
+- type: published
+  at: '2004-06-01'
+- type: obsoleted
+  at: '2006-09-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Provides an overview of the architecture for communication and interactions
+    between substation devices such as protection devices, breakers, transformers,
+    substation hosts, etc. Uses simple examples of functions to describe the concepts
+    and methods applied in the EN 61850 series. Also describes the relationships between
+    other parts of the EN 61850 series and defines how inter-operability is reached.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-1:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50244&cs=1AA1E2F797385A60F170CDAD6DC5C9845
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61850'
+    partnumber: '7:1'

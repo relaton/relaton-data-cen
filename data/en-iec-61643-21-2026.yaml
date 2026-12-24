@@ -1,0 +1,145 @@
+---
+id: ENIEC61643212026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low voltage surge protective devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 21: Surge protective devices connected to telecommunications and
+    signalling networks -- Requirements and test methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low voltage surge protective devices - Part 21: Surge protective devices
+    connected to telecommunications and signalling networks -- Requirements and test
+    methods'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74730,1258617&cs=1CA61B123BF511DDEA731C06D098A7D37
+docidentifier:
+- content: EN IEC 61643-21:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-11-21'
+- type: issued
+  at: '2026-01-09'
+- type: announced
+  at: '2026-07-31'
+- type: published
+  at: '2027-01-31'
+- type: obsoleted
+  at: '2029-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Low voltage surge protective devices
+      identifier:
+      - type: number
+        content: 37A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61643-21:2025 is applicable to devices for surge protection against indirect and direct effects of lightning or other transient overvoltages.
+
+    These devices are intended to be connected to telecommunications and signalling networks, and equipment rated up to 1 000 V RMS and 1 500 V DC.
+
+    These telecommunications and signalling networks can also provide power on the same line, e.g. Power over Ethernet (PoE).
+
+    Performance and safety requirements, tests and ratings are specified in this document. These devices contain at least one voltage-limiting component (clamping or switching) and are intended to limit surge voltages and divert surge currents.
+
+    This second edition cancels and replaces the first edition published in 2000, Amendment1:2008 and Amendment 2:2012. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) New structure of IEC 61643-21 based on IEC 61643-01:2024;
+
+    b) Several safety requirements based on IEC 61643-01:2024 have been added.
+
+    This International Standard is to be used in conjunction with IEC 61643-01:2024.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61643-21:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47416&cs=12D044531412A4AC501613B25BF9DC750
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61643-21:2001/A1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42274&cs=15B42B15CFAB21C6C1A86AED7740EBC00
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61643-21:2001/A2:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44037&cs=13D2A57C8093B5FAA9017ACA7B6829F9F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61643-01:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:70095&cs=14A800ABF939FC9F89C34CD2DD24E5503
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.240.10
+    text: Substations. Surge arresters
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61643'
+    partnumber: '21'

@@ -1,0 +1,112 @@
+---
+id: EN505852014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communications protocol to transport satellite delivered signals over IP
+    networks
+  type: title-main
+- language: en
+  script: Latn
+  content: Communications protocol to transport satellite delivered signals over IP
+    networks
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:56536,1258287&cs=1D2F5B2AA835C9A690976852B88D61B14
+docidentifier:
+- content: EN 50585:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-03-24'
+- type: issued
+  at: '2014-05-23'
+- type: announced
+  at: '2014-09-24'
+- type: published
+  at: '2015-03-24'
+- type: obsoleted
+  at: '2017-03-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cable networks for television signals, sound signals and interactive
+          services
+      identifier:
+      - type: number
+        content: '209'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard describes the SAT>IP communication protocol. It
+    enables a SAT>IP server to forward satellite delivered signals to SAT>IP clients
+    over IP networks. The typical use case would be the transport of television programs
+    that were received from the satellite by the SAT>IP server to the SAT>IP client
+    via the IP network. SAT>IP specifies a control protocol as well as the media transport
+    (Figure 1).\r\nSAT>IP is not a device specification. \r\nThe SAT>IP protocol distinguishes
+    between SAT>IP clients and SAT>IP servers. \r\nSAT>IP Clients\r\nSAT>IP clients
+    may reside in set-top boxes equipped with an IP interface or may be implemented
+    as software applications running on programmable hardware such as Tablets, PCs,
+    Smartphones, Connected Televisions.\r\nSAT>IP Servers\r\nSAT>IP servers may take
+    various forms ranging from large MDU headends servicing whole buildings or communities
+    to in-home IP multiswitches to simple IP adapters for a set-top box to, ultimately,
+    IP LNBs.\r\nActual devices may be clients or servers or both depending on their
+    feature set."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:56536&cs=1CB90724E42835C96D55667913CA867D8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.170'
+    text: Television and radio broadcasting
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50585'

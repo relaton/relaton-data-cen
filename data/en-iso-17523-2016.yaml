@@ -1,0 +1,106 @@
+---
+id: ENISO175232016
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for electronic prescriptions (ISO 17523:2016)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Requirements for electronic prescriptions (ISO 17523:2016)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:58709,6232&cs=13888EC7AEF633C9E67C0D8107DF6B6B3
+docidentifier:
+- content: EN ISO 17523:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-04-15'
+- type: issued
+  at: '2016-06-29'
+- type: announced
+  at: '2016-09-30'
+- type: published
+  at: '2016-12-31'
+- type: obsoleted
+  at: '2016-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 17523:2016 specifies the requirements that apply to electronic prescriptions. It describes generic principles that are considered important for all electronic prescriptions.
+    ISO 17523:2016 is constrained to the content of the electronic prescription itself, the digital document which is issued by a prescribing healthcare professional and received by a dispensing healthcare professional. The prescribed medicinal product is to be dispensed through an authorized healthcare professional with the aim of being administered to a human patient. Other messages, roles and scenarios (e.g. validation of a prescription, administration, medication charts, EHR of the patient, reimbursement of care and dispensed products) are out of scope of this International Standard, because they are more or less country or region specific, due to differences in culture and in legislation of healthcare. However, requirements and content of electronic prescriptions within the context of jurisdictions have a relationship with these scenarios. The way in which electronic prescriptions are made available or exchanged also fall outside the scope of this International Standard.
+    ISO 17523:2016 is applicable to electronic prescriptions of medicinal products. Although other kinds of products (e.g. medical devices, wound care products) can be ordered by means of an electronic prescription, the requirements in this International Standard are aimed at medicinal products that have a market authorization and at pharmaceutical preparations which are compounded in a pharmacy. An electronic prescription is an information object that authorizes a healthcare professional to legally dispense a medicinal product.
+    ISO 17523:2016 specifies a list of data elements that can be considered as essential for electronic prescriptions, depending on jurisdiction or clinical setting (primary healthcare, hospital, etc.).
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17523:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:77389&cs=18AF2608AF57084C3B12E873EE5E9467D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17523'

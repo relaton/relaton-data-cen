@@ -1,0 +1,190 @@
+---
+id: EN627342015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wireless communication network and communication profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: ISA 100.11a
+  type: title-part
+- language: en
+  script: Latn
+  content: Industrial networks - Wireless communication network and communication
+    profiles - ISA 100.11a
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:43746,1257871&cs=19F9B28A534991F66CE33B1D8AE44CB91
+docidentifier:
+- content: EN 62734:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-12-02'
+- type: issued
+  at: '2015-01-23'
+- type: announced
+  at: '2015-03-02'
+- type: published
+  at: '2015-09-02'
+- type: obsoleted
+  at: '2017-12-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62734:2014 provides specifications in accordance with the OSI Basic
+    Reference Model, ISO/IEC 7498-1, (e.g., PhL, DL, etc.). It is intended to provide
+    reliable and secure wireless operation for non-critical monitoring, alerting,
+    supervisory control, open loop control, and closed loop control applications.
+    It defines a protocol suite, including system management, gateway considerations,
+    and security specifications, for low-data-rate wireless connectivity with fixed,
+    portable, and slowly-moving devices, often operating under severe energy and power
+    constraints. The application focus is the performance needs of process automation
+    monitoring and control where end-to-end communication latencies on the order of
+    at least 100 ms can be tolerated.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2464
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2464,43746&cs=1FEA8DD72E053F17627ABF3AA41B14174
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2529
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2529,43746&cs=1FF6D2FADBC8653783DE1207215BA06FE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 3168
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-3168,43746&cs=1D8CC97C865DF4E2591602BC4A90E0BB4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4213
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4213,43746&cs=1EB9C7AC5FC4CB66AA6E06B2FD65F2DE3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4944
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4944,43746&cs=109762BBB7915E973C298CB88D2F36260
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6298
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6298,43746&cs=1997654E55BF82A33F4A95B9F26BC3911
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10731,43746&cs=10A41911CB49235BBC93BDDFAEB77617D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 18033-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-18033-3,43746&cs=165FF895DC99CD16E71196F60D5EB197B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19772
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19772,43746&cs=12A046E80356F15E5AC74CEAF1229E27C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-646,43746&cs=1BB11D3C271F38791A855DB2CC07DA639
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: '33.040'
+    text: Telecommunication systems
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62734'

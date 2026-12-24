@@ -1,0 +1,397 @@
+---
+id: ENIEC62052112021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements, tests and test conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: Metering equipment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment - General requirements, tests and test
+    conditions - Part 11: Metering equipment'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63672,1257151&cs=1FE2821FB3ECE8DD2A438EC1873E964E9
+docidentifier:
+- content: EN IEC 62052-11:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-08-03'
+- type: issued
+  at: '2021-04-02'
+- type: announced
+  at: '2021-07-02'
+- type: published
+  at: '2021-10-02'
+- type: obsoleted
+  at: '2024-04-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62052-11:2020 (E) specifies requirements and associated tests, with their appropriate conditions for type testing of AC and DC electricity meters. This document details functional, mechanical, electrical and marking requirements, test methods, and test conditions, including immunity to external influences covering electromagnetic and climatic environments.
+
+    This document applies to electricity metering equipment designed to:
+
+    • measure and control electrical energy on electrical networks (mains) with voltage up to 1 000 V AC, or 1 500 V DC;
+
+    • have all functional elements, including add-on modules, enclosed in, or forming a single meter case with exception of indicating displays;
+
+    • operate with integrated displays (electromechanical or static meters);
+
+    • operate with detached indicating displays, or without an indicating display (static meters only);
+
+    • be installed in a specified matching sockets or racks;
+
+    • optionally, provide additional functions other than those for measurement of electrical energy.
+
+    Meters designed for operation with Low Power Instrument Transformers (LPITs as defined in the IEC 61869 series) may be tested for compliance with this document and the relevant IEC 62053 series documents only if such meters and their LPITs are tested together as directly connected meters.
+
+    This document is also applicable to auxiliary input and output circuits, operation indicators, and test outputs of equipment for electrical energy measurement.
+
+    This document also covers the common aspects of accuracy testing such as reference conditions, repeatability and measurement of uncertainty.
+
+    This document does not apply to:
+
+    • meters for which the voltage line-to-neutral derived from nominal voltages exceeds 1 000 V AC, or 1 500 V DC;
+
+    • meters intended for connection with low power instrument transformers (LPITs as defined in the IEC 61869 series of standards) when tested without such transformers;
+
+    • metering systems comprising multiple devices (except of LPITs) physically remote from one another;
+
+    • portable meters;
+
+    • meters used in rolling stock, vehicles, ships and airplanes;
+
+    • laboratory and meter test equipment;
+
+    • reference standard meters;
+
+    • data interfaces to the register of the meter;
+
+    • matching sockets or racks used for installation of electricity metering equipment;
+
+    • any additional functions provided in electrical energy meters.
+
+    This document does not cover measures for the detection and prevention of fraudulent attempts to compromise a meter’s performance (tampering).
+
+    This second edition cancels and replaces the first edition published in 2003, and its amendment 1:2016. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) Removed all meter safety requirements; the meter safety requirements are covered in IEC 62052-31:2015;
+
+    b) Included requirements for meter power consumption and voltage requirements from IEC 62053-61; IEC 62053-61 is withdrawn;
+
+    c) Included requirements for meter symbols from IEC 62053-52; IEC 62053-52 is withdrawn;
+
+    d) Included requirements for meter pulse output devices from IEC 62053-31; IEC 62053-31 is withdrawn;
+
+    e) Added new requirements and tests including: meters with detached indicating displays, and meters without indicating displays, meter sealing provisions; measurement uncertainty and repeatability; time-keeping accuracy; type tes
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62052-11:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57393&cs=112CBC3DFBD286F0A1CF21A423C443B82
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62052-11:2003/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60510&cs=102A4F82A968897A089554DBC869634D4
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62052-11:2003/A1:2017/AC:2018-04
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66947&cs=10DDB8CC4615FCF5AA9C5A426761FED27
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62052-11:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:79647&cs=1A9EAF0ECD59B63A3346F739E44402105
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55032:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59765&cs=10D260272794FE08EBF1A0692E56F50DA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60038:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55078&cs=1D4E1DA58E7F4B5AC3240EE81165AB16E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-1:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57980&cs=111E15C52D1966D1AF608FDA455B1E727
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-27:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51868&cs=1FABC4B5E60988A78A831F1A06D4744B7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-2:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42921&cs=11931A49D4B156FA02C4E49C451DF9B33
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-30:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43462&cs=175A2EF04945395801CAB0132BBB6042B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-6:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50440&cs=1FB92ED8C401EB877AF44B3C3CD901E51
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60404-5:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44785&cs=1421C72BAFB5E32F308D3B99BC4A63040
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60721-1:1995
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44907&cs=1FFECB69D6C838C684526CC6371C399DA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-12:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63419&cs=17DA5B98D4ECB0BC01061A4007A75DE6B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-19:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55810&cs=1795C181A072880D8882CA945BB423936
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-29:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55651&cs=1895FB1041BCC0E81CFC16740724980FB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50407&cs=1275DDE691939ED35394461DBF3D6BBB3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-4:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56570&cs=105D3F8A4486BA99BBEA2FF9005A950F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-5,63672&cs=1EDDD079E3B0436A5BB199386DED9626D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-8:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48510&cs=150A43F858FA2C7DF19E09263613FA550
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61869-3:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54283&cs=12BC8AF4AE2AE25604CFA0E35A165B047
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62052-31:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56362&cs=15E621204685410D9BE45F3EA69EFCAE1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62054-21:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:49799&cs=1149C6DE35A25C874C9E4CEF7C7DC163D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-6-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62352&cs=163E33B9C0DB723C8E68638C3BAA49686
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62059-32-1:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:52406&cs=1A7C3254B3C0D043830EAFA34E44006BA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60068-2-5:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63531&cs=14FBCF035A1C56E8BD22E0D1914B1A7FC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-11:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67797&cs=1C95D0E7AE9050CC5780A88B4008EFE16
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-18:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:65047&cs=16F6A796DA762654650874D9C5EFF495A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62057-1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72133&cs=1694731F8EB724AE1EEB9D2A7FA7D96BD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 452.1 S1:1984
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55220&cs=11440728F2004DA95DFD39A1D85F4D2D0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62052'
+    partnumber: '11'

@@ -1,0 +1,120 @@
+---
+id: ENISO2200722022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of thermal conductivity and thermal diffusivity
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Transient plane heat source (hot disc) method (ISO 22007-2:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Plastics - Determination of thermal conductivity and thermal diffusivity
+    - Part 2: Transient plane heat source (hot disc) method (ISO 22007-2:2022)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72723,6230&cs=155312076A83E5C438C04784389F49E81
+docidentifier:
+- content: EN ISO 22007-2:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-06-07'
+- type: issued
+  at: '2022-06-29'
+- type: announced
+  at: '2022-09-30'
+- type: published
+  at: '2022-12-31'
+- type: obsoleted
+  at: '2022-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Plastics
+      identifier:
+      - type: number
+        content: '249'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies a method for the determination of the thermal conductivity and thermal diffusivity, and hence the specific heat capacity per unit volume of plastics. The experimental arrangement can be designed to match different specimen sizes. Measurements can be made in gaseous and vacuum environments at a range of temperatures and pressures.
+    This method gives guidelines for testing homogeneous and isotropic materials, as well as anisotropic materials with a uniaxial structure. The homogeneity of the material extends throughout the specimen and no thermal barriers (except those next to the probe) are present within a range defined by the probing depth(s) (see 3.1).
+    The method is suitable for materials having values of thermal conductivity, λ, in the approximate range 0,010 W∙m−1∙K−1 < λ < 500 W∙m−1∙K−1, values of thermal diffusivity, α, in the range 5 × 10−8 m2∙s−1 < α < 10−4 m2∙s−1, and for temperatures, T, in the approximate range 50 K < T < 1 000 K.
+    NOTE 1   The specific heat capacity per unit volume, C, C = ρ ∙ cp, where ρ is the density and cp is the specific heat per unit mass and at constant pressure, can be obtained by dividing the thermal conductivity, λ, by the thermal diffusivity, α, i.e. C = λ/α, and is in the approximate range 0,005 MJ∙m−3∙K−1 < C < 5 MJ∙m−3∙K−1. It is also referred to as the volumetric heat capacity.
+    NOTE 2   If the intention is to determine the thermal resistance or the apparent thermal conductivity in the through-thickness direction of an inhomogeneous product (for instance a fabricated panel) or an inhomogeneous slab of a material, reference is made to ISO 8301, ISO 8302 and ISO 472.
+    The thermal-transport properties of liquids can also be determined, provided care is taken to minimize thermal convection.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22007-2:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:37965&cs=1A6213A2BEFB05D6CC0E4109CBC890AC9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 22007-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-22007-1,72723&cs=14B755A197077CA70CEADEFFB7D2451C9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 83.080.01
+    text: Plastics in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '22007'
+    partnumber: '2'

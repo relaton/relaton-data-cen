@@ -1,0 +1,114 @@
+---
+id: CENTS176232021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BIM Properties for lighting
+  type: title-intro
+- language: en
+  script: Latn
+  content: Luminaires and sensing devices
+  type: title-main
+- language: en
+  script: Latn
+  content: BIM Properties for lighting - Luminaires and sensing devices
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67825,6150&cs=15E2E233FEC1679393623C55A0D8B2070
+docidentifier:
+- content: CEN/TS 17623:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-03-12'
+- type: issued
+  at: '2021-05-12'
+- type: announced
+  at: '2021-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Light and lighting
+      identifier:
+      - type: number
+        content: '169'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document identifies and clarifies lighting properties for digital
+    building design and maintenance.\r\nThis document provides all the needed properties
+    to design and to describe luminaires and sensing devices. These properties are
+    intended to be used as mapping properties for property providers and requesters.
+    The mapping of the identifiers enables the exchange of luminaire and sensing device
+    data within different databases.\r\nThe unambiguous mapping and description of
+    properties improve the data quality, reduce misinterpretations and the processing
+    time in digital environments. Therefore, the properties listed in this document
+    establish the essential description of luminaires and sensing devices in BIM systems
+    and databases.\r\nThe listed properties in this document are used to structure
+    the product data sheet which is complemented with real product information."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 7127:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:79629&cs=1E6CE96B6613EC8D16819ABFA501D8EE7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:67825&cs=161DFA054B6D27407ECCDD9833C985B05
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17623'

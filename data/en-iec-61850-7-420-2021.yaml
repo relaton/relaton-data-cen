@@ -1,0 +1,201 @@
+---
+id: ENIEC6185074202021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-420: Basic communication structure'
+  type: title-main
+- language: en
+  script: Latn
+  content: Distributed energy resources and distribution automation logical nodes
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems for power utility automation - Part
+    7-420: Basic communication structure - Distributed energy resources and distribution
+    automation logical nodes'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67307,1258723&cs=1950FA55DA51BB9449D75904F47D83DB1
+docidentifier:
+- content: EN IEC 61850-7-420:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-11-17'
+- type: issued
+  at: '2021-11-19'
+- type: announced
+  at: '2022-02-17'
+- type: published
+  at: '2022-08-17'
+- type: obsoleted
+  at: '2024-11-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 61850 defines the IEC 61850 information models to be
+    used in the exchange of information with distributed energy resources (DER) and
+    Distribution Automation (DA) systems. DERs include distribution-connected generation
+    systems, energy storage systems, and controllable loads, as well as facility DER
+    management systems, including aggregated DER, such as plant control systems, facility
+    DER energy management systems (EMS), building EMS, campus EMS, community EMS,
+    microgrid EMS, etc. DA equipment includes equipment used to manage distribution
+    circuits, including automated switches, fault indicators, capacitor banks, voltage
+    regulators, and other power management devices.\r\nThe IEC 61850 DER information
+    model standard utilizes existing IEC 61850-7-4 logical nodes where possible, while
+    defining DER and DA specific logical nodes to provide the necessary data objects
+    for DER and DA functions, including for the DER interconnection grid codes specified
+    by various countries and regions.\r\nAlthough this document explicitly addresses
+    distribution-connected resources, most of the resource capabilities, operational
+    functions, and architectures are also applicable to transmission-connected resources.\r\n[...]"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-420:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42857&cs=10982F505D8528A70DBC0E50428EC72B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 528
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-528,67307&cs=1BA6DAA841BCB63B5AA58CF3FBF816AB1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57530&cs=1A419BE1E61F9D39E35FED45A271F5AE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-3:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44825&cs=197449B546337B41FEA89489BB4EED5A9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-4:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43175&cs=1A6E698D63D06D56E2132BCEA18747E41
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-4:2010/A1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61705&cs=10145ADAD34D0C038E2A63F76DC008923
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61557-12:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62607&cs=10C1F2B495C5BA7D06D8960B0D7B019B0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61850-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61850-2,67307&cs=160CE31FF57D791706397D0A9148E0940
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62782
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62782,67307&cs=1C2E20603519E1F2A28214826C9E8B206
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE 1541
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-1541,67307&cs=152508FDAA836AF068CEE5665224A0D0C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4217,67307&cs=1FD9106D0D1C74EDE682C2677DC503DA1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61850'
+    partnumber: '7'

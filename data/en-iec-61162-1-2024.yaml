@@ -1,0 +1,128 @@
+---
+id: ENIEC6116212024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital interfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Single talker and multiple listeners'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems - Digital
+    interfaces - Part 1: Single talker and multiple listeners'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77489,1258049&cs=1BC07AD4F558BA0B8FB5CA7E71FB0C69D
+docidentifier:
+- content: EN IEC 61162-1:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-05-09'
+- type: issued
+  at: '2024-05-17'
+- type: announced
+  at: '2024-08-09'
+- type: published
+  at: '2025-02-09'
+- type: obsoleted
+  at: '2027-05-09'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Maritime navigation and radiocommunication equipment and systems
+      identifier:
+      - type: number
+        content: '80'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61162-1:2024 contains the requirements for data communication between
+    maritime electronic instruments, navigation and radiocommunication equipment when
+    interconnected via an appropriate system. This document is intended to support
+    one-way serial data transmission from a single talker to one or more listeners.
+    These data are in printable ASCII form and can include information such as position,
+    speed, depth, frequency allocation, etc. Typical messages can be from about 11
+    to a maximum of 79 characters in length and generally require transmission no
+    more rapidly than one message per second. The electrical definitions in this document
+    are not intended to accommodate high-bandwidth applications such as radar or video
+    imagery, or intensive database or file transfer applications. Since there is no
+    provision for guaranteed delivery of messages and only limited error checking
+    capability, it is important this document is used with caution in all safety applications.
+    For applications where a faster transmission rate is necessary, IEC 61162-2 applies.
+    For applications to shore based equipment of the automatic identification system
+    (AIS) the IEC 62320 series applies.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61162-1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60755&cs=1BBA8BCF80D0F0A5DC3E9D07FF5046C95
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60945
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60945,77489&cs=172B4CF94A599000C8160447B3B6E25E8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61162'
+    partnumber: '1'

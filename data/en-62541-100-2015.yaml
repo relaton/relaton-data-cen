@@ -1,0 +1,166 @@
+---
+id: EN625411002015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 100: Device Interface'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 100: Device Interface'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:56627,1257871&cs=11CC1E333790D7838F3A9F10A187EA69D
+docidentifier:
+- content: EN 62541-100:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-04-29'
+- type: issued
+  at: '2015-05-15'
+- type: announced
+  at: '2015-07-29'
+- type: published
+  at: '2016-01-29'
+- type: obsoleted
+  at: '2018-04-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62541-100:2015 is an extension of the overall OPC Unified Architecture standard series and defines the information model associated with Devices. This part of IEC 62541 describes three models which build upon each other:
+
+    - the (base) Device Model intended to provide a unified view of devices;
+
+    - the Device Communication Model which adds Network and Connection information elements so that communication topologies can be created;
+
+    - the Device Integration Host Model finally which adds additional elements and rules required for host systems to manage integration for a complete system. It allows reflecting the topology of the automation system with the devices as well as the connecting communication networks.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-100:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:77442&cs=14FDA28E6C20F661586DFF572FCF0D7C5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 62541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTR-SPACE-62541-1,56627&cs=176610490518C0C63F4EE413AC295387D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62541-3,56627&cs=1907520EA78C8C38E4E1D2B08B32528C1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62541-4,56627&cs=1EB8E3DB3FA06667C2AFB0B3E0F9B09E6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62541-5,56627&cs=19DC482195A1098C16C7D4B6F08F41A1B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62541-6,56627&cs=1B24FBF850D1754B50DE96DE138D929E2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62541-7,56627&cs=182E856D41231F713FEC5DD7D9E009C4D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62541-8,56627&cs=16055D07C732ED20D6F2DBCB23ED5BCB2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '100'

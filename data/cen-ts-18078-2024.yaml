@@ -1,0 +1,116 @@
+---
+id: CENTS180782024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of interferences on tolling and tachograph devices from radio
+    local area network devices operating in the 5,8 GHz frequency range
+  type: title-main
+- language: en
+  script: Latn
+  content: Test suite structure and test purposes
+  type: title-part
+- language: en
+  script: Latn
+  content: Electronic fee collection - Measurement of interferences on tolling and
+    tachograph devices from radio local area network devices operating in the 5,8
+    GHz frequency range - Test suite structure and test purposes
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78218,6259&cs=1F2876F21BB6ED102613ECFB93A6D36D5
+docidentifier:
+- content: CEN/TS 18078:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-08-12'
+- type: issued
+  at: '2024-10-02'
+- type: announced
+  at: '2025-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the set-up of a testing system and the test suite
+    structure and test purposes, i.e. tests to be used to assess the level of interference
+    from RLAN devices operating in the 5,8 GHz range on tolling and tachograph devices
+    operating in the same frequency range.\r\nTo obtain generalized results that can
+    subsequently be used to design appropriate mitigation techniques, the test environment
+    and the test cases are designed to:\r\n1.\tacquire a large number of transactions
+    on devices of different makes and characteristics;\r\n2.\tensure anonymity of
+    results.\r\nThe test results ensure calculation of averages as well as standard
+    deviations.\r\nThe tests specified in this document are for the sole purpose of
+    investigating RLAN interference over DSRC communications. Other factors that can
+    impact the performance of DSRC and also the level of interference in a test scenario
+    are not subject to test specifications and out of the scope of this document."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:78218&cs=16A8BFEC6F1166E6468B48B7EC9E92EBF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.070.30
+    text: Digital Enhanced Cordless Telecommunications (DECT)
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18078'

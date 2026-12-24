@@ -1,0 +1,116 @@
+---
+id: ENISO92411292010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ergonomics of human-system interaction
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 129: Guidance on software individualization (ISO 9241-129:2010)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Ergonomics of human-system interaction - Part 129: Guidance on software
+    individualization (ISO 9241-129:2010)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:32527,6104&cs=1E79C2BEDF05D6EC09CAE1D995F18B690
+docidentifier:
+- content: EN ISO 9241-129:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-11-14'
+- type: issued
+  at: '2010-11-15'
+- type: announced
+  at: '2011-02-28'
+- type: published
+  at: '2011-05-31'
+- type: obsoleted
+  at: '2011-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Ergonomics
+      identifier:
+      - type: number
+        content: '122'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 9241-129:2010 provides ergonomics guidance on individualization within interactive systems, including recommendations on where individualization might be appropriate or inappropriate and how to apply individualization.
+    It focuses on individualization of the software user interface to support the needs of users as individuals or as members of a defined group. It does not recommend specific implementations of individualization mechanisms. It provides guidance on how the various aspects of individualization are made usable and accessible, but does not specify which individualizations are to be included within a system. (Individualizations depend on the specific context of use for which an interactive system is to be designed and/or used, and need to be developed for that specific context of use.)
+    ISO 9241-129:2010 is not intended to be used in isolation. It deals only with individualization within the context of designing a complete software system. It is intended to be used with ISO 9241-110 and any other parts in the ISO 9241 series applicable to the design of the intended system.
+    Some of its guidance can also be applied to hardware user interfaces and user interfaces that combine software and hardware.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 9241-171
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-9241-171,32527&cs=10CC92F7AB3148C1659865BFD1B439FBC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 24786
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-24786,32527&cs=1FBED30AEBB8D769F865272E41659BB3D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '9241'
+    partnumber: '129'

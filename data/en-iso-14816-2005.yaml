@@ -1,0 +1,291 @@
+---
+id: ENISO148162005
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic vehicle and equipment identification
+  type: title-main
+- language: en
+  script: Latn
+  content: Numbering and data structure (ISO 14816:2005)
+  type: title-part
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics - Automatic vehicle and equipment
+    identification - Numbering and data structure (ISO 14816:2005)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:23155,6259&cs=1EFA5973F14946FF53D619CF7ABB7608B
+docidentifier:
+- content: EN ISO 14816:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-10-28'
+- type: issued
+  at: '2005-11-01'
+- type: announced
+  at: '2006-02-28'
+- type: published
+  at: '2006-05-31'
+- type: obsoleted
+  at: '2006-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 14816:2005 establishes a common framework data structure for unambiguous
+    identification in RTTT/ITS systems. It excludes any physical aspects such as interfaces.
+    It is neither frequency- nor air interface protocol-specific.\nData elements that
+    form part of transmission or storage protocols such as headers, frame markers
+    and checksums are thus excluded. \nThe specifications for protecting against changes,
+    classifying and qualifying security aspects of the data structure elements are
+    not included within ISO 14816:2005.\nThe principles of data element structure
+    and description determined in ISO/IEC 8824, ISO/IEC 8825-1 and ISO/IEC 8825-2
+    have been adopted to provide an interoperable architecture within a standard framework
+    according to guidelines from ISO/TC 204 and CEN/TC 278.\nISO 14816:2005 defines
+    data structures based on the ISO/IEC 8824-1 ASN.1 UNIVERSAL CLASS types that may
+    be directly IMPORTED to other application standards that would need only subsets
+    of the full APPLICATION CLASS types. These UNIVERSAL CLASS and APPLICATION CLASS
+    types are uniquely defined as an ASN.1 module in Annex B. This module may be directly
+    linked into an application data definition.\nISO 14816:2005 defines default encoding
+    for simple AVI/AEI applications where no other relevant application standard exists.
+    This definition forms Clause 4."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV ISO 14816:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14011&cs=194ACA1AFFCD6EB40C7A34B4CBD8544E0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10374
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10374,23155&cs=1954653EC2E695B905CFC6A48A50A3FA2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14814
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14814,23155&cs=1C2C6EC50FA7810C71F4D1C83254AEE29
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3166-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3166-1,23155&cs=1C2BAADB05CB23115066A5170DA55D986
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3779
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3779,23155&cs=18ADF16A9CBA894869E135D631A0F5FED
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3780
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3780,23155&cs=14905BABDEF1D694DE7ED71F9FFD48D58
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6346
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-6346,23155&cs=11C4595AA7C9ED9733A37A951A8FF2DC9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10646-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10646-1,23155&cs=1B7CBEE3431E7719AD7D03EF6FF178353
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-1,23155&cs=188D2162CEDA8198201E7CECD49A02E12
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-1,23155&cs=1BBFD4BFBBAA14468875305050153BF82
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-2,23155&cs=16DA464ABC59B2F2CD1742391D5D0A35B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-1,23155&cs=1D565279C91A25A34070C137A72461114
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-10,23155&cs=1497BBA9791B3941DF28BEA64EA126F74
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-2,23155&cs=11133463B2A196D811169EEFB30E9F376
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-3,23155&cs=12CBFB1E36639150857D10578EA29F8C3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-4,23155&cs=1389F351FD142971E40536C743FABF8F0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-5,23155&cs=1EAE224B8399B703330BF3186E7B1044F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-6,23155&cs=1DE0CD5D057CA877008FC7A6A83919513
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-7,23155&cs=122F938093F57FEC950BA52AA18B5B3E2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-8,23155&cs=1C4F6CA979800EF2ED5CE77837A492C05
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-9,23155&cs=1B16CE0BC1D251BB0558D0EB2F8FF85DD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TR 14813-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTR-SPACE-14813-3,23155&cs=1F18C35636E27AD002AD5846305F1B3ED
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14816'

@@ -1,0 +1,109 @@
+---
+id: CENISOTR1640112018
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Evaluation of equipment for conformity to ISO/TS 17575-2
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Test suite structure and test purposes (ISO/TR 16401-1:2018)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic fee collection - Evaluation of equipment for conformity to
+    ISO/TS 17575-2 - Part 1: Test suite structure and test purposes (ISO/TR 16401-1:2018)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:61577,6259&cs=12409869AD1D6832302F32542FECAB5BB
+docidentifier:
+- content: CEN ISO/TR 16401-1:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-01-14'
+- type: issued
+  at: '2018-02-07'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO/TR 16401-1:2018 covers the test purposes for Front End Communications API covering functionalities related to instance handling, session handling, communication service primitives (i.e. sending/receiving of ADUs) and visible state transitions. It covers EFC communication services described in ISO 17575‑2:2016, Clause 5 and PICS proforma in ISO 17575‑2:2016, B.2. Claims related to Front End storage capacity are out of scope of this document.
+    ISO/TR 16401-1:2018 covers the test purposes for Front End Application related to session establishment on Back End request and related to session re-establishment when session requested by Back End failed. There are no other claims with respect to Front End Application described in ISO 17575‑2.
+    The underlying communication technology requirements for layer 1 to 4 specified in ISO 17575‑2:2016, Clause 6 are out of scope of this document.
+    Similarly, Back End Communications API is out of scope of this document. According to ISO 17575‑2 it is expected that these Front End Communications API will be "reflected" in the BE; however, BE Communications API is out of scope of ISO 17575‑2.
+    Test purposes have been organized into the test suite groups, designated for the Front End Communications API and Front End Application, respectively.
+    Aside from the test purposes, this document also provides proforma conformance test reports templates for both the Front End and Back End test purposes.
+    ISO 17575‑2 contains more information regarding the requirements against which the conformance is evaluated in this document.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 16401-1:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:33969&cs=172CAD86B1EAB32A542A1B2E4B81B0669
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16401'
+    partnumber: '1'

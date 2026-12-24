@@ -1,0 +1,250 @@
+---
+id: ENIEC6101022012024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control,
+    and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-201: Particular requirements for control equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety requirements for electrical equipment for measurement, control,
+    and laboratory use - Part 2-201: Particular requirements for control equipment'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71027,1257871&cs=10F5C6E230C13CA22E12703AF790219E6
+docidentifier:
+- content: EN IEC 61010-2-201:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-11-28'
+- type: issued
+  at: '2024-11-29'
+- type: announced
+  at: '2025-05-31'
+- type: published
+  at: '2025-11-30'
+- type: obsoleted
+  at: '2027-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This clause of Part 1 is applicable, except as follows.\r\n1.1.1 Equipment
+    included in scope\r\nReplacement:\r\nThis part of IEC 61010 specifies safety requirements
+    and related verification tests for control equipment and/or their associated peripherals.\r\nSome
+    equipment examples are:\r\n- programmable logic controller (PLC);\r\n- programmable
+    automation controller (PAC);\r\n- distributed control systems (DCS);\r\n- industrial
+    PC (computers) and panel PC;\r\n- programming and debugging tools (PADTs);\r\n-
+    displays and human-machine interfaces (HMI);\r\n- any product performing the function
+    of control equipment and/or their associated peripherals;\r\n- positioners; and\r\n-
+    control equipment which have as their intended use the command and control of
+    machines, automated manufacturing and industrial processes, e.g. discrete and
+    continuous control.\r\nComponents of the above named equipment and in the scope
+    of this standard are e.g.:\r\n- (auxiliary) stand-alone power supplies;\r\n- peripherals
+    such as digital and analogue I/O,\r\n- remote-I/O;\r\n- industrial network equipment,
+    embedded or standalone (e.g. switches, routers, wireless base station).\r\nControl
+    equipment and their associated peripherals are intended to be used in an industrial
+    environment and may be provided as OPEN or ENCLOSED EQUIPMENT.\r\nNOTE 1 Control
+    equipment intended also for use in other environments or for other purposes (example:
+    for use in building installations to control light or other electrical installations,
+    or for use on cars, trains or ships) can have additional conformity requirements
+    defined by the safety standard(s) for these applications. These requirements can
+    involve as example: insulation, spacings and power restrictions.\r\nNOTE 2 Computing
+    devices and similar equipment within the scope of IEC 60950 (planned to be replaced
+    by IEC 62368) and conforming to its requirements are considered to be suitable
+    for use with control equipment within the scope of this standard. However, some
+    of the requirements of IEC 60950 for resistance to moisture and liquids are less
+    stringent than those in IEC 61010-1:2010, 5.4.4 second paragraph.\r\nControl equipment
+    covered in this standard is typically intended 237 for use in OVERVOLTAGE CATEGORY
+    II (IEC 60664-1) in low-voltage installations, where the RATED equipment supply
+    voltage does not exceed AC. 1 000 V r.m.s. (50/60 Hz), or DC 1 000 V.\r\nWhere
+    control equipment is intended for installation to supply systems with overvoltage
+    category III or IV, additional requirements are identified in Annex K.\r\nThe
+    requirements of ISO/IEC Guide 51 and IEC Guide 104, as they relate to this part
+    of IEC 61010, are incorporated herein.\r\n1.1.2 Equipment excluded from scope\r\nReplacement:\r\nThis
+    standard does not deal with aspects of the overall automated system, e.g. a complete
+    assembly line. Control equipment (e.g. DCS and PLC), their application program
+    and their associated peripherals are considered as components (components in this
+    context are items which perform no useful function by themselves) of an overall
+    automated system.\r\nSince control equipment (e.g. DCS and PLC) are component
+    devices, safety considerations for the overall automated system including installation
+    and application are beyond the scope of this standard. Refer to IEC 60364 series
+    of standards or applicable national/local regulations for electrical installation
+    and guidelines.\r\n1.2.1 Aspects included in scope\r\nReplace first sentence:\r\nThe
+    purpose of the requirements of this standard is to ensure that all HAZARDs to
+    the OPERATOR, SERVICE PERSONNEL and the surrounding area are reduced to a tolerable
+    level.\r\nNOTE By using the terms \"OPERATOR\" and \"SERVICE PERSONNEL\" this
+    standard considers the perception of HAZARDS depending on training and skills.
+    Annex AA gives a general approach in this regard.\r\n1.2.2 Aspects excluded from
+    scope\r\nReplacement:\r\nThis standard does not cover:\r\na)[...]\r\nb)[...]\r\nc)[...]\r\nd)[...]\r\ne)[...]\r\n\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61010-2-201:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:61531&cs=1F4CC1D346A3DD3352568A2BBA2C4BD15
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61010-2-201
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:83435&cs=132FD076FCC5A257ECD85C8437DF5F3C5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60695-11-20
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60695-11-20,71027&cs=1EDCBE46B7214A417A213F0EE3744F4D0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60695-11-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60695-11-3,71027&cs=1FDFE1113EB524D7D0B1428E3121D2AC9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-5-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59587&cs=1609B3B4EF27931889C9C3187741FFE9B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61010-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53189&cs=1C2FF3899EF4CAE289D8F525834D5DF53
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61010-1:2010/A1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61729&cs=1075127CC8D03B8D90599574A6ACFFD2E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61810-1:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46004&cs=10CEF3505877CE071182D647CC44CA1BF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60384-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60384-14,71027&cs=1031AEF907174B60E10634C3F35D10BE1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60695-2-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60695-2-11,71027&cs=124D1DD5B2BB9F4F8B47433D5557EF604
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-4-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60947-4-1,71027&cs=18C34D925C4F00117CC9FAD892C0F581B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-4-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60947-4-2,71027&cs=1B78FBF8CEF112CA66636F65038D4EDC8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN IEC 61010-2-030
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FprEN-SPACE-IEC-SPACE-61010-2-030,71027&cs=11C42615FCC32B07093C51D5860FA5BF8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '17.020'
+    text: Metrology and measurement in general
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61010'
+    partnumber: '2'

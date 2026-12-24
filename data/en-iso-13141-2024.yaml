@@ -1,0 +1,145 @@
+---
+id: ENISO131412024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Localization augmentation communication for autonomous systems (ISO 13141:2024)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Localization augmentation communication for
+    autonomous systems (ISO 13141:2024)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73929,6259&cs=139D71DC4980E67B9AD6836D84E45FC11
+docidentifier:
+- content: EN ISO 13141:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-10-08'
+- type: issued
+  at: '2024-03-20'
+- type: announced
+  at: '2024-06-30'
+- type: published
+  at: '2024-09-30'
+- type: obsoleted
+  at: '2024-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document establishes requirements for short-range communication for the purposes of augmenting the localization in autonomous electronic fee collection (EFC) systems. Localization augmentation serves to inform on-board equipment (OBE) about geographical location and the identification of a charge object. This document specifies the provision of location and heading information and security means to protect against the manipulation of the OBE with false RSE.
+    The localization augmentation communication (LAC) takes place between an OBE in a vehicle and fixed RSE. This document is applicable to OBE in an autonomous mode of operation.
+    This document specifies attributes and functions for the purpose of localization augmentation, by making use of the dedicated short-range communications (DSRC) communication services provided by DSRC Layer 7, and makes these LAC attributes and functions available to the LAC applications at the RSE and the OBE. Attributes and functions are specified on the level of application data units (ADUs; see Figure 1).
+    As depicted in Figure 1, this document is applicable to:
+    —     the application interface definition between OBE and RSE;
+    —     the interface to the DSRC application layer, as specified in ISO 15628 and EN 12834;
+    —     the use of the DSRC stack.
+    The LAC is suitable for a range of short-range communication media. This document provides specific definitions regarding the CEN-DSRC stack as specified in EN 15509. Annexes C, D, E and H provide for the use of the Italian DSRC as specified in ETSI/ES 200 674-1, ISO CALM IR ARIB DSRC and WAVE DSRC.
+    This document contains a protocol implementation conformance statement (PICS) proforma in Annex B and transaction examples in Annex F. Annex G highlights how to use this document for the European Electronic Toll Service (EETS).
+    Test specifications are not within the scope of this document.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13141:2015/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61561&cs=1321E8C38A2B5F4CE0536D9978A5A76C5
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13141:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40889&cs=1DAAA7C7181AA2E328DB20BB80DE88360
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12834
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12834,73929&cs=1FDB805A3184C13584765C91FCF3EBA25
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15509:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:71840&cs=1FB15F8657EF2D12BCC0EF2AAB9F568E9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-2,73929&cs=1AF6594240AF6A2A87E02A57B0E846F8B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13141'

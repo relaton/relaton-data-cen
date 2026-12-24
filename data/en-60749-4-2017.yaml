@@ -1,0 +1,122 @@
+---
+id: EN6074942017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Damp heat, steady state, highly accelerated stress test (HAST)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 4:
+    Damp heat, steady state, highly accelerated stress test (HAST)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62355,3289823&cs=1913C69EEA6F682592AE7F0CC2EBF999F
+docidentifier:
+- content: EN 60749-4:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-04-07'
+- type: issued
+  at: '2017-06-16'
+- type: announced
+  at: '2017-07-07'
+- type: published
+  at: '2018-01-07'
+- type: obsoleted
+  at: '2020-04-07'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 60749-4:2017(E) provides a highly accelerated temperature and humidity stress test (HAST) for the purpose of evaluating the reliability of non-hermetic packaged semiconductor devices in humid environments. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) clarification of requirements for temperature, relative humidity and duration detailed in Table 1;
+
+    b) recommendations that current limiting resistor(s) be placed in the test set-up to prevent test board or DUT damage;
+
+    c) allowance of additional time-to-test delay or return-to-stress delay.
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-4:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55105&cs=13084643661E2AD52F6A581BDBC978B23
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-5,62355&cs=165F1FB5BEE80ECFA36D4FDA676556D47
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60749'
+    partnumber: '4'

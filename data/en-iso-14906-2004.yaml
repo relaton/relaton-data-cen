@@ -1,0 +1,131 @@
+---
+id: ENISO149062004
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-main
+- language: en
+  script: Latn
+  content: Application interface definition for dedicated short-range communication
+    (ISO 14906:2004)
+  type: title-part
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics - Electronic fee collection - Application
+    interface definition for dedicated short-range communication (ISO 14906:2004)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:20701,6259&cs=1D2F8B8DB6BD604AD8916DC6ED43EBCCC
+docidentifier:
+- content: EN ISO 14906:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-04-30'
+- type: issued
+  at: '2004-09-15'
+- type: announced
+  at: '2004-12-31'
+- type: published
+  at: '2005-03-31'
+- type: obsoleted
+  at: '2005-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 14906:2004 specifies the application interface in the context of Electronic
+    Fee Collection (EFC) systems using the Dedicated Short-Range communication (DSRC).
+    The EFC application interface is the EFC application process interface to the
+    DSRC Application Layer. \r\nISO 14906:2004 is applicable to the EFC attributes
+    (i.e. EFC application information); the addressing procedures of EFC attributes
+    and (hardware) components (e.g. ICC and MMI); EFC application functions, i.e.
+    further qualification of actions by definitions of the concerned services, assignment
+    of associated ActionType values and content and meaning of action parameters;
+    the EFC transaction model, which defines the common elements and steps of any
+    EFC transaction; the behaviour of the interface so as to ensure interoperability
+    on an EFC-DSRC application interface level.\r\nThis is an interface standard,
+    adhering to the open systems interconnection (OSI) philosophy (ISO/IEC 7498-1),
+    and it is, as such, not concerned with the implementation choices to be realised
+    at either side of the interface.\r\nISO 14906:2004 provides security-specific
+    functionality as place holders (data and functions) to enable the implementation
+    of secure EFC transactions. Yet the specification of the security policy (including
+    specific security algorithms and key management) remains at the discretion and
+    under the control of the EFC operator, and hence is outside the scope of ISO 14906:2004."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV ISO 14906:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:13963&cs=110D256D47398BBF085D5A6A8160965D3
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14906:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:31692&cs=19815EC76FFC4EF11CC2BB8A2635DE70E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14906'

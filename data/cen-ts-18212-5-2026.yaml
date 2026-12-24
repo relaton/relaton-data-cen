@@ -1,0 +1,240 @@
+---
+id: CENTS1821252026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Personal identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for biometric products
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Face biometrics'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Personal identification - Requirements for biometric products - Part 5:
+    Face biometrics'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77621,6205&cs=101180CAE3193C6ABBEEF53BC0F3787C0
+docidentifier:
+- content: CEN/TS 18212-5:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-05-24'
+- type: issued
+  at: '2026-06-17'
+- type: announced
+  at: '2026-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    The CEN/TS 18212 series [4] specifies a generic framework for the establishment of requirements and their evaluation methodology for biometric products. The requirements depend on the biometric mode considered, and are adapted to each scenario, through the definition of a variety of application profiles.
+    The CEN/TS 18212 series [4] specifies the evaluation methodology, the individual TESTs, and the application profiles (with their particular requirements).
+    This document is focussed on face biometrics, and provides the specifics of this biometric mode for the application of all the specifications provided in parts 1 till 3 from CEN/TS 18212 series [4]. It also defines a set of application profiles, that detail the applicable TESTs, the evaluation parameters and the assessment criteria.
+    In detail, this document defines, for face biometric products:
+    -	general aspects of a face biometric product;
+    -	common resources needed for the evaluation;
+    -	each of the possible TESTs to be applied;
+    -	application profiles for different kinds of face biometrics products.
+    NOTE 1   National regulations and requirements can apply.
+    NOTE 2   Regarding biometrics for public sector applications, see also BSI TR 03121 [10] which can apply.
+    NOTE 3   For an overview of sectors addressed in the Cybersecurity Act, see Regulation (EU) 2019/881[11].
+    NOTE 4   This part defines all potential TESTs that could be applicable when evaluating the functionality of a biometric product using this biometric mode. It will be the relevant application profile (3.1.1), the one that will specify which of these TESTs are applicable.
+    The following topics are left out of the scope of this document:
+    -	Vulnerability assessment of the storage system used for the biometric reference/s.
+    -	Vulnerability assessment of communication protocols and interfaces dealing with the operation of the biometric product.
+    -	Evaluation of the performance of human operators in terms of identity proofing.
+    -	Validation of documents providing the biometric reference
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 18212-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84616&cs=145DEB3789F8D93782908DF7FB0066A43
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 18099
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-18099,77621&cs=1146723880ECF1CB89AD982CF34A5EE7B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 18212-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-18212-1,77621&cs=1DE81D51ACAA74DC5EC8FFE61E07E6BEE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 18212-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-18212-2,77621&cs=1B258CB2A5AAB65AB0FE91775A9CB9D73
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 18212-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-18212-3,77621&cs=17AA8BC754FDE9AF363894D8F2C557097
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17640
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-17640,77621&cs=14062B4B1632B223029F94AABACE901CF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 15408-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO%2FIEC-SPACE-15408-1,77621&cs=1DE22569A94B00FBCF69996EB6B019142
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 18045
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO%2FIEC-SPACE-18045,77621&cs=104D21B3639A773F3673E2816A754DFBD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 2382-37
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO%2FIEC-SPACE-2382-37,77621&cs=13B27818B46922A01E0CDA017DD54ACBA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19794-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19794-5,77621&cs=16D6E7AF9795ECBA4318127CC329EC264
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19795 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19795-SPACE-series,77621&cs=11C2626CDCC8846199A0285A9E76AECCD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19989 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19989-SPACE-series,77621&cs=18E9B5CF2E084857215F25FDACEFB5E7A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 29794-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-29794-5,77621&cs=1267D76A020D0F0107BE113695619F868
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 30107 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-30107-SPACE-series,77621&cs=19C56E5E9D89B84E590A9BACE31A18676
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 39794-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-39794-5,77621&cs=16B35516A2D24BC49AF33F57271466F4F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:77621&cs=1E7D7124B8F191EF85CE525F5EB9BB996
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18212'
+    partnumber: '5'

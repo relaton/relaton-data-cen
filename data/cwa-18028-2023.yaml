@@ -1,0 +1,101 @@
+---
+id: CWA180282023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semantic layer definition and suitability of OASIS EDXL-CAP and OASIS EDXL-SitRep
+    standards for crisis management in critical infrastructures
+  type: title-main
+- language: en
+  script: Latn
+  content: Semantic layer definition and suitability of OASIS EDXL-CAP and OASIS EDXL-SitRep
+    standards for crisis management in critical infrastructures
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78450,3092737&cs=1828504C5CBE8EEA5D288688E511B6777
+docidentifier:
+- content: CWA 18028:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-07-09'
+- type: issued
+  at: '2023-08-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Improvement of information processing in crisis management of critical
+          infrastructures for computer assisted data gathering, display and reporting
+      identifier:
+      - type: number
+        content: IPCI
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies a formal definition of a semantic layer that contains
+    the list of field names to be used in the messages transmitted during a crisis.
+    \nAdditionally, the document evaluates the suitability of the following standards:\n-
+    OASIS EDXL-CAP [6] for automatically collecting part of the information of a crisis
+    involving critical infrastructures; and\n- OASIS EDXL-SitRep [7] for the generation
+    of situation reports from the information collected in the system and their automatic
+    delivery to the strategic command.\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:78450&cs=1E262A911CC25389E19CA9B483FDAE602
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.200'
+    text: Accident and disaster control
+  - code: 35.240.20
+    text: IT applications in office work
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18028'

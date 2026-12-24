@@ -1,0 +1,110 @@
+---
+id: ENISO191162019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Positioning services (ISO 19116:2019)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Positioning services (ISO 19116:2019)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:63011,6268&cs=14F7A0D3DAB5CF29CE611FE4D2949FA47
+docidentifier:
+- content: EN ISO 19116:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-07-01'
+- type: issued
+  at: '2019-12-18'
+- type: announced
+  at: '2020-03-31'
+- type: published
+  at: '2020-06-30'
+- type: obsoleted
+  at: '2020-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the data structure and content of an interface that permits communication between position-providing device(s) and position-using device(s) enabling the position-using device(s) to obtain and unambiguously interpret position information and determine, based on a measure of the degree of reliability, whether the resulting position information meets the requirements of the intended use.
+    A standardized interface for positioning allows the integration of reliable position information obtained from non-specific positioning technologies and is useful in various location-focused information applications, such as surveying, navigation, intelligent transportation systems (ITS), and location-based services (LBS).
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19116:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:24815&cs=13E85046570F0C6430A0D543181C6F649
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19116:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:78421&cs=1C892978D36F2FF6F13D6E693CACCBE4B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19116'

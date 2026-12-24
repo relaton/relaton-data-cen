@@ -1,0 +1,100 @@
+---
+id: ENISOIEEE11073401012022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Device interoperability
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 40101: Foundational -- Cybersecurity -- Processes for vulnerability
+    assessment (ISO/IEEE 11073-40101:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Device interoperability - Part 40101: Foundational
+    -- Cybersecurity -- Processes for vulnerability assessment (ISO/IEEE 11073-40101:2022)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:74707,6232&cs=1A729E5D798E8BE20BA8DE8CF1B1137F2
+docidentifier:
+- content: EN ISO/IEEE 11073-40101:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-03-13'
+- type: issued
+  at: '2022-03-30'
+- type: announced
+  at: '2022-06-30'
+- type: published
+  at: '2022-09-30'
+- type: obsoleted
+  at: '2022-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    Within the context of secure plug-and-play interoperability, cybersecurity is the process and capability of preventing unauthorized access or modification, misuse, denial of use, or the unauthorized use of information that is stored on, accessed from, or transferred to and from a PHD/PoCD. The process part of cybersecurity is risk analysis of use cases specific to a PHD/PoCD.
+    For PHDs/PoCDs, this standard defines an iterative, systematic, scalable, and auditable approach to identification of cybersecurity vulnerabilities and estimation of risk. This iterative vulnerability assessment uses the Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege (STRIDE) classification scheme and the embedded Common Vulnerability Scoring System (eCVSS). The assessment includes system context, system decomposition, pre-mitigation scoring, mitigation, and post-mitigation scoring and iterates until the remaining vulnerabilities are reduced to an acceptable level of risk.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11073'
+    partnumber: '40101'

@@ -1,0 +1,136 @@
+---
+id: EN504911212018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General requirements for Home and Building Electronic Systems (HBES) and
+    Building Automation and Control Systems (BACS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Smart grid
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Application specification -- Interface and framework for customer -- Part
+    12-1: Interface between the CEM and Home/Building Resource manager -- General
+    Requirements and Architecture'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'General requirements for Home and Building Electronic Systems (HBES) and
+    Building Automation and Control Systems (BACS) - Smart grid - Application specification
+    -- Interface and framework for customer -- Part 12-1: Interface between the CEM
+    and Home/Building Resource manager -- General Requirements and Architecture'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63376,1258281&cs=17FB04EEAD01B7D8B70AB0C7102AD121A
+docidentifier:
+- content: EN 50491-12-1:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-06-18'
+- type: issued
+  at: '2018-07-27'
+- type: announced
+  at: '2018-12-18'
+- type: published
+  at: '2019-06-18'
+- type: obsoleted
+  at: '2021-06-18'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Home and Building Electronic Systems (HBES)
+      identifier:
+      - type: number
+        content: '205'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies General Requirements and Architecture of an application
+    layer interface between the Customer Energy Manager (CEM) and Smart Devices (SD)
+    operating within the smart grid premises-side system (i.e. home or building but
+    not industrial premises).\r\nThis document does not include requirements for:\r\n–\tSafety;\r\n–\tEMC;\r\n–\tData
+    security; it is assumed that the underlying protocols will take the data security
+    aspect into account;\r\nNOTE\tAlthough data security is not within the scope of
+    this standard, in Clause 4 some high-level design guidelines for data security
+    are provided.\r\n–\tSpecial equipment (e.g. legacy heat pumps) with a direct physical
+    connection to the grid, as such equipment bypasses the CEM and is not HBES/BACS
+    enabled (covered by other standards than the EN 50491 series).\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63402-1:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:74575&cs=13C94CE596A68C27B3FA7626133CD9952
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50491-12 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50491-12-SPACE-series,63376&cs=199B5BC13A810A11A67D52ADBE1970BE0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:63376&cs=1F22792409BC69471701E652E8F19EC46
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50491'
+    partnumber: '12:1'

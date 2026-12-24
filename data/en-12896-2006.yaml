@@ -1,0 +1,169 @@
+---
+id: EN128962006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Reference data model
+  type: title-part
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics - Public transport - Reference data
+    model
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:20571,6259&cs=1D053F124BA6A9D87FD40ED0BF77B18CB
+docidentifier:
+- content: EN 12896:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-02-03'
+- type: issued
+  at: '2006-03-15'
+- type: announced
+  at: '2006-06-30'
+- type: published
+  at: '2006-09-30'
+- type: obsoleted
+  at: '2006-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The European reference data model for public transport is an offer to
+    public transport companies and other providers of services related to the process
+    of passenger transportation and information, to suppliers of software products
+    supporting these processes, and to consultants and other experts acting in the
+    field of public transport in the widest sense.\r\nThe reference data model can
+    support the development of software applications, their interaction or combination
+    in an integrated information system, and the system‘s organisation and information
+    management which rules the utilisation of the existing telematics environment
+    in a company (or group of companies) running computer applications supporting
+    the different functional areas of public transport.\r\nAlthough primarily designed
+    to document the information needs of a public transport company in a well defined
+    and structured way, the reference data model can also serve as a starting point
+    and reference for the definition of a database schema. A database schema is needed
+    for the physical implementation of data storage systems to be used by applications
+    directly, or for exchange of data between applications via interfaces. Apart from
+    that, such a database will often additionally be used as a source of information
+    for the company management and/or as an information pool for all employees who
+    may need access to the information basis of the company.\r\n1.2\tOverview\r\n
+    The data model describes elementary data needed for\r\n¾\tnetwork description;,
+    and\r\n¾\tversions management.\r\nthat are used in several functional domains
+    as basic concepts.\r\nThe data model describes the information needs related to
+    the following functional domains:\r\n¾\ttactical planning (vehicle scheduling,
+    driver scheduling, rostering);\r\n¾\tpersonnel (driver) disposition;\r\n¾\toperations
+    monitoring and control;\r\n¾\tpassenger information;\r\n¾\tfare collection;\r\n¾\tmanagement
+    information and statistics.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12896:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:13975&cs=1659434A8FADEC2274BD5183007AE68BB
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-3:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40896&cs=189B77BE8FAB78829B05D5F86D5B1CA88
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-2:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40895&cs=1E4AE76C7802EE941ED3D78E4CC978A10
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40902&cs=10CF6B59453F09781CB857CAC4C592F01
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TR 12896-9:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:59439&cs=1181A9DBF8D71034CF65A7D7DE00164C2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:20571&cs=12394FC83BD36DB851E3453333B7123C9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12896'

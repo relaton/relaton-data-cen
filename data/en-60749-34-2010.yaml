@@ -1,0 +1,153 @@
+---
+id: EN60749342010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 34: Power cycling'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 34:
+    Power cycling'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57287,3289823&cs=103CC11E8181CE81F3669394FB8050CD2
+docidentifier:
+- content: EN 60749-34:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-12-01'
+- type: issued
+  at: '2010-12-10'
+- type: announced
+  at: '2011-03-01'
+- type: published
+  at: '2011-09-01'
+- type: obsoleted
+  at: '2013-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60749-34:2010 describes a test method used to determine the resistance
+    of a semiconductor device to thermal and mechanical stresses due to cycling the
+    power dissipation of the internal semiconductor die and internal connectors. This
+    happens when low-voltage operating biases for forward conduction (load currents)
+    are periodically applied and removed, causing rapid changes of temperature. The
+    power cycling test is intended to simulate typical applications in power electronics
+    and is complementary to high temperature operating life (see IEC 60749-23). Exposure
+    to this test may not induce the same failure mechanisms as exposure to air-to-air
+    temperature cycling, or to rapid change of temperature using the two-fluid-baths
+    method. This test causes wear-out and is considered destructive. This second edition
+    cancels and replaces the first edition published in 2004 and constitutes a technical
+    revision. The significant changes with respect from the previous edition include:  -
+    the specification of tighter conditions for more accelerated power cycling in
+    the wire bond fatigue mode;  - information that under harsh power cycling conditions
+    high current densities in a thin die metalization might initiate electromigration
+    effects close to wire bonds.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-34:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:54288&cs=1DB9E613643A504C5C1E1EE6C2643B99C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-23:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43051&cs=12992393B614F576DD70125E5E7FE1DEF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60747-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60747-1,57287&cs=1FBA2C742842F2865AA3CA00C07A2F63A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60747-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60747-2,57287&cs=11B2DC5CDBBD63595A2AAB8E27A281F2C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60747-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60747-6,57287&cs=1F5907A3B2AE6A3AAE535E4F90AB448C7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60749'
+    partnumber: '34'

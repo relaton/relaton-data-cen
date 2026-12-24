@@ -1,0 +1,197 @@
+---
+id: CENTS180982026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for the onboarding of user personal identification data within
+    European Digital Identity Wallets
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for the onboarding of user personal identification data within
+    European Digital Identity Wallets
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77237,6205&cs=108DDF7D9D49309AAA4ED569EBC8C4849
+docidentifier:
+- content: CEN/TS 18098:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-03-17'
+- type: issued
+  at: '2026-06-03'
+- type: announced
+  at: '2026-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines and describes the concept of on-boarding of person identification data (PID) within a Wallet. The scope of this document includes cases where a natural person is the User in control of a Wallet. This includes a natural person who is in control of their own information, as well as natural persons who control information to represent another natural person or a legal person. This document considers a single set of PID attributes linked to a single Wallet Unit. This does not exclude the issuance of multiple PIDs representing the same set of PID attributes, e.g. batch issuance.
+    It also provides the general workflow, the roles and responsibilities at stake, and links the on-boarding with the Level of Assurance concept underpinning eIDAS [1];
+    The scope of this document includes cases where a natural person is the User in control of a wallet. This includes a natural person who is in control of their own data as well as natural persons who control data to represent another natural person or legal person.
+    EXAMPLE     If a natural person represents a legal person, the PID provider can issue a "representation PID" in an own Wallet Unit for representation purposes controlled by the natural person Wallet User. The "representation PID" is a kind of attestation which contains PID about the natural person (representative) and about the legal person (representee).
+    This document is limited to the on-boarding of an unique set of person identification data, complying with the legal provisions of eIDAS [1], in particular (1) issued in accordance with Union or National laws, and (2) conformant with the relevant implementing act [5].
+    The following aspects are out of scope of this document:
+    —	the on-boarding of person identification data within a Wallet where the User is a legal person;
+    —	other types of on-boarding, such as:
+    —	provisioning of person identification data after revocation, expiration or deletion;
+    —	addition of other Attributes (under the shape of attestations) in accordance with the requirement of Level of Assurance “High” which are not part of the set of person identification data but are part of the legal identity under National’s laws;
+    —	management of person identification data (deletion, update, etc.);
+    —	provisioning of person identification data which is not compliant with the relevant implementing act [5];
+    —	provisioning of a partial set of person identification data;
+    —	provisioning of supplemental set(s) of person identification data (multiple PIDs);
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN/TS 18098-6 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84578&cs=1A063699DA2A9DCDBF141515B8CB3DAEA
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN/TS 18098-5 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84580&cs=1911E90135D4B280CEC4BFB42158EFE5F
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN/TS 18098-4 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84573&cs=16EC0542ED857B65127A1E0C0B8956BC1
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN/TS 18098-3 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84569&cs=17F5BCDCA6DB92BFBBAA252136C080C27
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN/TS 18098-2 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84570&cs=1521433AD04C1EDE983A13A1D310AACDE
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN/TS 18098-1 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84571&cs=1C758AFF270EECE81E9F8501703153F4D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 18099
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-18099,77237&cs=15EE33FDF849E09C751DB4FD26F0732E0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 119461 V 2.1.1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-119461-SPACE-V-SPACE-2.1.1,77237&cs=1E9F1354ED057982A0624E9A16B56D359
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 7905
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-7905,77237&cs=17960D0D00BCE8CAF3939BB62E112AA2F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 8422
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-8422,77237&cs=11DE5DAD3C1C3DD7665D606514AF5689A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19989-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19989-3,77237&cs=1E0FD065ED7E496FE6C247618945AA49E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:77237&cs=1DEDD2ACE0D676A15B4BC856D1625EFD0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18098'

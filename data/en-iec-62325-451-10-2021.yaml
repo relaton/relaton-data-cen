@@ -1,0 +1,133 @@
+---
+id: ENIEC62325451102021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Framework for energy market communications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 451-10: Profiles for Energy Consumption Data ("My Energy Data")'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Framework for energy market communications - Part 451-10: Profiles for
+    Energy Consumption Data ("My Energy Data")'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67956,1258723&cs=17EF8E1BCDD7F667C7AC6ED467CA33AF6
+docidentifier:
+- content: EN IEC 62325-451-10:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-01-01'
+- type: issued
+  at: '2021-01-15'
+- type: announced
+  at: '2021-04-01'
+- type: published
+  at: '2021-10-01'
+- type: obsoleted
+  at: '2024-01-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62325-451-10:2020 specifies a UML package for the Energy Consumption Data business process and its associated document contextual model, assembly model and XML schema for use within the European style electricity markets.
+
+    The relevant aggregate core components (ACCs) defined in IEC 62325-351 have been contextualised into aggregated business information entities (ABIEs) to satisfy the requirements of the European style market Energy Consumption Data business process.
+
+    The contextualised ABIEs have been assembled into the Energy Consumption Data document contextual model.
+
+    A related assembly model and an XML schema for the exchange of Energy Consumption information between market participants is automatically generated from the assembled document contextual model. The XML schema follows IEC Code Components management and copyright licensing
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 61970-2:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51053&cs=1F8E2E4C481CAF00218BC8366FF077E98
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-351
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62325-351,67956&cs=1E07D6F9BE5CDF11B10E806BDAE9A8831
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-450:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:49737&cs=17E4F2E32EBFD7812F5D8FE8FD1EDEF3F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62361-100
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62361-100,67956&cs=1D7DDDEC0035671BB3D8AB7516434A123
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62325'
+    partnumber: '451'

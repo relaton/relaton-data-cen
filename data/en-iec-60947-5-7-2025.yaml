@@ -1,0 +1,159 @@
+---
+id: ENIEC60947572025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-7: Control circuit devices and switching elements'
+  type: title-main
+- language: en
+  script: Latn
+  content: Proximity devices with analogue output
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 5-7: Control circuit devices
+    and switching elements - Proximity devices with analogue output'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74305,1929958&cs=142F9F1EA9E1F483EB53F54456F496454
+docidentifier:
+- content: EN IEC 60947-5-7:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-10-16'
+- type: issued
+  at: '2025-09-05'
+- type: announced
+  at: '2026-03-31'
+- type: published
+  at: '2026-09-30'
+- type: obsoleted
+  at: '2028-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Low-voltage switchgear and controlgear
+      identifier:
+      - type: number
+        content: 121A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60947-5-7:2024 states the requirements for proximity devices that correspond to the scope of IEC 60947-5-2:2019 with analog output (PDAO) and/or a digital output to transmit a corresponding digital value representing the detected sensing input. These devices can provide additional parameters.
+
+    This second edition cancels and replaces the first edition published in 2003. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) New structure;
+
+    b) Update and expansion of definitions on analog output properties;
+
+    c) Expanded performance requirements on analog output;
+
+    d) Update and new normative references;
+
+    e) Update of EMC requirements;
+
+    f) Harmonization with IEC 62828 series;
+
+    g) Harmonization with IEC 62683 and IEC 61987 definitions;
+
+    h) Harmonization with IEC 61131-2 requirements;
+
+    i) Update of the Annex A (former Annex G), Example of the determination of the conformity;
+
+    j) New Annex B, Overview tests and influence quantities;
+
+    k) New Annex C, Additional requirements for proximity switches with analog output incorporating a built-in communication interface complying with IEC 61131-9;
+
+    l) New Annex D, Main characteristics for proximity devices with analog output.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-5-7:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:49421&cs=1068C5CD82B179D95BF967F01C3A1CA57
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-5-2:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63998&cs=163F451B5C7931BC547C6DC13D139B1BB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61131-9:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:73695&cs=1C56BA5AFC646847FD29F09C5CAA0E2A8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-2 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62443-2-SPACE-series,74305&cs=1DFAF99826AC6B2059B8637527626937E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60947'
+    partnumber: '5'

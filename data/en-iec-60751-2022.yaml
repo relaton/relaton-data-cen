@@ -1,0 +1,138 @@
+---
+id: ENIEC607512022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial platinum resistance thermometers and platinum temperature sensors
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial platinum resistance thermometers and platinum temperature sensors
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68802,1257871&cs=12B3943BB1974B5DAACE9AB87BD97C49A
+docidentifier:
+- content: EN IEC 60751:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-03-03'
+- type: issued
+  at: '2022-03-04'
+- type: announced
+  at: '2022-06-03'
+- type: published
+  at: '2022-12-03'
+- type: obsoleted
+  at: '2025-03-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This International Standard specifies the requirements, in addition to
+    the resistance versus temperature relationship, for both industrial platinum resistance
+    thermometers (later referred to as \"thermometers\") and industrial platinum resistance
+    temperature sensors (later referred to as \"platinum resistors\") whose electrical
+    resistance is derived from defined functions of temperature.\r\nValues of temperature
+    in this document are in terms of the International Temperature Scale of 1990,
+    ITS-90. A temperature in the unit °C of this scale is denoted by the symbol t,
+    except in Table A.1 where the full nomenclature t90 /°C is used.\r\nThis document
+    applies to platinum resistors whose temperature coefficient α, defined as\r\n\r\nα=
+    R100 − R0\r\n      R0 ⋅ 100°C\r\n\r\nis conventionally written as α = 3,851⋅10-3
+    °C-1, where R100 is the resistance at t = 100 °C and R0 is the resistance at t
+    = 0 °C.\r\nThis document covers platinum resistors and thermometers for the temperature
+    range −200 °C to +850 °C with different tolerance classes. It can also cover particular
+    platinum resistors or thermometers for a part of this temperature range.\r\nFor
+    resistance versus temperature relationships with uncertainties less than 0,1 °C,
+    which are possible only for platinum resistors or thermometers with exceptionally
+    high stability and individual calibration, a more complex interpolation equation
+    than is presented in this document can be necessary. The specification of such
+    equations is outside the scope of this document."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60751:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42046&cs=155704735405950811A2AF8DAFBA0CFD2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-2-6,68802&cs=1BB86E63C7B5A5FEDC5BC3143CFB8932B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61152
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61152,68802&cs=1242EE88F763AC16CD59A77189C446EE7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61515:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:58947&cs=175EE0EC6D8911D5D9E1B4717AA47C40D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.200.20
+    text: Temperature-measuring instruments
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60751'

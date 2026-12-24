@@ -1,0 +1,135 @@
+---
+id: ENISOIEEE11073104722025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Device interoperability
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10472: Personal Health Device Communication -- Device Specialization
+    -- Medication Monitor (ISO/IEEE 11073-10472:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Device interoperability - Part 10472: Personal Health
+    Device Communication -- Device Specialization -- Medication Monitor (ISO/IEEE
+    11073-10472:2024)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78942,6232&cs=17122BA6034D3A30F4BBE3C7F6B6DA509
+docidentifier:
+- content: EN ISO/IEEE 11073-10472:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-09-30'
+- type: issued
+  at: '2025-10-01'
+- type: announced
+  at: '2026-01-31'
+- type: published
+  at: '2026-04-30'
+- type: obsoleted
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Within the context of the ISO/IEEE 11073 family of standards for device
+    communication, this standard establishes a normative definition of the communication
+    between medication monitoring devices and managers (e.g., cell phones, personal
+    computers, personal health appliances, set top boxes) in a manner that enables
+    plug-and-play interoperability. It leverages appropriate portions of existing
+    standards, including ISO/IEEE 11073 terminology, information models and application
+    profile. It specifies the use of specific term codes, formats, and behaviors in
+    telehealth environments restricting ambiguity in base frameworks in favor of interoperability.
+    This standard defines a common core of communication functionality for medication
+    monitors. In this context, medication monitors are defined as devices that have
+    the ability to determine and communicate (to a manager) measures of a user’s adherence
+    to a medication regime.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11073-10472:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:33770&cs=1E3C48BDD1428802F9E7F109F7008108E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEEE 11073-10101
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEEE-SPACE-11073-10101,78942&cs=1FA4087FFA5F6F58E7B6785AFB7B13358
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEEE 11073-20601
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEEE-SPACE-11073-20601,78942&cs=106CDF508C401030E3C3A0D072766BCB8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11073'
+    partnumber: '10472'

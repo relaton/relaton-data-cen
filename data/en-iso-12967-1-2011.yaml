@@ -1,0 +1,127 @@
+---
+id: ENISO1296712011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Enterprise viewpoint (ISO 12967-1:2009)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Service architecture - Part 1: Enterprise viewpoint
+    (ISO 12967-1:2009)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:35360,6232&cs=1021001AE31825FE6B418A000A3BB3188
+docidentifier:
+- content: EN ISO 12967-1:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-03-10'
+- type: issued
+  at: '2011-03-30'
+- type: announced
+  at: '2011-06-30'
+- type: published
+  at: '2011-09-30'
+- type: obsoleted
+  at: '2011-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 12967-1:2009 provides guidance for the description, planning and development
+    of new systems, as well as for the integration of existing information systems,
+    both within one enterprise and across different healthcare organizations, through
+    an architecture integrating the common data and business logic into a specific
+    architectural layer (i.e. the middleware), distinct from individual applications
+    and accessible throughout the whole information system through services.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12967-1:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:25186&cs=16686CEB5D7CC6BD380B5EC5CE63F4499
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12967-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:62489&cs=133335C2CEFAD3BA5D39B2511E16E9DD9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:35360&cs=109B9D35198B6055EC5E0759EC1975A4F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12967'
+    partnumber: '1'

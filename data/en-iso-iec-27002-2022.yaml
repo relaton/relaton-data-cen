@@ -1,0 +1,113 @@
+---
+id: ENISOIEC270022022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information security controls (ISO/IEC 27002:2022)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection - Information
+    security controls (ISO/IEC 27002:2022)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:75733,2307986&cs=167831244489113ED2EF95C48AD9569BF
+docidentifier:
+- content: EN ISO/IEC 27002:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-10-30'
+- type: issued
+  at: '2022-11-09'
+- type: announced
+  at: '2023-02-28'
+- type: published
+  at: '2023-05-31'
+- type: obsoleted
+  at: '2023-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document provides a reference set of generic information security controls including implementation guidance. This document is designed to be used by organizations:
+    a) within the context of an information security management system (ISMS) based on ISO/IEC27001;
+    b) for implementing information security controls based on internationally recognized best practices;
+    c) for developing organization-specific information security management guidelines.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27002:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:62990&cs=19949F513FD69EAD2D0384F7A11406570
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:75733&cs=1C4AF5B79C5A02EA4675010EE4BA3739E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '27002'

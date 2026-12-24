@@ -1,0 +1,157 @@
+---
+id: ENISO128132024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Compliance check communication for autonomous systems (ISO 12813:2024)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Compliance check communication for autonomous
+    systems (ISO 12813:2024)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73928,6259&cs=187D467C7C21825E197106451AE9D32E8
+docidentifier:
+- content: EN ISO 12813:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-12-25'
+- type: issued
+  at: '2024-03-06'
+- type: announced
+  at: '2024-06-30'
+- type: published
+  at: '2024-09-30'
+- type: obsoleted
+  at: '2024-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies requirements for short-range communication for the purposes of compliance checking in autonomous electronic fee collecting systems. Compliance checking communication (CCC) takes place between a road vehicle's on-board equipment (OBE) and an interrogator [fixed and mobile roadside equipment (RSE) or hand-held unit] and serves to establish whether the data that are delivered by the OBE correctly reflect the road usage of the corresponding vehicle according to the rules of the pertinent toll regime.
+    The operator of the compliance checking interrogator is assumed to be part of the toll charging role as defined in ISO 17573-1. The CCC permits identification of the OBE, vehicle and contract, and verification of whether the driver has fulfilled their obligations and the checking status and performance of the OBE. The CCC reads, but does not write, OBE data.
+    This document is applicable to OBE in an autonomous mode of operation. It is not applicable to compliance checking in dedicated short-range communication (DSRC)-based charging systems.
+    It specifies data syntax and semantics, but not a communication sequence. All the attributes specified herein are required in any OBE claimed to be compliant with this document, even if some values are set to “not specified” in cases where a certain functionality is not present in an OBE. The interrogator is free to choose which attributes are read in the data retrieval phase, as well as the sequence in which they are read. In order to achieve compatibility with existing systems, the communication makes use of the attributes specified in ISO 17573-3 wherever useful.
+    The CCC is suitable for a range of short-range communication media. Specific definitions are given for the CEN-DSRC as specified in EN 15509, as well as for the use of ISO CALM IR, the Italian DSRC as specified in ETSI ES 200 674-1, ARIB DSRC, and WAVE DSRC as alternatives to the CEN-DSRC. The attributes and functions specified are for compliance checking by means of the DSRC communication services provided by DSRC application layer, with the CCC attributes and functions made available to the CCC applications at the RSE and OBE. The attributes and functions are specified on the level of application data units (ADUs).
+    The definition of the CCC includes:
+    —     the application interface between OBE and RSE (as depicted in Figure 2);
+    —     use of the generic DSRC application layer as specified in ISO 15628 and EN 12834;
+    —     CCC data type specifications given in Annex A;
+    —     a protocol implementation conformance statement (PICS) proforma is given in Annex B;
+    —     use of the CEN-DSRC stack as specified in EN 15509, or other equivalent DSRC stacks as described in Annex C, Annex D, Annex E and Annex F;
+    —     security services for mutual authentication of the communication partners and for signing of data (see Annex H);
+    In addition, an example CCC transaction is presented in Annex G and Annex I highlights how to use this document for the European Electronic Toll Service (EETS).
+    Test specifications are not within the scope of this document.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12813:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:67178&cs=106C98E49F7D67FEF68AED77CAE1CA9A4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12834
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12834,73928&cs=1A62363EB26062C1770E07752211D7A34
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15509:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:71840&cs=1FB15F8657EF2D12BCC0EF2AAB9F568E9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 12855
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-12855,73928&cs=1EF856A6316F9D0DD6252F61BB74A5385
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-2,73928&cs=1D587EFC40E813A846FB0816D64EB10AA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9646-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9646-7,73928&cs=1152C9DA8835A6D45C56DD68D140570F0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12813'

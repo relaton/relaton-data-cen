@@ -1,0 +1,159 @@
+---
+id: ENIEC6290912025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bi-directional grid-connected power converters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General and safety requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Bi-directional grid-connected power converters - Part 1: General and safety
+    requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76009,1258337&cs=10140BABF81ADEBD69C1C1BC8DB6674E0
+docidentifier:
+- content: EN IEC 62909-1:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-08-06'
+- type: issued
+  at: '2025-09-12'
+- type: announced
+  at: '2026-03-31'
+- type: published
+  at: '2026-09-30'
+- type: obsoleted
+  at: '2028-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power electronics
+      identifier:
+      - type: number
+        content: 22X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62909-1:2025 specifies general and safety aspects of bi-directional grid-connected power converters (GCPC), consisting of a grid-side inverter with two or more types of DC power ports on the application side with system voltages not exceeding 1 000 V AC or 1 500 V DC.
+
+    This document can also be used for the special case of a multiple DC power port GCPC used in an application requiring only one DC power port.
+
+    This document considers general aspects such as terminology, specifications, performance, system architecture, as well as safety requirements.
+
+    This document does not cover:
+
+    - uninterruptible power supply (UPS) systems, which fall under the scope of the IEC 62040 series,
+
+    - power conversion equipment for use in photovoltaic systems, which fall under the scope of the IEC 62109 series, and
+
+    - bi-directional power converters to charge or discharge the batteries located within electric vehicles or in the charging station, which fall under the scope of the IEC 61851 series.
+
+    NOTE 1 The external system (e.g. energy management system, utility operations system) is not defined in this document.
+
+    NOTE 2 The power converter sub-system case for use in electrical energy storage systems is currently covered by this document but will be covered by the IEC 63285 series (under preparation).
+
+    NOTE 3 Annex A provides examples of GCPCs. These examples contain GCPCs covered and not covered by this document.
+
+    This second edition includes the following significant technical changes with respect to the previous edition:
+
+    a) the title has been changed by adding the wording "and safety";
+
+    b) the scope has been changed in order to clarify the bi-directional grid-connected power converters (GCPCs) covered by this document.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62909-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:61135&cs=18175212F35FB07329047005DCA77B2AF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60038:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55078&cs=1D4E1DA58E7F4B5AC3240EE81165AB16E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60146-2:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50586&cs=1757DE1C96C3F5A27B006E0242E53E23D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62040-3:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:66459&cs=1F5B10B58BA56914DE04C2293B0D38AF6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62477-1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67701&cs=1749F31A7EE10CE96318F381DCA77EB99
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62909'
+    partnumber: '1'

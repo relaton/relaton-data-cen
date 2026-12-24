@@ -1,0 +1,136 @@
+---
+id: ENIEC6196712019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrated circuits
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of electromagnetic emissions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General conditions and definitions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Integrated circuits - Measurement of electromagnetic emissions - Part
+    1: General conditions and definitions'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65254,3289823&cs=1F98CB726D7CB6D2607D1BE9941F1EF9D
+docidentifier:
+- content: EN IEC 61967-1:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-01-16'
+- type: issued
+  at: '2019-02-15'
+- type: announced
+  at: '2019-04-16'
+- type: published
+  at: '2019-10-16'
+- type: obsoleted
+  at: '2022-01-16'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 61967 provides general information and definitions on
+    the measurement of conducted and radiated electromagnetic disturbances from integrated
+    circuits. It also provides a description of measurement conditions, test equipment
+    and set-up as well as the test procedures and content of the test reports. Test
+    method comparison tables are included in Annex A to assist in selecting the appropriate
+    measurement method(s).\r\nThe object of this document is to describe general conditions
+    in order to establish a uniform testing environment and to obtain a quantitative
+    measure of RF disturbances from integrated circuits (IC). Critical parameters
+    that are expected to influence the test results are described. Deviations from
+    this document are noted explicitly in the individual test report. The measurement
+    results can be used for comparison or other purposes.\r\nMeasurement of the voltage
+    and current of conducted RF emissions or radiated RF disturbances, coming from
+    an integrated circuit under controlled conditions, yields information about the
+    potential for RF disturbances in an application of the integrated circuit.\r\nThe
+    applicable frequency range is described in each part of IEC 61967."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61967-1:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44641&cs=195ACC2B22AF42CCA344A6FBA394CB3F7
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61967-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:81211&cs=155A2FB4076B0808DF644F6E8DDD10313
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-1-1:201X
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-55016-1-1-COLON-201X,65254&cs=12A7D61A86AEABC51A0BCF8A91806ABDF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61967'
+    partnumber: '1'

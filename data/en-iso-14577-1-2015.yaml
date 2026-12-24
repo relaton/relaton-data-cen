@@ -1,0 +1,128 @@
+---
+id: ENISO1457712015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metallic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumented indentation test for hardness and materials parameters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Test method (ISO 14577-1:2015)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Metallic materials - Instrumented indentation test for hardness and materials
+    parameters - Part 1: Test method (ISO 14577-1:2015)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:35976,733642&cs=1732D014BD64DAE3E5ECAC081DB50D157
+docidentifier:
+- content: EN ISO 14577-1:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-04-16'
+- type: issued
+  at: '2015-07-29'
+- type: announced
+  at: '2015-10-31'
+- type: published
+  at: '2016-01-31'
+- type: obsoleted
+  at: '2016-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: ECISS - European Committee for Iron and Steel Standardization
+      identifier:
+      - type: number
+        content: '459'
+      type: technical-committee
+      subtype: TC
+    - name:
+      - content: Test methods for steel (other than chemical analysis)
+      identifier:
+      - type: number
+        content: '1'
+      type: subcommittee
+      subtype: SC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 14577-1:2015 specifies the method of instrumented indentation test for determination of hardness and other materials parameters for the following three ranges: macro range: 2 N ≤ F ≤ 30 kN; micro range: 2 N > F; h > 0,2 µm; and nano range: h ≤ 0,2 µm.
+    For the nano range, the mechanical deformation strongly depends on the real shape of indenter tip and the calculated material parameters are significantly influenced by the contact area function of the indenter used in the testing machine. Therefore, careful calibration of both instrument and indenter shape is required in order to achieve an acceptable reproducibility of the materials parameters determined with different machines.
+    The macro and micro ranges are distinguished by the test forces in relation to the indentation depth.
+    Attention is drawn to the fact that the micro range has an upper limit given by the test force (2 N) and a lower limit given by the indentation depth of 0,2 µm.
+    The determination of hardness and other material parameters is given in Annex A.
+    At high contact pressures, damage to the indenter is possible. For this reason in the macro range, hardmetal indenters are often used. For test pieces with very high hardness and modulus of elasticity, permanent indenter deformation can occur and can be detected using suitable reference materials. It is necessary that its influence on the test result be taken into account.
+    This test method can also be applied to thin metallic and non-metallic coatings and non-metallic materials. In this case, it is recommended that the specifications in the relevant standards be taken into account (see also 6.3 and ISO 14577‑4).
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14577-1:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:19671&cs=1D2D465B6D51FAF97A5E24129469A98AE
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14577-1:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:76322&cs=18D4EE24406CD0DE5C75FEA4AD47234DF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14577'
+    partnumber: '1'

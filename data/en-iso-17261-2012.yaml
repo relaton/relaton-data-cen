@@ -1,0 +1,193 @@
+---
+id: ENISO172612012
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic vehicle and equipment identification
+  type: title-main
+- language: en
+  script: Latn
+  content: Intermodal goods transport architecture and terminology (ISO 17261:2012)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Automatic vehicle and equipment identification
+    - Intermodal goods transport architecture and terminology (ISO 17261:2012)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:33974,6259&cs=1F407E4E819377E4BB4AF91A816F393A3
+docidentifier:
+- content: EN ISO 17261:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-08-31'
+- type: issued
+  at: '2012-09-01'
+- type: announced
+  at: '2012-12-31'
+- type: published
+  at: '2013-03-31'
+- type: obsoleted
+  at: '2013-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 17261:2012 describes the conceptual and logical architecture for automatic vehicle and equipment identification (AVI/AEI) and supporting services in an intermodal/multimodal environment.
+    It presents a high level view of AEI intermodal and multimodal system architecture, and describes the key sub systems, their associated interfaces and interactions and how they fit into system wide functions such as management, security and information flow.
+    ISO 17261:2012 identifies the context of intermodal/multimodal AEI within the overall AVI/AEI context and key external inter-dependencies and interfaces to the intermodal/multimodal sector IT infrastructure. These include interfaces to the external and internal users of the intermodal/multimodal system services and their associated IT systems, interfaces to intermodal/multimodal management systems, existing intermodal/multimodal networks and system operations, and specifically interfaces to item identification and the domain of JTC 1/SC 31, item logistics International Standards. As an architecture it is designed to be complementary and interlocking to that domain.
+    ISO 17261:2012 is intended to be complementary and consistent with the work of ISO/TC 104, Freight containers.
+    It extends the conceptual and communication AVI architecture determined in ISO 14814 and is neither frequency nor air interface protocol specific. It provides maximum interoperability, has a high population capability, and provides the possibility of upwards migration to more capable systems.
+    It does not include the air interface nor any implementation aspect, only the reference architectures. Subsequent International Standards define data structures for general AVI/AEI and for specific sectors of application.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 17261:2005/AC:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:25982&cs=1DCE95963B07E948DA8200FC6552B4F4C
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 17261:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14044&cs=1C938EE2C2051F85F2AF6AD599CF7146D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14813-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14813-6,33974&cs=1EFF31FE5E2F80D1A6A183E09EE5F810F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14816
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14816,33974&cs=1F2CD0D5417AE5E470E48E482D21E176F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14817
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14817,33974&cs=1C62293167BA840E08048A8638350168E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17262
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17262,33974&cs=135C3F39FDDA9B83C5F9FFABEAD1BCE36
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17263
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17263,33974&cs=1A430B264EA935AA5E4C5F94164285280
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-1,33974&cs=1D05E616E166683A6DBDBF6AC99B8CA3B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-2,33974&cs=106D3553C8EAF2CF3B8D8371D44E8CB9C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-3,33974&cs=13F1D215D322BC2C9D4854061E5DA4ADE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-4,33974&cs=1177160A51CD4D284046E4110BFE3E2D5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17261'

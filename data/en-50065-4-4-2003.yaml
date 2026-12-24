@@ -1,0 +1,128 @@
+---
+id: EN50065442003
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-4: Low voltage decoupling filter'
+  type: title-main
+- language: en
+  script: Latn
+  content: Impedance filter
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz - Part 4-4: Low voltage decoupling filter - Impedance filter'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42689,2798242&cs=1553A7A66B754982980557C23E0F55AAC
+docidentifier:
+- content: EN 50065-4-4:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2002-04-01'
+- type: issued
+  at: '2003-01-23'
+- type: announced
+  at: '2002-10-01'
+- type: published
+  at: '2003-08-01'
+- type: obsoleted
+  at: '2005-04-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Mains communicating systems
+      identifier:
+      - type: number
+        content: '219'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard applies to impedance filters in a mains communication system
+    for phase to neutral voltage not exceeding 250 V a.c. and a nominal current not
+    exceeding 125 A, intended for household and similar fixed installation including
+    residential, commercial and light industrial buildings. This standard also applies
+    to \"plug-in filters\".\r\nThese filters (see Figure 1) are used to set a suitable
+    impedance, in the nominal frequency range of the mains signalling system, at any
+    point of the low voltage mains network where a low impedance equipment is connected,
+    in order to allow reliable operation of mains signalling system. \r\nThese impedance
+    filters can be used either in utility or consumer networks. They may also be used
+    in conjunction with incoming filters and segmentation filters.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-4-4:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69660&cs=15E116D7C0D2175BFBEC8249A612724FD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:42689&cs=177A21AB8DB17FACAF278D40E1A3CC618
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.160'
+    text: Electric filters
+  - code: 33.040.30
+    text: Switching and signalling systems
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50065'
+    partnumber: '4:4'

@@ -1,0 +1,196 @@
+---
+id: ENIEC6254132020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC Unified Architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Address Space Model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC Unified Architecture - Part 3: Address Space Model'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67643,1257871&cs=158616E357CE304A82665268CE1B50EA6
+docidentifier:
+- content: EN IEC 62541-3:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-08-12'
+- type: issued
+  at: '2020-09-04'
+- type: announced
+  at: '2020-11-12'
+- type: published
+  at: '2021-05-12'
+- type: obsoleted
+  at: '2023-08-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62541-3:2020 is available as IEC 62541-3:2020 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 62541-3:2020 defines the OPC Unified Architecture (OPC UA) AddressSpace and its Objects. This document is the OPC UA meta model on which OPC UA information models are based. This third edition cancels and replaces the second edition published in 2015. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) Added new improved approach for exposing structure definitions. An Attribute on the DataType Node now simply contains a binary description.
+
+    b) Added new flags for Variables to indicate atomicity when reading or writing.
+
+    c) Added Roles and Permissions to allow configuration of a role-based authorization.
+
+    d) Added new data types: “Union”, “Decimal”, “OptionSet”, “DateString”, “TimeString”, “DurationString”, NormalizedString”, “DecimalString”, and “AudioDataType”.
+
+    e) Added definition on how to use the ModellingRules OptionalPlaceHolder and MandatoryPlaceHolder for Methods.
+
+    f) Added optional Properties “MaxCharacters” and “MaxByteStringLength” to Variable Nodes.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-3:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47499&cs=1554A8868288432385034E38957EA371F
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:77439&cs=18B62FB71BC23AA66E2ECE30D07571AEA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 62541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTR-SPACE-62541-1,67643&cs=1928EE85D24016A9FE36680D97B8251AA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,67643&cs=108E7153CC0290087D2ACF7750B5028E8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-5,67643&cs=1BF13013177131B209E327BD1E196C89F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-6,67643&cs=1631884FB82A9A47AC6286659D9C0D143
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-8,67643&cs=1FE9D2D520FE3158058985DA4B90EAB33
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5646,67643&cs=1162578F1CAD161D6663A7F45A0B3E6F7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3166
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3166,67643&cs=1E7B3A91E277D63C01DC3C44B459DE135
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639,67643&cs=1FB03500C78495FF54F078FE222C745B3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C XML Schema Part 2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-XML-SPACE-Schema-SPACE-Part-SPACE-2,67643&cs=1E8B284F9E369A92E7872FB30284F6DA5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '3'

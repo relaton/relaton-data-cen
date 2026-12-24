@@ -1,0 +1,130 @@
+---
+id: EN61158622012
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6-2: Application layer protocol specification -- Type 2 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 6-2:
+    Application layer protocol specification -- Type 2 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:53082,1257871&cs=1C0BD6A83EF15D702468CBD0B8E98814D
+docidentifier:
+- content: EN 61158-6-2:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-03-28'
+- type: issued
+  at: '2012-06-22'
+- type: announced
+  at: '2012-06-28'
+- type: published
+  at: '2012-12-28'
+- type: obsoleted
+  at: '2015-03-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61158-6-2:2010(E) specifies the protocol of the Type 2 fieldbus application
+    layer, in conformance with the OSI Basic Reference Model (ISO/IEC 7498-1) and
+    the OSI application layer structure (ISO/IEC 9545). It defines the protocol provided
+    to define the wire-representation of the service primitives defined in IEC 61158-5
+    2:2010, and the externally visible behavior associated with their transfer. This
+    second edition cancels and replaces the first edition published in 2007 and constitutes
+    a technical revision. The main changes with respect to the previous edition are:  -
+    Clause 2 and Bibliography: update of normative and bibliographic references;  -
+    subclause 3.4: update of abbreviations;  - subclause 4.1.2.1: update list of service
+    request/response PDUs (Time Sync and Parameter ASEs/objects);  - subclause 4.1.8.6:
+    update of Time Sync ASE/object;  - new subclause 4.1.8.7: new Parameter ASE/object;  -
+    subclause 4.1.10.2: update/add object and services codes for Time Sync and Parameter
+    ASEs;  - new subclause 11.7: new QoS specification.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-2:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50269&cs=16B643714DD0473DD78F5A47F90773EA9
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50454&cs=123001432D98E12703F864B762F446B18
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '6:2'

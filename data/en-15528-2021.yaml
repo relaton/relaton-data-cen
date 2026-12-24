@@ -1,0 +1,143 @@
+---
+id: EN155282021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Line categories for managing the interface between load limits of vehicles
+    and infrastructure
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications - Line categories for managing the interface between
+    load limits of vehicles and infrastructure
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69915,6237&cs=1CE1889FEB2BD2AD67B1E5C7A0BB9EAD4
+docidentifier:
+- content: EN 15528:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-08-30'
+- type: issued
+  at: '2021-12-01'
+- type: announced
+  at: '2022-03-31'
+- type: published
+  at: '2022-06-30'
+- type: obsoleted
+  at: '2022-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Railway applications
+      identifier:
+      - type: number
+        content: '256'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    This document is applicable to the lines with standard track gauge (1 435 mm) and wider track gauges of the heavy rail system  and the vehicles that are operated on these lines. This includes machines used for construction, maintenance, inspection, repair and renewal when they are operated in running mode, but not, when they are in working or travelling mode.
+    This document specifies methods of classification of existing and new lines of the heavy rail system and the categorization of rail vehicles.
+    This document gives guidance to a reliable and established management of the interface between rail vehicles and the heavy rail network and does not impose any requirements on either vehicles or infrastructure.
+    The application of this document enables to ensure the static route compatibility between a rail vehicle and the heavy rail network with respect to the vertical load carrying capacity.
+    It contains requirements relevant to:
+    —	classification of the vertical load carrying capacity of lines of the heavy rail network;
+    —	allocation of rail vehicles to line categories (categorization);
+    —	determination of payload limits of freight wagons.
+    This document does not apply to:
+    —	assessments of compatibility based on the parameter axle load alone;
+    —	compatibility checks for cases where an additional dynamic analysis is required (for example according to EN 1991 2);
+    —	requirements relating to the maximum total mass or maximum length of a train;
+    —	the system used in Great Britain, where all lines and vehicles are classified in accordance with the RA (Route Availability) System. A guide to the equivalent line categories in accordance with this European Standard is given in Annex F;
+    —	the publication of line categories.
+    The requirements of this document do not replace any regulations related to running behaviour of vehicles described by the assessment quantities for running safety, track loading and ride characteristics (see EN 14363).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15528:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:39107&cs=18DF0E2042A3E9D081434A1D3EC029962
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15877-1+A1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-15877-1%2BA1,69915&cs=1F161445E1B07C7F64FC3849BD7E0FFF2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1991-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1991-2,69915&cs=1A0C8203A14227938FD61EDEDEE5FF08D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:69915&cs=1606A3751DBDFECEBC365207D82A6E489
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.30
+    text: Transport by rail
+  - code: 45.060.20
+    text: Trailing stock
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15528'

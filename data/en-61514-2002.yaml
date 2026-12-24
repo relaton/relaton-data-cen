@@ -1,0 +1,149 @@
+---
+id: EN615142002
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process control systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods of evaluating the performance of valve positioners with pneumatic
+    outputs
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial-process control systems - Methods of evaluating the performance
+    of valve positioners with pneumatic outputs
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:53755,1257871&cs=13439861EB11F09394D9FF01B9723EE61
+docidentifier:
+- content: EN 61514:2002
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2001-12-01'
+- type: issued
+  at: '2002-04-24'
+- type: announced
+  at: '2002-06-01'
+- type: published
+  at: '2002-12-01'
+- type: obsoleted
+  at: '2004-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61514:2000 specifies tests designed to determine the static and dynamic performance of single-acting or double-acting valve positioners. The tests may be applied to positioners which receive standard analogue input signals (as specified in IEC 60381 and IEC 60382) and have a pneumatic output.
+
+    NOTE For positioners with pulsed or digital input signals, equivalent criteria may be applied. The methods described may not fully apply to positioners with digital controllers or positioners with pulsed outputs.
+
+    Testing may be conducted either on a positioner alone, independently of an actuator, or on a positioner mounted and connected to a specific actuator, as a combined unit. The text makes clear where different approaches are required. The methods of evaluation given in this standard are intended for use by manufacturers to determine the performance of their products, and by users, or independent testing establishments, to verify manufacturers' performance specifications. This publication is to be read in conjunction with IEC 61514-2:2013.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61514:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:74527&cs=1CC81BA0834254F9ED02A3781B065DE82
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60382:1993
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46927&cs=123FCC86151892898FAC2AAD8356B637A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46983&cs=1F6A89AE9BE57E1C7CE4875E391556EEC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61032:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55433&cs=1F6D8F426EC4CB87BB548504717739611
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 452.1 S1:1984
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55220&cs=11440728F2004DA95DFD39A1D85F4D2D0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:53755&cs=10F311D497B490E7DA140290AB5852847
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '23.060'
+    text: Valves
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61514'

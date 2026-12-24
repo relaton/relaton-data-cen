@@ -1,0 +1,183 @@
+---
+id: ENIEC6196892024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Enterprise business function interfaces for utility operations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Interfaces for meter reading and control'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Enterprise business function interfaces for utility operations - Part
+    9: Interfaces for meter reading and control'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72291,1258723&cs=1145BB249167A13BBC312CAAC11417A9E
+docidentifier:
+- content: EN IEC 61968-9:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-08-22'
+- type: issued
+  at: '2024-09-06'
+- type: announced
+  at: '2024-11-22'
+- type: published
+  at: '2025-05-22'
+- type: obsoleted
+  at: '2027-08-22'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61968-9:2024 specifies the information content of a set of message types that can be used to support many of the business functions related to meter reading and control. Typical uses of the message types include meter reading, controls, events, customer data synchronization and customer switching. Although intended primarily for electrical distribution networks, IEC 61968-9 can be used for other metering applications, including non-electrical metered quantities necessary to support gas and water networks.
+
+    The purpose of this document is to define a standard for the integration of metering systems (MS), which includes traditional manual systems, and (one or two-way) automated meter reading (AMR) systems, and meter data management (MDM) systems with other enterprise systems and business functions within the scope of IEC 61968. The scope of this document is the exchange of information between metering systems, MDM systems and other systems within the utility enterprise. The specific details of communication protocols those systems employ are outside the scope of this document. Instead, this document will recognize and model the general capabilities that can be potentially provided by advanced and/or legacy meter infrastructures, including two-way communication capabilities such as load control, dynamic pricing, outage detection, distributed energy resource (DER) control signals and on-request read. In this way, this document will not be impacted by the specification, development and/or deployment of next generation meter infrastructures either through the use of standards or proprietary means.
+
+    The focus of IEC 61968-9 is to define standard messages for the integration of enterprise applications, these messages may be directly or indirectly related to information flows within a broader scope. Examples would include messaging between head end systems and meters or PAN devices. The various components described later in this document will typically fall into either the category of a metering system (MS) head end, an MDM or other enterprise application (e.g. OMS, DRMS, CIS).
+
+    The capabilities and information provided by a meter reading and meter data management systems are important for a variety of purposes, including (but not limited to) interval data, time-based demand data, time-based energy data (usage and production), outage management, service interruption, service restoration, quality of service monitoring, distribution network analysis, distribution planning, demand response, customer billing and work management. This standard also extends the CIM (Common Information Model) to support the exchange of meter data.
+
+    This third edition cancels and replaces the second edition published in 2013. This edition constitutes a technical revision. Please see the foreword of IEC 61968-9 for further details.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-9:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45030&cs=1103A753A26FA062D1624ABD08795BE54
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61968-11,72291&cs=17286F83A111FEF06F88F067F556FBECF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-8:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:52987&cs=1872ACF45160183EA251908BEE43889A4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61968-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61968-1,72291&cs=10EC855874A838696AAAB4E4F8A06893D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61968-100:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:73450&cs=19A5BBEF0E2B75DF9C6A02A7664E24FA8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61970-301
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61970-301,72291&cs=15DDBB515700CCD80C6E74885791183E7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-112
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-112,72291&cs=179A0B641649F41AE3C48691EC6ECDE5A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-300
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-300,72291&cs=129926DF113C3B41541BDE4BD012DA1DA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TR 62051-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTR-SPACE-62051-1,72291&cs=1DD2F129B1BE1C65765384239478A4564
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61968-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61968-2,72291&cs=1A3951F4EE443DA35072496633F98F937
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61968'
+    partnumber: '9'

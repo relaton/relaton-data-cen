@@ -1,0 +1,126 @@
+---
+id: ENISOIEEE11073104212026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Device interoperability
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10421: Personal health device communication -- Device specialization
+    -- Peak expiratory flow monitor (peak flow) (ISO/IEEE 11073-10421:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Device interoperability - Part 10421: Personal health
+    device communication -- Device specialization -- Peak expiratory flow monitor
+    (peak flow) (ISO/IEEE 11073-10421:2024)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78940,6232&cs=18F465DEBFDD7729E4D15ABE1B9D7BF62
+docidentifier:
+- content: EN ISO/IEEE 11073-10421:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-09-03'
+- type: issued
+  at: '2026-01-14'
+- type: announced
+  at: '2026-04-30'
+- type: published
+  at: '2026-07-31'
+- type: obsoleted
+  at: '2026-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document establishes a normative definition of communication between personal telehealth peak flow monitoring devices (agents) and managers (e.g., cell phones, personal computers, personal health appliances, and set top boxes) in a manner that enables plug-and-play interoperability. It leverages work done in other ISO/IEEE 11073 standards including existing terminology, information profiles, application profile standards. It specifies the use of specific term codes, formats, and behaviors in telehealth environments restricting optionality in base frameworks in favor of interoperability.
+    This document defines a common core of functionality of a peak-flow monitoring device. The use case is restricted to personal respiratory monitoring and therefore does not include hospital-based spirometry. Continuous and high-acuity monitoring (e.g., for emergency response) are outside the scope of the use case. In the context of personal health devices, a peak flow meter is a device is used to measure the respiratory function of those managing respiratory conditions such as asthma and chronic obstructive pulmonary disease. The ability to identify declining respiratory status prior to the need for acute intervention improves the quality of life for the individual while reducing the overall costs of care. Respiratory status data are collected by a personal respiratory monitoring device and forwarded to a central data repository for review and action by a health care provider. The data are episodic in nature and are forwarded at designated intervals or when the person is symptomatic.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11073-10421:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38177&cs=13CDB711F1AFA4ED0144593897E9803E0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEEE 11073-10101
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEEE-SPACE-11073-10101,78940&cs=1752BBD7A6AA341413A85A65E84101158
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEEE 11073-20601
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEEE-SPACE-11073-20601,78940&cs=106E87BF615501F9E6B0840A45F58BA44
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11073'
+    partnumber: '10421'

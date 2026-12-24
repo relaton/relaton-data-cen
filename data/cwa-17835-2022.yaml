@@ -1,0 +1,240 @@
+---
+id: CWA178352022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for the development and use of safety testing procedures in
+    human-robot collaboration
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for the development and use of safety testing procedures in
+    human-robot collaboration
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73939,2904383&cs=159A6E23D82600D1CFE67262144C520DD
+docidentifier:
+- content: CWA 17835:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-11-24'
+- type: issued
+  at: '2022-01-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: "Safety in close human-robot interaction: procedures for validation
+          tests\r\n"
+      identifier:
+      - type: number
+        content: COVR
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document gives guidelines for a uniform framework, transversal with
+    respect to the different robot categories and limited to those robots and robotic
+    applications characterized by human-robot collaboration, for the development and/or
+    use of testing procedures, applicable to different robot categories and use scenarios.
+    \r\nThis document is informative and is not aimed at substituting or simplifying
+    verification and/or validation procedures required by standards. The objectives
+    of this document are the following: \r\n- define an approach for the development
+    and use of procedures for testing safety in human-robot collaboration at a system
+    level, based on safety-relevant human-robot collaboration skills and limited to
+    the mechanical hazards; \r\n- define a comprehensive list of application-driven,
+    technology-invariant safety-relevant human-robot collaboration skills valid across
+    different domains;\r\n- provide a template for system-level validation protocols;
+    \r\n- by way of example, present two system-level validation protocols, applicable
+    to multiple domains.    \r\nThis document does not apply to the following devices,
+    systems and applications: autonomous vehicles for the transportation of persons,
+    drones, rescue robots (including ground, marine and aerial vehicles), surgical
+    robots in relation to the body of the patient, passive wearable devices, external
+    limb prostheses.\r\nNOTE 1 This document aims at providing harmonization in the
+    compilation of structured testing procedures, to supplement safety validation
+    of specific robot applications, building, where possible, on test methods provided
+    in the relevant standards. It does not propose any safety requirement, nor is
+    it intended to provide alternatives for or simplification of the relevant standards
+    for each robot category. Users of this document are expected to be proficient
+    in directives, regulations and standards applicable for the specific robot system
+    and application. An overview of robot categorization is provided in A.1. \r\nNOTE
+    2 This document does not address \"functional safety\" (e.g. the performance level
+    of safety-related parts of control systems), nor criteria for its validation and
+    verification. \r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TR 24971:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:68576&cs=16875C2BCBA48DB076C5A598D6F181541
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16271
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16271,73939&cs=121E0E17D3917E568F1F607D063FFBAFD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60601-1,73939&cs=1370E0A32671DB1BABF0CE82297F71496
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62304
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62304,73939&cs=106092636470F8FD5FB6B2A5AB1960B3E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62366-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62366-1,73939&cs=17ADA653FBEFE92EAD68558596CF0508D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 80601-2-77:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:64684&cs=1722C5E6FC78BBD8B06A98C860D8367D9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 80601-2-78:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:64685&cs=1C792438486D30DE7DED63C4FB56301F4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10218-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-10218-1,73939&cs=1B315869DC86CBFF0966F45D4FDF934A5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10218-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-10218-2,73939&cs=1767551F616D1453C90A8D83AAE15C69F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12100:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:32299&cs=13B4ECC0438818DE63C2D2A4BF1F12F2D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13482:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:33731&cs=18949A73B755F1529C20D9390A5C5214C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13855
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-13855,73939&cs=1849A676B86D98D70BAC4A2B6B03CC96D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13857
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-13857,73939&cs=1E9BEB29DBCD7186861B78B489F1BD649
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14155
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-14155,73939&cs=1D6DD4D2F1183B7706DAD8184FBB57924
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14971:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:63920&cs=109BCDFF8E93E99C93F295579EF1BA8FC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:73939&cs=1721DA49612C07ECD1A1AEC20E991173A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17835'

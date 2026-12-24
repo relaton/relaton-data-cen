@@ -1,0 +1,125 @@
+---
+id: EN6265612015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standardized product ontology register and transfer by spreadsheets
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Logical structure for data parcels'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Standardized product ontology register and transfer by spreadsheets -
+    Part 1: Logical structure for data parcels'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:53175,1257891&cs=1146950486B47792DE1B8A65B0A87BF2D
+docidentifier:
+- content: EN 62656-1:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-09-30'
+- type: issued
+  at: '2015-01-09'
+- type: announced
+  at: '2015-04-09'
+- type: published
+  at: '2015-07-09'
+- type: obsoleted
+  at: '2017-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Product properties and classes and their identification
+      identifier:
+      - type: number
+        content: 3D
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62656-1:2014 specifies the logical structure for a set of spreadsheets, used as "data parcels", to define, transfer and register product ontologies. The spreadsheet interface structure defined in this part of IEC 62656 contains the following:
+
+    - Definition and specification of the logical structure and layout of the spreadsheet interface for definition, transfer, and registering of a reference dictionary;
+
+    - Definition and specification of library instance data belonging to a class of a reference dictionary described by a set of spreadsheets conformant to this part of IEC 62656;
+
+    - Definition and specification of the meta dictionary that enables the definition and transfer of a reference dictionary as a set of instance data conforming to the meta dictionary;
+
+    - Definition and specification of the meta-model as data that enables the definition and transfer of a reference dictionary as a set of instance data conforming to the meta-meta-dictionary;
+
+    - Specification of the mapping between the dictionary data expressed in the spreadsheet format and the EXPRESS model specified by IEC 61360-2/ISO 13584-42 (with some elements of ISO 13584-25);
+
+    - Description of the basic semantic mapping between the dictionary data expressed in the spreadsheet formats defined in this part of IEC 62656 and that of DIN 4002.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62656-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:76527&cs=1B6AAC9389A78F6BA539E647565B87683
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61360-2:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55206&cs=1F18DDC148D1D53FEA922FB9A0232E078
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 01.040.01
+    text: Generalities. Terminology. Standardization. Documentation (Vocabularies)
+  - code: '01.110'
+    text: Technical product documentation
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62656'
+    partnumber: '1'

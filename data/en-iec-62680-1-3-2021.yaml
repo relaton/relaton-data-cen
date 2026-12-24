@@ -1,0 +1,139 @@
+---
+id: ENIEC62680132021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Universal serial bus interfaces for data and power
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-3: Common components'
+  type: title-main
+- language: en
+  script: Latn
+  content: USB Type-C® Cable and Connector Specification
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Universal serial bus interfaces for data and power - Part 1-3: Common
+    components - USB Type-C® Cable and Connector Specification'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72039,1258737&cs=10DBFEB7746D6CF5F8D1F18AB0739FAB1
+docidentifier:
+- content: EN IEC 62680-1-3:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-03-23'
+- type: issued
+  at: '2021-03-26'
+- type: announced
+  at: '2021-06-23'
+- type: published
+  at: '2021-12-23'
+- type: obsoleted
+  at: '2024-03-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62680-1-3:2021 defines the USB Type-C™ receptacles, plug and cables.
+
+    The USB Type-C Cable and Connector Specification defines a new receptacle, plug, cable and detection mechanisms that are compatible with existing USB interface electrical and functional specifications. This specification covers the following aspects that are needed to produce and use this new USB cable/connector solution in newer platforms and devices, and that interoperate with existing platforms and devices:
+
+    - USB Type-C receptacles, including electro-mechanical definition and performance requirements
+
+    - USB Type-C plugs and cable assemblies, including electro-mechanical definition and performance requirements
+
+    - USB Type-C to legacy cable assemblies and adapters
+
+    - USB Type-C-based device detection and interface configuration, including support for legacy connections
+
+    - USB Power Delivery optimized for the USB Type-C connector.
+
+    This specification is intended as a supplement to the existing USB 2.0, USB 3.1 and USB Power Delivery specifications. It addresses only the elements required to implement and support the USB Type-C receptacles, plugs and cables.
+
+    Normative information is provided to allow interoperability of components designed to this specification. Informative information, when provided, may illustrate possible design implementations.
+
+    IEC 62680-1-3:2021 cancels and replaces the third edition published in 2018 and constitutes a technical revision.
+
+    New release primarily for enabling USB4 over USB Type-C connectors and cables. Also includes incorporation of all approved ECNs as of the revision date plus editorial clean-up.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62680-1-3:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66145&cs=16FC7A96AAF436EB3EEB1A7E3F006291F
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62680-1-3:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:75344&cs=14B29D081E8FEF8ED8E5D933600667502
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.120.20
+    text: Wires and symmetrical cables
+  - code: 33.120.30
+    text: RF connectors
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62680'
+    partnumber: '1'

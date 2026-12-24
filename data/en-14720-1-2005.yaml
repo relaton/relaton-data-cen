@@ -1,0 +1,157 @@
+---
+id: EN1472012005
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service request and report messages
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Basic services including referral and discharge'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Service request and report messages - Part 1: Basic
+    services including referral and discharge'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12635,6232&cs=182EF4A3BE9AE6F32296DCA5FE3E5ADB8
+docidentifier:
+- content: EN 14720-1:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-02-14'
+- type: issued
+  at: '2005-03-30'
+- type: announced
+  at: '2005-06-30'
+- type: published
+  at: '2005-09-30'
+- type: obsoleted
+  at: '2005-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tThe scope of the messages specified by this document comprises healthcare
+    service requests and reports related to laboratory and diagnostic investigations
+    [3.28] as well as specialist services [3.35] carried out by healthcare service
+    providers on subjects of care [3.51]. They cover electronic information exchange
+    between computer systems used by healthcare parties requesting the services of,
+    healthcare service providers.\r\n1.2\tThis document is applicable to messages
+    requesting healthcare services or reporting results of healthcare services independent
+    of medical specialty. The messages can be used for:\r\n-\tlaboratory services,
+    such as clinical biochemistry, clinical microbiology and haematology;\r\n-\tdiagnostic
+    services, such as radiology, anatomical pathology and nuclear medicine;\r\n-\tspecialist
+    services, such as referral and discharge messages.\r\n1.3\tThis document does
+    not specify the manner in which healthcare services are divided between specialties
+    as this varies in accordance with national and local practices.\r\n1.4\tThis document
+    is applicable to requests for new investigation or specialist service and also
+    modifications of previously issued requests.\r\n1.5\tIt is applicable both to
+    the subject of investigation as well as samples that are obtained from subjects
+    of investigation at the point of care or at any other location and submitted to
+    the healthcare services, and to requests for investigation for which the healthcare
+    service is requested to obtain samples. The subject of investigation can be a
+    person, an animal, a group of animals or a material.\r\n1.6\tThe messages support
+    standing orders for healthcare services.\r\n1.7\tThis document is applicable to
+    new reports and modifications of previously issued reports.\r\n1.8\tThe messages
+    it specifies support the communication of partial, supplementary, complete and
+    cumulative reports. Reporting modes which may be implemented using this document
+    include:\r\n-\tsending a requested healthcare service report only when all results
+    a"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 1613:1995
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12532&cs=1BC9EF41ADC53D97CEA1F93DCBD56AD89
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12539:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12563&cs=1914B49F47B12D8A5F38A8ECFB9E8BB56
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12538:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12565&cs=16F85ED21726895964BA640F5D06C68F3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12635&cs=1773D301696542A2997B8A3F11471F4B1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 11.020.10
+    text: Health care services in general
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14720'
+    partnumber: '1'

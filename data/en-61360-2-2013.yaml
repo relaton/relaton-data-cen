@@ -1,0 +1,144 @@
+---
+id: EN6136022013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard data element types with associated classification scheme for electric
+    components
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: EXPRESS dictionary schema'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Standard data element types with associated classification scheme for
+    electric components - Part 2: EXPRESS dictionary schema'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55206,1257891&cs=1C1DF7094402A4C25B1B53BF0D0802175
+docidentifier:
+- content: EN 61360-2:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-11-06'
+- type: issued
+  at: '2013-01-11'
+- type: announced
+  at: '2013-02-06'
+- type: published
+  at: '2013-08-06'
+- type: obsoleted
+  at: '2015-11-06'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Product properties and classes and their identification
+      identifier:
+      - type: number
+        content: 3D
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61360-2:2012 provides a formal model for data according to the scope
+    as given in IEC 61360-1 and ISO 13584-42. It provides a means for the computer-sensible
+    representation and exchange of such data, allowing for the implementation of dictionary
+    systems dealing with data delivered according to either of the standards. This
+    third edition cancels and replaces the second edition published in 2002, and its
+    Amendment 1 (2003). It is a technical revision. It includes the following significant
+    technical changes:  - separation of concepts between characterization class and
+    categorization class;  - introduction of value constraints on classes and properties;  -
+    addition of various new subtypes for data types, including rational_type;  - improvement
+    on the representation of unit of measurement.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61360-2:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:49502&cs=1151709547CF879EB49B31AE892ECF6BC
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61360-2:2002/A1:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57799&cs=1CA37A9BECC6C12640DD363ECE31AB6BF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 3166-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-3166-1,55206&cs=12213F0BCA57F83B8347308F3506BCEBF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639-SPACE-series,55206&cs=1F42F6DDCD28A5589FC5FF583C22AF19F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10646-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10646-1,55206&cs=1803C8176D59B6168A01B0FCD02D4BE72
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61360'
+    partnumber: '2'

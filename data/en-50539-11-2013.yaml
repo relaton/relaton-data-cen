@@ -1,0 +1,137 @@
+---
+id: EN50539112013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage surge protective devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Surge protective devices for specific application including d.c.
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: Requirements and tests for SPDs in photovoltaic applications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage surge protective devices - Surge protective devices for specific
+    application including d.c. - Part 11: Requirements and tests for SPDs in photovoltaic
+    applications'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58228,1258617&cs=1D8FDC460A69BB63432F7994F12ACE1CF
+docidentifier:
+- content: EN 50539-11:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-10-15'
+- type: issued
+  at: '2013-03-22'
+- type: announced
+  at: '2013-04-15'
+- type: published
+  at: '2013-10-15'
+- type: obsoleted
+  at: '2015-10-15'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Low voltage surge protective devices
+      identifier:
+      - type: number
+        content: 37A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard defines the requirements and tests for SPDs intended
+    to be installed on the d.c. side of photovoltaic installations to protect against
+    induced and direct lightning effects. These devices are connected to d.c. power
+    circuits of photovoltaic generators, rated up to 1 500 V.\r\nIt takes into account
+    that photovoltaic generators:\r\n•\tbehave like current generators,\r\n•\tthat
+    their nominal current depends on the light intensity,\r\n•\tthat their short-circuit
+    current is almost equal to the nominal current,\r\n•\tare connected in series
+    and/or parallel combinations leading to a great variety of voltages, currents
+    and powers from a few hundreds of W (in residential installations) to several
+    MW (photovoltaic fields). \r\nThe very specific electrical parameters of PV installations
+    on the d.c. side require specific test requirements for SPDs. \r\nSPDs with separate
+    input and output terminal(s) that contain a specific series impedance between
+    these terminal(s) (so called two port SPDs according to EN 61643-11) are currently
+    not sufficiently covered by the requirements of this standard and require additional
+    consideration.\r\nNOTE\tIn general SPDs for PV applications do not contain a specific
+    series impedance between the input/output terminals due to power efficiency considerations.\r\nSPDs
+    complying with this standard are exclusively dedicated to be installed on the
+    d.c. side of photovoltaic generators. PV installation including batteries and
+    other d.c. applications are not taken into account and additional requirements
+    and tests may be necessary for such applications.\r\nSPDs for which the manufacturers
+    declares short circuit mode overload behaviour, shall require specific measures
+    to ensure that such devices will not endanger the operator during maintenance
+    and replacement due to possible d.c. arcing.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61643-31:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:62425&cs=1549A3D5C7304F6E80685C745B34DED6A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:58228&cs=120087D94DA1845DFF5EF2CC6EFCF07F7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50539'
+    partnumber: '11'

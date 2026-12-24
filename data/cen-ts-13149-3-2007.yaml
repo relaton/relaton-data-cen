@@ -1,0 +1,126 @@
+---
+id: CENTS1314932007
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Road vehicle scheduling and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: WorldFIP message content'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Road vehicle scheduling and control systems - Part
+    3: WorldFIP message content'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:26416,6259&cs=12F1E8E1A42E1D924C5D7DCFC1F842C61
+docidentifier:
+- content: CEN/TS 13149-3:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-09-05'
+- type: issued
+  at: '2007-07-25'
+- type: announced
+  at: '2007-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification specifies the choice and the general application's
+    rules of an onboard data\r\ntransmission bus between the different equipment for
+    service operations and monitoring of the fleet. This\r\napplies to equipment installed
+    onboard buses, trolley-buses and tramways only as part of a bus fleet operation.\r\nIt
+    excludes tramways when they are operated as part of a train, subway or metro operation.
+    This equipment\r\nincludes operation aid systems, automatic passenger information
+    systems, fare collection systems, etc.\r\nThe equipment directly related to the
+    safety-related functioning of the vehicle (propulsion management, brake\r\nsystems,
+    door opening systems, etc...) are excluded from the scope of the present standard
+    and are dealt with\r\nin other standardisation bodies.\r\nFor the described application
+    two bus systems are standardised. Part 1 to part 3 of EN 13149 describe the\r\nWorldFIP
+    bus system and part 4 to part 6 describe the CANopen bus system. There is no ranking
+    between the\r\ntwo bus systems.\r\nThe present Technical Specification covers
+    the link between equipment inside a single vehicle. Although it\r\ncould be applied
+    to multiple vehicles, this application is not explicitly covered by this standard.\r\nPart
+    1 of EN 13149 specifies the WorldFIP-based network. This specification describes
+    the general\r\narchitecture in terms of hierarchical layers according to the ISO
+    reference model for Open Systems\r\nInterconnection (OSI) specified in ISO 7498.\r\nPart
+    2 of EN 13149 specifies in detail the connectors and the connector pin assignment
+    and the cabling.\r\nPart 3 (this Technical Specification) specifies in detail
+    the application profiles for a simple network."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:26416&cs=1D00E2DACAAC62D18713E4F51DB963568
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.080.20
+    text: Buses
+  - code: '45.140'
+    text: Metro, tram and light rail equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13149'
+    partnumber: '3'

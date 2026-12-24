@@ -1,0 +1,124 @@
+---
+id: CLCTR5050112007
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Intercommunication between vehicles and train/wayside -- Part 1: Data
+    dictionary and rules for functional standardisation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Rolling stock - Intercommunication between vehicles
+    and train/wayside -- Part 1: Data dictionary and rules for functional standardisation'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:56100,1257173&cs=1CAC29F2453BD5E9DF7DE583D1427E100
+docidentifier:
+- content: CLC/TR 50501-1:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-01-01'
+- type: issued
+  at: '2007-05-04'
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This Technical Report will define -	requirements for the methods to be
+    used for functional standardisation, in the standards to be prepared for data
+    exchange involving railway vehicles, in two contexts 1)	inter-consists communication,
+    within a train formation, 2)	communication with ground based installations. -	the
+    Reference Architecture defining the essential functional interfaces, -	the concept
+    of a central Data Dictionary/repository to be applied to freight and passenger
+    traffic functions. In this context, data are to be limited to basic information
+    elements, which are necessary to define standard messages required for interoperability,
+    and displayed on the interfaces of the communicating entities. Entering Data Dictionary
+    will provide full definition of a data element, along with its essential attributes
+    at conceptual level. The purpose, in the perspective of the standards to be prepared,
+    is to document the data element pertinent to the functional area and essential
+    for interoperability, to allow the reuse of data element among functional area
+    systems, and facilitate data interchange among the systems. NOTE	Data Dictionary
+    shall be designed to provide a structural framework that enables continued growth
+    and enhancement of the scope of defined data. Rationale for this requirement is
+    that it is difficult, when defining the scope of a proposed system to fully define
+    the application domain and all included interoperability related data. In addition
+    over time, functional requirements will expand.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:56100&cs=1358DDCF5C271FE9D475EDFBE874C226D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50501'
+    partnumber: '1'

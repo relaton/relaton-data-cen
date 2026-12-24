@@ -1,0 +1,174 @@
+---
+id: ENIEC611585282023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-28: Application layer service definition -- Type 28 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 5-28:
+    Application layer service definition -- Type 28 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75751,1257871&cs=12CA6387695A796400579F99743D975BF
+docidentifier:
+- content: EN IEC 61158-5-28:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-04-14'
+- type: issued
+  at: '2023-04-21'
+- type: announced
+  at: '2023-07-14'
+- type: published
+  at: '2024-01-14'
+- type: obsoleted
+  at: '2026-04-14'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61558-5-28:2023 provides common elements for basic time-critical and
+    non-time-critical messaging communications between application programs in an
+    automation environment and material specific to Type 28 fieldbus. The term "time-critical"
+    is used to represent the presence of a time-window, in which one or more specified
+    actions are required to be completed with some defined level of certainty.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61158-5-28
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:84291&cs=15B2DA87F0A3A88CD055F2CC5F456F912
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74173&cs=1F5A800F8B505FEFE57435C98F79D7343
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-4-28:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74169&cs=1E6102CD39DA755CBB9BCCB709DB6F8AF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-6-28:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:75750&cs=1E03C90E282B05AD3C9B0F0EA014B65CB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2460
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2460,75751&cs=12E2B6830A739B2E568579A55C47D6F70
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 791
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-791,75751&cs=190D98ABD34CE18A1CC66E37B438B4426
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8822
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8822,75751&cs=19856886F7150C43A8698A4B6EF1241D3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-1,75751&cs=1AD5C1691822A1ED18EA169077F03AF4C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9545
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9545,75751&cs=156AD6F54D8CD7ADDA46085F9C8A84B18
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '5'

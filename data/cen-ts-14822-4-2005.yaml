@@ -1,0 +1,113 @@
+---
+id: CENTS1482242005
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: General purpose information components
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Message headers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - General purpose information components - Part 4:
+    Message headers'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:22069,6232&cs=1991A05CFDA8B1DD83CDC950633856273
+docidentifier:
+- content: CEN/TS 14822-4:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-03-26'
+- type: issued
+  at: '2005-06-29'
+- type: announced
+  at: '2005-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "It is now widely or even universally accepted that computer systems that
+    are used within healthcare to record information about the care given to patient's
+    need to share that information with other computer systems and their users.  In
+    order that computer systems may share information effectively there is a requirement
+    that the communicating parties, and particularly their computer systems have a
+    common understanding of how the information which they are sharing is represented.\r\nThis
+    sharing of representation needs to take place at a number of levels, most notably
+    at the data representation or syntactic level which is the subject of CEN/TS 14796,
+    but also at the macro or semantic level where groupings of data are used to provide
+    a context or set of contexts for the data.  This Part 4 of the standard is limited
+    to descriptions of components concerned with messaging, and in particular the
+    message and batch headers.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:22069&cs=1A3DBF42FCACDC96845731144B7111925
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14822'
+    partnumber: '4'

@@ -1,0 +1,189 @@
+---
+id: ENIEC610004302025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-30: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Power quality measurement methods
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-30: Testing and measurement
+    techniques - Power quality measurement methods'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75030,1258289&cs=1873F3AAE6E1D711B7C5E471A8DEC25DC
+docidentifier:
+- content: EN IEC 61000-4-30:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-11-28'
+- type: issued
+  at: '2025-12-19'
+- type: announced
+  at: '2026-06-30'
+- type: published
+  at: '2026-12-31'
+- type: obsoleted
+  at: '2028-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61000-4-30:2025 defines the methods for measurement and interpretation of results for power quality parameters in AC power supply systems with a declared fundamental frequency of 50 Hz or 60 Hz. Measurement methods are described for each relevant parameter in terms that give reliable and repeatable results, regardless of the method’s implementation. This document addresses measurement methods for in-situ measurements. This document covers two classes of measurement methods (Class A and Class S). The classes of measurement are specified in Clause 4.
+
+    NOTE 1 In this document, “A” stands for “advanced” and “S” stands for “surveys”.
+
+    Measurement of parameters covered by this document is limited to conducted phenomena in power systems. The power quality parameters considered in this document are power frequency, magnitude of the supply voltage, flicker, supply voltage dips and swells, voltage interruptions, transient voltages, supply voltage unbalance, voltage harmonics and interharmonics, rapid voltage changes, mains communicating system (MCS) voltages, magnitude of current, harmonic currents, interharmonic currents and current unbalance. Emissions in the 2 kHz to 150 kHz range are considered in Annex C and Annex D. Depending on the purpose of the measurement, all or a subset of the phenomena on this list can be measured.
+
+    NOTE 2 Test methods for verifying compliance with this document can be found in IEC 62586-2.
+
+    NOTE 3 The effects of transducers inserted between the power system and the instrument are acknowledged but not addressed in detail in this document. Guidance about effects of transducers can be found IEC TR 61869-103.
+
+    This fourth edition cancels and replaces the third edition published in 2015. This edition constitutes a technical revision.This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) IEC 61000-4-30:2015/AMD1:2021 and IEC 61000-4-30:2015/COR1:2016 were included.
+
+    b) The measurement method for rapid voltage changes (RVC) has been corrected and extended.
+
+    c) The measurement method for voltage events has been updated and extended.
+
+    d) Annex C was divided into 2 parts:
+
+    1) Annex C: The measurement method from IEC 61000-4-7:2002 and IEC 61000‑4‑7:2002/AMD1:2008, Annex B for conducted emissions in the 2 kHz to 9 kHz range has been separate
+
+    2) Annex D: A new measurement method for conducted emissions in the 9 kHz to 150 kHz range has been added.
+
+    e) Annex D (underdeviation and overdeviation parameters) was removed.
+
+    f) Annex E (Class B) was removed.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-30:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42940&cs=1F87A7BB2F4E59635EA8842B9D942C691
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-30:2015/A1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:72131&cs=1A4870247161C1337C6141A67BF164991
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-30:2015/AC:2017-01
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64175&cs=1C9C368DC75E9AC0BBE3FB50AAED9F172
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-15:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53491&cs=175275619D7906DE864061E88BC74791C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-7:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51499&cs=174ED97E1DBA6301082E5E63D55692173
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-7:2002/A1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42372&cs=1D3AC261E144902747EAC6ADA6FAA78BF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62586-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62586-2,75030&cs=13170F75C17BF9BB7BD31A3302716DF57
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-2-4:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72202&cs=10CA3427CD4D3E36BB3B4052C0AABAF44
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.99
+    text: Other aspects related to EMC
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '4'

@@ -1,0 +1,117 @@
+---
+id: ENISO1901412018
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Earth-moving machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Functional safety
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Methodology to determine safety-related parts of the control system
+    and performance requirements (ISO 19014-1:2018, Corrected version 2019-02)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Earth-moving machinery - Functional safety - Part 1: Methodology to determine
+    safety-related parts of the control system and performance requirements (ISO 19014-1:2018,
+    Corrected version 2019-02)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:62949,6133&cs=13B82F49A0618FB45B1813EEA14B0E823
+docidentifier:
+- content: EN ISO 19014-1:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-05-23'
+- type: issued
+  at: '2018-08-15'
+- type: announced
+  at: '2018-11-30'
+- type: published
+  at: '2019-02-28'
+- type: obsoleted
+  at: '2019-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Construction equipment and building material machines - Safety
+      identifier:
+      - type: number
+        content: '151'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document provides a methodology for the determination of performance levels required for earth moving machinery (EMM) as defined in ISO 6165.
+    A Machine Control System Safety Analysis (MCSSA) determines the amount of risk reduction of hazards associated with control systems, required for Safety Control Systems (SCS). This reduction is quantified by the Machine Performance Level (MPL), the hazards are identified using the risk assessment principles as defined in ISO 12100 or by other means.
+    NOTE 1    Step 2 as shown in Annex A demonstrates the relationship between ISO 12100 and ISO 19014 as a complementary protective measure.
+    NOTE 2    ISO 19014 can also be used to assess the functional safety requirements of other off-road mobile machinery.
+    For those controls determined to be safety-related, the characteristics for architecture, hardware, software environmental requirements and performance are covered by other parts in ISO 19014.
+    ISO 19014 covers the hazards caused by the failure of a safety control system and excludes hazards arising from the equipment itself (for example, electric shock, fire, etc.).
+    Other controls that are not safety control systems (SCS), that do not mitigate a hazard or perform a control function and where the operator would be aware of a failure, are excluded from this standard (e.g. windscreen wipers, head lights, cab light, etc.).
+    NOTE 3    A list of safety control systems is included in Annex D.
+    NOTE 4    Audible warnings are excluded from the requirements of diagnostic coverage.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19014-1:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:78831&cs=15E63A55034E41FB27CCA1BA10FD68B24
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19014'
+    partnumber: '1'

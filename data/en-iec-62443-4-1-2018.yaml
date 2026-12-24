@@ -1,0 +1,123 @@
+---
+id: ENIEC62443412018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security for industrial automation and control systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-1: Secure product development lifecycle requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Security for industrial automation and control systems - Part 4-1: Secure
+    product development lifecycle requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62564,1257871&cs=16C4F732D82205F5A9241A71F5FF0FDF7
+docidentifier:
+- content: EN IEC 62443-4-1:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-02-19'
+- type: issued
+  at: '2018-03-23'
+- type: announced
+  at: '2018-05-19'
+- type: published
+  at: '2018-11-19'
+- type: obsoleted
+  at: '2021-02-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62443-4:2018(E) specifies the process requirements for the secure development of products used in industrial automation and control systems. This specification is part of a series of standards that addresses the issue of security for industrial automation and control systems (IACS). IEC 62443-4 defines secure development life-cycle (SDL) requirements related to cyber security for products intended for use in the industrial automation and control systems environment and provides guidance on how to meet the requirements described for each element. The life-cycle description includes security requirements definition, secure design, secure implementation (including coding guidelines), verification and validation, defect management, patch management and product end-of-life. These requirements can be applied to new or existing processes for developing, maintaining and retiring hardware, software or firmware.
+
+    Note that these requirements only apply to the developer and maintainer of the product, and are not applicable to the integrator or the user of the product. A summary list of the requirements is provided in Annex B.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62443-4-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:82900&cs=122075FD7B61BF8860471A6BA32235DCA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-2-4:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:66772&cs=1AE390C043C6AADAF26AF69C503C24370
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-2-4:2019/A1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67004&cs=1605A6288E1120CA7022E90DDEFF3F3D8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62443'
+    partnumber: '4'

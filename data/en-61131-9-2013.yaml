@@ -1,0 +1,110 @@
+---
+id: EN6113192013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Programmable controllers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Single-drop digital communication interface for small sensors
+    and actuators (SDCI)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Programmable controllers - Part 9: Single-drop digital communication interface
+    for small sensors and actuators (SDCI)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:52371,1257871&cs=10815B1627ED9C4890E3BC6B0CFCC05ED
+docidentifier:
+- content: EN 61131-9:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-10-16'
+- type: issued
+  at: '2013-12-13'
+- type: announced
+  at: '2014-01-16'
+- type: published
+  at: '2014-07-16'
+- type: obsoleted
+  at: '2016-10-16'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61131-9:2013 specifies a single-drop digital communication interface
+    technology for small sensors and actuators SDCI (commonly known as IO-Link), which
+    extends the traditional digital input and digital output interfaces as defined
+    in IEC 61131-2 towards a point-to-point communication link. This technology enables
+    the transfer of parameters to Devices and the delivery of diagnostic information
+    from the Devices to the automation system.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61131-9:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:73695&cs=1C56BA5AFC646847FD29F09C5CAA0E2A8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61131'
+    partnumber: '9'

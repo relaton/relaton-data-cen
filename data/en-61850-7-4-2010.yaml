@@ -1,0 +1,215 @@
+---
+id: EN61850742010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-4: Basic communication structure'
+  type: title-main
+- language: en
+  script: Latn
+  content: Compatible logical node classes and data object classes
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems for power utility automation - Part
+    7-4: Basic communication structure - Compatible logical node classes and data
+    object classes'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:43175,1258723&cs=17C7ABEE56F5B3FB3D94A1EB267BC5953
+docidentifier:
+- content: EN 61850-7-4:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-06-01'
+- type: issued
+  at: '2010-06-11'
+- type: announced
+  at: '2010-09-01'
+- type: published
+  at: '2011-03-01'
+- type: obsoleted
+  at: '2013-06-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61850-7-4:2010(E) specifies the information model of devices and functions
+    generally related to common use regarding applications in systems for power utility
+    automation. It also contains the information model of devices and function-related
+    applications in substations. In particular, it specifies the compatible logical
+    node names and data object names for communication between intelligent electronic
+    devices (IED). This includes the relationship between logical nodes and data objects.
+    Major technical changes with regard to the previous edition are as follows:  -
+    corrections and clarifications according to technical issues raised by the users''
+    community; extensions for new logical nodes for the power quality domain;  - extensions
+    for the model for statistical and historical statistical data;  - extensions regarding
+    IEC 61850-90-1;  - extensions for new logical nodes for monitoring functions according
+    to IEC 62271;  - new logical nodes from IEC 61850-7-410 and IEC 61850-7-420 of  general
+    interest.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-4:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58006&cs=157F3636510B6E1A41B3DD80017FB1A60
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61850-7-4:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:82677&cs=120ADCD4232A9853FE33C43F43CFAFA52
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60270
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60270,43175&cs=11F3EB65BC8445A8A074F9B8AFC124FBA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-15:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53491&cs=175275619D7906DE864061E88BC74791C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-7,43175&cs=1722397E51A89C1DDD2B6AF09ECF11839
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-7-1,43175&cs=1341B55B0ACFF0498889DB6F3ACCDFE2B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-7-2,43175&cs=175527DAB2A40342C5600C4E6B3CA4C99
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-7-3,43175&cs=1AFFE7ADB4F569929B53C62004C97AF1D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-9-2:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54757&cs=1427AA3811D72A9BC68128A70F20B4119
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE 1459
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-1459,43175&cs=1B7599A152BF16E7E4292E47FE1D35A6C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE 519
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-519,43175&cs=18556C7EC41DDD51BA977EE846E510DD4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE C37.111
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-C37.111,43175&cs=1516F2AF4823468F36437ECA961D0E7E5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE C37.2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-C37.2,43175&cs=11205D40E82020ECC58BD20F76B86A9FE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61850'
+    partnumber: '7:4'

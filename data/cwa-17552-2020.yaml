@@ -1,0 +1,104 @@
+---
+id: CWA175522020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Engineering materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic data interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Instrumented indentation test data
+  type: title-part
+- language: en
+  script: Latn
+  content: Engineering materials - Electronic data interchange - Instrumented indentation
+    test data
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72150,2539951&cs=1F24A0664A33F8CE33A001BAA78C1B2D6
+docidentifier:
+- content: CWA 17552:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-11-13'
+- type: issued
+  at: '2020-11-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Nanoindentation Test Data
+      identifier:
+      - type: number
+        content: NATEDA
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: In the absence of any widely adopted, systematic means for representing
+    and exchanging nanoindentation test data electronically, this CWA specifies a
+    data model (and accompanying reference implementations) derived from the ISO 14577
+    1:2015 instrumented indentation testing standard.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:72150&cs=14C24B1ADF0426833719263CFC7A507C2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17552'

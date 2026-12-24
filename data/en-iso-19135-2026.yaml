@@ -1,0 +1,118 @@
+---
+id: ENISO191352026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Registration and register governance (ISO 19135:2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Registration and register governance (ISO 19135:2026)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78125,6268&cs=1F41ED1A842286C974B0A7C18D2AC0EF3
+docidentifier:
+- content: EN ISO 19135:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-12-27'
+- type: issued
+  at: '2026-02-11'
+- type: announced
+  at: '2026-05-31'
+- type: published
+  at: '2026-08-31'
+- type: obsoleted
+  at: '2026-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines a framework for the extensible registration of information — an approach used to manage an information register.
+    This framework specifies the following requirements of an information register:
+
+    capability requirements that an information register uses to manage register content;
+    governance requirements that define a set of processes and rules used in the establishment, management, operation, content publication and use of an information register.
+
+    The following considerations are out of scope of this document:
+
+    implementation details for the realization of an information register;
+    content and related definitions that are managed within an information register.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19135-1:2015/A1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:70247&cs=1937A55B47896B8E12947F24C478436AF
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19135-1:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:37109&cs=14E3AFB32504695EDAD32219D76A84523
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19135'

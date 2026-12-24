@@ -1,0 +1,125 @@
+---
+id: ENIEC62056622018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6-2: COSEM interface classes'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS/COSEM suite - Part 6-2:
+    COSEM interface classes'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62353,1257151&cs=12A9CCEDB6543B192440AD75B1023DAA6
+docidentifier:
+- content: EN IEC 62056-6-2:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-10-11'
+- type: issued
+  at: '2018-02-23'
+- type: announced
+  at: '2018-05-23'
+- type: published
+  at: '2018-08-23'
+- type: obsoleted
+  at: '2021-02-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62056-6-2:2017 specifies a model of a meter as it is seen through its
+    communication interface(s). Generic building blocks are defined using object-oriented
+    methods, in the form of interface classes to model meters from simple up to very
+    complex functionality. Annexes A to F (informative) provide additional information
+    related to some interface classes. This third edition cancels and replaces the
+    second edition of IEC 62056-6-2 published in 2016. It constitutes a technical
+    revision. The significant technical changes with respect to the previous edition
+    are listed in Annex F(Informative).
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-6-2:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47826&cs=171BFFBACFDD67BF81F9B6676A597B5F1
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62056-6-2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:74449&cs=107B85C57ECA6625F80F2A2FF41921C1B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  - code: '35.110'
+    text: Networking
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62056'
+    partnumber: '6'

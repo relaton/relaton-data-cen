@@ -1,0 +1,131 @@
+---
+id: EN62056312014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-1: Use of local area networks on twisted pair with carrier signalling'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS/COSEM suite - Part 3-1:
+    Use of local area networks on twisted pair with carrier signalling'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58028,1257151&cs=1F3F473DF80545CB5B5AD1704483B50CB
+docidentifier:
+- content: EN 62056-3-1:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-09-24'
+- type: issued
+  at: '2014-03-07'
+- type: announced
+  at: '2014-06-07'
+- type: published
+  at: '2014-09-07'
+- type: obsoleted
+  at: '2016-09-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62056-3-1:2013 describes three profiles for local bus data exchange with stations either energized or not. For non-energized stations, the bus supplies energy for data exchange. Three different profiles are supported:
+
+    - base profile;
+
+    - profile with DLMS;
+
+    - profile with DLMS/COSEM. The three profiles use the same physical layer and they are fully compatible, meaning that devices implementing any of these profiles can be operated on the same bus. The transmission medium is twisted pair using carrier signalling and it is known as the Euridis Bus. This first edition cancels and replaces the first edition of IEC 62056-31, issued in 1999, and constitutes a technical revision. The main technical changes are:
+
+    - addition of a profile which makes use of the IEC 62056 DLMS/COSEM Application layer and COSEM object model,
+
+    - review of the data link layer which is split into two parts: a pure Data Link layer; a "Support Manager" entity managing the communication media;
+
+    - ability to negotiate the communication speed, bringing baud rate up to 9 600 bauds.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-31:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48148&cs=1AE5ECE60A497A02DF827A7C4D211A36A
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62056-3-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:68539&cs=1BA0A54D56C4AEF002923BF72B9638885
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  - code: '35.110'
+    text: Networking
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62056'
+    partnumber: '3:1'

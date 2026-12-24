@@ -1,0 +1,145 @@
+---
+id: EN6191012014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radiation dose documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Radiation dose structured reports for radiography and radioscopy'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Radiation dose documentation - Part 1:
+    Radiation dose structured reports for radiography and radioscopy'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:44955,1257161&cs=167309F7825663B67203A9E26F155559C
+docidentifier:
+- content: EN 61910-1:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-10-29'
+- type: issued
+  at: '2014-11-14'
+- type: announced
+  at: '2015-01-29'
+- type: published
+  at: '2015-07-29'
+- type: obsoleted
+  at: '2017-10-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical equipment in medical practice
+      identifier:
+      - type: number
+        content: '62'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61910-1:2014 applies to radiation dose structured reports produced by X ray equipment that falls within the scope of IEC 60601-2-43:2010 or IEC 60601-2-54:2009. This document does not impose specific requirements on the accuracy of the reported or displayed data. Existing standards or regulations can have applicable requirements for accuracy and precision. This standard provides specific units and quantities and prescribes data storage formats. This document does not present any requirements on the form of display of dose information to operators or other individuals. The objective of this International Standard is to specify the minimum dataset to be used for reporting dosimetric and related information associated with the production of projection radiological images. This first edition cancels and replaces IEC/PAS 61910-1, published in 2007. It constitutes a technical revision which includes the following significant technical changes with respect to IEC/PAS 61910-1:2007:
+
+    - the previously defined three conformance levels have been restructured to two;
+
+    - the mapping between DICOM and IEC terms is explicitly described in an annex and is decoupled from the conformance level content requirements;
+
+    - and a general update to the revised contents of the DICOM RDSR definition has occurred.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1-3:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42731&cs=1879240034AAC624F8F0358BC7FB21F83
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1-3:2008/A1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51061&cs=1B6B0BB15FE2DCD89E64CDCD036B9F1F5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42463&cs=15078DF503CF799C4AEB4B6166369116F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1:2006/A1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57217&cs=1C575FEE637EC133B949373BF21283E66
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-2-54:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53630&cs=1311F2012FEA3CB67959C1949AD6A3ADE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61910'
+    partnumber: '1'

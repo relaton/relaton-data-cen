@@ -1,0 +1,127 @@
+---
+id: ENIEC628812018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cause and Effect Matrix
+  type: title-main
+- language: en
+  script: Latn
+  content: Cause and Effect Matrix
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61941,1257871&cs=1F7E7D1D22B70862F68B91807A26FEFAA
+docidentifier:
+- content: EN IEC 62881:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-11-14'
+- type: issued
+  at: '2018-11-23'
+- type: announced
+  at: '2019-02-14'
+- type: published
+  at: '2019-08-14'
+- type: obsoleted
+  at: '2021-11-14'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document addresses the setting and implementation of C&E matrices
+    for a consistent use in engineering activities. It aims to describe a simple format
+    used to support a consistent exchange of information between different engineering
+    disciplines involved in project or maintenance activities. The document defines
+    the minimum requirements of the C&E matrix content, which is derived from existing
+    design documents, for example P&ID or verbal descriptions.\r\n\r\nThe transfer
+    of the relations defined in C&E matrices into a functional or source code for
+    the application programming of PLC/DCS is out of the scope of this document. In
+    addition, this document does not cover the implementation of complex and/or sequential
+    logics at a dedicated automation platform, which will require additional stipulations
+    to be done/ followed.\r\n\r\nIt is understood, that C&E matrices in fact can be
+    used to document the fault reactions of the plant equipment and therefore can
+    be used as reference point for the necessary safety verifications to be applied.\r\n\r\nC&E
+    matrices as defined in this document do not have the same scope as Fishbone or
+    Ishikawa diagrams, which are often named in the literature as cause and effect
+    diagrams."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62708
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62708,61941&cs=1255C4459F2C8F9A6844326D30524F311
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 81346-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-81346-1,61941&cs=1A119B4D82CCCCFF29AD3168F92633F65
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 7200
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-7200,61941&cs=1875B0F8B43288B3E356651268174CC31
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62881'

@@ -1,0 +1,118 @@
+---
+id: EN62056622007
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data exchange for meter reading, tariff and load control
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 62: Interface classes'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering - Data exchange for meter reading, tariff and load
+    control - Part 62: Interface classes'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:45109,1257151&cs=13DC7B5A65F0ED2BAC5F4A221B974DFAF
+docidentifier:
+- content: EN 62056-62:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-12-01'
+- type: issued
+  at: '2007-02-02'
+- type: announced
+  at: '2007-03-01'
+- type: published
+  at: '2007-09-01'
+- type: obsoleted
+  at: '2009-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: specifies a model of a meter as it is seen through its communication interface(s).
+    Generic building blocks are defined using object-oriented methods, in the form
+    of interface classes to model meters from simple up to very complex functionality.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-62:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44936&cs=1BAD78F38F8AE1189BD9825B989AEE1A6
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-6-2:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52752&cs=1B1CEAE7476EF2DC731CDC519D00E02AB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62056'
+    partnumber: '62'

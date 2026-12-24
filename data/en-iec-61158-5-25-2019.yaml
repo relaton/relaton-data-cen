@@ -1,0 +1,158 @@
+---
+id: ENIEC611585252019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-25: Application layer service definition -- Type 25 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 5-25:
+    Application layer service definition -- Type 25 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69564,1257871&cs=191C27EE9634D49F08F8961CB6F607342
+docidentifier:
+- content: EN IEC 61158-5-25:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-05-23'
+- type: issued
+  at: '2019-06-21'
+- type: announced
+  at: '2019-08-23'
+- type: published
+  at: '2020-02-23'
+- type: obsoleted
+  at: '2022-05-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61158-5-25:2019 specifies the structure and services of the IEC fieldbus
+    Application Layer, in conformance with the OSI Basic Reference Model (ISO/IEC
+    7498-1) and the OSI ApplicationLayer Structure (ISO/IEC 9545).FAL services and
+    protocols are provided by FAL application-entities (AE) contained within the application
+    processes. The FAL AE is composed of a set of object-oriented Application Service
+    Elements (ASEs) and a Layer Management Entity (LME) that manages the AE. The ASEs
+    provide communication services that operate on a set of related application process
+    object (APO) classes. One of the FAL ASEs is a management ASE that provides a
+    common set of services for the management of the instances of FAL classes
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-3-25:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64472&cs=1DD310D068D96968A0E1D0F73A2851318
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10731,69564&cs=15B324B65733049DB8F828462274F57B1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-1,69564&cs=1FBDAE4E0D6E47BD8B0CD67968C5183B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8822
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8822,69564&cs=116A54A5FF13E6F2CDCB268B5E78D422D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-1,69564&cs=1C121819CE9EAD398B2F265090A7E8E12
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9545
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9545,69564&cs=1B40BB819BE787C87CD3B244B3D568B1B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '5'

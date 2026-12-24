@@ -1,0 +1,126 @@
+---
+id: CLCIECTS630742024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security aspects related to functional safety of safety-related control
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery - Security aspects related to functional safety of
+    safety-related control systems
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77783,1257239&cs=1DDB2AEF2700E2951B4DBD5FE0951D922
+docidentifier:
+- content: CLC IEC/TS 63074:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-01-22'
+- type: issued
+  at: '2024-02-02'
+- type: announced
+  at: '2024-07-22'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: 'Safety of machinery: electrotechnical aspects'
+      identifier:
+      - type: number
+        content: 44X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This technical specification identifies the relevant aspects of the IEC
+    62443 series related to security threats and vulnerabilities that are considered
+    for the design and implementation of safety-related control systems (SCS) which
+    can lead to the loss of the ability to maintain safe operation of a machine.\r\n\r\nTypical
+    security aspects related to the machine with potential relation to SCS are: \r\n–
+    vulnerabilities of the SCS either directly or indirectly through the other parts
+    of the machine which can be exploited by security threats that can result in security
+    attacks (security breach); \r\n– influence on the safety characteristics and ability
+    of the SCS to properly perform its function(s); \r\n– typical use case definition
+    and application of a corresponding threat model.\r\n\r\nNon-safety-related aspects
+    of security threats and vulnerabilities are not considered in this document.\r\n\r\nThe
+    focus of this document is on intentional malicious actions. However, intentional
+    hardware manipulation (e.g. wiring, exchange of components) or foreseeable misuse
+    by physical manipulation of SCS (e.g. physical bypass) is not considered in this
+    document. \r\n\r\nThis document does not cover security requirements for information
+    technology (IT) products and for the design of devices used in the SCS (e.g.,
+    product specific standards can be available, such as IEC TS 63208)."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62061:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64505&cs=1DA02BF5DB065DBCDEA21A2E5ED45330E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:77783&cs=14633FFE15B133976EAFAB3BA5C2F27E8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63074'

@@ -1,0 +1,108 @@
+---
+id: CR17501999
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification card systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Inter-sector messages between devices and hosts
+  type: title-main
+- language: en
+  script: Latn
+  content: Acceptor to acquirer messages
+  type: title-part
+- language: en
+  script: Latn
+  content: Identification card systems - Inter-sector messages between devices and
+    hosts - Acceptor to acquirer messages
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:10488,6205&cs=1AB3FCABEFED18B3FA2E054DBE69A4F02
+docidentifier:
+- content: CR 1750:1999
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1999-03-03'
+- type: issued
+  at: '1999-04-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This CEN Report specifies a common interface for the exchange of messages
+    between card acceptors and acquirers or their agents. It defines the message structure,
+    format and content, data elements, and values for data elements. It is based upon
+    the same principle as EN 28583 (ISO 8583) and is intended to be used when EN 28583
+    is not appropriate. Where possible, data representation and communication related
+    characteristics such as protocol, header and trailer information, and transmission
+    control are outside the scope of thid CEN Report.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:10488&cs=11DDCF8C9D9EC8E3BFD6B6B31DDB1E423
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '1750'

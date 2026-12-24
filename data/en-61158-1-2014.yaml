@@ -1,0 +1,141 @@
+---
+id: EN6115812014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Overview and guidance for the IEC 61158 and IEC 61784 series'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 1:
+    Overview and guidance for the IEC 61158 and IEC 61784 series'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:53721,1257871&cs=131D7772D3109D17A77317F0929693151
+docidentifier:
+- content: EN 61158-1:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-06-27'
+- type: issued
+  at: '2014-09-19'
+- type: announced
+  at: '2014-09-27'
+- type: published
+  at: '2015-03-27'
+- type: obsoleted
+  at: '2017-06-27'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61158-1:2014 specifies the generic concept of fieldbuses. It also presents an overview and guidance for the IEC 61158 series by:
+
+    - explaining the structure and content of the IEC 61158 series;
+
+    - relating the structure of the IEC 61158 series to the ISO/IEC 7498-1 OSI Basic Reference Model;
+
+    - showing the logical structure of the IEC 61784 series;
+
+    - showing how to use parts of the IEC 61158 series in combination with the IEC 61784 series;
+
+    - providing explanations of some aspects of the IEC 61158 series that are common to the type specific parts of the IEC 61158-5 including the application layer service description concepts and the generic fieldbus data types. This first edition cancels and replaces the third edition of IEC/TR 61158-1 published in 2010 and constitutes a technical revision. It includes the following changes:
+
+    - updates of the references to and information about the IEC 61158 series, IEC 61784-1, IEC 61784-3, IEC 61784-5 series and IEC 61918 throughout the document;
+
+    - new Type 23 for profile family 8;
+
+    - new Type 24 and the related profile family CPF 19;
+
+    - new Subclause 7.7 Communication profiles for wireless communication networks;
+
+    - new Clause 11 Fieldbus system requirements;
+
+    - new Annex B Media selection for fieldbus systems.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 61158-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43160&cs=15A4874D8ECD6785555A54B716E2741D4
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64471&cs=13DFFEF1E17C0AD3790F3A55435ED86FC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '33.040'
+    text: Telecommunication systems
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '1'

@@ -1,0 +1,180 @@
+---
+id: ENIEC617841222023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-22: Fieldbus profiles -- Communication Profile Family 22'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial networks - Profiles - Part 1-22: Fieldbus profiles -- Communication
+    Profile Family 22'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74170,1257871&cs=1B9445D926E403F452A6117AF4B488066
+docidentifier:
+- content: EN IEC 61784-1-22:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-04-11'
+- type: issued
+  at: '2023-04-14'
+- type: announced
+  at: '2023-07-11'
+- type: published
+  at: '2024-01-11'
+- type: obsoleted
+  at: '2026-04-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines Communication Profile Family 22 (CPF 22). CPF 22
+    specifies a protocol specific communication profile (CP) based on the IEC 61158
+    series (Type 28) and other standards, to be used in the design of devices involved
+    in communications in factory manufacturing and process control.\r\nNOTE All CPs
+    are based on standards or draft standards or International Standards published
+    by the IEC or from standards or International Standards established by other standards
+    bodies or open standards processes.\r\nEach CP selects an appropriate consistent
+    and compatible subset of services and protocols from the relevant set that is
+    defined and modelled in the IEC 61158 series. For the selected subset of services
+    and protocols, the profile also describes any possible or necessary constraints
+    in parameter values."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64469&cs=13F087EE8AE0B4EAD8B2698E11052EC1D
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61784-1-22
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:84287&cs=1D1B76CC69D1737A67BEAEA938A040C3B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61158-SPACE-series,74170&cs=10CB759AD9CB0669967F261A4E5AFD38E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72141&cs=146025C3534624FEB15889C7F7EBDF411
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-3-28:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:75753&cs=1A7D6948166BABF6B8D34081B91573305
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-4-28:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74169&cs=1E6102CD39DA755CBB9BCCB709DB6F8AF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-5-28:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:75751&cs=1CB5A2BE39E25B93D412EB177704C0F39
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-6-28:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:75750&cs=1E03C90E282B05AD3C9B0F0EA014B65CB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-1-19:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72125&cs=1DBE2BCDE7B87C44E2DAA0497EF6867D1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61784'
+    partnumber: '1'

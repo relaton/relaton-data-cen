@@ -1,0 +1,100 @@
+---
+id: prENISO810220
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical requirements for lifts, escalators and moving walks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 20: Cybersecurity (ISO/DIS 8102-20:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical requirements for lifts, escalators and moving walks - Part
+    20: Cybersecurity (ISO/DIS 8102-20:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80914,5994&cs=1AB8E8F0948A200D64106978335D11C11
+docidentifier:
+- content: prEN ISO 8102-20
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Lifts, escalators and moving walks
+      identifier:
+      - type: number
+        content: '10'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies cybersecurity requirements for new lifts, escalators and moving walks, referred to in this document as “equipment under control (EUC)”, designed in accordance with the ISO 8100 series. It is also applicable with other lift, escalator and moving walk standards that specify similar requirements, and to other lift-related equipment connected to the EUC.
+    This document specifies product and system requirements related to cybersecurity threats in the following lifecycle steps:
+    —    product development (process and product requirements);
+    —    manufacturing;
+    —    installation;
+    —    operation and maintenance;
+    —    decommissioning.
+    This document addresses the roles of product supplier and system integrator as shown in IEC 62443-4-1:2018, Figure 2, for the EUC.
+    This document does not address the role of asset owner as shown in IEC 62443-4-1:2018, Figure 2, but defines requirements for the product supplier and system integrator of the EUC to establish documentation allowing the asset owner, referred to as the “EUC owner” in this document, to achieve and maintain the security of the EUC.
+    This document specifies the minimum cybersecurity requirements for:
+    —    essential functions;
+    —    safety functions;
+    —    alarm functions.
+    This document is applicable to EUCs that are capable of connectivity to external systems such as building networks, cloud services, or service tools. The capability to connectivity can exist through equipment permanently available on site, or equipment temporarily brought to the location during the installation, operation and maintenance, or decommissioning steps.
+    EUC interfaces to external systems and services are in the scope of this document. External systems and services as such are out of the scope of this document.
+    This document does not apply to EUC that are installed before the date of its publication.
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.140.90
+    text: Lifts. Escalators
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '8102'
+    partnumber: '20'

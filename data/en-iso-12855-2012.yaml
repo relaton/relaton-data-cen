@@ -1,0 +1,117 @@
+---
+id: ENISO128552012
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information exchange between service provision and toll charging (ISO 12855:2012)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Information exchange between service provision
+    and toll charging (ISO 12855:2012)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:31358,6259&cs=155713864F6F0A251841E7896CEFF876F
+docidentifier:
+- content: EN ISO 12855:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-01-28'
+- type: issued
+  at: '2012-02-15'
+- type: announced
+  at: '2012-05-31'
+- type: published
+  at: '2012-08-31'
+- type: obsoleted
+  at: '2012-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 12855:2011 specifies\r\nthe interfaces between electronic fee collection
+    (EFC) systems for vehicle related transport services, e.g. road user charging,
+    parking and access control; it does not cover interfaces for EFC systems for public
+    transport; an EFC system can include any EFC system, e.g. also systems automatically
+    reading licence plate numbers of vehicles passing a toll point; \r\nan exchange
+    of information between the central equipment of the two roles of service provision
+    and toll charging, e.g. \r\ncharging related data (toll declarations, billing
+    details), \r\nadministrative data, and \r\nconfirmation data; \r\ntransfer mechanisms
+    and supporting functions; \r\ninformation objects, data syntax and semantics;
+    \r\nexamples of data interchanges. \r\nISO 12855:2011 supports any toll service
+    and any technology used for charging. \r\nIt is defined as a toolbox standard
+    of transactions and messages which can be used for the assigned purpose. The detailed
+    definitions of mandatory and optional elements in a real implementation are defined
+    elsewhere. It does not define all communication sequences, communication stacks
+    and timings."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12855:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40393&cs=12CBB0A7779A6867126A12D8392419EFA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12855'

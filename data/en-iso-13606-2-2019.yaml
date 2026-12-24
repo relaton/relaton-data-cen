@@ -1,0 +1,134 @@
+---
+id: ENISO1360622019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic health record communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Archetype interchange specification (ISO 13606-2:2019)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Electronic health record communication - Part 2:
+    Archetype interchange specification (ISO 13606-2:2019)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:39213,6232&cs=175924D652CFEF0823A6B4E94DA1E5589
+docidentifier:
+- content: EN ISO 13606-2:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-07-02'
+- type: issued
+  at: '2019-07-03'
+- type: announced
+  at: '2019-10-31'
+- type: published
+  at: '2020-01-31'
+- type: obsoleted
+  at: '2020-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies a means for communicating part or all of the electronic health record (EHR) of one or more identified subjects of care between EHR systems, or between EHR systems and a centralised EHR data repository.
+    It can also be used for EHR communication between an EHR system or repository and clinical applications or middleware components (such as decision support components) that need to access or provide EHR data, or as the representation of EHR data within a distributed (federated) record system.
+    This document will predominantly be used to support the direct care given to identifiable individuals, or to support population monitoring systems such as disease registries and public health surveillance. Uses of health records for other purposes such as teaching, clinical audit, administration and reporting, service management, research and epidemiology, which often require anonymization or aggregation of individual records, are not the focus of this standard series but such secondary uses might also find it useful.
+    This document defines an Archetype Model to be used to represent Archetypes when communicated between repositories, and between archetype services. It defines an optional serialised representation, which may be used as an exchange format for communicating individual archetypes. Such communication might, for example, be between archetype libraries or between an archetype service and an EHR persistence or validation service.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13606-2:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:26090&cs=1B39598096078138340ECE1A31CD95F7B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13606-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-13606-1,39213&cs=13DC0BEF35DC21F3F0D9B2F922BE36FAD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639-1,39213&cs=1226EC8842A855F69D13EF0B76EE8BD30
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8601,39213&cs=10393159CE8570CE07C7B9D4D4CEA865C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13606'
+    partnumber: '2'

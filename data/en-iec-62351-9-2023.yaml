@@ -1,0 +1,260 @@
+---
+id: ENIEC6235192023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data and communications security
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Cyber security key management for power system equipment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power systems management and associated information exchange - Data and
+    communications security - Part 9: Cyber security key management for power system
+    equipment'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73349,1258723&cs=163218628AA52EC4F677937CF65C85C4B
+docidentifier:
+- content: EN IEC 62351-9:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-07-11'
+- type: issued
+  at: '2023-07-28'
+- type: announced
+  at: '2023-10-11'
+- type: published
+  at: '2024-04-11'
+- type: obsoleted
+  at: '2026-07-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62351-9:2023 specifies cryptographic key management, primarily focused on the management of long-term keys, which are most often asymmetric key pairs, such as public-key certificates and corresponding private keys. As certificates build the base this document builds a foundation for many IEC 62351 services (see also Annex A). Symmetric key management is also considered but only with respect to session keys for group-based communication as applied in IEC 62351-6. The objective of this document is to define requirements and technologies to achieve interoperability of key management by specifying or limiting key management options to be used.
+
+    This document assumes that an organization (or group of organizations) has defined a security policy to select the type of keys and cryptographic algorithms that will be utilized, which may have to align with other standards or regulatory requirements. This document therefore specifies only the management techniques for these selected key and cryptography infrastructures. This document assumes that the reader has a basic understanding of cryptography and key management principles.
+
+    The requirements for the management of pairwise symmetric (session) keys in the context of communication protocols is specified in the parts of IEC 62351 utilizing or specifying pairwise communication such as:
+
+    • IEC 62351-3 for TLS by profiling the TLS options
+
+    • IEC 62351-4 for the application layer end-to-end security
+
+    • IEC TS 62351-5 for the application layer security mechanism for IEC 60870-5-101/104 and IEEE 1815 (DNP3)
+
+    The requirements for the management of symmetric group keys in the context of power system communication protocols is specified in IEC 62351-6 for utilizing group security to protect GOOSE and SV communication. IEC 62351-9 utilizes GDOI as already IETF specified group-based key management protocol to manage the group security parameter and enhances this protocol to carry the security parameter for GOOSE, SV, and PTP.
+
+    This document also defines security events for specific conditions which could identify issues which might require error handling. However, the actions of the organisation in response to these error conditions are beyond the scope of this document and are expected to be defined by the organizations security policy.
+
+    In the future, as public-key cryptography becomes endangered by the evolution of quantum computers, this document will also consider post-quantum cryptography to a certain extent. Note that at this time being no specific measures are provided.
+
+    This second edition cancels and replaces the first edition published in 2017. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) Certificate components and verification of the certificate components have been added;
+
+    b) GDOI has been updated to include findings from interop tests;
+
+    c) GDOI operation considerations have been added;
+
+    d) GDOI support for PTP (IEEE 1588) support has been added as specified by IEC/IEEE 61850-9-3 Power Profile;
+
+    e) Cyber security event logging has been added as well as the mapping to IEC 62351-14;
+
+    f) Annex B with background on utilized cryptographic algorithms and mechanisms has been added.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62351-9:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:62534&cs=1D2C5B21E65342A4BF949153F2072FE26
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-3:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74622&cs=1BD7288BC4F8A57159F6D3D7ABB10ACE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62351-4,73349&cs=1E8AE29DA8D52C1F77A6F11A405816429
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62351-5,73349&cs=14AE1A2AC10C99510E47B21FFC5C5B23D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62351-6,73349&cs=1BD581B29910E3EC967DA0D250DA5A348
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62351-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62351-2,73349&cs=11B21656645BC888776209929EC17533F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5272
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5272,73349&cs=102FC5F48328D17D64DAFE667A93CBAFC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5755
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5755,73349&cs=1D58FD64E69AAF747B59939D87093D1DE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5934
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5934,73349&cs=12ED1C6F2E2F873093C6B96A99BC0545B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6407
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6407,73349&cs=15147D722A281085B6E9A14FE55B8F613
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6960
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6960,73349&cs=144A0E53E4BB3366B3C6C7539F10EE2FB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 7030
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-7030,73349&cs=132484FFDA16C6C5AC12A7D8E01B2893C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 8052
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-8052,73349&cs=1DB00E882A4F1F1ABFE7D5E1C8A56615D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 8263
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-8263,73349&cs=117CD36C0F7412AA392ABADDE88F6BFFB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 8894
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-8894,73349&cs=137EE213A1A9CE12E315285389930ED04
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62351-14:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:70961&cs=13C06B8F6644ABCEE08C9CD4798FD2470
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62351'
+    partnumber: '9'

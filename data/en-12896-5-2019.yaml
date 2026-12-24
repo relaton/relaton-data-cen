@@ -1,0 +1,157 @@
+---
+id: EN1289652019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference data model
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Fare management'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Reference data model - Part 5: Fare management'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67686,6259&cs=1908096898EF03FC974F3F4C296669516
+docidentifier:
+- content: EN 12896-5:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-04-19'
+- type: issued
+  at: '2019-09-11'
+- type: announced
+  at: '2019-12-31'
+- type: published
+  at: '2020-03-31'
+- type: obsoleted
+  at: '2020-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tGeneral Scope of the Standard\r\nThe main objective of the present
+    standard is to present the Reference Data Model for Public Transport, based on:\r\n-\tthe
+    Reference Data Model, EN 12896, known as Transmodel V5.1;\r\n-\tEN 28701:2012,
+    Intelligent transport systems - Public transport - Identification of Fixed Objects
+    in Public Transport (IFOPT), although note that this particular standard has been
+    withdrawn as it is now included within Parts 1 and 2 of this standard (EN 12896-1:2016
+    and EN 12896-2:2016) following their successful publication.\r\nincorporating
+    the requirements of:\r\n-\tEN 15531-1 to -3 and CEN/TS 15531-4 and -5: Public
+    transport - Service interface for real-time information relating to public transport
+    operations (SIRI);\r\n-\tCEN/TS 16614-1 and -2: Public transport - Network and
+    Timetable Exchange (NeTEx), in particular the specific needs for long distance
+    train operation.\r\nParticular attention is drawn to the data model structure
+    and methodology: \r\n-\tthe data model is described in a modular form in order
+    to facilitate the understanding and the use of the model;\r\n-\tthe data model
+    is entirely described in UML.\r\nThe following functional domains are considered:\r\n-\tNetwork
+    Description: routes, lines, journey patterns, timing patterns, service patterns,
+    scheduled stop points and stop places;\r\n-\tTiming Information and Vehicle Scheduling
+    (runtimes, vehicle journeys, day type-related vehicle schedules);\r\n-\tPassenger
+    Information (planned and real-time);\r\n-\tFare Management (fare structure, sales,
+    validation, control);\r\n-\tOperations Monitoring and Control: operating day-related
+    data, vehicle follow-up, control actions;\r\n-\tDriver Management: \r\n-\tDriver
+    Scheduling (day-type related driver schedules), \r\n-\tRostering (ordering of
+    driver duties into sequences according to some chosen methods), \r\n-\tDriving
+    Personnel Disposition (assignment of logical drivers to physical drivers and recording
+    of driver performance);\r\n-\tManagement Information and Statistics (including
+    data dedicated to service performance indicators).\r\nThe data modules dedicated
+    to cover most functions of the above domains will be specified.\r\nSeveral concepts
+    are shared by the different functional domains. This data domain is called \"Common
+    Concepts\".\r\n1.2\tFunctional Domain Description\r\nThe different functional
+    domains (enumerated above) taken into account in the present standard, and of
+    which the data have been represented as the reference model, are described in
+    EN 12896-1:2016, Public transport - Reference data model - Part 1: Common concepts.\r\n1.3\tParticular
+    Scope of this Document\r\nThe present document entitled Public transport - Reference
+    data model - Part 5: Fare Management addresses Fare Information for Public Transport
+    and incorporates the following data packages:\r\n-\tFare Structure;\r\n-\tAccess
+    Right Assignment;\r\n-\tFare Pricing;\r\n-\tSales Description;\r\n-\tSales Transaction;\r\n-\tFare
+    Roles;\r\n-\tValidation and Control;\r\n-\tExplicit Frames for Fares.\r\nThis
+    document itself is composed of the following parts:\r\n-\tMain document (normative)
+    representing the data model for the concepts shared by the different fare domains
+    covered by Transmodel,\r\n-\tAnnex A (normative), containing the data dictionary,
+    i.e. the list of all the concepts and attribute tables present in the main document
+    together with the definitions,\r\n-\tAnnex B (normative), providing a complement
+    to the \"Common Concepts\" domain, particularly useful for parts 4 to 8 of the
+    Public Transport Reference Data Model,\r\nAnnex C (informative), indicating the
+    data model evolutions from previous versions of Transmodel (EN 12896:2006)."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-5:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:80160&cs=15C5E92C43126E8C01734289838528FE2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:67686&cs=136E03A74D3D7EB797A6A31BBCEA2EB13
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12896'
+    partnumber: '5'

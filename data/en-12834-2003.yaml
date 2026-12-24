@@ -1,0 +1,177 @@
+---
+id: EN128342003
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dedicated Short Range Communication (DSRC)
+  type: title-main
+- language: en
+  script: Latn
+  content: DSRC application layer
+  type: title-part
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics - Dedicated Short Range Communication
+    (DSRC) - DSRC application layer
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:20574,6259&cs=1B6DD36FF40202F926BA87A10F6DD0E3C
+docidentifier:
+- content: EN 12834:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2002-12-04'
+- type: issued
+  at: '2003-11-05'
+- type: announced
+  at: '2004-02-29'
+- type: published
+  at: '2004-05-31'
+- type: obsoleted
+  at: '2004-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies the Application Layer Core which provides
+    communication tools for applications\r\nbased on DSRC. These tools consist of
+    Kernels that can be used by application processes via service primitives.\r\nThe
+    application processes, including application data and application specific functions,
+    are outside the scope of\r\nthis European Standard.\r\nThe standard is named 'Application
+    Layer' although\r\n- it does not cover all functionality of OSI Layer 7 and\r\n-
+    it includes functionality from lower layers.\r\nThis European Standard uses services
+    provided by DSRC Data Link Layer, [EN 12795], and covers functionality of\r\nintermediate
+    layers of the OSI Basic Reference Model [EN ISO/IEC 7498-1].\r\nFigure 1 illustrates
+    the global data flow between the parts of the DSRC stack (Physical, Data Link
+    and Application\r\nLayers) and the application.\r\n\r\nThe following subjects
+    are covered by this European Standard:\r\n- application Layer structure and framework;\r\n-
+    services to enable data transfer and remote operations;\r\n- application multiplexing
+    procedure;\r\n- fragmentation procedure;\r\n- concatenation and Chaining procedures;\r\n-
+    common encoding rules to translate data from abstract syntax ASN.1, [ISO/IEC 8824-1],
+    into transfer syntax,\r\n[ISO/IEC 8825-2], and vice versa;\r\n- communication
+    initialisation and release procedures;\r\n- broadcast service support;\r\n- DSRC
+    management support including communication profile handling.\r\nIt is outside
+    the scope of this European Standard to define a security policy. Some transport
+    mechanisms for\r\nsecurity related data are provided.\r\nNOTE During the lifetime
+    of ENV 12834:1997, no implementation of the Broadcast Pool functionality has become
+    known.\r\nBroadcast Pool functionality is therefore considered untested and is
+    kept in this European Standard for compatibility with the\r\nENV only.\r\n\r\n\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12834:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14005&cs=138F4B725CBFC6551EB0FF318D10A86E0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12795
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12795,20574&cs=1B601DF7850F810D630155B3AB943B582
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13372
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-13372,20574&cs=11ED3A6080CD445DA30F3C09339C68E07
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO%2FIEC-SPACE-7498-1,20574&cs=1824CD8C4AFBAFEE6C385403255EFF802
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV ISO 14816
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ENV-SPACE-ISO-SPACE-14816,20574&cs=1AD7A6E625D8928FD914675E2035791F1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV ISO 14906
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ENV-SPACE-ISO-SPACE-14906,20574&cs=19AD2A572142819407BE4780C52990686
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:20574&cs=1D7D34FC072F5EDE158EBE203B84740F4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12834'

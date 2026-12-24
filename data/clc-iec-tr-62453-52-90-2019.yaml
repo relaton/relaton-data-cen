@@ -1,0 +1,128 @@
+---
+id: CLCIECTR6245352902019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field device tool (FDT) interface specification
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 52-90: Communication implementation for common language infrastructure'
+  type: title-main
+- language: en
+  script: Latn
+  content: IEC 61784 CPF 9
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field device tool (FDT) interface specification - Part 52-90: Communication
+    implementation for common language infrastructure - IEC 61784 CPF 9'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66584,1257871&cs=17A99F8C66844456A30BC1BB9D89F55ED
+docidentifier:
+- content: CLC IEC/TR 62453-52-90:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-01-14'
+- type: issued
+  at: '2019-02-15'
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of the IEC 62453-52-xy series, which is a Technical Report,
+    provides information for integrating the HART®1 technology into the CLI-based
+    implementation of FDT interface specification (IEC TR 62453-42).\r\nThis part
+    of IEC 62453 specifies implementation of communication and other services based
+    on IEC 62453-309.\r\nThis document neither contains the FDT specification nor
+    modifies it."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR IEC 62453-42:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67830&cs=148C61A1AECBAA95DED8F80FB362AA435
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62453-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:45233&cs=1AA1B07715AAB6580E6A32CEF1C63A727
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:66584&cs=122814917B89161FF0E1DB9D71F572691
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62453'
+    partnumber: '52'

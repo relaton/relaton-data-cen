@@ -1,0 +1,121 @@
+---
+id: EN550252017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vehicles, boats and internal combustion engines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radio disturbance characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and methods of measurement for the protection of on-board receivers
+  type: title-part
+- language: en
+  script: Latn
+  content: Vehicles, boats and internal combustion engines - Radio disturbance characteristics
+    - Limits and methods of measurement for the protection of on-board receivers
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:59967,1258289&cs=129AAB69F254657EC10D146F08D8FCB02
+docidentifier:
+- content: EN 55025:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-12-01'
+- type: issued
+  at: '2017-02-17'
+- type: announced
+  at: '2017-03-01'
+- type: published
+  at: '2017-09-01'
+- type: obsoleted
+  at: '2019-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISPR 25:2016 contains limits and procedures for the measurement of radio disturbances in the frequency range of 150 kHz to 2 500 MHz. The standard applies to any electronic/electrical component intended for use in vehicles, trailers and devices. Refer to International Telecommunications Union (ITU) publications for details of frequency allocations. The limits are intended to provide protection for receivers installed in a vehicle from disturbances produced by components/modules in the same vehicle. The method and limits for a complete vehicle (whether connected to the power mains for charging purposes or not) are in Clause 5 and the methods and limits for components/modules are in Clause 6. Only a complete vehicle test can be used to determine the component compatibility with respect to a vehicle's limit. The receiver types to be protected are, for example, broadcast receivers (sound and television), land mobile radio, radio telephone, amateur, citizens' radio, Satellite Navigation (GPS etc.), Wi-Fi and Bluetooth. For the purpose of this standard, a vehicle is a machine, which is self-propelled by an internal combustion engine, electric means, or both. Vehicles include (but are not limited to) passenger cars, trucks, agricultural tractors and snowmobiles. Annex A provides guidance in determining whether this standard is applicable to particular equipment. This fourth edition cancels and replaces the third edition published in 2008. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:<br/>
+    - inclusion of charging mode for electric vehicles (EV) and plug-in electric vehicles (PHEV),<br/>
+    - the methods for chamber validation have been included,<br/>
+    - test methods for shielded power supply systems for high voltages for electric and hybrid electric vehicles have been included,<br/>
+    - overall improvement.<br/>
+    The contents of the corrigendum of October 2017 have been included in this copy
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55025:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57189&cs=1C3538298393649E4D8E6F0A275854D56
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 55025:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69087&cs=1BB383B4FF25935B271C37EA1295940A5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.10
+    text: Emission
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '55025'

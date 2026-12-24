@@ -1,0 +1,117 @@
+---
+id: ENV122531997
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road Transport and Traffic Telematics (RTTT)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dedicated Short Range Communication (DSRC)
+  type: title-main
+- language: en
+  script: Latn
+  content: Physical Layer using Microwave at 5.8 GHz
+  type: title-part
+- language: en
+  script: Latn
+  content: Road Transport and Traffic Telematics (RTTT) - Dedicated Short Range Communication
+    (DSRC) - Physical Layer using Microwave at 5.8 GHz
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:14046,6259&cs=16BAA1E575E6AD47241EF39411150E2ED
+docidentifier:
+- content: ENV 12253:1997
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1997-09-07'
+- type: issued
+  at: '1997-10-22'
+- type: announced
+  at: '1998-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Prestandard - establishes a common framework for Physical
+    Layer at 5.8 GHz for DSRC for the RTTT sector. - provides requirements for the
+    communication medium to be used for exchange of information between road-side
+    units (RSU) and on-board units (OBU). - does not include associated measurement
+    guidelines for verification of the formulated requirements in this Prestandard.
+    - does not consider any one specific RTTT application, but rather caters for a
+    communication means to be used by several applications in the RTTT sector.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12253:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:20572&cs=136CF904A15A479D8596E495E3FF4F2B6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:14046&cs=1B3AE8FCCBF23BFD8FA892C10A444C625
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.100.10
+    text: Physical layer
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12253'

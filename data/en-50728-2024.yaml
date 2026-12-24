@@ -1,0 +1,126 @@
+---
+id: EN507282024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing for electromagnetic compatibility with track circuits
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Rolling stock - Testing for electromagnetic compatibility
+    with track circuits
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69343,1257173&cs=1CE1AC4ED71499291622C4BF3F98FC5F3
+docidentifier:
+- content: EN 50728:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-11-05'
+- type: issued
+  at: '2024-12-13'
+- type: announced
+  at: '2025-06-30'
+- type: published
+  at: '2025-12-31'
+- type: obsoleted
+  at: '2027-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines the measurement and evaluation methods of rolling
+    stock interference current emissions to demonstrate compatibility with track circuits.
+    This includes rolling stock with or without traction equipment. The established
+    limits for compatibility are defined in ERA/ERTMS/033281, PD CLC/TS 50238-2 or
+    NNTRs as current flowing between the vehicle and the electric traction power supply
+    system that can disturb the track circuit receiver, as part of the track circuit
+    system. Additionally, the referred documents can define a minimum rolling stock
+    impedance in order to guarantee compatibility between the electric traction power
+    supply system and track circuits.\r\nThis document is relevant to the interference
+    current limits defined in the \"frequency management\" for track circuits as defined
+    in ERA/ERTMS/033281. It is also applicable to the demonstration of compatibility
+    with all other types of track circuits which have established compatibility according
+    to EN 50617-1. Finally, the methodology defined in this document can also be applied
+    to other track circuit types, including those for which the only requirements
+    are defined in NNTRs.\r\nNOTE 1\tInterface parameters between rolling stock and
+    track circuits other than interference currents and impedance are out of the scope
+    of this document.\r\nNOTE 2\tFor track circuits prone to wrong side failures additional
+    precautions might be needed to mitigate safety risks. The necessary precautions
+    and safety considerations are outside the scope of this document, but can be found
+    in NNTRs."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:69343&cs=13EAB40FB5ACED7C206A10B80616500E4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50728'

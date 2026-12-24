@@ -1,0 +1,127 @@
+---
+id: CLCTR5054212025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Driver's cab train display controller (TDC)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General architecture'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Driver''s cab train display controller (TDC) -
+    Part 1: General architecture'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:78557,1257173&cs=1A5E6959F6859E2565E495E75B556FAD9
+docidentifier:
+- content: CLC/TR 50542-1:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-04-16'
+- type: issued
+  at: '2025-04-18'
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "In accordance with the ERTMS/ETCS specifications (mainly Subset 026 and
+    ERA_ERTMS_015560 document), UIC 612 leaflet, EN 50126 (series), EN 16186 (series)
+    and EN 61375 (series) requirements, this Technical Report describes the Train
+    Display System (TDS) in the driver’s cab which comprises the Train Display Controller
+    (TDC) and the following six interfaces:\r\n-\tInterface with Command Control Display
+    (CCD),\r\n-\tInterface with Train Radio Display (TRD),\r\n-\tInterface with Electronic
+    Timetable Display (ETD),\r\n-\tInterface with Technical and Diagnostic Display
+    (TDD),\r\n-\tInterface with ETCS Onboard systems and the interfaced STMs, which
+    is excluded from the scope of this document,\r\n-\tInterface with Other Onboard
+    Systems.\r\n[Figure 1]\r\nNOTE\tDotted lines are not described by this document.\r\nThe
+    scope of this document is to define the functional architecture around the (TDC).\r\nThis
+    document excludes the following items:\r\n-\tCommunication protocols (e.g. EN
+    61375 series);\r\n-\tErgonomic aspects;\r\n-\tInterface with ETCS Onboard systems
+    and the interfaced STMs;\r\n-\tTrain functions;\r\n-\tGSM-R EIRENE functions;\r\n-\tUse
+    of the displays as terminals for maintenance purpose.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 50542-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64911&cs=112D6A506DF9E32D5349556C7C2397E41
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:78557&cs=11D041AF8553D8ECDBD33AE77488278D7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50542'
+    partnumber: '1'

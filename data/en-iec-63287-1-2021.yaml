@@ -1,0 +1,206 @@
+---
+id: ENIEC6328712021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Generic semiconductor qualification guidelines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Guidelines for IC reliability qualification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Generic semiconductor qualification guidelines
+    - Part 1: Guidelines for IC reliability qualification'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71287,3289823&cs=1999D2D6604BE6639D80CEF74DC1BCF1D
+docidentifier:
+- content: EN IEC 63287-1:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-09-29'
+- type: issued
+  at: '2021-10-01'
+- type: announced
+  at: '2021-12-29'
+- type: published
+  at: '2022-06-29'
+- type: obsoleted
+  at: '2024-09-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 63287-1:2021 gives guidelines for reliability qualification plans of semiconductor integrated circuit products. This document is not intended for military- and space-related applications.
+
+    NOTE 1 The manufacturer can use flexible sample sizes to reduce cost and maintain reasonable reliability by this guideline adaptation based on EDR-4708, AEC Q100, JESD47 or other relevant document can also be applicable if it is specified.
+
+    NOTE 2 The Weibull distribution method used in this document is one of several methods to calculate the appropriate sample size and test conditions of a given reliability project.
+
+    This first edition of IEC 63287-1 cancels and replaces the first edition of IEC 60749-43 published in 2017. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    	the document has been renamed and renumbered to distinguish it from the IEC 60749 (all parts);
+    	a new section concerning the concept of "family" has been added with appropriate renumbering of the existing text.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-43:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60396&cs=1F24B36065A94DFDE12450E74968696CE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-21
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-21,71287&cs=1B22CFCB42810986706CAA180B54794FA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-23
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-23,71287&cs=18FE4F341401CDB16BFBAEACF8D39C737
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-25
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-25,71287&cs=16BC249DD0ADBED7AA367265D1C4FEE30
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-28
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-28,71287&cs=1B353EFE1A5E7CF2931F90782342B34EC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-29
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-29,71287&cs=14ABB562DF6CF415B7711CA58B5F610B5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-42
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-42,71287&cs=1EE9895391C61662F13F8F327C54A6F30
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-5,71287&cs=17993A9D742CEB7978A772B11E7675B69
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-6,71287&cs=1D5C1CA7A51F6C17A75CA825A4FCA1F90
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60749-15
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60749-15,71287&cs=1743CBDC6380C34D32A84EE09A2A69183
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60749-20
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60749-20,71287&cs=136211EE2AD58B534605B0414DD21E84B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60749-26
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60749-26,71287&cs=157D1596CED2312728E0BF3DA08A322D5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63287'
+    partnumber: '1'

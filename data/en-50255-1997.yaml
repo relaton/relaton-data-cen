@@ -1,0 +1,108 @@
+---
+id: EN502551997
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital Audio Broadcasting system
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification of the Receiver Data Interface (RDI)
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital Audio Broadcasting system - Specification of the Receiver Data
+    Interface (RDI)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:47540,1258737&cs=1246A02C3BE48FB58EEE5D51CE2E932BA
+docidentifier:
+- content: EN 50255:1997
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1997-10-01'
+- type: issued
+  at: '1997-12-09'
+- type: announced
+  at: '1998-03-01'
+- type: published
+  at: '1998-09-01'
+- type: obsoleted
+  at: '1998-09-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The Eureka 147 Digital Audio Broadcasting System is able to transmit data
+    rates of up 1.8432 Mbit/s. This data rate occurs if an EEP with a coderate of
+    0.8 is selected. Audio receivers generally will be capable to decode one or several
+    MSC Subchannels, but will not contain decoders for all possible data services.
+    Therefore, the source for the data to be carried on the Receiver Data Interface
+    (RDI) is the output bit stream of the channel decoder of a DAB receiver. Dedicated
+    decoders for data applications, computers, etc., but also devices for audio postprocessing
+    and recording can be connected to the DAB receiver through this interface
+status:
+  stage:
+    content: Published
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:47540&cs=1F6C59E28B8C16D96A805D84832F5F8B8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.20
+    text: Radio receivers
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50255'

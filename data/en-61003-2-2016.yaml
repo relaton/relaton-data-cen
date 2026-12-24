@@ -1,0 +1,157 @@
+---
+id: EN6100322016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process control systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instruments with analogue inputs and two- or multi-position outputs
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Guidance for inspection and routine testing'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial-process control systems - Instruments with analogue inputs
+    and two- or multi-position outputs - Part 2: Guidance for inspection and routine
+    testing'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58946,1257871&cs=1650D4E939081CEA208EA9DD5B45BC8E4
+docidentifier:
+- content: EN 61003-2:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-07-19'
+- type: issued
+  at: '2016-11-04'
+- type: announced
+  at: '2017-02-04'
+- type: published
+  at: '2017-05-04'
+- type: obsoleted
+  at: '2019-11-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61003-2:2016 gives guidelines for inspection and routine testing of electrical and pneumatic instruments with two- or multi-position output, for instance, for acceptance tests or after repair. It is applicable to electrical and pneumatic industrial-process instruments, using measured values that are continuous signals. The set point value may be either a mechanical (position, force, etc.) or a standard signal. These instruments may be used as controllers or as switches for alarms and other similar purposes. This second edition cancels and replaces the first edition published in 2009. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - use of the term "two- or multi-position output" instead of "two- or multi-state instrument" (see Scope);
+
+    - use of the term "differential gap" instead of "switching differential" (see Table 1 No 2);
+
+    - use of the term "dielectric strength" instead of "isolation test" (see Table 1 No 5).
+
+
+    This publication is to be read in conjunction with IEC 61003-1:2016, IEC 61298-2:2008 and IEC 61298-3:2008
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61003-2:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56986&cs=168B52403DD0F86F31BFF258F6A9B15C7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61003-1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:58945&cs=118465BD370162B587313DE995AA94B81
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61298 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61298-SPACE-series,58946&cs=16D213FB7FB5556F7E2310DE5E743EEEF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61298-2:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48622&cs=176172B999059D307AC6DB421F7BE5C4A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61298-3:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48690&cs=16F8F2475C36EFB5E99E73C22C0F3005B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61298-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61298-4,58946&cs=173ADC404865B21107BFF51EC63172674
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61003'
+    partnumber: '2'

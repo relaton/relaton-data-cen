@@ -1,0 +1,129 @@
+---
+id: CLCTS507012021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cybersecurity
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications - Cybersecurity
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67491,1257173&cs=1C91307A7040A2A6DE6221B66005B7900
+docidentifier:
+- content: CLC/TS 50701:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-05-11'
+- type: issued
+  at: '2021-07-09'
+- type: announced
+  at: '2021-11-11'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document provides to the railway operators, system integrators and
+    product suppliers, with guidance and specifications  on how cybersecurity will
+    be managed in the context of the EN 50126-1 RAMS lifecycle process. This document
+    aims at the implementation of a consistent approach to the management of the security
+    of the railway systems. This document can also be applied to the security assurance
+    of systems and components/equipment developed independently of EN 50126.\r\n\r\nThis
+    document applies to Communications, Signalling and Processing domain, to Rolling
+    Stock and to Fixed Installations domains. It provides references to models and
+    concepts from which requirements and recommendations can be derived and that are
+    suitable to ensure that the residual risk from security threats is identified,
+    supervised and managed to an acceptable level by the railway system duty holder.
+    It presents the underlying security assumptions in a structured manner.\r\n\r\nThis
+    document does not address functional safety requirements for railway systems but
+    rather additional requirements arising from threats and related security vulnerabilities
+    and for which specific measures and activities need to be taken and managed throughout
+    the lifecycle. The aim of this technical specification is to ensure that the RAMS
+    characteristics of railway systems / subsystems / equipment cannot be reduced,
+    lost or compromised in the case of intentional attacks.\r\n\r\nThe security models,
+    the concepts and the risk assessment process described in this document are based
+    on or derived from IEC 62443 series standards. In particular, this document is
+    consistent with the application of security management requirements contained
+    within the IEC 62443-2-1 and which are based on EN ISO 27001 and EN ISO 27002"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 50701:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:74651&cs=17338CD315C868E27B1EF4583FA1E41BE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:67491&cs=12BED6E3B74660C87341BD4806DCA7DF4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50701'

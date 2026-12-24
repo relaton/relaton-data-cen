@@ -1,0 +1,164 @@
+---
+id: ENIEC6338212026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Management of distributed energy storage systems based on electrically
+    chargeable vehicle batteries
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Use cases and architectures'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Management of distributed energy storage systems based on electrically
+    chargeable vehicle batteries - Part 1: Use cases and architectures'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76176,1258145&cs=1FB2C30F03586DB6DC44EBBEF9815781F
+docidentifier:
+- content: EN IEC 63382-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-12-30'
+- type: issued
+  at: '2026-01-16'
+- type: announced
+  at: '2026-07-31'
+- type: published
+  at: '2027-01-31'
+- type: obsoleted
+  at: '2029-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical systems for electric road vehicles
+      identifier:
+      - type: number
+        content: 69X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 63382-1:2025 series specifies the management of distributed energy
+    storage systems, composed of electrically chargeable vehicle batteries (ECV-DESS),
+    which are handled by an aggregator/flexibility operator (FO) to provide energy
+    flexibility services to grid operators.\n\nIEC 63382-1:2025 describes the technical
+    characteristics and architectures of ECV-DESS, including:\n\n– EV charging stations
+    configurations, comprising several AC-EVSEs and/or DC-EVSEs;\n\n– individual EVs
+    connected to grid via an EVSE and managed by an aggregator/FO.\n\nThe focus of
+    this document is on the interface between the FO and the FCSBE and the data exchange
+    at this interface, necessary to perform energy flexibility services (FS).\n\nThe
+    data exchange between FO and FCSBE typically includes:\n\n– flexibility service
+    request and response;\n\n– flexibility services parameters;\n\n– EV charging station
+    configuration and technical capabilities;\n\n– credentials check of parties involved
+    in the flexibility service;\n\n– FS execution related notifications;\n\n– event
+    log, detailed service record, proof of work.\n\nThe exchange of credentials has
+    the purpose to identify, authenticate and authorize the actors involved in the
+    flexibility service transaction, to check the validity of a FS contract and to
+    verify the technical capabilities of the system EV + CS, and conformity to applicable
+    technical standards to provide the requested flexibility service.\n\nThis document
+    also describes the technical requirements of ECV-DESS, the use cases, the information
+    exchange between the EV charging station operator (CSO) and the aggregator/FO,
+    including both technical and business data.\n\nIt covers many aspects associated
+    to the operation of ECV-DESS, including:\n\n– privacy issues consequent to GDPR
+    application (general data protection regulation);\n\n– cybersecurity issues;\n\n–
+    grid code requirements, as set in national guidelines, to include ancillary services,
+    mandatory functions and remunerated services;\n\n– grid functions associated to
+    V2G operation, including new services, as fast frequency response;\n\n– authentication/authorization/transactions
+    relative to charging sessions, including roaming, pricing and metering information;\n\n–
+    management of energy transfers and reporting, including information interchange,
+    related to power/energy exchange, contractual data, metering data;\n\n– demand
+    response, as smart charging (V1G).\n\nIt makes a distinction between mandatory
+    grid functions and market driven services, taking into account the functions which
+    are embedded in the FW control of DER smart inverters.\n\nThis document deals
+    with use cases, requirements and architectures of the ECV-DESSs with the associated
+    EV charging stations.\n\nSome classes of energy flexibility services (FS) have
+    been identified and illustrated in dedicated use cases:\n\n– following a dynamic
+    setpoint from FO;\n\n– automatic execution of a droop curve provided by FO, according
+    to local measurements of frequency, voltage and power;\n\n– demand response tasks,
+    stimulated by price signals from FO;\n\n– fast frequency response.\n\nFurthermore,
+    some other more specific flexibility service use cases include:\n\n– V2G for tertiary
+    control with reserve market;\n\n– V2H with dynamic pricing linked to the wholesale
+    market price;\n\n– distribution grid congestion by EV charging and discharging.\n\nFS
+    are performed under flexibility service contracts (FSC) which can be stipulated "
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62351-3,76176&cs=15C02229FAEC91C63A7B85F736D95D547
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62351-9,76176&cs=1A0018CD2517884A0BB23B6D04F68F4DA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15118 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-15118-SPACE-series,76176&cs=1E9CAF3961A9F3859FD62E39FBA509F0C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.240'
+    text: Power transmission and distribution networks
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63382'
+    partnumber: '1'

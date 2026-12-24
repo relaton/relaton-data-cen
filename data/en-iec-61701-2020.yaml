@@ -1,0 +1,175 @@
+---
+id: ENIEC617012020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) modules
+  type: title-intro
+- language: en
+  script: Latn
+  content: Salt mist corrosion testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) modules - Salt mist corrosion testing
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67984,1258463&cs=13CBD8358A9712E945FED878D30280134
+docidentifier:
+- content: EN IEC 61701:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-16'
+- type: issued
+  at: '2020-08-07'
+- type: announced
+  at: '2020-10-16'
+- type: published
+  at: '2021-04-16'
+- type: obsoleted
+  at: '2023-07-16'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Solar photovoltaic energy systems
+      identifier:
+      - type: number
+        content: '82'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61701:2020 describes test sequences useful to determine the resistance of different PV modules to corrosion from salt mist containing Cl (NaCl, MgCl2, etc.). All tests included in the sequences are fully described in IEC 61215‑2, IEC 62108, IEC 61730‑2 and IEC 60068‑2‑52. The bypass diode functionality test in this document is modified from its description in IEC 61215‑2. They are combined in this document to provide means to evaluate possible faults caused in PV modules when operating under wet atmospheres having high concentration of dissolved salt (NaCl). Depending on the specific nature of the surrounding atmosphere to which the module is exposed in real operation several testing methods can be applied, as defined in IEC 60068‑2‑52. Guidance for determining the applicability of this document and selecting an appropriate method is provided in Annex A.
+
+    This third edition cancels and replaces the second edition issued in 2011. The main technical changes with respect to the previous edition are as follows:
+
+    - The scope has been updated to better reflect the applicability of the Standard
+
+    - Test methods and requirements have been condensed and aligned with the new editions of IEC 61215-1, IEC 61215-2, and IEC 61730-2. References to crystalline silicon versus thin film technologies have been eliminated. The old Figure 2 on the thin film test sequence has been eliminated.
+
+    - The salt mist test references have been updated to harmonize with changes to IEC 60068‑2‑52.
+
+    - A normative annex has been added to provide guidance on which of the test methods in IEC 60068-2-52 are applicable to different applications. This includes references to new test methods in the latest edition of IEC 60068-2-52.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61701:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51891&cs=19AB893211BE7BD9EF8DC426F3B00F332
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60068-2-52
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60068-2-52,67984&cs=1E5C6C8C3F8D8E36A34CEC6A2FFFF7FBF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61215-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61215-1,67984&cs=18550BC476DAED2F3F8A0EA49260FEE59
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61215-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61215-2,67984&cs=16D5EEC4043D2CBDC325DA3E03AB53902
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61730-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61730-2,67984&cs=1CDAA3A1EF36DBCF97BF657B8F12415DE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62108
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62108,67984&cs=14C136B6072027FF6C9DB60C258E4282F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 9223
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-9223,67984&cs=1CEF1A920D69DF8372086C4A6A0A9648F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 9227
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-9227,67984&cs=1B967D3BCE7C95EDEE0B434BAB971AA39
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61836
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61836,67984&cs=14DDE779D634B1B87733D33B3C689BBA9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61701'

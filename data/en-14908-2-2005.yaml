@@ -1,0 +1,134 @@
+---
+id: EN1490822005
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Data Communication in Building Automation, Controls and Building Management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control Network Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Twisted Pair Communication'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Open Data Communication in Building Automation, Controls and Building
+    Management - Control Network Protocol - Part 2: Twisted Pair Communication'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:22676,6228&cs=19516F671A995897F53426E7CB4088AAD
+docidentifier:
+- content: EN 14908-2:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-08-11'
+- type: issued
+  at: '2005-10-19'
+- type: announced
+  at: '2006-01-31'
+- type: published
+  at: '2006-04-30'
+- type: obsoleted
+  at: '2006-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies the control network protocol (CNP) free-topology
+    twisted-pair channel and serves as a companion European Standard to prEN14908-1.
+    The channel supports communication at 78.125 kbps between multiple nodes, each
+    of which consists of a transceiver, a protocol processor, an application processor,
+    a power supply, and application electronics. \r\nThis European Standard covers
+    the complete physical layer (OSI Layer 1), including the interface to the Media
+    Access Control (MAC) sub-layer and the interface to the medium. Parameters that
+    are controlled by other layers but control the operation of the physical layer
+    are also specified. \r\n\r\n\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 13154-2:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:11527&cs=1375534C3E35348942594A8BD2C48146E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:32389&cs=1874E40B0FC84B55DF015FE19104C1671
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:22676&cs=16E5894C78FDCB598E8DA410134CCED34
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.140.01
+    text: Installations in buildings in general
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14908'
+    partnumber: '2'

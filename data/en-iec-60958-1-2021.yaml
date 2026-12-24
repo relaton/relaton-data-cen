@@ -1,0 +1,140 @@
+---
+id: ENIEC6095812021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital audio interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Digital audio interface - Part 1: General'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72462,1258737&cs=1862F5F5C3948BF367F8ABB42A426ACE4
+docidentifier:
+- content: EN IEC 60958-1:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-10-06'
+- type: issued
+  at: '2021-10-08'
+- type: announced
+  at: '2022-01-06'
+- type: published
+  at: '2022-07-06'
+- type: obsoleted
+  at: '2024-10-06'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60958-1:2021 is available as IEC 60958-1:2021 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.
+
+
+
+    IEC 60958-1:2021 describes a serial, uni-directional, self-clocking interface for the interconnection of digital audio equipment for consumer and professional applications. It provides the basic structure of the interface. Separate documents define items specific to particular applications. The interface is primarily intended to carry monophonic or stereophonic programmes, encoded using linear PCM and with a resolution of up to 24 bits per sample. When used for other purposes, the interface is able to carry audio data coded other than as linear PCM coded audio samples. Provision is also made to allow the interface to carry data related to computer software, multimedia technologies, or signals coded using non linear PCM. The format specification for these applications is not part of this document. The interface is intended for operation at audio sampling frequencies of 32 kHz and above. Auxiliary information is transmitted along with the programme. IEC 60958-1:2021c ancels and replaces the third edition published in 2008, and Amendment 1:2014. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) The relevant part of IEC 60958-5 is supported.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60958-1:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53074&cs=1F79A1D5AC3DEB4BC257F010E16960C99
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60958-1:2008/A1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:54646&cs=117AF7EEC4564B9C9EFA1ABDEDD524822
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60958-4 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60958-4-SPACE-series,72462&cs=1FEEC64E9B1AC4B07F2A27CCB34C3EBD9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60958-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60958-3,72462&cs=1F85709EA4749658E3F108EAF4342595D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60958-5:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:69185&cs=1E00CAC1926A45ABF2709AD059B40EB2A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60958'
+    partnumber: '1'

@@ -1,0 +1,122 @@
+---
+id: ENISO1915712023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data quality
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements (ISO 19157-1:2023)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Data quality - Part 1: General requirements (ISO
+    19157-1:2023)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:70352,6268&cs=1552FF4749B3BD2D23B602BD6B6678346
+docidentifier:
+- content: EN ISO 19157-1:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-02-07'
+- type: issued
+  at: '2023-04-26'
+- type: announced
+  at: '2023-07-31'
+- type: published
+  at: '2023-10-31'
+- type: obsoleted
+  at: '2023-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document establishes the principles for describing the quality of geographic data. It:
+    —    defines a well-considered system of components for describing data quality;
+    —    defines the process for defining additional, domain-specific components for describing data quality;
+    —    specifies components and the content structure of data quality measures;
+    —    describes general procedures for evaluating the quality of geographic data;
+    —    establishes principles for reporting data quality.
+    This document is applicable to data producers providing quality information to describe and assess how well a dataset conforms to its product specification and to data users attempting to determine whether or not specific geographic data are of sufficient quality for their particular application.
+    This document does not attempt to define minimum acceptable levels of quality for geographic data. Such information is usually present as a requirement in a data product specification, defined in accordance with ISO 19131, for example.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19157:2013/A1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:62768&cs=182C109AA81558A162322451352742240
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19157:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:33269&cs=127168AA43B761818A0D47B7F10D86449
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19157'
+    partnumber: '1'

@@ -1,0 +1,124 @@
+---
+id: EN5032552010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communications subsystem based on ISO 11898 (CAN) for controller-device
+    interfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Functional safety communication based on EN 50325-4'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communications subsystem based on ISO 11898 (CAN) for controller-device
+    interfaces - Part 5: Functional safety communication based on EN 50325-4'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:48015,1257871&cs=1FF86210429CD09B7D4C68FBE44198703
+docidentifier:
+- content: EN 50325-5:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-07-01'
+- type: issued
+  at: '2010-07-16'
+- type: announced
+  at: '2011-01-01'
+- type: published
+  at: '2011-07-01'
+- type: obsoleted
+  at: '2013-07-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies a safety-related communication layer
+    (services and protocol) based on EN 50325 4.\r\nThis European Standard applies
+    to networks based on EN 50325 4 providing safety-related communication capabilities
+    between devices in a safety-related system in accordance with the requirements
+    of EN 61508 series for functional safety. The services and protocols defined in
+    this standard are intended to extend those defined in EN 50325 4. These services
+    and protocols may be used in various applications such as manufacturing, machinery,
+    medical, mobile machinery and process control.\r\nNOTE\t1   This European Standard
+    does not cover the procedures for the safety-related configuration and for the
+    safety-related setup of safety-related systems. The definition and implementation
+    of such procedures depends on the kind of the safety-related system. For example
+    flexible safety-related systems like operating theatres as found in medical systems
+    require different procedures than for fixed safety-related systems like cranes
+    in the mobile machinery. This European Standard does not cover electrical safety,
+    intrinsic safety and security aspects. Electrical safety relates to hazards such
+    as electrical shock. Intrinsic safety relates to hazards associated with potentially
+    explosive atmospheres. Security relates to enforcing policies to prevent changes
+    in the safety-related system by unauthorized personnel.\r\nNOTE\t2   The resulting
+    safety integrity level claim of a system depends on the implementation of the
+    services and protocols within the devices and the system. The implementation of
+    the services and protocols defined in this European Standard in a device is not
+    sufficient to qualify the device as a safety-related device.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:48015&cs=1A2E08BDEA97CAC2E9AC0BE2606213DEE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50325'
+    partnumber: '5'

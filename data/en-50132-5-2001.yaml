@@ -1,0 +1,149 @@
+---
+id: EN5013252001
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: CCTV surveillance systems for use in security applications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Video transmission'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - CCTV surveillance systems for use in security applications
+    - Part 5: Video transmission'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:44205,1257171&cs=1EE152401DAFEB7C69BB485B7C23451DC
+docidentifier:
+- content: EN 50132-5:2001
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1999-10-01'
+- type: issued
+  at: '2001-08-14'
+- type: announced
+  at: '2000-04-01'
+- type: published
+  at: '2002-02-01'
+- type: obsoleted
+  at: '2002-10-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Alarm systems
+      identifier:
+      - type: number
+        content: '79'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard specifies the minimum requirements for the specification
+    and testing of the performance of a video transmission channel involving transmitter,
+    receiver or intermediate devices associated with the selected transmission media,
+    for use in CCTV surveillance systems.\r\nVideo transmission equipment may be combined
+    with additional functions, e.g. for audio or data transmission. These functions
+    are not included in this standard.\r\nThis standard covers the transmission of
+    colour and black and white video signals in accordance with CCIR Report 624-4,
+    625 lines, 50 fields per second.\r\nThis standard is not applicable for transmission
+    systems which use in the whole system or in parts thereof compressed video signals
+    in any way.\r\nNOTE   Compression techniques use methods to match the information
+    content of signals to the best channel capacity. The various test signals of this
+    standard applied on different methods to compress video signals can supply results
+    which meet the requirements of this standard. However, it should not be concluded
+    from such results that those parts of transmission systems using methods to compress
+    video signals are able to transmit a real video signal with a high information
+    content in the correct way.\r\nMethods to compress video signals can use techniques
+    reducing video signals without any loss of information (so called “redundant reduction”)
+    or with some loss of information (so called “irrelevance reduction”).\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50132-5-1:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56532&cs=19DC3A3143C9EB95DA850D5A7922CA80B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50132-5-2:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51573&cs=1617944DD423F431867C0A568C8F2EF1B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50132-5-3:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58023&cs=1150F6A5385CEFF5A745DAC761B948FF9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:44205&cs=1E7EE1D7C6AD1C197144C8A5F0A4ECE59
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50132'
+    partnumber: '5'

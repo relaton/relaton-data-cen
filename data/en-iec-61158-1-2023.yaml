@@ -1,0 +1,129 @@
+---
+id: ENIEC6115812023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Overview and guidance for the IEC 61158 and IEC 61784 series'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 1:
+    Overview and guidance for the IEC 61158 and IEC 61784 series'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74173,1257871&cs=1F6EA5456F1801B9FC9E4D8768C991975
+docidentifier:
+- content: EN IEC 61158-1:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-04-20'
+- type: issued
+  at: '2023-04-21'
+- type: announced
+  at: '2023-07-20'
+- type: published
+  at: '2024-01-20'
+- type: obsoleted
+  at: '2026-04-20'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61158-1:2023 specifies the generic concept of fieldbuses. This document also presents an overview and guidance for the IEC 61158 eries by:
+
+    explaining the structure and content of the IEC 61158 series;
+
+    relating the structure of the IEC 61158 series to the ISO/IEC 7498-1 OSI Basic Reference Model;
+
+    showing the logical structure of the IEC 61784 series;
+
+    showing how to use parts of the IEC 61158 series in combination with the IEC 61784 series;
+
+    providing explanations of some aspects of the IEC 61158 series that are common to the type specific parts of the IEC 61158‑5 series including the application layer service description concepts and the generic fieldbus data types.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64471&cs=13DFFEF1E17C0AD3790F3A55435ED86FC
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61158-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:84642&cs=15DD6F84AB5803274C57ECB573A989B63
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 33.040.40
+    text: Data communication networks
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '1'

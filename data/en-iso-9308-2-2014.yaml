@@ -1,0 +1,141 @@
+---
+id: ENISO930822014
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Enumeration of Escherichia coli and coliform bacteria
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Most probable number method (ISO 9308-2:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Water quality - Enumeration of Escherichia coli and coliform bacteria
+    - Part 2: Most probable number method (ISO 9308-2:2012)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:39328,6211&cs=14E39AA928E65A0B66BCE0E159A945B97
+docidentifier:
+- content: EN ISO 9308-2:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-04-11'
+- type: issued
+  at: '2014-04-16'
+- type: announced
+  at: '2014-07-31'
+- type: published
+  at: '2014-10-31'
+- type: obsoleted
+  at: '2014-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Water analysis
+      identifier:
+      - type: number
+        content: '230'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 9308-2:2012 specifies a method for the enumeration of E. coli and coliform bacteria in water. The method is based on the growth of target organisms in a liquid medium and calculation of the "Most Probable Number" (MPN) of organisms by reference to MPN tables. This method can be applied to all types of water, including those containing an appreciable amount of suspended matter and high background counts of heterotrophic bacteria. However it must not be used for the enumeration of coliform bacteria in marine water. When using for the enumeration of E. coli in marine waters, a 1→10 dilution in sterile water is typically  required, although the method has been shown to work well with some marine waters that have a lower than normal concentration of salts. In the absence of data to support the use of the method without dilution, a 1→10 dilution is used.
+    This method relies upon the detection of E. coli based upon expression of the enzyme b‑D‑glucuronidase and consequently does not detect many of the enterohaemorhagic strains of E. coli, which do not typically express this enzyme. Additionally, there are a small number of other E. coli strains that do not express b‑D‑glucuronidase.
+    The choice of tests used in the detection and confirmation of the coliform group of bacteria, including E. coli, can be regarded as part of a continuous sequence. The extent of confirmation with a particular sample depends partly on the nature of the water and partly on the reasons for the examination. The test described in ISO 9308-2:2012 provides a confirmed result with no requirement for further confirmation of positive wells.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 9308-2 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:74816&cs=1B1A14425386CC1BE0729DC078620104C
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 9308-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:80233&cs=14943A353298E0BFB241B3CFE3DE80844
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19458
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19458,39328&cs=128AEE1B9206789FAAFC41C76A32B4274
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8199
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8199,39328&cs=11A448BEF4E2650E9EDED29F9C224D5F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:39328&cs=1E072E4DF427AD259603C8737D56EB576
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 07.100.20
+    text: Microbiology of water
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '9308'
+    partnumber: '2'

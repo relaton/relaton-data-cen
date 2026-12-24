@@ -1,0 +1,116 @@
+---
+id: EN629792017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic module
+  type: title-intro
+- language: en
+  script: Latn
+  content: Bypass diode
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal runaway test
+  type: title-part
+- language: en
+  script: Latn
+  content: Photovoltaic module - Bypass diode - Thermal runaway test
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63041,1258463&cs=16984D371973D9F8A2E008381FB20B8B1
+docidentifier:
+- content: EN 62979:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-09-14'
+- type: issued
+  at: '2017-10-27'
+- type: announced
+  at: '2017-12-14'
+- type: published
+  at: '2018-06-14'
+- type: obsoleted
+  at: '2020-09-14'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Solar photovoltaic energy systems
+      identifier:
+      - type: number
+        content: '82'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 62979:2017(E) provides a method for evaluating whether a bypass diode as mounted in the module is susceptible to thermal runaway or if there is sufficient cooling for it to survive the transition from forward bias operation to reverse bias operation without overheating. This test methodology is particularly suited for testing of Schottky barrier diodes, which have the characteristic of increasing leakage current as a function of reverse bias voltage at high temperature, making them more susceptible to thermal runaway.
+
+
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62979
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:82365&cs=19121F42FE5D757C99BE5B73AE529AAA0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61836
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61836,63041&cs=13E3F7F21B37527387DD7FA158F02AD9E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62979'

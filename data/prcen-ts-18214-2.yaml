@@ -1,0 +1,95 @@
+---
+id: prCENTS182142
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ISO/IEC 39794-4 application profile for finger image data in machine-readable
+    travel documents — Part 2: Conformity tests'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'ISO/IEC 39794-4 application profile for finger image data in machine-readable
+    travel documents — Part 2: Conformity tests'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:85096,6205&cs=10D7D1F425349834D644FA1933D4D79F5
+docidentifier:
+- content: prCEN/TS 18214-2
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies test cases for assessing the conformity of fingerprint
+    image data stored in Data Group 3 (DG3) of electronic machine-readable travel
+    documents (eMRTDs) to the application profile defined in CEN/TS 18214.\r\n\r\nThe
+    tests cover:\r\n— the structure and encoding of DG3, its biometric information
+    templates and biometric headers, as required to carry the application profile
+    in accordance with ICAO Doc 9303 Part 10;\r\n— the ASN.1 structure and DER encoding
+    of fingerprint image data blocks;\r\n— the presence, absence and permitted values
+    of data elements;\r\n— the application profile’s restrictions on optional elements
+    and its rules for extensible enumerated types and fallback values;\r\n— consistency
+    between related data elements, including biometric header information and fingerprint
+    image data;\r\n— the additional constraints specified by the application profile
+    where the EU Council Regulations referenced in CEN/TS 18214 apply.\r\n\r\nFor
+    each test case, this document defines the purpose, requirement references, applicability
+    conditions, preconditions, test procedure and expected results. The tests operate
+    on encoded DG3 data made available for assessment.\r\n\r\nThis document does not
+    specify fingerprint acquisition procedures or evaluate biometric recognition performance,
+    presentation attack detection performance or the effectiveness of cryptographic
+    access control mechanisms. \r\n\r\nThis document does not introduce new application
+    profile requirements or establish a certification scheme."
+status:
+  stage:
+    content: Under Drafting
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

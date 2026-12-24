@@ -1,0 +1,130 @@
+---
+id: ENISO112392023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Identification of medicinal products
+  type: title-main
+- language: en
+  script: Latn
+  content: Data elements and structures for the unique identification and exchange
+    of regulated information on pharmaceutical dose forms, units of presentation,
+    routes of administration and packaging (ISO 11239:2023)
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Identification of medicinal products - Data elements
+    and structures for the unique identification and exchange of regulated information
+    on pharmaceutical dose forms, units of presentation, routes of administration
+    and packaging (ISO 11239:2023)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72009,6232&cs=1CCB994C4C5FF8F86F799E614E8AA2851
+docidentifier:
+- content: EN ISO 11239:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-05-09'
+- type: issued
+  at: '2023-06-14'
+- type: announced
+  at: '2023-09-30'
+- type: published
+  at: '2023-12-31'
+- type: obsoleted
+  at: '2023-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies:
+    —     the data elements, structures and relationships between the data elements required for the exchange of information, which uniquely and with certainty identify pharmaceutical dose forms, units of presentation, routes of administration and packaging items (containers, closures and administration devices) related to medicinal products;
+    —     a mechanism for the association of translations of a single concept into different languages, which is an integral part of the information exchange;
+    —     a mechanism for the versioning of the concepts in order to track their evolution;
+    —     rules to help regional authorities to map existing regional terms to the terms created using this document, in a harmonized and meaningful way.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11239:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:30096&cs=1325080AECAD7BCB296F5E3A034EBA9FC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3166-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3166-1,72009&cs=1F044CEEC8D5E8B1D7786FB9687EA3971
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639-1,72009&cs=12CD50BB4172AB53B6E9D56232B523EE0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11239'

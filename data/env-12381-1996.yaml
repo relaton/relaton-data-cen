@@ -1,0 +1,113 @@
+---
+id: ENV123811996
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health care informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Time standards for healthcare specific problems
+  type: title-main
+- language: en
+  script: Latn
+  content: Health care informatics - Time standards for healthcare specific problems
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12519,6232&cs=1DE1E6757FE8E0A15939466EFDE20860A
+docidentifier:
+- content: ENV 12381:1996
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1996-08-29'
+- type: issued
+  at: '1996-09-18'
+- type: announced
+  at: '1996-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Prestandard specifies a set of representational primitives
+    and semantic relations required for an unambiguous representation of explicit
+    time-related expressions in medical informatics. This Prestandard does not introduce
+    or force a specific ontology of time, nor does it force the use of a fixed representation
+    scheme for such an ontology. Rather this Prestandard provides a set of principles
+    for syntactic and semantic representation that allow the comparability of specific
+    ontologies on time, and the exchange of time-related information that is expressed
+    explicitly.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12381:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12611&cs=19F0F1539E6FB042D6EE63EF12EE079FA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12519&cs=1AE0431B00AB922B56311171193813ECA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '11.020'
+    text: Medical sciences and health care facilities in general
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12381'

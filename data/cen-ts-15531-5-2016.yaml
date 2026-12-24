@@ -1,0 +1,125 @@
+---
+id: CENTS1553152016
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Public transport ‐ Service interface for real‐time information relating
+    to public transport operations ‐ Part 5: Functional service interfaces situation
+    exchange: Situation Exchange'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Public transport ‐ Service interface for real‐time information relating
+    to public transport operations ‐ Part 5: Functional service interfaces situation
+    exchange: Situation Exchange'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:59030,6259&cs=19A4BEE55EE2B4312A5C8B538265AA7DD
+docidentifier:
+- content: CEN/TS 15531-5:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-02-25'
+- type: issued
+  at: '2016-05-04'
+- type: announced
+  at: '2016-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The scope of this WI is to update CEN/TS 15531-5:2011 which describes
+    structured incident model for disruptions to services, in terms that relate directly
+    to the entities of other SIRI services. Incidents can then be directly linked
+    to stops, lines, journeys, etc in two ways: as the cause of disruption or as the
+    result of service problems.\rThe Incident Monitoring Service is capable of filtering
+    on incident, service and location model attributes.\rFirst implementations of
+    the Situation Exchange Service have revealed a number of improvements and some
+    minor enhancements necessary for a successful and uniform usage of the specification
+    in the future.\rThe main elements out of this work item will be:\ro Prepare an
+    updated edition of the TS as a document\ro Update the common XSD of SIRI parts
+    1-5\rThe new work item will consider the work of\ro PT companies and IT-suppliers
+    in Germany\ro PT companies and IT-suppliers in France\ro PT companies and IT-suppliers
+    in Sweden\rusing Situation Exchange Service in their projects."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15531-5:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:28661&cs=106AAFBB7975F3E24F0C8E0F40F20627F
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15531-5:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:71696&cs=164AD3BAA4A972F079B1378D8393FCFBF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:59030&cs=1F8A9D7F42F92F6BB99BEF80170F405B0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15531'
+    partnumber: '5'

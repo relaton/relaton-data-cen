@@ -1,0 +1,117 @@
+---
+id: ENISOIEC250632017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Systems and software engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Systems and software product Quality Requirements and Evaluation (SQuaRE)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Common Industry Format (CIF) for usability: Context of use description
+    (ISO/IEC 25063:2014)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Systems and software engineering - Systems and software product Quality
+    Requirements and Evaluation (SQuaRE) - Common Industry Format (CIF) for usability:
+    Context of use description (ISO/IEC 25063:2014)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:63471,6104&cs=1E5F3C4AC3402F948A1A16EC574B48029
+docidentifier:
+- content: EN ISO/IEC 25063:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-04-06'
+- type: issued
+  at: '2017-05-31'
+- type: announced
+  at: '2017-08-31'
+- type: published
+  at: '2017-11-30'
+- type: obsoleted
+  at: '2017-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Ergonomics
+      identifier:
+      - type: number
+        content: '122'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO/IEC 25063:2014 describes the Common Industry Format (CIF) for context of use descriptions and specifies the contents of both high-level and detailed descriptions of the context of use for an existing, intended, implemented or deployed system. A context-of-use description includes information about the users and other stakeholder groups, the characteristics of each user group, the goals of the users, the tasks of the users, and the environment(s) in which the system is used.
+    The context of use description is applicable to software and hardware systems, products or services (excluding generic products, such as a display screen or keyboard). It is important to gather and analyse information on the current context in order to understand and then describe the context that will apply in the future system. The context of use description provides a collection of data relevant for analysis, specification, design and evaluation of an interactive system from the perspective of the various user groups and other stakeholders.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN ISO 25063
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:79671&cs=12277F0EF6D62BBEFB81230C6E8278632
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:63471&cs=1DF99DCB241D7DB3789D9B0D2FD91C381
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '25063'

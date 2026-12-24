@@ -1,0 +1,120 @@
+---
+id: ENISOIEC270062020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for bodies providing audit and certification of information
+    security management systems (ISO/IEC 27006:2015, including Amd 1:2020)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Requirements for bodies
+    providing audit and certification of information security management systems (ISO/IEC
+    27006:2015, including Amd 1:2020)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69304,2307986&cs=1E5EE2F3C20E5D090572E6B8A9E25D89D
+docidentifier:
+- content: EN ISO/IEC 27006:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-11-16'
+- type: issued
+  at: '2020-11-25'
+- type: announced
+  at: '2021-02-28'
+- type: published
+  at: '2021-05-31'
+- type: obsoleted
+  at: '2021-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO/IEC 27006:2015 specifies requirements and provides guidance for bodies providing audit and certification of an information security management system (ISMS), in addition to the requirements contained within ISO/IEC 17021‑1 and ISO/IEC 27001. It is primarily intended to support the accreditation of certification bodies providing ISMS certification.
+    The requirements contained in this International Standard need to be demonstrated in terms of competence and reliability by any body providing ISMS certification, and the guidance contained in this International Standard provides additional interpretation of these requirements for any body providing ISMS certification.
+    NOTE          This International Standard can be used as a criteria document for accreditation, peer assessment or other audit processes.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27006-1:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:75817&cs=11CFA6E1D27BBFEF2C71BFE2328F8A5BF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:69304&cs=1D934DEF0FCD2A5B454473D31E6F71AC8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.120.20
+    text: Product and company certification. Conformity assessment
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '27006'

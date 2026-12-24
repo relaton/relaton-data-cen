@@ -1,0 +1,168 @@
+---
+id: ENIEC6006012025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage test techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General terminology and test requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage test techniques - Part 1: General terminology and test requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73764,1258009&cs=1E3F69D52F3EABFA830A3270ABB9CB932
+docidentifier:
+- content: EN IEC 60060-1:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-05-22'
+- type: issued
+  at: '2025-06-06'
+- type: announced
+  at: '2025-12-31'
+- type: published
+  at: '2026-06-30'
+- type: obsoleted
+  at: '2028-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: High-voltage and high-current test techniques
+      identifier:
+      - type: number
+        content: '42'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60060-1:2025 is applicable to:
+
+    - dielectric tests with direct voltage;
+
+    - dielectric tests with alternating voltage;
+
+    - dielectric tests with impulse voltage;
+
+    - dielectric tests with combinations of the above.
+
+    This document is applicable to tests on equipment having its highest voltage for equipment Um above 1,0 kV AC and 1,5 kV DC.
+
+    This fourth edition cancels and replaces the third edition published in 2010. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    - The general layout and text have been updated and improved to make the standard easier to use, particularly the clauses for combined and composite test voltages.
+
+    - The positive tolerance of the front time of lightning impulse voltage has been extended for Um > 800 kV to 100 % (= 2,4 µs).
+
+    - For switching impulse voltage, a front time has been introduced, similar to lightning impulse voltage and with the new front time the standard switching impulse is defined as 170/2 500 µs.
+
+    - The requirements for precipitations have been adjusted depending on Um.
+
+    - A new Annex C, "Procedure for manual calculation from graphical waveforms" has been incorporated.
+
+    - No examples of software have been given in Annex D, "Guidance for implementing software for evaluation of lightning impulse voltage parameters".
+
+    - The annex relating to the "Background to the introduction of the test voltage factor for evaluation of impulses with overshoot" has been deleted.
+
+    - A new informative Annex F, "New definition of the front time of switching impulse voltage" has been incorporated.
+
+    NOTE 1 Alternative test procedures can be required to obtain reproducible and significant results. The choice of a suitable test procedure is considered by the relevant Technical Committee.
+
+    NOTE 2 For voltages Um above 800 kV it is possible that some specified procedures, tolerances and uncertainties will not be achievable.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60060-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43645&cs=19F038D3C1B015190C8913458D1144991
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61083-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61083-1,73764&cs=1BCA80FEE0052000A6177C6C79E84A4AF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61083-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61083-2,73764&cs=11ED38EC8A9655A1054D1FDEA71EA04E9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62475
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62475,73764&cs=1B15032343BBF42BA7000838F8372B50C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60060-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60060-2,73764&cs=17EEE39F4B9026A756BE090118080D077
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60060'
+    partnumber: '1'

@@ -1,0 +1,110 @@
+---
+id: CWA172842018
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Materials modelling
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terminology, classification and metadata
+  type: title-main
+- language: en
+  script: Latn
+  content: Materials modelling - Terminology, classification and metadata
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:66914,2301711&cs=1468AD93C4CA6011466061586DECBB541
+docidentifier:
+- content: CWA 17284:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-12-03'
+- type: issued
+  at: '2018-04-18'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Materials modelling terminology, classification and metadata
+      identifier:
+      - type: number
+        content: MODA
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This CWA includes definitions of fundamental terms for the field of materials
+    modelling and simulation. Computational materials models in this CWA are understood
+    to be physics-based models. This CWA does not include data-based models. \r\nThe
+    definitions enable a classification of materials models. Using the entity and
+    physics equation concepts, leads to a relatively small number of distinct materials
+    models replacing the current situation of opacity of materials models and simulations
+    that make the field hard to access for outsiders. \r\nThis CWA also provides a
+    systematic description and documentation of simulations including the user case,
+    model, solver and post-processor: the “materials MOdelling DAta” (MODA). This
+    document seeks to organize the information so that even complex simulation workflows
+    can be conveyed more easily and key data about the models, solvers and post-processors
+    and their implementation can be captured. A template MODA for physics-based models
+    is described in order to guide users towards a complete documentation of material
+    and process simulations.\r\nThe CWA is based on the Review of Materials Modelling
+    (RoMM) [1]. A MODA for data-based models can be found in the RoMM [1]."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:66914&cs=134B6FE8F922BEF34677955582557A832
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17284'

@@ -1,0 +1,119 @@
+---
+id: CENTS172882020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: The International Patient Summary
+  type: title-main
+- language: en
+  script: Latn
+  content: Guideline for European Implementation
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - The International Patient Summary - Guideline for
+    European Implementation
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:65800,6232&cs=1933D21EF43E050521B9DC5D92E9D390C
+docidentifier:
+- content: CEN/TS 17288:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-01-13'
+- type: issued
+  at: '2020-05-27'
+- type: announced
+  at: '2019-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification (TS) provides implementation guidance to
+    support the use of the International Patient Summary dataset in a European context.
+    The focus of this technical specification takes into consideration European specific
+    jurisdictional requirements, needs and contexts that Europe requires to be satisfied
+    for effective implementation. It addresses both functional and non-functional
+    requirements for the dataset’s interchange. As part of the usability of the International
+    Patient Summary, European perspectives, directives and regulations contextualise
+    and add value to generic reference implementations for use by Member States.\r\nThe
+    TS applies the refined European Interoperability Framework (ReEIF), which describes
+    legal, organisational, semantic and technological considerations for interoperability.
+    These considerations highlight the eHealth Network’s (eHN) guidance for cross-border
+    care and underpin the care process. The TS formalises principles to support the
+    safe and legitimate use of patient summary data and afford protection for efficient
+    cross-border data interchange within scenarios for unscheduled care.\r\nThis Technical
+    Specification gives selection criteria and provides examples of various transport
+    formats and terminologies shown to be suitable for interchanging the International
+    Patient Summary dataset. Compliance, deployment & migration Guidance are also
+    included. The TS distinguishes between cross-border only requirements for interchanging
+    the dataset and those that are generally applicable within national borders."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:65800&cs=1DE4AC861780874C08E07B48DC29F878E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17288'

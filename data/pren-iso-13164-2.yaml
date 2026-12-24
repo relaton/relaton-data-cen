@@ -1,0 +1,105 @@
+---
+id: prENISO131642
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radon-222
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Test method using gamma-ray spectrometry (ISO/DIS 13164-2:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Water quality - Radon-222 - Part 2: Test method using gamma-ray spectrometry
+    (ISO/DIS 13164-2:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80902,6211&cs=1448A080BAFA817F895CF3B0C032101B5
+docidentifier:
+- content: prEN ISO 13164-2
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Water analysis
+      identifier:
+      - type: number
+        content: '230'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 13164-2:2013 specifies a test method for the determination of radon-222 activity concentration in a sample of water following the measurement of its short-lived decay products by direct gamma-spectrometry of the water sample.
+    The radon-222 activity concentrations, which can be measured by this test method utilizing currently available gamma-ray instruments, range from a few becquerels per litre to several hundred thousand becquerels per litre for a 1 l test sample.
+    This test method can be used successfully with drinking water samples. The laboratory is responsible for ensuring the validity of this test method for water samples of untested matrices.
+    An annex gives indications on the necessary counting conditions to meet the required sensitivity for drinking water monitoring.
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13164-2:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:68134&cs=1A3A3F6DF60ACC55C53A76446D8D418AA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '13.280'
+    text: Radiation protection
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13164'
+    partnumber: '2'

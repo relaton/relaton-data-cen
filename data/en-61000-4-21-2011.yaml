@@ -1,0 +1,141 @@
+---
+id: EN610004212011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-21: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Reverberation chamber test methods
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-21: Testing and measurement
+    techniques - Reverberation chamber test methods'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:54139,1258289&cs=13ABB5C9BFE63145B7D165E784836E6F2
+docidentifier:
+- content: EN 61000-4-21:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-03-03'
+- type: issued
+  at: '2011-04-29'
+- type: announced
+  at: '2011-06-03'
+- type: published
+  at: '2011-12-03'
+- type: obsoleted
+  at: '2014-03-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61000-4-21:2011 considers tests of immunity and intentional or unintentional
+    emissions for electric and/or electronic equipment and tests of screening effectiveness
+    in reverberation chambers. It establishes the required test procedures for performing
+    such tests. Only radiated phenomena are considered. The objective of IEC 61000-4-21:2011
+    is to establish a common reference for using reverberation chambers to evaluate
+    the performance of electric and electronic equipment when subjected to radio-frequency
+    electromagnetic fields and for determining the levels of radio-frequency radiation
+    emitted from electric and electronic equipment. IEC 61000-4-21:2011 does not intend
+    to specify the tests to be applied to a particular apparatus or system. Its main
+    aim is to give a general basic reference to all concerned product committees of
+    the IEC. The product committees should select emission limits and test methods
+    in consultation with CISPR. The product committees remain responsible for the
+    appropriate choice of the immunity tests and the immunity test limits to be applied
+    to their equipment. Other methods, such as those covered in IEC 61000-4-3, CISPR
+    16-2-3 and CISPR 16-2-4 may be used. This second edition cancels and replaces
+    the first edition published in 2003. This edition constitutes a technical revision
+    and includes the following significant technical changes with respectto the first
+    edition:  - In Clause 8, the use and specifications of E-field probes for application
+    to reverberation chambers has been added.  - In Annex A, additional guidance and
+    clarifications on the use of reverberation chambers at relatively low frequencies
+    of operation (i.e., close to the lowest usable frequency of a given chamber) are
+    given, and its implications on the estimation of field uncertainty are outlined.  -
+    In Annex B, symmetric location of the field probes when the chamber exhibits cylindrical
+    symmetry has been disallowed, as such placement could otherwise yield a false
+    indication of field uniformity and chamber performance at different locations.  -
+    Annex C now contains more quantitative guidance on the setting of the maximum
+    permissible stirring speeds that warrant quasi-static conditions of operation
+    for chamber validation and testing.  - In Annex D, a requirement for the EUT and
+    equipment not to occupy more than 8 % of the total chamber volume in immunity
+    testing has been added.  - Annex E has been extended with further guidance on
+    the value of EUT directivity to be used in the estimation of radiated power and
+    field.  - In Annex I, some clarifications on antenna efficiency measurements have
+    been added.  - A new Annex K has been added that covers measurement uncertainty
+    in reverberation chambers.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-21:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52840&cs=1ED50446D4EA41B94C6A2DB23B975B62C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.10
+    text: Emission
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '4:21'

@@ -1,0 +1,154 @@
+---
+id: EN1289622016
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference data model
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Public transport network'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Reference data model - Part 2: Public transport network'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:40895,6259&cs=1129087F7CD637FA6A128F71FB220936D
+docidentifier:
+- content: EN 12896-2:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-05-05'
+- type: issued
+  at: '2016-09-28'
+- type: announced
+  at: '2016-12-31'
+- type: published
+  at: '2017-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tGeneral scope of the Standard\r\nThe main objective of the present
+    Standard is to present the public transport reference data model based on:\r\n-\tthe
+    public transport reference data model published 2006 as EN 12896 and known as
+    Transmodel V5.1;\r\n-\tthe model for the Identification of Fixed Objects for Public
+    transport, published 2009 as EN 28701and known as IFOPT;\r\nincorporating the
+    requirements of \r\n-\tEN 15531-1 to 3 and CEN/TS 15531-4 and CEN/TS 15531-5,
+    Service interface for real-time information relating to public transport operations
+    (SIRI);\r\n-\tCEN/TS 16614-1 and CEN/TS 16614-2, Network and Timetable Exchange
+    (NeTEx);\r\nin particular the specific needs for long distance train operation.\r\nParticular
+    attention is drawn to the data model structure and methodology: \r\n-\tthe data
+    model is described in a modular form in order to facilitate understanding and
+    use of the model;\r\n-\tthe data model is entirely described in UML.\r\nIn particular,
+    a reference data model kernel is described, referring to the data domain:\r\n-\tnetwork
+    description: routes, lines, journey patterns, timing patterns, service patterns,
+    scheduled stop points and stop places.\r\n-\tThis part corresponds to the network
+    description as in Transmodel V5.1 extended by the relevant parts of IFOPT.\r\n-\tFurthermore,
+    the following functional domains are considered:\r\n-\ttiming information and
+    vehicle scheduling  (runtimes, vehicle journeys, day type-related vehicle schedules);\r\n-\tpassenger
+    information (planned and real-time);\r\n-\toperations monitoring and control:
+    operating day-related data, vehicle follow-up, control actions;\r\n-\tfare management
+    (fare structure and access rights definition, sales, validation, control);\r\n-\tmanagement
+    information and statistics (including data dedicated to service performance indicators);\r\n-\tdriver
+    management:\r\n-\tdriver scheduling (day-type related driver schedules);\r\n-\trostering
+    (ordering of driver duties into sequences according to some chosen methods);\r\n-\tdriving
+    personnel disposition (assignment of logical drivers to physical drivers and recording
+    of driver performance).\r\nThe data modules dedicated to cover most functions
+    of the above domains will be specified. Several concepts are shared by the different
+    functional domains. This data domain is called “common concepts”.\r\n1.2\tFunctional
+    domain description\r\nThe different functional domains taken into account in the
+    present Standard and of which the data have been represented as the reference
+    data model are described in “Public transport reference data model - Part 1: Common
+    concepts”.\r\nThey are:\r\n-\tpublic transport network and stop description;\r\n-\ttiming
+    information and vehicle scheduling;\r\n-\tpassenger information;\r\n-\tfare management;\r\n-\toperations
+    monitoring and control;\r\n-\tmanagement information;\r\n-\tpersonnel management:
+    driver scheduling, rostering, personnel disposition.\r\nThe aspects of multi-modal
+    operation and multiple operators’ environment are also taken into account.\r\n(...)"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:20571&cs=13C92B14ED9D4854EDAEBF779CA607705
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-2:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:80153&cs=1FB2D61D01B71286CC65849659E6EA47C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:40895&cs=16195C522093A6760100AE2837C07D1E3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12896'
+    partnumber: '2'

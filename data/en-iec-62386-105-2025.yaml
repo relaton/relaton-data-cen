@@ -1,0 +1,144 @@
+---
+id: ENIEC623861052025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital addressable lighting interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 105: Particular requirements for control gear and control devices
+    -- Firmware transfer'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Digital addressable lighting interface - Part 105: Particular requirements
+    for control gear and control devices -- Firmware transfer'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76526,2317905&cs=1AD1F984764449DCD75A4E70EF4FB23C0
+docidentifier:
+- content: EN IEC 62386-105:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-01-16'
+- type: issued
+  at: '2025-01-31'
+- type: announced
+  at: '2025-07-31'
+- type: published
+  at: '2026-01-31'
+- type: obsoleted
+  at: '2028-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Lighting
+      identifier:
+      - type: number
+        content: '34'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62386-105:2024 applies to control gear and control devices for control by digital signals of electronic lighting equipment. Typically, a bus unit according to the IEC 62386 series contains firmware. There are circumstances where it can be necessary to change the firmware after production or shipping of the product, for example if the bus unit does not operate as intended. In such a case, a firmware update of a bus unit via the interface is beneficial. This firmware update process is primarily designed to be a bug fix process, not a feature extension process. Nevertheless, the firmware update process can be used for feature extensions. But it is important that the risk of negative effects to the complete system be considered in detail. This second edition cancels and replaces the first edition published in 2020. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) several commands have been modified, renamed and added;
+
+    b) variables have been modified and added;
+
+    c) recommendations for implementation within emergency control gear have been added;
+
+    d) requirements for block acceptance have been changed;
+
+    e) example process-flow diagrams have been added;
+
+    f) requirements for restarting and power-on have been changed.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62386-105:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66677&cs=12A08C0A5E59E9A3800BE789AF4735753
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62386-101:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72974&cs=18AC074EE12C63212C584D8E92C6AC759
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62386-102:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72971&cs=1FDD3F4B07051BBFB1C44F9D4315EF2DC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62386-103:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72980&cs=1CE3F80AB67511D6CCB4F13FBABCE6642
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62386'
+    partnumber: '105'

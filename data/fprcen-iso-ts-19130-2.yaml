@@ -1,0 +1,89 @@
+---
+id: FprCENISOTS191302
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Imagery sensor models for geopositioning
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: SAR, InSAR, lidar and sonar (ISO/DTS 19130-2:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Imagery sensor models for geopositioning - Part
+    2: SAR, InSAR, lidar and sonar (ISO/DTS 19130-2:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80122,6268&cs=1D524F7D37A40BFC131019150B5B3B5C6
+docidentifier:
+- content: FprCEN ISO/TS 19130-2
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO/TS 19130-2:2014 supports exploitation of remotely sensed images. It specifies the sensor models and metadata for geopositioning images remotely sensed by Synthetic Aperture Radar (SAR), Interferometric Synthetic Aperture Radar (InSAR), LIght Detection And Ranging (lidar), and SOund Navigation And Ranging (sonar) sensors. The specification also defines the metadata needed for the aerial triangulation of airborne and spaceborne images.
+    ISO/TS 19130-2:2014 specifies the detailed information that shall be provided for a sensor description of SAR, InSAR, lidar, and sonar sensors with the associated physical and geometric information necessary to rigorously construct a physical sensor model. For the case where precise geoposition information is needed, this Technical Specification identifies the mathematical formulae for rigorously constructing physical sensor models that relate two-dimensional image space to three-dimensional ground space and the calculation of the associated propagated error.
+    ISO/TS 19130-2:2014 does not specify either how users derive geoposition data or the format or content of the data the users generate.
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN

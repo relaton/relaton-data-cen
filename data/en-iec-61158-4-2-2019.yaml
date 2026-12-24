@@ -1,0 +1,145 @@
+---
+id: ENIEC61158422019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-2: Data-link layer protocol specification -- Type 2 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-2:
+    Data-link layer protocol specification -- Type 2 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69565,1257871&cs=13BD56D95D841BAE0AAAA29D6A9796E84
+docidentifier:
+- content: EN IEC 61158-4-2:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-05-23'
+- type: issued
+  at: '2019-06-21'
+- type: announced
+  at: '2019-08-23'
+- type: published
+  at: '2020-02-23'
+- type: obsoleted
+  at: '2022-05-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61158-4-2:2019 specifies procedures for the timely transfer of data and control information from one data-link user entity to a peer user entity, and among the data-link entities forming the distributed data-link service provider and the structure of the fieldbus DLPDUs used for the transfer of data and control information by the protocol of this standard, and their representation as physical interface data units. This fourth edition cancels and replaces the third edition published in 2014 and constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    •clarifications of ControlNet object in 7.2;
+
+    •extensions and clarifications of TCP/IP interface object in 7.5;
+
+    •extensions and clarifications of Ethernet Link object in 7.6;
+
+    •clarifications of DeviceNet object in 7.7;
+
+    •extensions and clarifications of CCO object in 7.8;
+
+    •extensions and clarifications of DLR object in 7.9;
+
+    •extensions and clarifications of Port object in 7.11;
+
+    •addition of PRP/HSR Protocol and PRP/HSR Nodes Table objects in 7.12 and 7.13;
+
+    •extensions and clarifications of DLR protocol in Clause 10;
+
+    •addition of PRP/HSR protocol mapping in Clause 11;
+
+    •update of indicator behaviour in A.2.2 and A.2.4;
+
+    •miscellaneous editorial corrections.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:59096&cs=1EC4AE7C0BEF0204134B6D787C38CF589
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-4-2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:72136&cs=19A25E7BB46A7390B4EEC6AC015A0B438
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '4'

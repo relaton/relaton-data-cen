@@ -1,0 +1,307 @@
+---
+id: ENIEC6149612020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electro-sensitive protective equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements and tests'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Safety of machinery - Electro-sensitive protective equipment - Part 1:
+    General requirements and tests'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67695,1257239&cs=1DE3F283667A1C22836CCAF23C3A9205D
+docidentifier:
+- content: EN IEC 61496-1:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-08-18'
+- type: issued
+  at: '2020-09-25'
+- type: announced
+  at: '2020-11-18'
+- type: published
+  at: '2021-05-18'
+- type: obsoleted
+  at: '2023-08-18'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: 'Safety of machinery: electrotechnical aspects'
+      identifier:
+      - type: number
+        content: 44X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61486-1:2020 specifies general requirements for the design, construction and testing of non-contact electro-sensitive protective equipment (ESPE) designed specifically to detect persons or part of a person as part of a safety-related system. Special attention is directed to functional and design requirements that ensure an appropriate safety-related performance is achieved. An ESPE can include optional safety-related functions, the requirements for which are given in Annex A.
+
+    This document is intended to be used with a subsequent part of IEC 61496 that provides particular requirements based on the sensing technology.
+
+    Where a part covering the sensing technology does not exist, IEC TS 62998-1 is used.
+
+    Where the IEC 61496 series does not contain all necessary provisions, IEC TS 62998-1 is used.
+
+    It is an additional possibility to combine those aspects covered by the IEC 61496 series in addition to IEC TS 62998-1.
+
+    This document does not specify the dimensions or configuration of the detection zone and its disposition in relation to hazards in any particular application, nor what constitutes a hazardous state of any machine. It is restricted to the functioning of the ESPE and how it interfaces with the machine.
+
+    While a data interface can be used to control optional safety-related ESPE functions (Annex A), this document does not provide specific requirements. Requirements for these safety-related functions can be determined by consulting other standards (for example, IEC 61508 (all parts), IEC TS 62046, IEC 62061, and ISO 13849-1).
+
+    This document can be relevant to applications other than those for the protection of persons, for example for the protection of machinery or products from mechanical damage. In those applications, different requirements can be appropriate, for example when the materials that have to be recognized by the sensing function have different properties from those of persons.
+
+    This document does not deal with requirements for ESPE functions not related to the protection of persons (e.g. using sensing unit data for navigation).
+
+    This document does not deal with electromagnetic compatibility (EMC) emission requirements.
+
+    IEC 61486-1:2020 cancels and replaces the third edition published in 2012. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) It has been clarified that some requirements for ESPEs that are dependent on sensing technology are not included in IEC 61496-1. They are provided in a subsequent part of IEC 61496.
+
+    b) Requirements for protection against environmental influences from subsequent parts of IEC 61496 that are common to all ESPEs have been consolidated into IEC 61496-1.
+
+    c) Some test procedures in IEC 61496-1 were incomplete. They have been expanded with more detail and step by step procedures.
+
+    d) Some requirements and procedures in IEC 61496-1 are now covered by new generic machine safety standards. The requirements in IEC 61496-1 have been harmonized with references to the new generic standards.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61496-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46533&cs=1DC89875D8AF7DB045C5C9293B6604882
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61496-1:2013/AC:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60558&cs=10ACD3AEC3E9658AB9798434E7D2542C8
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61496-1:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:80394&cs=1CE14C57BE303D6101300526B8E747126
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-27
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-2-27,67695&cs=187677FB23A46CFD77567221210987F02
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-2-6,67695&cs=160B280EDF100D098D4BF0E8A9251F792
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60204-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:58483&cs=1A01D70B99D4C94081F2D7DB15F6AA1CA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60721-3-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60721-3-5,67695&cs=115D7F521574B7872F1EE2D28631CADBD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-29:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55651&cs=1895FB1041BCC0E81CFC16740724980FB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50407&cs=1275DDE691939ED35394461DBF3D6BBB3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-4:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56570&cs=105D3F8A4486BA99BBEA2FF9005A950F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56414&cs=13E8D47F318FF390A8668AB8CB5FBF563
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:2014/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63418&cs=1C1C87FAEFD19AE2D5A8987E9BCAEEF70
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61508-SPACE-series,67695&cs=114670FA97B289B6DA20334A8A0789823
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60445
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60445,67695&cs=1EA7368B11D0571F31F984A9D9DEEFA6B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-11:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67797&cs=1C95D0E7AE9050CC5780A88B4008EFE16
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62061
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62061,67695&cs=15B2B1C3D42FA4018BB04B75B3486B3F3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12100
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-12100,67695&cs=1323BAF47AD94A83EAE5849D70F29EB13
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13849-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-13849-1,67695&cs=1E5256553E83FF85179D96E77F3ABA145
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13849-2:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:32684&cs=1FEAA37DB7673F6682D8729C50B114DCC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 243 S12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:HD-SPACE-243-SPACE-S12,67695&cs=13C5E9AB8272FD42D620937E95FA056CC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60529
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60529,67695&cs=18CB75D36A535970B069899173CC26F54
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TR 60721-4-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTR-SPACE-60721-4-3,67695&cs=1ADC49D187A956C97554C9F2C213D8F34
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 29.260.99
+    text: Other electrical equipment for working in special conditions
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61496'
+    partnumber: '1'

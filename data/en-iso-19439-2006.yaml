@@ -1,0 +1,110 @@
+---
+id: ENISO194392006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Enterprise integration
+  type: title-intro
+- language: en
+  script: Latn
+  content: Framework for enterprise modelling (ISO 19439:2006)
+  type: title-main
+- language: en
+  script: Latn
+  content: Enterprise integration - Framework for enterprise modelling (ISO 19439:2006)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:21124,6291&cs=1F7DC17C4F07EDB540ACBCA8572D8740E
+docidentifier:
+- content: EN ISO 19439:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-02-03'
+- type: issued
+  at: '2006-04-15'
+- type: announced
+  at: '2006-07-31'
+- type: published
+  at: '2006-10-31'
+- type: obsoleted
+  at: '2006-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Advanced automation technologies and their applications
+      identifier:
+      - type: number
+        content: '310'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 19439:2006 specifies a framework conforming to requirements of ISO 15704, which serves as a common basis to identify and coordinate standards development for modelling of enterprises, emphasising, but not restricted to, computer integrated manufacturing. ISO 19439:2006 also serves as the basis for further standards for the development of models that will be computer-enactable and enable business process model-based decision support leading to model-based operation, monitoring and control.
+    In ISO 19439:2006, four enterprise model views are defined in this framework. Additional views for particular user concerns can be generated but these additional views are not part of this International Standard. Possible additional views are identified in ISO 15704.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 40003:1990/AC:1991
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:15215&cs=15F796BDF83155AB3D6F8581C241FBADC
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 40003:1990
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:15139&cs=1E12A1E1A3EFFCD843C597775A3A72911
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19439'

@@ -1,0 +1,137 @@
+---
+id: ENISO195812025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of radioactivity
+  type: title-intro
+- language: en
+  script: Latn
+  content: Gamma emitting radionuclides
+  type: title-main
+- language: en
+  script: Latn
+  content: Rapid screening method using scintillation detector gamma-ray spectrometry
+    (ISO 19581:2025)
+  type: title-part
+- language: en
+  script: Latn
+  content: Measurement of radioactivity - Gamma emitting radionuclides - Rapid screening
+    method using scintillation detector gamma-ray spectrometry (ISO 19581:2025)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78627,1222800&cs=1A61B0B7D5E669ABE53B8B3635E39883A
+docidentifier:
+- content: EN ISO 19581:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-09-28'
+- type: issued
+  at: '2025-10-01'
+- type: announced
+  at: '2026-01-31'
+- type: published
+  at: '2026-04-30'
+- type: obsoleted
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Nuclear energy, nuclear technologies, and radiological protection
+      identifier:
+      - type: number
+        content: '430'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies a screening test method to quantify rapidly the activity concentration of gamma-emitting radionuclides, such as 131I, 132Te, 134Cs and 137Cs, in solid or liquid test samples using gamma-ray spectrometry with lower resolution scintillation detectors as compared with the HPGe detectors (see IEC 61563[7]).
+    This test method can be used for the measurement of any potentially contaminated environmental matrices (including soil), food and feed samples as well as industrial materials or products that have been properly conditioned[8]. Sample preparation techniques used in the screening method are not specified in this document, since special sample preparation techniques other than simple machining (cutting, grinding, etc.) should not be required. Although the sampling procedure is of utmost importance in the case of the measurement of radioactivity in samples, it is out of scope of this document; other International Standards for sampling procedures that can be used in combination with this document are available (see References [9] [10] [11] [12] [13] [14]).
+    The test method applies to the measurement of gamma-emitting radionuclides such as 131I, 134Cs and 137Cs. Using sample sizes of 0,5 l to 1,0 l in a Marinelli beaker and a counting time of 5 min to 20 min, decision threshold of 10 Bq·kg−1 can be achievable using a commercially available scintillation spectrometer [e.g. thallium activated sodium iodide (NaI(Tl)) spectrometer 2” ϕ × 2” (50,8 mm Ø x 50,8 mm) detector size, 7 % resolution (FWHM) at 662 keV, 30 mm lead shield thickness].
+    This test method also can be performed in a “makeshift” laboratory or even outside a testing laboratory on samples directly measured in the field where they were collected.
+    During a nuclear or radiological emergency, this test method enables a rapid measurement of the activity concentration of potentially contaminated samples to check against operational intervention levels (OILs) set up by decision makers that would trigger a predetermined emergency response to reduce existing radiation risks[2].
+    Due to the uncertainty associated with the results obtained with this test method, test samples requiring more accurate test results can be measured using high purity germanium (HPGe) detectors gamma-ray spectrometry in a testing laboratory, following appropriate preparation of the test samples[15][16].
+    This document does not contain criteria to establish the activity concentration of OILs.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19581:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:68844&cs=190607F6612FB3272D510D4727F64CC3B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61453
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61453,78627&cs=13AA2318D0E5C4A1F0518C5979037AD3B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11929 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11929-SPACE-series,78627&cs=1DE10E4A4A143717CA37BE88A6A7716DB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 80000-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-80000-10,78627&cs=12E2F54E40A4D8CB0C664023C571583C5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19581'

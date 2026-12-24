@@ -1,0 +1,99 @@
+---
+id: FprCENTS1701431
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic public procurement
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pre-award
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-1: Syntax binding, UBL'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic public procurement - Pre-award - Part 3-1: Syntax binding,
+    UBL'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:79792,1976650&cs=1B1CDE1220F12CAD090AB5EFEC297DA41
+docidentifier:
+- content: FprCEN/TS 17014-3-1
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronic Public Procurement
+      identifier:
+      - type: number
+        content: '440'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the mapping between the semantic model of all
+    documents being used in information exchange transactions described in FprEN 17014-2
+    [1] and the UBL 2.5 syntax UBL-2.5:2025 [2].\r\nFor each transaction a set of
+    business terms has been determined in FprEN 17014-2 [1]. UBL-2.5:2025 [2] has
+    already defined several document structures to support different transactions
+    needed in interactions between buyers and potential suppliers of goods and services
+    during the Pre Award phases.\r\nThis document therefore describes which UBL-2.5
+    document is needed to support the given transactions and how the business terms
+    (including sub-elements or supplementary components such as Identification scheme
+    identifiers) is placed into the syntax elements of the given UBL documents.\r\nAny
+    mismatches between semantics, format, cardinality or structure are indicated.\r\nAnnex
+    A contains the codelists described in Clause 14 as electronic inserts in .xml
+    format.\r\nAnnex B contains schematron files as electronic insert in .xml Format
+    needed to evaluate the rules referred to in Clause 4 to Clause 13."
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - CEN

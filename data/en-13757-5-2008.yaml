@@ -1,0 +1,125 @@
+---
+id: EN1375752008
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters and remote reading of meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Wireless relaying'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters and remote reading of meters - Part 5:
+    Wireless relaying'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:27987,6275&cs=1398642BCC247B5FBD0B7BE3C09D2EC48
+docidentifier:
+- content: EN 13757-5:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-08-16'
+- type: issued
+  at: '2008-10-15'
+- type: announced
+  at: '2009-01-31'
+- type: published
+  at: '2009-04-30'
+- type: obsoleted
+  at: '2009-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication systems for meters
+      identifier:
+      - type: number
+        content: '294'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard defines the requirements for the protocols to use when performing
+    relaying in wireless meter readout networks. This document is an extension to
+    Part 4 of EN 13757, Wireless meter readout (Radio meter reading for operation
+    in the 868 MHz to 870 MHz SRD band). It supports the routing of mode R2, but the
+    routing of mode S and T is not supported. \r\nAdditional parts of this standard
+    are:\r\nEN 13757, part 1: Data exchange\r\nEN 13757, part 2: Physical and link
+    layer\r\nEN 13757, part 3: Dedicated application layer\r\nEN 13757, part 4: Wireless
+    meter readout (Radio meter reading for operation in the 868 MHz to 870 MHz SRD
+    band)\r\nEN 13757, part 6: Local Bus\r\nThe main use of this standard is to support
+    routed wireless networks for the readout of meters.\r\nNOTE\tElectricity meters
+    are not covered by this standard, as the standardisation of remote readout of
+    electricity meters is a task for IEC/CENELEC."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-5:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:36150&cs=19607FBF437E6F0AB4A42DA8FCC17975B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:27987&cs=1061D89DD503EFB51E59B780D008FC5B8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.10
+    text: Physical layer
+  - code: 35.100.20
+    text: Data link layer
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13757'
+    partnumber: '5'

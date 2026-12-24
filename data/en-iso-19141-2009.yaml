@@ -1,0 +1,161 @@
+---
+id: ENISO191412009
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Schema for moving features (ISO 19141:2008)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Schema for moving features (ISO 19141:2008)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:31866,6268&cs=11D112F80913DD10745545F7FB79435B7
+docidentifier:
+- content: EN ISO 19141:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-07-30'
+- type: issued
+  at: '2009-08-05'
+- type: announced
+  at: '2009-11-30'
+- type: published
+  at: '2010-02-28'
+- type: obsoleted
+  at: '2010-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 19141:2008 defines a method to describe the geometry of a feature that moves as a rigid body. Such movement has the following characteristics.
+
+    The feature moves within any domain composed of spatial objects as specified in ISO 19107.
+    The feature may move along a planned route, but it may deviate from the planned route.
+    Motion may be influenced by physical forces, such as orbital, gravitational, or inertial forces.
+    Motion of a feature may influence or be influenced by other features, for example:
+
+    The moving feature might follow a predefined route (e.g. road), perhaps part of a network, and might change routes at known points (e.g. bus stops, waypoints).
+    Two or more moving features may be “pulled” together or pushed apart (e.g. an airplane will be refuelled during flight, a predator detects and tracks a prey, refugee groups join forces).
+    Two or more moving features may be constrained to maintain a given spatial relationship for some period (e.g. tractor and trailer, convoy).
+
+
+
+    ISO 19141:2008 does not address other types of change to the feature. Examples of changes that are not adressed include the following:
+
+    The deformation of features.
+    The succession of either features or their associations.
+    The change of non-spatial attributes of features.
+    The feature's geometric representation cannot be embedded in a geometric complex that contains the geometric representations of other features, since this would require the other features' representations to be updated as the feature moves.
+
+    Because ISO 19141:2008 is concerned with the geometric description of feature movement, it does not specify a mechanism for describing feature motion in terms of geographic identifiers. This is done, in part, in ISO 19133.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19107
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19107,31866&cs=1E04D6572E1F7E18DD6EEF23D51599A12
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19108
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19108,31866&cs=1235668B932031FDB6B90653819C5C396
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19109
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19109,31866&cs=1B9BA2CD83B3D3CE840D802665958BCD3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19133
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19133,31866&cs=1CCA38420355C864138991DE327AF903E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 19103
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-19103,31866&cs=1FD682C172E0752BD613EB610DDE6E98E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:31866&cs=1E075758DD1F10816161C7092DDC011DA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19141'

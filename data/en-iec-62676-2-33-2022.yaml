@@ -1,0 +1,150 @@
+---
+id: ENIEC626762332022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Video surveillance systems for use in security applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-33: Video transmission protocols'
+  type: title-main
+- language: en
+  script: Latn
+  content: Cloud uplink and remote management system access
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Video surveillance systems for use in security applications - Part 2-33:
+    Video transmission protocols - Cloud uplink and remote management system access'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73494,1257171&cs=15668A246C6D4334A202F472A59F1324D
+docidentifier:
+- content: EN IEC 62676-2-33:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-08-26'
+- type: issued
+  at: '2022-09-16'
+- type: announced
+  at: '2022-11-26'
+- type: published
+  at: '2023-05-26'
+- type: obsoleted
+  at: '2025-08-26'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Alarm systems
+      identifier:
+      - type: number
+        content: '79'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of the IEC 62676 series specifies management systems interfaces
+    and mechanism for remote operational access to physical security devices such
+    as video surveillance devices and systems. For video surveillance, the use cases
+    focus on accessing live video and retrieving recordings. The mechanism defined
+    in this specification are not restricted to surveillance applications but also
+    cover remote access to security systems and electronic access control systems.
+    Configuration of devices and management systems is out of scope of this specification.\r\nClause
+    4 introduces to remote management access. Clause 5 defines a set of requirements
+    that the protocol needs to fulfil. Clause 6 extends the token-based resource-addressing
+    scheme of the underlying specification IEC 60839-11-31. Clause 7 describes how
+    to retrieve information about remote resources. Clause 8 defines how to connect
+    to devices that are not directly reachable because they are e.g. located behind
+    firewalls."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60839-11-31
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60839-11-31,73494&cs=1DE231BCB489E101FD819CC32556CECC3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4122
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4122,73494&cs=12423AB1121347762646D8BA4FE3C372C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5246-08
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5246-08,73494&cs=14EC92A751BCC7027715E6967A1705D5C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6125
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6125,73494&cs=1F63557928DC020CEF4081E36F7621A1E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 7540
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-7540,73494&cs=14E2261F28608D43D601E9092E775A383
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62676'
+    partnumber: '2'

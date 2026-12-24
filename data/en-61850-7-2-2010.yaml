@@ -1,0 +1,134 @@
+---
+id: EN61850722010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-2: Basic information and communication structure'
+  type: title-main
+- language: en
+  script: Latn
+  content: Abstract communication service interface (ACSI)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems for power utility automation - Part
+    7-2: Basic information and communication structure - Abstract communication service
+    interface (ACSI)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57530,1258723&cs=1F2379C6AD93FCAC843668E81640056B0
+docidentifier:
+- content: EN 61850-7-2:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-10-01'
+- type: issued
+  at: '2010-10-22'
+- type: announced
+  at: '2011-01-01'
+- type: published
+  at: '2011-07-01'
+- type: obsoleted
+  at: '2013-10-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61850-7-2:2010(E) applies to the ACSI communication for utility automation.
+    The ACSI provides the following abstract communication service interfaces:  -
+    abstract interface describing communications between a client and a remote server;  -
+    and abstract interface for fast and reliable system-wide event distribution between
+    an application in one device and many remote applications in different devices
+    (publisher/sub-scriber) and for transmission of sampled measured values (publisher/subscriber).  Major
+    technical changes with regard to the previous edition are as follows:  - data
+    types not required have been removed,  - service tracking for control blocks have
+    been added,  - security issues are solved by the IEC 62351 series,  - service
+    tracking for control blocks have been added,  - the view concept will be according
+    to the new work on role bases access (RBA),  - security issues are solved by the
+    IEC 62351 series.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-2:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58153&cs=1C7A67A78D108C496743397CDB0F81557
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-6:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46174&cs=121E1B7238C364B4C18C0A15C2EA09C11
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-4:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43175&cs=1A6E698D63D06D56E2132BCEA18747E41
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61850'
+    partnumber: '7:2'

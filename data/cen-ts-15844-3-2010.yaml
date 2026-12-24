@@ -1,0 +1,154 @@
+---
+id: CENTS1584432010
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal services
+  type: title-intro
+- language: en
+  script: Latn
+  content: ID-tagging of letter mail items
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: BNB-62 encoding specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Postal services - ID-tagging of letter mail items - Part 3: BNB-62 encoding
+    specification'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:29290,6301&cs=1F6E193F6D633105E2C96229E6D71F803
+docidentifier:
+- content: CEN/TS 15844-3:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-01-12'
+- type: issued
+  at: '2010-12-22'
+- type: announced
+  at: '2011-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of the Technical Specification defines the representation of
+    ID-tags as a 62-position bar-no-bar code (BNB-62) printed in fluorescent ink in
+    area R1 on the reverse side of items.\r\nBNB-62 encoding is one of two encoding
+    specifications supported by this Technical Specification  ) for the printing of
+    ID-tags in area R1, the other being BNB-78, which is specified in CEN/TS 15844-2.\r\nNOTE
+    1\tRepresentation in the form of a 4-state code printed on the front of the item
+    is covered in CEN/TS 15844-4 for flats and CEN/TS 15844-5 for small letters.\r\nBNB-62
+    encoding is authorised for use only by three issuers: An Post (Ireland), Canada
+    Post and USPS. It should be encountered, on incoming items, only on mail items
+    which originated in Canada, Ireland or the United States. Other issuers wishing
+    to apply ID-tags in area R1 are required to use the BNB-78 encoding defined in
+    CEN/TS 15844-2.\r\nNOTE 2\tID-tags encoded in area R1 are required by article
+    RL 123 of the UPU Letter Post Regulations [2] to be compliant with UPU standard
+    S18 - and by this with the related CEN/TS 15844. This supports only two encodings
+    in area R1, namely BNB-78 as defined in CEN/TS 15844-2 and BNB-62 as defined herein.
+    The latter is authorised for continued use only by the three issuers mentioned
+    above. Where ID-tags are used, and are applied in area R1 on the reverse side
+    of letter mail items of size up to and including C5, the use of BNB-78 encoding
+    is mandatory for all other issuers.\r\nNOTE 3\tBNB-62 encoding is not considered
+    suitable for use on flats. CEN/TS 15844-4 defines a 4-state encoding which may
+    be used for this purpose.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15844-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-15844-1,29290&cs=183C8906FD5059184CB73FB0AB4CA6941
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15844-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-15844-2,29290&cs=184E2E88B175A1AFDBB2C9D54FA618B35
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15844-4:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:29291&cs=132C49BEF9B21FD079587B43235E2B1A7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15844-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-15844-5,29290&cs=16BDEB820C8FA2EDF44894FC95BEDB789
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:29290&cs=1F61039A542D8C895D58298497E5665B6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.240'
+    text: Postal services
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15844'
+    partnumber: '3'

@@ -1,0 +1,103 @@
+---
+id: prEN5009063
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Home and Building Electronic Systems (HBES)- Part 6-3 -3rd Party HBES IoT
+    API
+  type: title-main
+- language: en
+  script: Latn
+  content: Home and Building Electronic Systems (HBES)- Part 6-3 -3rd Party HBES IoT
+    API
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:84621,1258281&cs=162F9A9556F01CB43E72EBDD089DD3012
+docidentifier:
+- content: prEN 50090-6-3
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Home and Building Electronic Systems (HBES)
+      identifier:
+      - type: number
+        content: '205'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The 3rd Party HBES IoT API consists of: \n• Required restful access methods
+    to read or write Endpoints, to set or retrieve Installation state data. \n• Required
+    Endpoints hosting concepts such as Functions and Datapoints comprising the Runtime
+    communication of an (HBES) Installation. \n• Required methods to authorize from
+    an IoT 3rd Party Client, additionally, such as the security methods to be used
+    to access the API. \n• Required access permission control types: for security
+    reasons the actual access to Functions or Datapoints is gated by the IoT 3rd Party
+    Server, this access will be granted as part of the authorization. \n• Endpoints
+    allowing to setup notifications on changes of Installation state data, provided
+    to subscribers that are clients to the Installation. \n• For all Endpoints, their
+    expected request/ response document formats, and their content. Moreover, their
+    mandatory and optional parts\nCompared to the previous 2023 version, this version
+    has been brought in line with the state of affairs of the specifications at the
+    CLC cooperating partner, KNX.\n"
+status:
+  stage:
+    content: Committee stage
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50090-6-3:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:74475&cs=1E987DC49092743A1D41DE72DC3F94C34
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50090'
+    partnumber: '6:3'

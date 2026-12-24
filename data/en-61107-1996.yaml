@@ -1,0 +1,115 @@
+---
+id: EN611071996
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data exchange for meter reading, tariff and load control
+  type: title-intro
+- language: en
+  script: Latn
+  content: Direct local data exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Data exchange for meter reading, tariff and load control - Direct local
+    data exchange
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57003,1257151&cs=1D1416B63D7E6397EA98964FA6E0310BD
+docidentifier:
+- content: EN 61107:1996
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1996-03-05'
+- type: issued
+  at: '1996-04-09'
+- type: announced
+  at: '1996-06-01'
+- type: published
+  at: '1996-12-01'
+- type: obsoleted
+  at: '1996-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies hardware and protocol specifications for local systems. Deals
+    with direct local systems, in which the hand held unit is connected to one tariff
+    device only at a time. Connection can be permanent or disconnectable through an
+    electrical or optical coupling. The protocol took as its basis the basic reference
+    model for communication between open systems (OSI).
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1996'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61107:1992
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50897&cs=125A87F309F01E79C7347A0EF5404DAC3
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-21:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53308&cs=1602B0CBC5CB7D19E3B8E570E1659D220
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61107'

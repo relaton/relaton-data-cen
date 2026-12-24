@@ -1,0 +1,169 @@
+---
+id: ENIEC618032020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of power losses in high-voltage direct current (HVDC) converter
+    stations with line-commutated converters
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of power losses in high-voltage direct current (HVDC) converter
+    stations with line-commutated converters
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68472,1258337&cs=16219A872FDDE9AF4EF089E9C1FDC51A3
+docidentifier:
+- content: EN IEC 61803:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-11-23'
+- type: issued
+  at: '2020-12-04'
+- type: announced
+  at: '2021-02-23'
+- type: published
+  at: '2021-08-23'
+- type: obsoleted
+  at: '2023-11-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power electronics
+      identifier:
+      - type: number
+        content: 22X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 61803:2020 is available as IEC 61803:2020 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 61803:2020 applies to all line-commutated high-voltage direct current (HVDC) converter stations used for power exchange (power transmission or back-to-back installation) in utility systems. This document presumes the use of 12-pulse thyristor converters but can, with due care, also be used for 6-pulse thyristor converters. In some applications, synchronous compensators or static var compensators (SVC) may be connected to the AC bus of the HVDC converter station. The loss determination procedures for such equipment are not included in this document. This document presents a set of standard procedures for determining the total losses of an HVDC converter station. The procedures cover all parts, except as noted above, and address no-load operation and operating losses together with their methods of calculation which use, wherever possible, measured parameters. Converter station designs employing novel components or circuit configurations compared to the typical design assumed in this document, or designs equipped with unusual auxiliary circuits that could affect the losses, are assessed on their own merits. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - to facilitate the application of this document and to ensure its quality remains consistent, 5.1.8 and 5.8 have been reviewed, taking into consideration that the present thyristor production technology provides considerably less thyristor parameters dispersion comparing with the situation in 1999 when the first edition of IEC 61803 was developed, and therefore the production records of thyristors can be used for the power losses calculation;
+
+    - the calculation of the total station load losses (cases D1 and D2 in Annex C) has been corrected.
+
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61803:1999
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42029&cs=1190625F755E4489688136E16F16A0321
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61803:1999/A1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50805&cs=10E8B176E868B30A7F1E33EFD3E5180DF
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61803:1999/A2:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60319&cs=190941247654F8498EB604086C3EB3015
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61803:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:79426&cs=13A3527CE097E5EB7CFA5186A06F6E97B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60076-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60076-1,68472&cs=102D7F4D4424AE55BDC5DC0E1B034F5C4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60076-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60076-6,68472&cs=1E561ECD1A160912158D5117A4E0AFD23
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60700-1:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42387&cs=1D38012368C8501E2312D7692FA43FCF4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60871-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60871-1,68472&cs=1EE8BBF4D1B331705766040F171C90DF0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60633
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60633,68472&cs=1C0F92357660671B3D675F6B1BA0524A2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61803'

@@ -1,0 +1,147 @@
+---
+id: EN504952010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety devices required for the safe functioning of equipment with respect
+    to explosion risks
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety devices required for the safe functioning of equipment with respect
+    to explosion risks
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:49066,1257157&cs=1D3B379459A91CC5389ACCC8B7410EC61
+docidentifier:
+- content: EN 50495:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-12-01'
+- type: issued
+  at: '2010-02-26'
+- type: announced
+  at: '2010-06-01'
+- type: published
+  at: '2010-12-01'
+- type: obsoleted
+  at: '2012-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical apparatus for potentially explosive atmospheres
+      identifier:
+      - type: number
+        content: '31'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies the requirements of electrical safety
+    devices, which are used to avoid potential ignition sources of equipment in explosive
+    atmospheres.\r\nThis also includes safety devices, which are operated outside
+    areas with explosive atmospheres, to guarantee the safe function of equipment
+    with respect to explosion hazards.\r\nNOTE 1\tThis European Standard can also
+    be used to design and assess safety devices for protective systems.\r\nElectrical
+    equipment, which is intended for use in explosive atmospheres, may rely on the
+    correct operation of safety devices which for example maintain certain characteristics
+    of the equipment within acceptable limits. Examples of such safety devices are
+    motor protection devices (to limit temperature rise during stall conditions) and
+    controlling devices for pressurisation protection.\r\nBy means of control or monitoring
+    devices, sources of ignition can be avoided. Therefore these devices shall execute
+    the appropriate measures in the appropriate reaction time, for example the initiation
+    of an alarm or an automatic shut down.\r\nNOTE 2\tSome potential ignition sources
+    might not be controllable by safety devices, e.g. electrostatic discharges, ignition
+    sparks caused by mechanical impact. Also some protection measures might not be
+    controllable by safety devices, e.g. flameproof enclosures.\r\nSafety devices,
+    whose safety function can not adequately be specified under the existing EN 60079
+    or EN 61241 series of standards, shall additionally be designed according to the
+    requirements of this standard. Generally for complex safety devices appropriate
+    design requirements are not provided in the existing types of protection (see
+    3.13 for the definition of a complex device). \r\nNOTE 3\tIn general the levels
+    of safety required by this standard are considered to be equivalent to those provided
+    by conformity to EN 60079-0 or EN 61241-0. No increase or decrease of safety is
+    intended or required. Similarly neither increase nor decrease of safety with respect
+    to EN 61508 series is intended.\r\nSafety devices can be classified in 2 types:\r\na)\tdevices,
+    which are included as component in the equipment under control (see 3.8). The
+    combined apparatus is considered as equipment.\r\nEXAMPLES\t\r\n- thermal switch
+    or thermistor to avoid overheating,\r\n- temperature monitoring devices to control
+    the surface temperature.\r\nb)\tdevices, which are installed separately from the
+    equipment under control and considered as associated apparatus exclusively for
+    a specific type of protection or specific equipment under control. The combined
+    apparatus is considered as a system.\r\nEXAMPLES\r\n- external control devices
+    or safety related parts of a control system  for type of protection pressurisation,\r\n-
+    overload protective device for electric motors of type of protection Ex e ‘Increased
+    Safety’,\r\n- control devices for battery charging equipment (protection against
+    overcharging or deep discharging),\r\n- level detectors for the control of submersible
+    pumps.\r\nExclusions from this standard:\r\nSafety devices, where the safety function
+    is adequately covered in the existing standards of EN 60079 and EN 61241 series
+    do not need any additional assessment according to this standard.\r\nEXAMPLES\tIntrinsically
+    safe associated apparatus, fuses, electromechanical overload protection, simple
+    thermal protection devices (e.g. thermal fuses, thermal switches).\r\nThe standard
+    does not include devices or systems to prevent the occurrence of explosive atmospheres,
+    e.g. inerting systems, ventilation in workplaces and containers/vessels.\r\nGas
+    detectors, which are covered under EN 61779 series, EN 50271 or EN 50402 are also
+    excluded from the scope of this standard.\r\nThis standard does not deal with
+    protection by control of ignition source ‘b’ for non-electrical equipment as defined
+    in EN 13463-6.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:49066&cs=112FE3839502FE2324C2C47398F1EA65C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.230'
+    text: Explosion protection
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50495'

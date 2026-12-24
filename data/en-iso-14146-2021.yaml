@@ -1,0 +1,119 @@
+---
+id: ENISO141462021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiological protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Criteria and performance limits for the periodic evaluation of dosimetry
+    services (ISO 14146:2018)
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiological protection - Criteria and performance limits for the periodic
+    evaluation of dosimetry services (ISO 14146:2018)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72265,1222800&cs=12B1596BA8DF79D16CE216C39E4D3218E
+docidentifier:
+- content: EN ISO 14146:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-01-18'
+- type: issued
+  at: '2021-02-10'
+- type: announced
+  at: '2021-05-31'
+- type: published
+  at: '2021-08-31'
+- type: obsoleted
+  at: '2021-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Nuclear energy, nuclear technologies, and radiological protection
+      identifier:
+      - type: number
+        content: '430'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    The quality of a supplier of a dosimetry service depends on both the characteristics of the approved (type‑tested) dosimetry system[1] and the training and experience of the staff, together with the calibration procedures and quality assurance programmes.
+    This document specifies the criteria and the test procedures to be used for the periodic verification of the performance of dosimetry services supplying personal and/or area dosemeters.
+    An area dosemeter can be a workplace dosemeter or an environmental dosemeter.
+    The performance evaluation can be carried out as a part of the approval procedure for a dosimetry system or as an independent check to verify that a dosimetry service fulfils specified national or international type test performance requirements under representative exposure conditions that are expected or mimic workplace fields from the radiological activities being monitored.
+    This document applies to personal and area dosemeters for the assessment of external photon radiation with a (fluence weighted) mean energy between 8 keV and 10 MeV, beta radiation with a (fluence weighted) mean energy between 60 keV and 1,2 MeV, and neutron radiation with a (fluence weighted) mean energy between 25,3 meV (i.e. thermal neutrons with a Maxwellian energy distribution with kT = 25,3 meV) and 200 MeV.
+    It covers all types of personal and area dosemeters needing laboratory processing (e.g. thermoluminescent, optically stimulated luminescence, radiophotoluminescent, track detectors or photographic-film dosemeters) and involving continuous measurements or measurements repeated regularly at fixed time intervals (e.g. several weeks, one month).
+    Active dosemeters (for dose measurement) may also be treated according to this document. Then, they should be treated as if they were passive (i.e. the dosimetry service reads their indicated values and reports them to the evaluation organization).
+
+    [1]   If this document is applied to a dosimetry system for which no approval (pattern or type test) has been provided, then in the following text approval or type test should be read as the technical data sheet provided by the manufacturer or as the data sheet required by the regulatory authority.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14146:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:76326&cs=1AF3374913B0A395F4F46BA250D50DDA1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:72265&cs=1119248F06EF750F2F2B3AD498E48497C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14146'

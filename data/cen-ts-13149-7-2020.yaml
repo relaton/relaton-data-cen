@@ -1,0 +1,134 @@
+---
+id: CENTS1314972020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Road vehicle scheduling and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: System and network architecture'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Road vehicle scheduling and control systems - Part
+    7: System and network architecture'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68512,6259&cs=141B5A70E37FAB2667B37277BFA8150F5
+docidentifier:
+- content: CEN/TS 13149-7:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-12-08'
+- type: issued
+  at: '2020-02-12'
+- type: announced
+  at: '2020-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the general rules for an on-board data communication
+    system between the different systems that may be used within public transport
+    vehicles, based on the Internet Protocol (IPv4, [3] and IPv6, [4]). This includes
+    operational support systems, passenger information systems, fare collection systems,
+    etc.\r\nThis document describes:\r\n-\tthe requirements for an on board IP network;\r\n-\tthe
+    overview architecture and components for an IP based on-board network;\r\n-\tthe
+    modular structure of the network architecture;\r\n-\tthe Service Oriented Architecture
+    (SOA) approach, and approach to defining services.\r\nSystems directly related
+    to the safe operation of the vehicle (including propulsion management, brake systems,
+    door opening systems) are excluded from the scope of this document and are dealt
+    with in other standardization bodies. However, the architecture described in this
+    document may be used for support services such as safety information messages.
+    Interfaces to safety-critical systems should be provided through dedicated gateways
+    with appropriate security provisions; for the purposes of this document, these
+    are regarded as simply external information sources.\r\nThis document is designed
+    primarily for vehicles with a fixed primary structure, where networks can be installed
+    on a permanent basis and the system configuration task consists largely of the
+    integration, adjustment or removal of the functional end systems that produce
+    and/or consume data. Public transport vehicles consisting of units linked temporarily
+    for operational purposes (specifically, trains in which individual engines, cars
+    or consists are routinely connected and disconnected) require additional mechanisms
+    to enable the communications network itself to reconfigure. Such mechanisms are
+    provided through other standards, notably the IEC 61375 series [5]."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 13149-7:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:58652&cs=118E462E4532CEBB973A6164769A80048
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:68512&cs=13110A513FF74F8F859FECD7601F8DF36
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13149'
+    partnumber: '7'

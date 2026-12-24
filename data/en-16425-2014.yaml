@@ -1,0 +1,123 @@
+---
+id: EN164252014
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Simple Publishing Interface
+  type: title-main
+- language: en
+  script: Latn
+  content: Simple Publishing Interface
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:36558,580446&cs=1C5E9AD7D5E9173033F6E3B1321B0C094
+docidentifier:
+- content: EN 16425:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-05-22'
+- type: issued
+  at: '2014-07-09'
+- type: announced
+  at: '2014-10-31'
+- type: published
+  at: '2015-01-31'
+- type: obsoleted
+  at: '2015-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Technologies supporting education and learning processes
+      identifier:
+      - type: number
+        content: '353'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies the Simple Publishing Interface (SPI),
+    an abstract protocol for publishing digital content and/or the metadata that describes
+    it into repositories in a way that preserves the references between the two. This
+    protocol is designed to facilitate the transfer of learning materials from tools
+    that produce learning materials to applications that manage learning objects and
+    metadata. It is also applicable to the publication of a wider range of digital
+    objects.\r\nThe objectives behind SPI are to develop practical approaches towards
+    interoperability between repositories for learning and applications that produce
+    or consume educational materials. Examples of repositories for learning include
+    educational brokers, knowledge pools, institutional repositories, streaming video
+    servers, etc. Examples of applications that produce these educational materials
+    are query and indexation tools, authoring tools, presentation programs, content
+    packagers, etc.\r\nWhilst the development of the SPI specification draws exclusively
+    on examples from the education sector, it is recognised that the underlying requirement
+    to publish content and metadata into repositories crosses multiple application
+    domains.\r\nThis abstract model has been designed to be implemented using existing
+    specifications such as v1.3 Simple Web-service Offering Repository Deposit (SWORD)
+    profile [SWORD], Package Exchange Notification Services [PENS] and the publishing
+    specification that was developed in the ProLearn Network of Excellence [PROLEARN
+    SPI]. The intent of this work is thus not to create yet another specification
+    but to create a model that can be bound to existing technologies in order to make
+    sure that these technologies are used in a way that takes into account requirements
+    specific to the learning domain, where it is necessary to publish both content
+    and metadata that references it in a way that preserves these references.\r\nThe
+    SPI model enumerates the different messages that are interchanged when publishing
+    metadata and content.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:36558&cs=1DD5B7E4731FA8F5B3FDDFC672FD8FBDD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16425'

@@ -1,0 +1,112 @@
+---
+id: EN619704562013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 456: Solved power system state profiles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    456: Solved power system state profiles'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:46998,1258723&cs=16ED1EF771D27358F3DB8F24FA318E676
+docidentifier:
+- content: EN 61970-456:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-06-11'
+- type: issued
+  at: '2013-08-09'
+- type: announced
+  at: '2013-09-11'
+- type: published
+  at: '2014-03-11'
+- type: obsoleted
+  at: '2016-06-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61970-456:2013 defines the subset of classes, class attributes, and
+    roles from the CIM necessary to describe the result of state estimation, power
+    flow and other similar applications that produce a steady-state solution of a
+    power network, under a set of use cases which are included informatively in this
+    standard. This standard is intended for two distinct audiences, data producers
+    and data recipients, and may be read from those two perspectives. From the standpoint
+    of model export software used by a data producer, the standard describes how a
+    producer may describe an instance of a network case in order to make it available
+    to some other program. From the standpoint of a consumer, the standard describes
+    what that importing software must be able to interpret in order to consume solution
+    cases.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61970-456:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64982&cs=132BFBAEDF0B48CC51C63D93A6CBC6CC4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61970'
+    partnumber: '456'

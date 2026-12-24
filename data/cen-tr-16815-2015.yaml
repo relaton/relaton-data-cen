@@ -1,0 +1,112 @@
+---
+id: CENTR168152015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: CleANopen
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application profile for municipal vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: CleANopen - Application profile for municipal vehicles
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:30801,6164&cs=1497D2284732BABDC1F8D07783CC4C882
+docidentifier:
+- content: CEN/TR 16815:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-02-23'
+- type: issued
+  at: '2015-11-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Waste management
+      identifier:
+      - type: number
+        content: '183'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Report provides a set of CANopen application profile specifications
+    that describes the CleANopen embedded body control network of municipal vehicles,
+    e.g. refuse collecting trucks.\r\nIt specifies the CANopen communication interfaces
+    and the application functionality of several functional elements (virtual devices).\r\nIt
+    does not specify CANopen devices.\r\nThe CleANopen application profile specifications
+    consist of several parts dealing with the following:\r\n-\tgeneral definitions;\r\n-\tfunctionality
+    of the virtual devices;\r\n-\tpre defined PDOs and SDOs;\r\n-\tapplication objects.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16815:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:66541&cs=1D38AFE66CE3E224CDCEAD6ABA496ABEA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:30801&cs=13C7BDF6EEC7FC1B373EF4673066576E8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  - code: '43.160'
+    text: Special purpose vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16815'

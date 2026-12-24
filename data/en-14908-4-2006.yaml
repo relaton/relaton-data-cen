@@ -1,0 +1,138 @@
+---
+id: EN1490842006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Data Communication in Building Automation, Controls and Building Management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control Network Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: IP Communication'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Open Data Communication in Building Automation, Controls and Building
+    Management - Control Network Protocol - Part 4: IP Communication'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:24001,6228&cs=173D78D5BA1563A48F2F1A78962B81289
+docidentifier:
+- content: EN 14908-4:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-09-11'
+- type: issued
+  at: '2006-11-01'
+- type: announced
+  at: '2007-02-28'
+- type: published
+  at: '2007-05-31'
+- type: obsoleted
+  at: '2007-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies the transporting of Control Network Protocol
+    (CNP) packets over Internet Protocol (IP) networks using a tunnelling mechanism
+    wherein the CNP packets are encapsulated within the IP packets. It applies to
+    both CNP nodes and CNP routers.\r\nThe purpose of this European Standard is to
+    insure interoperability between various CNP devices that wish to use IP networks
+    to communicate using the CNP protocol.\r\nThe main body of this European Standard
+    is independent of the CNP protocol being transported over the IP network. The
+    reader is directed to Annex A and Annex B for the normative and informative, respectively,
+    aspects of this specification that are specific to EN 14908-1.\r\nFigure 1 shows
+    a possible configuration of such CNP devices and networks connected to an IP network.\r\n
+    \r\nFigure 1  Typical CNP/IP application\r\nFigure 1 depicts two types of CNP
+    devices: CNP nodes and CNP routers. It should be noted that the routers shown
+    can route packets between typical CNP channels (such as twisted pair or power
+    line) and an IP channel or it can route CNP packets between two IP channels. In
+    this European Standard the IP channel will be defined in such a way to allow it
+    to be used like any other CNP channel.\r\nIn the above diagram the IP network
+    can be considered to be one or more IP channels. This European Standard covers
+    only how CNP packets are transported over IP channels. It does not cover how CNP
+    packets are routed between standard CNP channels and IP channels. This specification
+    is not intended to cover the lower layers (physical, MAC and link layers) of either
+    standard CNP or IP channels.\r\n\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-4:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:32391&cs=123D7B488293794154E7FABDE2524A4E4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:24001&cs=14677B9FC3F6255A79C8CE5D9ADA78D8E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.140.01
+    text: Installations in buildings in general
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14908'
+    partnumber: '4'

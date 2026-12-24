@@ -1,0 +1,143 @@
+---
+id: ENIEC611583282023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-28: Data-link layer service definition -- Type 28 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 3-28:
+    Data-link layer service definition -- Type 28 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75753,1257871&cs=193EB957AAB33F98505585EEF311A1481
+docidentifier:
+- content: EN IEC 61158-3-28:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-04-11'
+- type: issued
+  at: '2023-04-14'
+- type: announced
+  at: '2023-07-11'
+- type: published
+  at: '2024-01-11'
+- type: obsoleted
+  at: '2026-04-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61158-3-28:2023 describes basic packet communication services and models
+    in an automation control industrial field environment. The Type 28 data-link layer
+    provides time-critical and non-time-critical communication services. Time-critical
+    refers to the requirement to complete specified functions between devices in a
+    defined time window in an industrial field environment. Failure to complete specified
+    functions within the time window can lead to failure or harm in industrial production.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72141&cs=146025C3534624FEB15889C7F7EBDF411
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-4-28:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74169&cs=1E6102CD39DA755CBB9BCCB709DB6F8AF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-1,75753&cs=196C6A62E4C6C3ED28CF70C82CA714646
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-3,75753&cs=1A09CE0FB0DBBD6FE11A58BF3CFFEE970
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8886
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8886,75753&cs=147211C50485F7C6E5A313CDC516CD671
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '3'

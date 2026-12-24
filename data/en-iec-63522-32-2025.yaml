@@ -1,0 +1,118 @@
+---
+id: ENIEC63522322025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical relays
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 32: Acoustic noise'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical relays - Tests and measurements - Part 32: Acoustic noise'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77330,1258113&cs=143663F312F3BC81CF75AE2D83F4E55E5
+docidentifier:
+- content: EN IEC 63522-32:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-05-22'
+- type: issued
+  at: '2025-06-06'
+- type: announced
+  at: '2025-12-31'
+- type: published
+  at: '2026-06-30'
+- type: obsoleted
+  at: '2028-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical relays
+      identifier:
+      - type: number
+        content: '94'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63522-32:2025 This document is used for testing under appropriate severities
+    and conditions for measurements and tests designed to assess the ability of DUTs
+    to perform under expected conditions of transportation, storage and all aspects
+    of operational use. This document defines a standard test method to investigate
+    the effect of acoustic noise in conjunction with the operating, releasing and
+    cycling noise of a relay and the immunity of a relay to acoustic noise.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61672-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61672-1,77330&cs=1AF56BAC7CB6811E7F7ABD0C983BD8D0F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN IEC 63522-0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FprEN-SPACE-IEC-SPACE-63522-0,77330&cs=1060AC7DA79D8FB7268755B19D2FBACA7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63522'
+    partnumber: '32'

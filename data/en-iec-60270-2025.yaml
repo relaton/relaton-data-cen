@@ -1,0 +1,161 @@
+---
+id: ENIEC602702025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage test techniques
+  type: title-intro
+- language: en
+  script: Latn
+  content: Charge-based measurement of partial discharges
+  type: title-main
+- language: en
+  script: Latn
+  content: High-voltage test techniques - Charge-based measurement of partial discharges
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74968,1258009&cs=146B8160CD6EB67178B8CA06AA666E670
+docidentifier:
+- content: EN IEC 60270:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-07-10'
+- type: issued
+  at: '2025-08-01'
+- type: announced
+  at: '2026-02-28'
+- type: published
+  at: '2026-08-31'
+- type: obsoleted
+  at: '2028-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: High-voltage and high-current test techniques
+      identifier:
+      - type: number
+        content: '42'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60270:2025 is applicable to the charge-based measurement of partial discharges which occur in electrical apparatus, components or systems when tested with alternating voltages (AC) up to 500 Hz or with direct voltage (DC).
+
+    This document:
+
+    – defines the terms used;
+
+    – defines the quantities to be measured;
+
+    – describes the measurement frequencies as well as the test and measuring circuits which may be used;
+
+    – defines analogue and digital measuring methods required for common applications;
+
+    – specifies methods for calibration and requirements of instruments used for calibration;
+
+    – gives guidance on test procedures;
+
+    – gives some assistance concerning the discrimination of partial discharges from external interference.
+
+    The provisions of this document are used in the drafting of specifications relating to partial discharge measurements for specific power apparatus. It deals with electrical measurements of impulsive (short-duration) partial discharges, but reference is also made to non-electrical methods primarily used for partial discharge location (see Annex F). Diagnosis of the behaviour of specific power apparatus can be aided by digital processing of partial discharge data (see Annex E) and also by non-electrical methods that are primarily used for partial discharge location (see Annex F).
+
+    This document is primarily concerned with electrical measurement of partial discharge in terms of apparent charge for specific power apparatus made during tests with alternating voltage, but specific problems which arise when tests are made with direct voltage are considered in Clause 11.
+
+    The terminology, definitions, basic test circuits and procedures often also apply to tests at other frequencies, but special test procedures and measuring system characteristics which are not considered in this document may be required. For measurements at higher frequency ranges, see IEC TS 62478.
+
+    Annex A provides normative requirements for performance tests on calibrators.
+
+    This fourth edition cancels and replaces the third edition published in 2000, and Amendment 1:2015. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) Title modified.
+
+    b) Use with alternating voltages up to 500 Hz or with direct voltage.
+
+    c) Clear focus on charge-based partial discharge measurements.
+
+    d) Streamlined performance checks for partial discharge measurement system components.
+
+    e) Improved normative Annex A for performance tests on calibrators.
+
+    f) Revised and new informative Annexes.
+
+    In a future revision, this document will seek horizontal publication status in accordance with IEC Guide 108.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60270:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45465&cs=1BBD223832B78703DFF1C3A8BF7B14404
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60270:2001/A1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50462&cs=1FBA036124A788338D00797AC2DB33CAD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60060-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60060-2,74968&cs=1BA6084759AD3A5219346A67F966800C5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60270'

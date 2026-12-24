@@ -1,0 +1,131 @@
+---
+id: CENTS173702026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Operating raw data and statistics exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Public transport - Operating raw data and statistics exchange
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:81856,6259&cs=1A6E0F06E361DFAA629203547151DFD38
+docidentifier:
+- content: CEN/TS 17370:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-09-21'
+- type: issued
+  at: '2026-09-23'
+- type: announced
+  at: '2026-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This project proposal addresses:\r\n• the development of a data exchange
+    format, based on Transmodel (EN12896) and NeTEx (CEN/TS 16614), focused on a minimum
+    set of Public Transport raw data needed for quantitative analysis in public transport
+    services. For instance, the elaboration of standardized operational data (e.g.,
+    observed run times, passenger load) collected during service operations is an
+    input for strategic planning (e.g., how and when to amend the schedules), tactical
+    planning (e.g., when to undertake a certain control action), quality follow-up,
+    etc.\r\n• the development of a glossary for public transport aiming at assigning
+    to each concept used in Public Transport, a unique “standard” term.\r\nThis project
+    proposal develops a data exchange format and API, that will be documented in a
+    Technical Specification (TS) focusing on the exchange of a minimum set of Public
+    Transport raw data needed for quantitative analysis in public transport services.\r\nThe
+    exchange protocol format will be based on NeTEx standard, in particular:\r\n•
+    CEN/TS 16614-1:2020 Network topology;\r\n• CEN/TS 16614-2:2020 Scheduled Timetables;\r\nRaw
+    data identification and description will be compliant with Transmodel (EN 12896),
+    with particular emphasis on Data Dictionary description and Part 8 Management
+    Information Statistics.\r\nOpRa will also develop a Public Transport unified glossary
+    to harmonised terms and definitions from existing data dictionaries."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TR 17370:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:63436&cs=1DD4DBD6B4EE8451D4A8FC5D365419C67
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-8:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:81855&cs=1BB2BEBF8CCFC8FBF0E522CCCB5DD27E8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:81856&cs=136A30E911BD8C233E215E7A89E8F0CA8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.99
+    text: Other forms of transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17370'

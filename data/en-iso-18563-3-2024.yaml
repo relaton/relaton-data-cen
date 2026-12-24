@@ -1,0 +1,162 @@
+---
+id: ENISO1856332024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Characterization and verification of ultrasonic phased array equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Complete systems (ISO 18563-3:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Non-destructive testing - Characterization and verification of ultrasonic
+    phased array equipment - Part 3: Complete systems (ISO 18563-3:2024)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:74163,6120&cs=1BBB267B12A03317FB7FE9CA1249197B4
+docidentifier:
+- content: EN ISO 18563-3:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-04-20'
+- type: issued
+  at: '2024-05-08'
+- type: announced
+  at: '2024-08-31'
+- type: published
+  at: '2024-11-30'
+- type: obsoleted
+  at: '2024-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Non-destructive testing
+      identifier:
+      - type: number
+        content: '138'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document addresses ultrasonic test systems implementing array probes, for contact technique (with or without wedge) or for immersion technique, with centre frequencies in the range of 0,5 MHz to 10 MHz.
+    This document provides methods and acceptance criteria for determining the compliance of the complete system (see 3.2). Its purpose is for the verification of the correct operation of the system prior to testing or verification of the absence of degradation of the system.
+    The methods are not intended to prove the suitability of the system for particular applications but are intended to prove the capability of the complete system (used for an application) to operate correctly according to the settings used. Tests can be performed on individual ultrasonic beams (for phased array technique, see 9.4.4) or on resulting images (for phased array technique and total focusing technique, see 9.4.3).
+    The tests can be limited to the functions that are intended to be used for a certain application.
+    This document does not cover the sensitivity setting of the system for a specific application. Nor does it apply to the characterization or verification of the mechanical scanning equipment. It is intended that these items will be covered by the test procedure.
+    This document does not address the phased array technique using tandem technique.
+    The characterization of beams, as recommended in case of dead elements or for more in-depth knowledge of the beams, is presented in Annex A. It is not applicable for signal processing technology using arrays.
+    NOTE            Unless stated otherwise, in this document ‘TFM’ and ‘TFM technique’ refer to the total focusing technique as defined in ISO 23243, and to related techniques, see for example ISO 23865 and ISO 23234.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 18563-3:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38429&cs=1ADC0BE8B6B9715F4458D3B63882DB407
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 18563-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-18563-1,74163&cs=1A757534CCCA5F87BB05A8200DEB432E7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 18563-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-18563-2,74163&cs=16558CEC2977613CBC785B89C426EF22E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 22232-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-22232-2,74163&cs=122279CE711C40C15AF7F9E68E935BEEC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 23243
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-23243,74163&cs=17AC41B48F8505861ABDDDC63107679D6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 5577
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-5577,74163&cs=1143B422F7C9778143A966D959E4933A4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 9712
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-9712,74163&cs=11A463325BF4FF103EEF2B34FCFA0D73D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18563'
+    partnumber: '3'

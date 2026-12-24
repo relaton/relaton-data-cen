@@ -1,0 +1,138 @@
+---
+id: EN1660350032014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Space data links
+  type: title-main
+- language: en
+  script: Latn
+  content: Telemetry transfer frame protocol
+  type: title-part
+- language: en
+  script: Latn
+  content: Space engineering - Space data links - Telemetry transfer frame protocol
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:40195,887985&cs=1B1D02B74E7294563CF6B0C0BE25D9310
+docidentifier:
+- content: EN 16603-50-03:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-04-11'
+- type: issued
+  at: '2014-09-24'
+- type: announced
+  at: '2014-12-31'
+- type: published
+  at: '2015-03-31'
+- type: obsoleted
+  at: '2015-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Standard contains the definition for Telemetry Transfer Frames which
+    are fixed-length data structures, suitable for transmission at a constant frame
+    rate on a space data channel.\r\nThe Telemetry Transfer Frame provides a standardized
+    data structure for the transmission of space-acquired data over a telemetry space
+    data link. \r\nUsually, the source of the data is located in space and the receiver
+    is located on the ground. However, this Standard may also be applied to space-to-space
+    telemetry data links. \r\nFurther provisions and guidance on the application of
+    this standard can be found, respectively, in the following publications: \r\n-\tThe
+    higher level standard ECSS-E-ST-50, Communications, which defines the principle
+    characteristics of communication protocols and related services for all communication
+    layers relevant for space communication (physical- to application-layer), and
+    their basic relationship to each other. \r\n-\tThe handbook ECSS-E-HB-50, Communications
+    guidelines, which provides information about specific implementation characteristics
+    of these protocols in order to support the choice of a certain communications
+    profile for the specific requirements of a space mission..\r\nUsers of this present
+    standard are invited to consult these documents before taking decisions on the
+    implementation of the present one.\r\nThis standard may be tailored for the specific
+    characteristics and constraints of a space project in conformance with ECSS-S-ST-00.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-50-23:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:73115&cs=1F8AFD175BE6624B827A882B15CC9348E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-50-22:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:73114&cs=182D85DB1960B6B1B0A14D1A63FDF1095
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:40195&cs=1B287212B99A90BC6C6B3C94919D4D28B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16603'
+    partnumber: '50:03'

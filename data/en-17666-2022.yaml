@@ -1,0 +1,118 @@
+---
+id: EN176662022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maintenance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Maintenance engineering
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: Maintenance - Maintenance engineering - Requirements
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:66073,6300&cs=1646522DC444F8C5F4035618C47B6ECCC
+docidentifier:
+- content: EN 17666:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-10-16'
+- type: issued
+  at: '2022-11-23'
+- type: announced
+  at: '2023-02-28'
+- type: published
+  at: '2023-05-31'
+- type: obsoleted
+  at: '2023-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Maintenance
+      identifier:
+      - type: number
+        content: '319'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    This document specifies the maintenance engineering discipline throughout the entire life cycle.
+    This document gives guidance on how maintenance engineering can contribute to the assurance of required dependability to achieve a sustainable balance between performance, risk and costs.
+    This document refers to standards that further describe detailed methods and techniques.
+    This document does not give guidance on how to set up systems and infrastructure for maintenance engineering nor does it include guidance on software maintenance.
+    NOTE 1	For software components of an item, the maintenance activities are covered in ISO/IEC/IEEE 14764 [54].
+    NOTE 2	The overall maintenance process is covered by EN 17007 [10].
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13306
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-13306,66073&cs=1CA32FBF88CA7F704805DCE1B47CECCD8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:66073&cs=1BFC814A96FA57CC4DF3E70B36479F23E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.080.10
+    text: Maintenance services. Facilities management
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17666'

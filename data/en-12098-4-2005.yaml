@@ -1,0 +1,131 @@
+---
+id: EN1209842005
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Controls for heating systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Optimum start-stop control equipment for electrical systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Controls for heating systems - Part 4: Optimum start-stop control equipment
+    for electrical systems'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:11540,6228&cs=1A0CD1D2C91B90CFA346989626AD4E1BA
+docidentifier:
+- content: EN 12098-4:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-08-01'
+- type: issued
+  at: '2005-09-28'
+- type: announced
+  at: '2005-12-31'
+- type: published
+  at: '2006-03-31'
+- type: obsoleted
+  at: '2006-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard applies to electronic equipment which controls
+    electrical heating. In this European Standard, equipments are tested to verify
+    conformity with technical characteristics of the materials given by the manufacturer.\r\nNOTE
+    1\tIt describes optimal start-stop heating functions. It does not include controls
+    for storage functions and controls for lowest energy cost by controlling the charging
+    of the heating system.\r\nThe particular equipment to which this European Standard
+    applies covers both:\r\n·\tstand-alone start optimisers or start-stop optimisers,
+    taking priority to the main controller during periods;\r\n·\tcontrollers which
+    contain an integrated optimum start or an optimum start-stop control function;\r\n·\tElectrical
+    equipment which includes this function, may includes other.\r\nNOTE 2\tElectrical
+    heating systems able to be controlled by these devices (e.g.: direct heating,
+    mixed heating systems including base and supplement, type of emitters, type of
+    storage heating systems, floor heating�) are indicated in the technical documents
+    of the manufacturer. Instructions to adapt the parameters of devices to the systems
+    to which they apply are indicated in these documents. The optimum start-stop function
+    can be integrated within a main control device such as an outside temperature
+    compensated (OTC) controller. In this case the controller would be expected to
+    meet both EN 12098-3 and this document.\r\nIt applies both to adaptive and fixed
+    parameters control functions and sets minimum acceptable standards for functions,
+    performance and documentation."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12098-3:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:34315&cs=19C596AE046D605895854FA437218D10E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:11540&cs=16B665FBFF3C26632D482D25BD7F4F181
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 97.100.10
+    text: Electric heaters
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12098'
+    partnumber: '4'

@@ -1,0 +1,118 @@
+---
+id: EN6271412014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Engineering data exchange format for use in industrial automation systems
+    engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automation markup language
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Architecture and general requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Engineering data exchange format for use in industrial automation systems
+    engineering - Automation markup language - Part 1: Architecture and general requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:50834,1257871&cs=10200E2B12D97C16DC5ABEFFC993E7CEB
+docidentifier:
+- content: EN 62714-1:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-07-31'
+- type: issued
+  at: '2014-10-17'
+- type: announced
+  at: '2014-10-31'
+- type: published
+  at: '2015-05-01'
+- type: obsoleted
+  at: '2017-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62714-1:2014 is a solution for data exchange focusing on the domain
+    of automation engineering. The data exchange format defined in the IEC 62714 series
+    (Automation Markup Language, AML) is an XML schema based data format and has been
+    developed in order to support the data exchange in a heterogeneous engineering
+    tools landscape. The goal of AML is to interconnect engineering tools in their
+    different disciplines, e.g. mechanical plant engineering, electrical design, process
+    engineering, process control engineering, HMI development, PLC programming, robot
+    programming, etc.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62714-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:63595&cs=1356279C5D2DAFEF2176DD81A102FE0A4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.060'
+    text: Languages used in information technology
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62714'
+    partnumber: '1'

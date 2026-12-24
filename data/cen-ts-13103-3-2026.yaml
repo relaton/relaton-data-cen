@@ -1,0 +1,130 @@
+---
+id: CENTS1310332026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wheelsets and bogies
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Design method for axles with external journals for urban rail'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Wheelsets and bogies - Part 3: Design method for
+    axles with external journals for urban rail'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:79204,6237&cs=1FBDFAB226DDF0BC62DCB54068946AEBB
+docidentifier:
+- content: CEN/TS 13103-3:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-09-28'
+- type: issued
+  at: '2026-11-04'
+- type: announced
+  at: '2027-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Railway applications
+      identifier:
+      - type: number
+        content: '256'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document describes the state of knowledge resulting from Urban Rail experiences regarding the design of the axle, and further steps to be investigated.
+    CEN-CENELEC Guide 26 from 1st of June 2013 or EN 17343:2023 defines Urban Rail Systems.
+    This document:
+    —	is applicable for the assessment of new axle designs for urban rail vehicles;
+    —	defines EN 13103-1 as basic calculation method2;
+    —	defines the calculation procedure of an operational index depending on track layout, payload, mileage, position of the wheelset axle in vehicle. This procedure is based on the examination of Europe-wide service experiences and calculations made on urban rail wheelset axles running in Germany3;
+    —	defines the conditions, reflected in this operational index, under which additional assessment steps may be needed;
+    —	defines these additional assessment steps, including measurements of bending and torsion moments to derive load collectives representative of normal in-service operating conditions and the determination of equivalent stresses.
+    The design methodologies described in this document have been determined for axles of urban rail rolling stocks running under normal European conditions.  If there is any doubt as to whether the railway operating conditions are normal, these methodologies should be adapted.
+    This document applies to:
+    —	axles defined in EN 13261:2024;
+    —	axles with outboard bearings ;
+    —	powered and non-powered axles;
+    —	solid and hollow axles;
+    —	all track gauges4.
+    This document does not apply to tilting vehicles.
+    The calculation of wheelset axles for special applications (e.g. tamping/lining/levelling machines) may be made according to this document only for the load cases of free-running and running in train formation. This document does not apply to workload cases. They are calculated separately.
+    2 When no sufficient technical or operational data is available, EN 13103-1 can be used.
+    3 This Technical Specification reflects the state of knowledge resulting from Urban Rail experiences regarding the design of the axle, built-on by subcommittee DIN specially based for this Technical Specification
+    4 If the gauge is not standard, certain formulae need to be adapted, e.g. according to EN 13103-1:2017+A1:2022
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13103-1:2017+A1:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:76479&cs=1E1D0E24AB811C94F55F1FCEB7A6BAE79
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:79204&cs=17E6D002536B78530C1E8472C7AFE37EC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '45.040'
+    text: Materials and components for railway engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13103'
+    partnumber: '3'

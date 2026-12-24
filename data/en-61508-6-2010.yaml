@@ -1,0 +1,150 @@
+---
+id: EN6150862010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Functional safety of electrical/electronic/programmable electronic safety-related
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Guidelines on the application of IEC 61508-2 and IEC 61508-3'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Functional safety of electrical/electronic/programmable electronic safety-related
+    systems - Part 6: Guidelines on the application of IEC 61508-2 and IEC 61508-3'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:54485,1257871&cs=11C7137A58DD6DD3F89F02B4DCC553FD0
+docidentifier:
+- content: EN 61508-6:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-05-01'
+- type: issued
+  at: '2010-05-28'
+- type: announced
+  at: '2010-08-01'
+- type: published
+  at: '2011-02-01'
+- type: obsoleted
+  at: '2013-05-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61508-6:2010 contains information and guidelines on IEC 61508-2 and
+    IEC 61508 3. Annex A gives a brief overview of the requirements of IEC 61508-2
+    and IEC 61508-3 and sets out the functional steps in their application. Annex
+    B gives an example technique for calculating the probabilities of hardware failure
+    and should be read in conjunction with 7.4.3 and Annex C of IEC 61508-2 and Annex
+    D. Annex C gives a worked example of calculating diagnostic coverage and should
+    be read in conjunction with Annex C of IEC 61508-2. Annex D gives a methodology
+    for quantifying the effect of hardware-related common cause failures on the probability
+    of failure. Annex E gives worked examples of the application of the software safety
+    integrity tables specified in Annex A of IEC 61508-3 for safety integrity levels
+    2 and 3. This second edition cancels and replaces the first edition published
+    in 1998. This edition constitutes a technical revision. It has been subject to
+    a thorough review and incorporates many comments received at the various revision
+    stages.  NEW! Also available:  IEC Standards+ 61508:2010, containing all parts,
+    together with a commented Redline version. Changes made in this 2nd edition are
+    highlighted and commented by a leading world expert.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-6:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51458&cs=18C45E7BB31EDA9A86D92D31A008BFEA9
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN IEC 61508-6:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:76733&cs=10E6F74D418BF6DE0E997E3932ACEB153
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61508-2,54485&cs=1D2372276825779B8CCF99ECE8288DFD1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61508-3,54485&cs=1E11DFB08E71D728462A78C8436093013
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61508-4,54485&cs=137F1B1DC6CFD92ECB5D537A1546E4716
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61508'
+    partnumber: '6'

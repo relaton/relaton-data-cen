@@ -1,0 +1,387 @@
+---
+id: ENIEC61000632026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6-3: Generic standards'
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard for equipment in residential locations
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 6-3: Generic standards - Emission
+    standard for equipment in residential locations'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74848,1258289&cs=1FC32693657022FC78C87CBB42E621511
+docidentifier:
+- content: EN IEC 61000-6-3:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-05-12'
+- type: issued
+  at: '2026-05-29'
+- type: announced
+  at: '2026-11-30'
+- type: published
+  at: '2027-05-31'
+- type: obsoleted
+  at: '2029-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61000-6-3:2026 is applicable only if no relevant dedicated product
+    or product family EMC emission standard has been published. This part of IEC 61000
+    for emission requirements applies to electrical and electronic equipment intended
+    for use at residential (see 3.1.21) locations. This part of IEC 61000 also applies
+    to electrical and electronic equipment intended for use at other locations that
+    do not fall within the scope of IEC 61000-6-8 or IEC 61000-6-4. The intention
+    is that all equipment used in the residential, commercial and light-industrial
+    locations are covered by IEC 61000-6-3 or IEC 61000-6-8. If there is any doubt
+    the requirements in IEC 61000-6-3 apply. Equipment that has a radio function (3.1.20)
+    are included in the scope of this document. However, the emission requirements
+    in this document are not intended to be applicable to the intentional transmissions
+    from these radio transmitters, their harmonics and their out of band emissions.
+    Not all disturbance phenomena have been included for testing purposes but only
+    those considered relevant for the equipment intended to operate within the locations
+    included within this document.\n\r\nThe objectives of this document are:\n\r\n-
+    to establish requirements that provide an adequate level of protection of radio
+    reception in the frequency range 9 kHz to 400 GHz;\n\r\n- to establish requirements
+    that provide an adequate level of protection against conducted and radiated electromagnetic
+    disturbances emitted by equipment in the scope of this document;\n\r\n- to support
+    the reproducibility of measurement and the repeatability of results.\n\r\nNOTE
+    1 In special cases, situations will arise where the levels specified in this document
+    will not offer adequate protection; for example, where a sensitive receiver is
+    used in close proximity to an equipment. In these instances, special mitigation
+    measures can be employed.\n\r\nNOTE 2 Disturbances generated in fault conditions
+    of equipment are not covered by this document.\n\r\nNOTE 3 The requirements in
+    this document are more stringent or equivalent to the requirements specified in
+    IEC 61000-6-4 and IEC 61000-6-8.\n\r\nThis fourth edition cancels and replaces
+    the third edition published in 2020. This edition constitutes a technical revision.
+    This edition includes the following significant technical changes with respect
+    to the previous edition:\n\r\na) the addition of magnetic field emission requirements,
+    including the measurement of WPT function;\n\r\nb) the extension of low-voltage
+    AC mains power requirements to cover the range 9 kHz to 150 kHz;\n\r\nc) products
+    with a radio function have been added to the scope;\n\r\nd) limits in a FAR for
+    rack mounted equipment have been added."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-6-3:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:63298&cs=177A90F0CEA41A4ADBE9723FB46AE276C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-1-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51052&cs=18F1C838222A0405AEE7AAEB8A3CC14FB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-1-2:2014/A1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62782&cs=13C1EA2023357A51EF01549F53B256B55
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-1-5:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53400&cs=108B8D8D6E2439FFA6ED813EF7E28CDCF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-1-5:2015/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61283&cs=194C86B5B29AAB7CF772010EA2A2F6B91
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-1-6:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42941&cs=1D2CAA95583CC510781B4E9C440BD528B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-1-6:2015/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61284&cs=193030BF811A1D2DC0518CE4049E94B5D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-1-6:2015/A2:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:68260&cs=17D3452864CB24246917BCB1607A19AD1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-2-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44458&cs=1AB4B96E661C4A65735136AEC62F004DB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-2-1:2014/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62781&cs=1BAD35FF96C75BE29CD9A8593690F8CB7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-2-3:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60496&cs=1F82DB1E94D07E8BFEC4FE04DB1ADF229
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-2-3:2017/A1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63074&cs=1C6E8F87A111E817BA8B8D33EE3DD2142
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-2-3:2017/A2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:66860&cs=1AC8A65E982E31DBE13CAD0517B7AAC58
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-4-2:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44821&cs=159D0C6CB2254903DDC82FC8F6E7733E3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-4-2:2011/A1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:49991&cs=1F221B6CD1A39332766B897A9BF135E54
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-4-2:2011/A2:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62780&cs=14713B2AD09B19A12604E43E7C2B16CA3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55032:2015/A1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67276&cs=1836DCB713172F4951B51B5B0A0FFC359
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-12:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43659&cs=1C8CDEADCF6EEFFE58D9D313F13C026E7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-12:2011/A1:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:68476&cs=1411914E7DA28AC3AF3190A5176711FA7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-3:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48438&cs=18877FD239A83962281A1A904023A78F9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-3:2013/A1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62826&cs=154850E9ED38CFB23E7E430CFFB6DA1A8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-3:2013/A2:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:71769&cs=1B3AEFD6A6A53EAF47F772D13D8919DEB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 55014-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:65257&cs=1F0B96B54224AEE58EABF9FF1D2890A3D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 55016-1-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:66994&cs=1A743F3CF43EFABF0B66C684C404724EE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 55016-1-4:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62736&cs=1509BEED15CF535A83A147B8275CBB0DE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 55016-1-4:2019/A1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:66999&cs=17450260FF210C6DB728848AA9558D224
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 55016-1-4:2019/A2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67209&cs=1018CC6ED8C9973A8E8FA571EA33AAB42
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-3-11:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62825&cs=1F13BAA26F5A1AC8B907590C48BA02049
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-3-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63381&cs=1108640B6A771BA6831D905F9871EF9AF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-3-2:2019/A1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67812&cs=15222152C5E5CF7BB3BD9425C777A0561
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-3-2:2019/A2:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:76451&cs=12F55BBCF93D07BB943E861092FBD9C4E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-20:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63707&cs=15BDD58553918AE6E0A75DB09048FEC44
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '6'

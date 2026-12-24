@@ -1,0 +1,113 @@
+---
+id: ENV125381997
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Messages for patient referral and discharge
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical informatics - Messages for patient referral and discharge
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12565,6232&cs=1A4E203122EB5F741E70B36B8DADFD9EF
+docidentifier:
+- content: ENV 12538:1997
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1997-02-09'
+- type: issued
+  at: '1997-03-19'
+- type: announced
+  at: '1997-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Prestandard specifies general messages for electronic information
+    exchange between computer systems used by healthcare parties requesting specia-
+    list services or receiving reports from specialist service departments. Examples
+    of requests for healthcare speciality services include:-referral of a patient
+    from a GP to a hospital clinial specialist;-referral of a patient for direct entry
+    for an open access procedure;-referral of a patient for direct entry onto an operation
+    waiting list;-referral of a p. for emergency hospital admission (acute referral);-r.
+    of a p. for treatment by a paramedical specialist
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14720-1:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12635&cs=130107F4859C7EBF56180322885EF9508
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12565&cs=15DD9F6768DDE1BA0B78957FB1301CBCF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 11.020.10
+    text: Health care services in general
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12538'

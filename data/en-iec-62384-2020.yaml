@@ -1,0 +1,138 @@
+---
+id: ENIEC623842020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: DC or AC supplied electronic controlgear for LED modules
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: DC or AC supplied electronic controlgear for LED modules - Performance
+    requirements
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62833,2317905&cs=1C3E017BB1E0D4D6D21CF25B152479D02
+docidentifier:
+- content: EN IEC 62384:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-06-17'
+- type: issued
+  at: '2020-07-03'
+- type: announced
+  at: '2020-09-17'
+- type: published
+  at: '2021-03-17'
+- type: obsoleted
+  at: '2023-06-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Lighting
+      identifier:
+      - type: number
+        content: '34'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 62384:2020 is available as IEC 62384:2020 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 62384:2020 specifies performance requirements for electronic controlgear for use on DC or AC supplies up to 1 000 V (alternating current at 50 Hz or 60 Hz) and with an output frequency which can deviate from the supply frequency, associated with LED modules according to IEC 62031. Controlgear for LED modules specified in this document are designed to provide constant voltage or current. Deviations from the pure voltage and current types do not exclude the gear from this document. This second edition cancels and replaces the first edition published in 2006 and Amendment 1:2009. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - scope extension (direct current from 250 V to 1 000 V);
+
+    - new specifications for measuring the power factor for controlgear with settable/non-constant output (for instance, to allow for constant light output);
+
+    - deletion of audio frequency requirements;
+
+    - selection of current test circuit by module capacitance (instead of selecting by having or not having logic circuitry) plus test circuit setup changes.
+
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62384:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55684&cs=170DF3844AAE2A18E5CD3679C844836BF
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62384:2006/A1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:49959&cs=153EC6EDE9459E34C1CB4E741B002796E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61347-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61347-1,62833&cs=1778D5B0DE5E73F69271D7CFB42505245
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61347-2-13
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61347-2-13,62833&cs=16C0A406BDCD45AF64EB2A40C813DC47D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.140.99
+    text: Other standards related to lamps
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62384'

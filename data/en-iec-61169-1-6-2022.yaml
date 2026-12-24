@@ -1,0 +1,116 @@
+---
+id: ENIEC61169162022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-6: Electrical test methods'
+  type: title-main
+- language: en
+  script: Latn
+  content: RF power
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 1-6: Electrical test methods - RF power'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72640,1258597&cs=1A3F7EB6C688DA9CEE49D5D4C4A38E86C
+docidentifier:
+- content: EN IEC 61169-1-6:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-03-25'
+- type: issued
+  at: '2022-04-01'
+- type: announced
+  at: '2022-06-25'
+- type: published
+  at: '2022-12-25'
+- type: obsoleted
+  at: '2025-03-25'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: RF and microwave passive components
+      identifier:
+      - type: number
+        content: 46F
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61169-1-6:2022 provides test methods for RF power rating and power handling of RF connectors at specified frequency, temperature and altitude.
+
+    This document is applicable to cabled RF connectors, microstrip RF connectors and RF connector adapters. It is also suitable to test RF channels in multi-channel RF connectors and hybrid connectors.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61169-1,72640&cs=173BA16F4495AD27E68066F970578366B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61169-1-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61169-1-4,72640&cs=108E2F20EC2BB0368B889FF65996C9962
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61169'
+    partnumber: '1'

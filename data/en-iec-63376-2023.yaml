@@ -1,0 +1,109 @@
+---
+id: ENIEC633762023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial facility energy management system (FEMS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Functions and information flows
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial facility energy management system (FEMS) - Functions and information
+    flows
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74884,1257871&cs=176C4ACD31C176C0A73A67A7FD7BFC21F
+docidentifier:
+- content: EN IEC 63376:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-09-20'
+- type: issued
+  at: '2023-09-22'
+- type: announced
+  at: '2023-12-20'
+- type: published
+  at: '2024-06-20'
+- type: obsoleted
+  at: '2026-09-20'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the functions and the information flows of industrial
+    Facility Energy Management System (FEMS). Generic functions are defined for the
+    FEMS, to enable upgrading traditional Energy Management System (EMS) from visualization
+    of the status of energy consumption to automation of energy management defining
+    a closer relation with other management and control systems. A generic method
+    to classify the FEMS functions will be explained. The information exchange between
+    the FEMS and other systems such as Manufacturing Operations Management (MOM),
+    Manufacturing Execution System (MES) and Enterprise Resource Planning (ERP) will
+    be outlined.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62264 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62264-SPACE-series,74884&cs=175AD9363AD449E697F0A8AF162083EAE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63376'

@@ -1,0 +1,126 @@
+---
+id: ENIEC6074972026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Internal moisture content measurement and the analysis of other
+    residual gases'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 7:
+    Internal moisture content measurement and the analysis of other residual gases'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:80401,3289823&cs=1EC147D03104DC4EACF9B4EBA5CA3EEA3
+docidentifier:
+- content: EN IEC 60749-7:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-01'
+- type: issued
+  at: '2026-01-16'
+- type: announced
+  at: '2026-07-31'
+- type: published
+  at: '2027-01-31'
+- type: obsoleted
+  at: '2029-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60749-7:2025 specifies the testing and measurement of water vapour and other gas content of the atmosphere inside a metal or ceramic hermetically sealed device. The test is used as a measure of the quality of the sealing process and to provide information about the long-term chemical stability of the atmosphere inside the package. It is applicable to semiconductor devices sealed in such a manner but generally only used for high reliability applications such as military or aerospace.
+
+    Of particular interest is the measurement of the primary sealing gases (or lack thereof), the moisture content, the presence of bombing gases that are indicative of non-hermeticity (e.g. helium), oxygen to argon ratio indicative of room air ~ 20 to 1 (± 10 %), dissimilar concentration of internally sealed gases (e.g. nitrogen, helium) than originally sealed in the device package, the presence of leak test fluid (i.e. fluorocarbon, helium, air), and all other gases to determine if the device meets the specified moisture, hermeticity and other criteria. Also of interest is the measurement of all the other gases since they reflect upon the quality of the sealing process and provide information about the long-term chemical stability of the atmosphere inside the device. The presence of leak test fluorocarbon vapour in the internal gas analysis (IGA) is an indication of failure to meet leak test requirements of IEC 60749‑8.
+
+    This test is destructive.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) This document has been re-written and rearranged to align with the text of MIL-STD-883, Method 1018.10.
+
+    b) Additional detail has been provided in the calibration requirements.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-7:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45543&cs=18C53B4E010E6AADF490ECADB15C8B583
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60749-8,80401&cs=11D387999CEF9B1807E9704376155153C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60749'
+    partnumber: '7'

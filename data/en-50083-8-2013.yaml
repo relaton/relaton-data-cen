@@ -1,0 +1,158 @@
+---
+id: EN5008382013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Electromagnetic compatibility for networks'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 8: Electromagnetic compatibility for networks'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:52027,1258287&cs=1122B1E3900D1BEDFCAB7DE561A309090
+docidentifier:
+- content: EN 50083-8:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-11-11'
+- type: issued
+  at: '2013-12-20'
+- type: announced
+  at: '2014-05-08'
+- type: published
+  at: '2014-11-08'
+- type: obsoleted
+  at: '2016-11-08'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cable networks for television signals, sound signals and interactive
+          services
+      identifier:
+      - type: number
+        content: '209'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: '1.1	General Standards of the EN 50083 and EN 60728 series deal with cable
+    networks including equipment and associated methods of measurement for headend
+    reception, processing and distribution of television and sound signals and for
+    processing, interfacing and transmitting all kinds of data signals for interactive
+    services using all applicable transmission media. These signals are typically
+    transmitted in networks by frequency-multiplexing techniques. This includes for
+    instance 	regional and local broadband cable networks, 	extended satellite and
+    terrestrial television distribution systems, 	individual satellite and terrestrial
+    television receiving systems, and all kinds of equipment, systems and installations
+    used in such cable networks, distribution and receiving systems. The extent of
+    this standardization work is from the antennas and/or special signal source inputs
+    to the headend or other interface points to the network up to the terminal input
+    of the customer premises equipment. The standardization work will consider coexistence
+    with users of the RF spectrum in wired and wireless transmission systems. The
+    standardization of any user terminals (i.e. tuners, receivers, decoders, multimedia
+    terminals etc.) as well as of any coaxial, balanced and optical cables and accessories
+    thereof is excluded. 1.2	Specific scope of EN 50083 8 This European Standard applies
+    to the radiation characteristics and immunity to electromagnetic disturbance of
+    cable networks for television signals, sound signals and interactive services
+    and covers the frequency range 0,15 MHz to 3,5 GHz. It should be noted that measurements
+    below 30 MHz are not generally considered useful in the context of cable networks
+    and are difficult to perform in practice. Application of the harmonized standard
+    EN 50529-2 provides presumption of conformance to the EMC Directive. Therefore,
+    to fulfil the requirements of EN 50529-2, it is necessary to use cable network
+    equipment that satisfies the requirements of EN 50083-2 regarding limits of radiation
+    and of immunity to external fields. This European Standard specifies methods of
+    measurement and EMC performance requirements under operating conditions (in situ)
+    to ensure the ongoing EMC integrity of cable networks.  Cable networks beyond
+    the system outlets (e.g. the receiver lead, in simplest terms) which begin at
+    the system outlet and end at the input to the subscriber''s terminal equipment
+    are not covered by the standard EN 50083 8. Requirements for the electromagnetic
+    compatibility of receiver leads are laid down in EN 60966 2 4, EN 60966 2 5 and
+    EN 60966 2 6. Cable networks and a wide range of radio services have to coexist.
+    These include for example the emergency services, safety of life, broadcasting,
+    aeronautical, radio navigation services and also land mobile, amateur and cellular
+    radio services. Frequency ranges of typical safety of life services are listed
+    in Annex B. Additional protection for certain services may be required by national
+    regulations.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50083-8:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56754&cs=13611D848282D9183DCC774D579951A10
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50083-8:2002/A11:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43590&cs=16CADCAA4E94F9A14FC2951B8A7708B08
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:52027&cs=15CFEB93585E862D0B26256439059B68D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50083'
+    partnumber: '8'

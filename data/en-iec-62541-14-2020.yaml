@@ -1,0 +1,198 @@
+---
+id: ENIEC62541142020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 14: PubSub'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 14: PubSub'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67698,1257871&cs=160474991679A7675A5AF722FE1A8FBAA
+docidentifier:
+- content: EN IEC 62541-14:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-08-12'
+- type: issued
+  at: '2020-09-04'
+- type: announced
+  at: '2020-11-12'
+- type: published
+  at: '2021-05-12'
+- type: obsoleted
+  at: '2023-08-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62541-14:2020 defines the OPC Unified Architecture (OPC UA) PubSub communication model. It defines an OPC UA publish subscribe pattern which complements the client server pattern defined by the Services in IEC 62541-4. IEC TR 62541-1 gives an overview of the two models and their distinct uses.
+
+    PubSub allows the distribution of data and events from an OPC UA information source to interested observers inside a device network as well as in IT and analytics cloud systems.
+
+    This document consists of
+
+    • a general introduction of the PubSub concepts,
+
+    • a definition of the PubSub configuration parameters,
+
+    • mapping of PubSub concepts and configuration parameters to messages and transport protocols, and
+
+    • a PubSub configuration model.
+
+    Not all OPC UA Applications will need to implement all defined message and transport protocol mappings. IEC 62541-7 defines the Profile that dictates which mappings need to be implemented in order to be compliant with a particular Profile.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-14:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:77440&cs=1B46B81AF8DF14535B285CF3309E7419D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 62541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTR-SPACE-62541-1,67698&cs=162CC74C056DEB2959D69A2C5733045BF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 62541-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTR-SPACE-62541-2,67698&cs=1A056C7F808E43A7AD78ADF8E510DEEDD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-12,67698&cs=104A30657CBC1EF642DDC0FA870B8CBA2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-3,67698&cs=1D7EA112F4C6E5E2E3E9BDA14F97E2F5A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,67698&cs=10264ED503830D7EE33F643EC7BF50824
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-5,67698&cs=1B2966259969B282EF6BA0079EF7EB402
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-6,67698&cs=152E044493F1DAF2BE17F55C398F58DFD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-7,67698&cs=10C0CB3685C5378900192DE705C24884F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-8,67698&cs=13617DDA1E6F8C1B1C94668FAEDDF548E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 7159
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-7159,67698&cs=1A7325AE7DB2CABE3C82187B4641893A3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '14'

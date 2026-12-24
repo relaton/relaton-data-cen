@@ -1,0 +1,157 @@
+---
+id: CLCIECTS6329122025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High voltage direct current (HVDC) grid systems and connected converter
+    stations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guideline and parameter lists for functional specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Parameter lists'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High voltage direct current (HVDC) grid systems and connected converter
+    stations - Guideline and parameter lists for functional specifications - Part
+    2: Parameter lists'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:80871,1258595&cs=1ED05C13B61FB35F700611435491D24DE
+docidentifier:
+- content: CLC IEC/TS 63291-2:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-08-26'
+- type: issued
+  at: '2025-09-12'
+- type: announced
+  at: '2026-03-31'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: System aspects of electrical energy supply
+      identifier:
+      - type: number
+        content: 8X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    From this edition, the CLC TS 50654-2 is the adoption (identical) of the IEC TS 63291-2 (not covered by a parallel procedure).
+
+    This document defines aspects on planning, specification, and execution of multi-vendor HVDC grid systems also referred to as HVDC grids. The terms "HVDC grid systems" or "HVDC grids" are used in this document to describe HVDC systems for power transmission having more than two HVDC stations connected to a common DC circuit. The DC circuit can be of radial or meshed topology or a combination thereof. In this document, the term "HVDC grids" is used.
+    While this document focuses on requirements specific for HVDC grids, some requirements are considered applicable to all HVDC systems in general, i.e., including point-to-point HVDC systems. Existing IEC (e.g., IEC TR 63363-1 [1]), Cigre or other relevant documents have been used for reference as far as possible.
+    Corresponding to electric power transmission applications, this document is applicable to high voltage systems, i.e., those having typically nominal DC voltages higher than 50 kV with respect to earth are considered in this document.
+    NOTE While the physical principles of DC networks are basically voltage independent, the technical options for designing equipment get much wider with lower DC voltage levels, e.g. in the case of converters or switchgear.
+    This document covers technical aspects of:
+    •	coordination of HVDC grid and AC systems,
+    •	HVDC grid characteristics,
+    •	HVDC grid control,
+    •	HVDC grid protection,
+    •	AC/DC converter stations,
+    •	HVDC grid installations, including DC switching stations and HVDC transmission lines,
+    •	studies and associated models,
+    •	testing.
+    Beyond the scope of this document, the following content is proposed for future work:
+    •	DC/DC converter stations.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 50654-2:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69275&cs=12C3F9A1EC4B9914B0044D31C994B63BF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC IEC/TS 63291-1:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:80870&cs=1D96EA95956AA5A60A3DB186E92340BB7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62747:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44461&cs=1FED08788608FE03D3332DB30CAC2776B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62747:2014/A1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:65180&cs=134EF31909D47F18253CF182DF197A036
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:80871&cs=18BC3711E13CFE12D9C9F42CA9816C554
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63291'
+    partnumber: '2'

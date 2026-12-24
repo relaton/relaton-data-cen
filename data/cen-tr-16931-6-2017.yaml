@@ -1,0 +1,148 @@
+---
+id: CENTR1693162017
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic invoicing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Result of the test of EN 16931-1 with respect to its practical
+    application for an end user'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic invoicing - Part 6: Result of the test of EN 16931-1 with respect
+    to its practical application for an end user'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:60607,1883209&cs=1B18EF04C56932083D4C05D88C8A1D304
+docidentifier:
+- content: CEN/TR 16931-6:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-10-15'
+- type: issued
+  at: '2017-10-18'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronic Invoicing
+      identifier:
+      - type: number
+        content: '434'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "0.1\tIntroduction\r\nDirective 2014/55/EU states the following: \"The
+    standard shall be tested as to its practical application for an end user. The
+    Commission shall retain overall responsibility for the testing and shall ensure
+    that, during the performance of the test, special account be taken of the respect
+    for the criteria of practicality, user-friendliness and possible implementation
+    costs in accordance with the second subparagraph of paragraph 1. \r\n0.2\tIn scope\r\nThis
+    CEN Technical Report describes the methodology used for testing at a semantic
+    level and at the syntax level, as well as describing the semantic testing, the
+    syntax testing and testing of the validation artefacts that represent EN 16931-1
+    and the test results. The testing of the validation artefacts will ensure they
+    can be used to automatically check conformance with EN 16931-1.\r\n0.3\tOut of
+    scope\r\nDuring meetings with the European Commission they agreed to supplement
+    the testing activities as the need arises. This included the provision of a hosted
+    GITB (Global eBusiness Interoperability Test Beds) environment for syntax testing
+    and to run separate studies such as assessment of implementation costs. The results
+    of these studies will be published separately by CEF.\r\nIt was agreed at earlier
+    meetings that piloting was out of scope i.e. perform live transactions, because
+    resources were unavailable to undertake this in the time allowed. Instead we could
+    simulate scenarios by leveraging on the experience of our experts.\r\nWorking
+    Group 3 (hereafter WG3) in CEN/TC 434 has produced the syntax bindings and validation
+    artefacts, and the task of quality assurance of these deliverables has been the
+    responsibility of WG3.\r\nVAT issues are complex and require juridical or legal
+    expertise. VAT is also sometimes very sectoral or even country specific. Certain
+    sections, in the VAT Directive, apply to all trades, others deal with special
+    cases. The model should facilitate, but cannot be seen as an enforcement model.
+    Therefore, VAT compliance would have to be checked on a case by case basis, and
+    is deemed out of scope. The Commission had taken this up and given the draft to
+    their VAT experts. The result was that no issues were discovered.\r\nArticle 226(B)
+    of the VAT Directive [2] describes the simplified invoice. There are significantly
+    fewer requirements for this invoice. It can only be used when the value is below
+    a specific total amount. The requirement is to provide a model for low value purchases
+    such as train tickets, receipts etc. The key difference is that it doesn’t require
+    the Buyer to be identified. Due to limited resources the simplified invoice requirements
+    were not checked and so are being considered as an extension to be developed at
+    a future stage.\r\nThe changing between form and format was discussed. It was
+    generally agreed, based on the VAT Directive, that an eInvoice cannot change form
+    i.e. transformed to paper, however it can change format i.e. syntax. This is common
+    in EDI systems and for legal reasons the original needs to be clarified. This
+    means if it is in paper form it shall be archived in paper form and if it is electronic
+    it shall stay in electronic form. An electronic invoice may change format, provided
+    this is documented in an audit trail. However, in Norway and France the legislation
+    states that the format received from the Supplier is the original and no other.
+    Also, general practice in Germany requires that the invoice received from the
+    Supplier be archived and considered as the original. There may be other exceptions
+    in some Member States. This was also considered to be out of scope for this document
+    and would be dealt with by the Member State involved.\r\nIt was agreed at an initial
+    Plenary session that we should test all four syntaxes as the decision to select
+    syntaxes had not yet been made. However ultimately the group concluded, based
+    on our research, that the ISO 20022 Financial Invoice was not in sufficient use
+    to justify being included. "
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:60607&cs=18AF63AEC086DD055791DA961CBE03BAF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16931'
+    partnumber: '6'

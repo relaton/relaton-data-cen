@@ -1,0 +1,121 @@
+---
+id: prEN4000034
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cybersecurity requirements for Field Programmable Gate Arrays and Application
+    Specific Integrated Circuits with security-related functionalities
+  type: title-main
+- language: en
+  script: Latn
+  content: Cybersecurity requirements for Field Programmable Gate Arrays and Application
+    Specific Integrated Circuits with security-related functionalities
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:82281,3289823&cs=19C56257B6C0ACF0ED807B5C8F7742DD6
+docidentifier:
+- content: prEN 40000-3-4
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the technical requirements for general-purpose
+    Application Specific Integrated Circuits (ASICs) and Field Programmable Gate Arrays
+    (FPGAs) with security features, related to cybersecurity. The products with digital
+    elements in scope, thereafter \"platforms\":\r\n—\tare specified within the \"technical
+    description\" of the \"category of product\" number \"NN\" by the Commission Implementing
+    Regulation (EU) 2025/2392 [16] as:\r\n•\t“Application specific integrated circuits
+    (ASIC) with security-related functionalities are products with digital elements
+    that are integrated circuits, fully or partially custom-designed to perform a
+    specific function or implement a specific application, and which additionally
+    provide security-related functionalities that aim to secure other products, networks
+    or services beyond the ASIC itself, such as trusted execution environments or
+    secure communication interfaces.”\r\n\r\n•\t“Field-programmable gate arrays (FPGA)
+    with security-related functionalities are products with digital elements that
+    are integrated circuits characterized by a matrix of configurable logic blocks
+    designed to be reprogrammable after manufacturing to perform a specific function
+    or implement a specific application, and which additionally provide security-related
+    functionalities that aim to secure other products, networks or services beyond
+    the FPGA itself, such as trusted execution environments or secure communication
+    interfaces.”\r\n\r\n—\tare only covered within the product context described in
+    Clause 4.\r\nThe present document covers those products to demonstrate compliance
+    with essential cybersecurity requirements in the Regulation (EU) 2024/2847 [16]
+    Annex I Part I under the conditions identified in Annex ZZ.\r\nASICs and FPGAs
+    additionally provide security-related functionalities, such as encryption, authentication,
+    secure key storage, random number generation, trusted execution environment, or
+    other hardware- based protection mechanisms, that aim to secure other products,
+    networks or services beyond the ASIC or FPGA itself, such as secure boot chain,
+    virtualization or secure communication interfaces\r\nSuch ASICs and FPGAs are
+    intended to be integrated in a larger system, complemented by application software,
+    and optionally by additional hardware components by integrators to build a device
+    corresponding to a given intent of use. The intent of use of the platform integrated
+    into a device is likely be known to the manufacturer of the ASIC with security-related
+    functionalities, while the intent of use of the platform integrated into a device
+    may not be known to the manufacturer of the FPGA with security-related functionalities.\r\nThe
+    ASICs and FPGAs in scope are designed for deployment in environments where the
+    security features of the product integrating the platform are of importance, and
+    where the threat landscape includes attackers with low/medium attack potential.\r\n"
+status:
+  stage:
+    content: Enquiry stage
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '40000'
+    partnumber: '3:4'

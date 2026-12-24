@@ -1,0 +1,248 @@
+---
+id: ENIEC631122021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) arrays
+  type: title-intro
+- language: en
+  script: Latn
+  content: Earth fault protection equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety and safety-related functionality
+  type: title-part
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) arrays - Earth fault protection equipment - Safety and
+    safety-related functionality
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:70347,1258463&cs=10CF1F8E19893A9343C2F2364B52D763F
+docidentifier:
+- content: EN IEC 63112:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-07-27'
+- type: issued
+  at: '2021-08-13'
+- type: announced
+  at: '2021-10-27'
+- type: published
+  at: '2022-04-27'
+- type: obsoleted
+  at: '2024-07-27'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Solar photovoltaic energy systems
+      identifier:
+      - type: number
+        content: '82'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document is applicable to low voltage Photovoltaic Earth-Fault Protection
+    Equipment (PVEFPE) whose function is to detect, interrupt, and warn system operators
+    of earth faults in solar photovoltaic arrays.\r\nNOTE 1 In the context of this
+    document, the PV array may include connected wiring and equipment. The required
+    coverage of the monitoring and protection is defined in PV installation codes
+    and standards, including aspects such as whether or not the coverage is required
+    to include battery circuits, the DC outputs of DC-DC converters, etc.\r\nNOTE
+    2 The IEC definition of low voltage is 1 000 V or less for AC systems and 1 500
+    V or less for DC systems. PV-EFPE may be stand-alone or integrated into other
+    equipment such as PV power conversion equipment, a PV combiner, etc.\r\nThis document
+    specifies:\r\n- the types and levels of the monitoring and protection functions
+    that may be provided;\r\n- the nature and timing of responses to earth faults;\r\n-
+    test methods for validating the monitoring and protection functions provided;\r\n-
+    requirements for functional safety and fault tolerance;\r\n- requirements for
+    product safety including construction, environmental suitability, markings, documentation,
+    and testing."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 63112
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:80497&cs=1A46EDF40E6EA03EF4D74BB1D1EF4DA4B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60269-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60269-6,70347&cs=191C344BC1DB8ABC4D2A8995C3C6F6DDD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60730-1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47124&cs=14E37E1E9E461DD799DF0FC39010BD5CC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60730-1:2016/A1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59847&cs=1D921000F5506D56BE02B771A434EC8E0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60730-1:2016/A2:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67139&cs=16DCC136F2908E670CBB87C05F3CD3447
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55233&cs=18E6B0D132F2B3549CCEE9D6C00A43F16
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-2:2017/A1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64204&cs=1200260C546A47B47D2405296A4BD19C6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61008-1:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51330&cs=195013F02A50F07380A1DA053B87C7B91
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61008-1:2012/A1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44669&cs=15F96FBE6C0925D6F486C9381F5E78CD3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61008-1:2012/A2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48961&cs=134E21CC09429541A10EECF3A37856B1C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61557-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61557-8,70347&cs=1C7E260A50A6B230EDD8C045A31F4143A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62109-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57819&cs=1AF81CAFBD438A1C8F9CC6C32F11BC92B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60664-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60664-1,70347&cs=1CC88707BE1CFC344C14E8691AF537637
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61439-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61439-1,70347&cs=1531770B02A4CC11EE9BD721FB8A61B4E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 243 S12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:HD-SPACE-243-SPACE-S12,70347&cs=1B5AB4C222DEE551A3C82ADA85497925C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61836
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61836,70347&cs=123D3054ECEB9485FD1624FC1E0FB7141
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3864 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3864-SPACE-series,70347&cs=1436C451BA286BA4E803C8976AC0F5EB1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63112'

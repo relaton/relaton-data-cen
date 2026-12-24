@@ -1,0 +1,113 @@
+---
+id: ENIEC629802022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Parasitic communication protocol for radio-frequency wireless power transmission
+  type: title-main
+- language: en
+  script: Latn
+  content: Parasitic communication protocol for radio-frequency wireless power transmission
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69552,1258737&cs=14E70E2F28C83204A18033BFF9B07E79A
+docidentifier:
+- content: EN IEC 62980:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-11-02'
+- type: issued
+  at: '2022-11-04'
+- type: announced
+  at: '2023-02-02'
+- type: published
+  at: '2023-08-02'
+- type: obsoleted
+  at: '2025-11-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard defines procedures for transferring power to non-powered
+    IoT devices using the existing ISM band communication infrastructure and RF WPT
+    and a protocol for a two-way, long-distance wireless network in which IoT devices
+    and APs communicate using backscatter modulation of ISM-band signals. Three components
+    are required for two-way, long-distance wireless communication using backscatter
+    modulation of ISM-band signals: an STA that transmits wireless power and data
+    packets to SSNs by forming ISM-band signal channels between HIE-APs, a batteryless
+    SSN that changes the sensitivity of the channel signals received from the STA
+    using backscatter modulation, and an HIE-AP that practically decodes the channel
+    signals whose sensitivity was changed by the SSN. In this standard, the procedures
+    for CW-type RF WPT using communication among these three components are specified
+    based on application of the CSI or RSSI detection method of ISM-band communication.\r\nThis
+    standard proposes a convergence communication protocol than can deploy sensors,
+    which can operate at low power (dozens of microwatts or less) without batteries,
+    collect energy, and perform communication, to transmit power to SSNs using RF
+    WPT based on parasitic communication. This method can be applied to application
+    service areas such as domestic IoT, the micro-sensor industry, and industries
+    related to environmental monitoring in the future"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63006:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:66268&cs=174CC042A93CC3888464AB001D7BBA771
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62980'

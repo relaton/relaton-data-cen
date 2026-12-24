@@ -1,0 +1,321 @@
+---
+id: ENISO128552025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information exchange between service provision and toll charging (ISO 12855:2025)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Information exchange between service provision
+    and toll charging (ISO 12855:2025)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78998,6259&cs=1D602D18C0121F653C984C71EB656A77A
+docidentifier:
+- content: EN ISO 12855:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-03-22'
+- type: issued
+  at: '2025-04-16'
+- type: announced
+  at: '2025-07-31'
+- type: published
+  at: '2025-10-31'
+- type: obsoleted
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies:
+    —    the interfaces between electronic fee collection (EFC) back-office systems for vehicle-related transport services, e.g. road user charging, parking and access control;
+    —    an exchange of information between the back-office system of the two roles of service provision and toll charging, e.g.:
+    —   charging-related data (toll declarations, billing details, payment claims, payment announcements),
+    —   administrative data (trust objects, EFC context data, etc.), and
+    —   confirmation data;
+    —    transfer mechanisms and supporting functions;
+    —    information objects, data syntax and semantics.
+    This document is applicable for any vehicle-related toll service and any technology used for charging.
+    The data types and associated coding related to the data elements described in Clause 6 are specified in Annex A, using the abstract syntax notation one (ASN.1) according to ISO/IEC 8824-1.
+    This document specifies basic protocol mechanisms over which implementations can specify and perform complex transfers (transactions).
+    This document does not specify, amongst others:
+    —    any communication between TC or TSP with any other involved party;
+    —    any communication between elements of the TC and the TSP that is not part of the back-office communication;
+    —    interfaces for EFC systems for public transport;
+    —    any complex transfers (transactions), i.e. sequences of inter-related ADUs that can possibly involve several APDU exchanges;
+    —    processes regarding payments and exchanges of fiscal, commercial or legal accounting documents;
+    —    definitions of service communication channels, protocols and service primitives to transfer the APDU.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12855:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:69165&cs=16EA9A821DC78A53DCB7516A74D0B566E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4347
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4347,78998&cs=12C5E080AF722486DA07BA98FAD088829
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5246
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5246,78998&cs=11918FABEE440BA6406F6053543C84467
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5746
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5746,78998&cs=165CD18846D228C6344E01E37222C0658
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6040
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6040,78998&cs=18D62ABA00F7498676A1812C4CAC28854
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11568
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11568,78998&cs=1EB9565A96F44DBE52B8EECFC21BD73FD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 12813
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-12813,78998&cs=16BE6603E772497C20BC8170EA26CF6DD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13141
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-13141,78998&cs=1CDA572E18DA5C5B81F28DF467CF4BD83
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14906
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14906,78998&cs=1AFC822256D52FCF07E9DA774173CB099
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17573-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17573-3,78998&cs=152DCAA1B488EAD7DA3E1ACBB7D2C7302
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19299
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19299,78998&cs=14447FC37661B69459A576720E88234AE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3166-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3166-1,78998&cs=1D3DB779A1FDAB9B3FCA74E517DC66833
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-4217,78998&cs=1747EB784A44033D0AF8FB6B0B062B06D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639,78998&cs=12CB62E6C5F41BEF1615BF9B44911506B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10118-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10118-3,78998&cs=1A9F9545B768D9524730BCB92EB158C47
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 11770-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-11770-3,78998&cs=1BA6B8C506C727D19D60CF1CFE00FDCBD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 18033-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-18033-2,78998&cs=1B819AC12E457CBFA9A0BF74CB61B50EB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7812-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7812-1,78998&cs=1FC575C513BFFA3CD02C63ACBB2C56D0A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7812-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7812-2,78998&cs=19F5F5D1A8FA24F86795001B3E03D33D4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-1,78998&cs=1108EEC7537AE38F6A53CF3FDE88934FB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-4,78998&cs=16865B16451C1F5D27BD6A5B19F57FEC1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-8,78998&cs=1CCD64EDBD736A2A861991C39AB42842B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9594-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9594-8,78998&cs=1429C518477B1F3DE4BCCCF2218D4D2C9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 17573-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-17573-2,78998&cs=1695992929EE2553B2F412509D71B1838
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 37444
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-37444,78998&cs=1152D3505F51917B631245AB349F5E9C1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C XML Signature Syntax 1.1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-XML-SPACE-Signature-SPACE-Syntax-SPACE-1.1,78998&cs=13695BB02F28FA2632572E4829C54B1CD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12855'

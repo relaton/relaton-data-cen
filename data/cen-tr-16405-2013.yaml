@@ -1,0 +1,118 @@
+---
+id: CENTR164052013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: ESafety
+  type: title-main
+- language: en
+  script: Latn
+  content: ECall additional optional data set for heavy goods vehicles eCall
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - ESafety - ECall additional optional data
+    set for heavy goods vehicles eCall
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:35911,6259&cs=1ED9B89FBEBC94AACDAF157F3E1752FC1
+docidentifier:
+- content: CEN/TR 16405:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-07-30'
+- type: issued
+  at: '2013-01-09'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Report defines an additional data concept that may be transferred
+    as an ‘optional additional data concept’ as defined in ‘Block 12’ of CEN 15722
+    eCall MSD, that may be transferred from a goods vehicle to a PSAP in the event
+    of a crash or emergency via an eCall communication session. Two variants are provided,
+    one (schema A) for use where dangerous goods (ADR classified); the second variant
+    (schema B) is for use where no ADR classified load is known.\r\nNOTE\tThe communications
+    media protocols and methods for the transmission of the eCall message are not
+    specified in this Technical Report. \r\nAdditional data concepts may also be transferred,
+    and any such data concepts should be registered using a data registry as defined
+    in EN ISO 24978."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16405:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:39944&cs=1B48909C6B18BC11690E7F625FB27108C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:35911&cs=1DF2287E66972904CE1536C122C5027AD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16405'

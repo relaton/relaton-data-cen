@@ -1,0 +1,166 @@
+---
+id: ENIEC6143922021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear assemblies
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Power switchgear and controlgear assemblies'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear assemblies - Part 2: Power switchgear
+    and controlgear assemblies'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61955,1929960&cs=190F1873FFB6AE937C488906A622031B6
+docidentifier:
+- content: EN IEC 61439-2:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-08-26'
+- type: issued
+  at: '2021-05-21'
+- type: announced
+  at: '2021-08-21'
+- type: published
+  at: '2021-11-21'
+- type: obsoleted
+  at: '2024-05-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Low-voltage switchgear and controlgear assemblies
+      identifier:
+      - type: number
+        content: 121B
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 61439-2:2020(E) defines the specific requirements for the power switchgear and controlgear assembly (abbreviated ‘PSC-assembly’ throughout this document see 3.1.101) as follows:
+
+    	assemblies for which the rated voltage does not exceed 1  000 V AC or 1  500 V DC;
+    	assemblies designed for a nominal frequency of the incoming supply or supplies not exceeding 1  000 Hz;
+
+    NOTE 1 Frequencies above 1 kHz are considered as high frequencies, see also IEC 60664-1:2007, 5.3.3.2.5 to take into account additional constraints to insulation coordination.
+
+
+    	assemblies intended for indoor and outdoor applications;
+    	stationary or movable assemblies with or without enclosures;
+    	assemblies intended for use in connection with the generation, transmission, distribution and conversion of electrical energy, and for the control of equipment consuming electrical energy and for associated data processing;
+    	assemblies designed for use under special service conditions, for example in ships and in rail vehicles, provided that the other relevant specific requirements are complied with;
+
+    NOTE 2 Supplementary requirements for assemblies in ships are covered by IEC 60092-302-2.
+
+    This third edition cancels and replaces the second edition published in 2011. It constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    	addition of Annexes DD, EE and FF for assemblies for use in photovoltaic installation;
+    	clarification of the requirements for forms of internal separation and the addition of the requirement, when the form of separation is higher than 1, all parts within the functional unit compartment that remain live when the functional unit is switched off shall be protected to at least IPXXB;
+    	alignment with the structure of IEC 61439-1:2020;
+    	addition of temperature-rise verification for; (i) temperature-rise verification of assemblies with natural cooling and circuits rated above 1 600 A by a combination of comparison with a reference design and calculation, and; (ii) temperature-rise verification of assemblies with active cooling and rated currents up to 1 600 A.
+    	consideration of IP with active cooling.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61439-2:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47992&cs=15FAB084E64494009D8ED65A49947B0A1
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61439-8:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:77696&cs=1B4BF6B1C8C0C0A607D40D40DAFF411B0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60204-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:58483&cs=1A01D70B99D4C94081F2D7DB15F6AA1CA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61140:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43881&cs=12550317C8FD3709609A0FFD3B6C21FF6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62262:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55464&cs=1D0F5322B0EDBDEBF5CE90FB57B8FCE2B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61439-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61954&cs=1418F60B2E1B2EB5A25C7D272EF764FEB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61439'
+    partnumber: '2'

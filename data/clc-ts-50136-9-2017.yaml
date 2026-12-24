@@ -1,0 +1,133 @@
+---
+id: CLCTS5013692017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Alarm transmission systems and equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Requirements for common protocol for alarm transmission using
+    the Internet Protocol (IP)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - Alarm transmission systems and equipment - Part 9: Requirements
+    for common protocol for alarm transmission using the Internet Protocol (IP)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:60944,1257171&cs=198BE1C4E2CF44BBF5A214C7B053DC13A
+docidentifier:
+- content: CLC/TS 50136-9:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-05-29'
+- type: issued
+  at: '2017-08-04'
+- type: announced
+  at: '2017-08-29'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Alarm systems
+      identifier:
+      - type: number
+        content: '79'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification specifies a protocol for point-to-point transmission
+    of alarms and faults, as well as communications monitoring, between a Supervised
+    Premises Transceiver and a Receiving Centre Transceiver using the Internet protocol
+    (IP).\r\nThe protocol is intended for use over any network that supports the transmission
+    of IP data. These include Ethernet, xDSL, GPRS, WiFi, UMTS and WIMAX.\r\nThe system
+    performance characteristics for alarm transmission are specified in EN 50136-1
+    and EN 50136-1-5.\r\nThe performance characteristics of the supervised premises
+    equipment should comply with the requirements of its associated alarm system standard
+    and shall apply for transmission of all types of alarms including, but not limited
+    to, fire, intrusion, access control and social alarms.\r\nCompliance with this
+    Technical Specification is voluntary."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 50136-9:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42757&cs=1F12A13829CAA09C45521B931776425D2
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 50136-9:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:68893&cs=121BA003B449F6F7712167E7FF36118B7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:60944&cs=14B8F2EDA0759ECCB6E85B3FEF1899E0F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50136'
+    partnumber: '9'

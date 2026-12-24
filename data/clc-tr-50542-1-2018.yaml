@@ -1,0 +1,130 @@
+---
+id: CLCTR5054212018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Driver's cab train display controller (TDC)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General architecture'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Driver''s cab train display controller (TDC) -
+    Part 1: General architecture'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:64911,1257173&cs=1F4B0E965FCA59F7D29C141DE11489590
+docidentifier:
+- content: CLC/TR 50542-1:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-02-26'
+- type: issued
+  at: '2018-05-11'
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "In accordance with the ERTMS/ETCS specifications, Subset 121, UIC 612
+    leaflet, ERA_ERTMS_015560 document, EN 50126 and EN 61375 series requirements,
+    this Technical Report describes the Train Display System (TDS) in the driver’s
+    cab, and the link between the TDS/TDC and some of its interfaces (Blue box and
+    blue links only):\r\n\r\n[figure]\r\n\r\nFigure 1 - Functional architecture\r\n\r\nThe
+    scope of this document is to define the functional architecture around the TDC.\r\nThis
+    Technical Report excludes the following items:\r\n-\tCommunication protocols (e.g.
+    EN 61375 series);\r\n-\tErgonomic aspects;\r\n-\tInterface with ETCS (Subset 121);\r\n-\tTrain
+    functions;\r\n-\tGSM-R EIRENE functions;\r\n-\tUse of the displays as terminals
+    for maintenance purpose.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 50542-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42098&cs=198AEBB4F7FB87F7BF03EB48C75017F5A
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 50542-1:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:78557&cs=17A40D5FADBC51DB15B445F1DF14E2F98
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:64911&cs=1B9E4E0F10C2B23E8F7D641D7E7597235
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50542'
+    partnumber: '1'

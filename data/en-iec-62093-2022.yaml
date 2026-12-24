@@ -1,0 +1,369 @@
+---
+id: ENIEC620932022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic system power conversion equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design qualification and type approval
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic system power conversion equipment - Design qualification and
+    type approval
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65868,1258463&cs=16C954A64AE9AF6C5F970D765ADB9EC45
+docidentifier:
+- content: EN IEC 62093:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-02-14'
+- type: issued
+  at: '2022-02-18'
+- type: announced
+  at: '2022-05-14'
+- type: published
+  at: '2022-11-14'
+- type: obsoleted
+  at: '2025-02-14'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Solar photovoltaic energy systems
+      identifier:
+      - type: number
+        content: '82'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This International Standard lays down IEC requirements for the design
+    qualification of power conversion equipment (PCE) suitable for long-term operation
+    in terrestrial photovoltaic (PV) systems.\r\n1.1 Equipment included in this scope\r\nThis
+    document covers the following items in its scope: electronic power conversion
+    equipment intended for use in terrestrial PV applications. The term PCE refers
+    to equipment and components for electronic power conversion of electric power
+    into another kind of electric power with respect to voltage, current, and frequency.
+    This standard is suitable for PCE for use in both indoor and outdoor climates
+    as defined in IEC 60721-3-3 and IEC 60721-3-4. Such equipment may include, but
+    is not limited to, grid-tied and off-grid DC-to-AC PCEs, DC-to-DC converters,
+    battery charger converters, and battery charge controllers.\r\nThis standard covers
+    PCE that is connected to PV arrays that do not nominally exceed a maximum circuit
+    voltage of 1500 V DC. The equipment may also be connected to systems not exceeding
+    1000 V AC at the AC mains circuits, non-main AC load circuits, and to other DC
+    source or load circuits such as batteries. If particular ancillary parts whereby
+    manufacturers and models are specified in the manual for use with the PCE, then
+    those parts shall be tested with the PCE.\r\n1.2 Equipment for which other requirements
+    may apply This standard has not been written to address characteristics of power
+    sources other than PV systems, such as wind turbines, fuel cells, rotating machine
+    sources, etc.\r\nThis standard has not been written with the intent of addressing
+    the characteristics of power electronic conversion equipment fully integrated
+    into photovoltaic modules. Separate standards exist or are in development for
+    those types of devices. It is, however, applicable to devices where the manufacturer
+    explicitly specifies the capability of full detachment from and subsequent reattachment
+    to the PV module or if the input and output terminals can be accessed and a specification
+    sheet for the PCE is available. Devices meeting these requirements may be tested
+    as individual samples independent from the PV module. \r\nThis standard does not
+    apply to power conversion equipment with integrated (built-in) electrochemical
+    energy storage (e.g. lead acid or lithium-ion). It is, however, applicable to
+    equipment where the manufacturer specifies and permits complete removal of the
+    electrochemical energy storage from the PCE so that stand-alone assessment of
+    the PCE with the storage removed becomes possible.\r\n1.3 Object\r\nThe object
+    of the test sequences contained herein is to establish a basic level of durability
+    and to show, as far as it is possible within reasonable constraints of cost and
+    time, that the PCE is capable of maintaining this performance after prolonged
+    exposure to the simulated environmental stresses described herein that are based
+    on the intended use conditions specified by the manufacturer. Optional tests contained
+    herein may be selected depending on the intended installation, market, or special
+    environmental conditions that the PCE is anticipated to experience. The categorization
+    imposes differentiated test sequences and test severity levels\r\nreflecting the
+    different requirements of mechanical and electrical 56 components in different
+    environments.\r\nPCE are grouped into categories based on size and installation
+    environment.\r\nThe actual life expectancy of components so qualified will depend
+    on their design, their environment, and the conditions under which they are operated.
+    Estimation of a lifetime and wear out is not generally covered by this standard."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62093:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50605&cs=1E7562758A3F87A1DDBF2B6796EEB5F6B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-2-14,65868&cs=1A93F141E766447A585F46461571A2E36
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-27
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-2-27,65868&cs=1ADEA00BF3DD8DD5C869789A3185116BE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-2:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42921&cs=11931A49D4B156FA02C4E49C451DF9B33
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-2-6,65868&cs=150D59EAC1FDC2D180A59545344724E36
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-60:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46942&cs=1D2C96B8886D00DDFFE305831C04A9E83
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-68
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-2-68,65868&cs=18BD4C50D0A739A10F3546C7011DB75A9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-78
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-2-78,65868&cs=18F37047BACCD1F01D0288950B1C27973
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46983&cs=1F6A89AE9BE57E1C7CE4875E391556EEC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991/A1:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44848&cs=1379236D4E11FEE16179BE627971546F7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991/A2:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43747&cs=11FE9EE88319BBD80603154B8174C2F01
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-3-12,65868&cs=15538B74AD8ED952174C002F22F2F4865
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61180
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61180,65868&cs=1EE3A137C587463ED4A9DE03072D2EF49
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62109-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57819&cs=1AF81CAFBD438A1C8F9CC6C32F11BC92B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62116:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54598&cs=185E3FCFA20FF78C91FEC9689748F2B05
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62716:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48319&cs=1641765F90F0E26A82B6EE423418A2D46
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62852
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62852,65868&cs=11826CDC0D5BA4F172B468AA4333B52CD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60068-2-52
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60068-2-52,65868&cs=1B2908590863BB3CB97396B46689D7B0A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60068-3-5:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63420&cs=1FAFF81F6702F404CCF95987D4D131729
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60068-3-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60068-3-6,65868&cs=177B6B0934B27DA35D682F9ECD902490D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60721-3-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60721-3-3,65868&cs=1300B359173D970EA740FE9EADB51BEBD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60721-3-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60721-3-4,65868&cs=1B416AE92E05568C2B561A6FB022F820B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-3-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61000-3-2,65868&cs=1123932B62CE63C102AF94350041C9412
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61557-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61557-1,65868&cs=189272AC83496F066339A1006F096BC84
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22479:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74045&cs=104FA05D6CFD9343E7069DB52273463EB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 4892-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-4892-2,65868&cs=13B5DD804E7334485B1D3DD2CCCF7C4EE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TR 61000-3-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTR-SPACE-61000-3-14,65868&cs=100CE72E0C09FE6E9482516747F96DE2D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61836
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61836,65868&cs=18E6332923AEFA900D8BBE62E044A9EF8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 63181-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-63181-1,65868&cs=1A1A2AFCEBE8E66E9D476D359DE8DE775
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62093'

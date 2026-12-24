@@ -1,0 +1,115 @@
+---
+id: ENISOCIE1166422022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Colorimetry
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: CIE standard illuminants (ISO/CIE 11664-2:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Colorimetry - Part 2: CIE standard illuminants (ISO/CIE 11664-2:2022)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68544,6121&cs=1D8E58805CC5356D484A63B95701E2209
+docidentifier:
+- content: EN ISO/CIE 11664-2:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-08-02'
+- type: issued
+  at: '2022-09-28'
+- type: announced
+  at: '2022-12-31'
+- type: published
+  at: '2023-03-31'
+- type: obsoleted
+  at: '2023-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Paints and varnishes
+      identifier:
+      - type: number
+        content: '139'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document defines three CIE standard illuminants for use in colorimetry:
+    CIE standard illuminant A for the representation of typical tungsten-filament
+    lighting, CIE standard illuminant D65 for the representation of average daylight
+    having a correlated colour temperature of approximately 6 500 K and CIE standard
+    illuminant D50 for the representation of daylight with a correlated colour temperature
+    of approximately 5 000 K. Values of the relative spectral power distribution of
+    the three illuminants are included in this document.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11664-2:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:34174&cs=1DF3062D96BB72194A7E852E662228484
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CIE S 017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CIE-SPACE-S-SPACE-017,68544&cs=1D68A9D2200374D49DDD2D7D08F4721FA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11664'
+    partnumber: '2'

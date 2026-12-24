@@ -1,0 +1,134 @@
+---
+id: ENIEC62590212026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic power converters for fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-1: DC traction applications -- Uncontrolled rectifiers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Electronic power converters for fixed installations
+    - Part 2-1: DC traction applications -- Uncontrolled rectifiers'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76373,1257173&cs=11CDA382841A47064DC0E49B5A7AE07DF
+docidentifier:
+- content: EN IEC 62590-2-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-23'
+- type: issued
+  at: '2026-02-13'
+- type: announced
+  at: '2026-08-31'
+- type: published
+  at: '2027-02-28'
+- type: obsoleted
+  at: '2029-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-2
+    
+    IEC 62590-2-1:2025 This document includes the following significant technical changes with respect to IEC 62589 and the former IEC 62590:
+
+    a) Reduction of the requirements for uncontrolled rectifiers only;
+
+    b) Interface model for the different systems connected;
+
+    c) Energy efficiency addressed.
+
+    This part of IEC 62590 describes functions and working principles, specifies requirements, interfaces and test methods of uncontrolled rectifiers for DC electric traction power supply systems. Uncontrolled rectifiers connect a 3AC power network with a DC electric traction system with a unidirectional power flow using diode assemblies.
+
+    The coordination between the transformer and the rectifier diode assembly is included.
+
+    This document applies to fixed installations of following electric traction power supply systems:
+
+    • railway networks;
+
+    • metropolitan transport networks including metros, tramways, trolleybuses and fully automated transport systems, magnetic levitated transport systems, electric road systems.
+
+    This first edition of IEC 62590-2-1, in conjunction with the other parts of the IEC 62590 series, cancels and replaces the first edition of IEC 62589 published in 2010 and the second edition of IEC 62590 published in 2019.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62590-1:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:76496&cs=14F19213A2B76DEF8FC1D4FC5B9335CEA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62695
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-62695,76373&cs=131494600D812023CC57EC376A4833E4C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62590'
+    partnumber: '2'

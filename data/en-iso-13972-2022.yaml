@@ -1,0 +1,116 @@
+---
+id: ENISO139722022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Clinical information models
+  type: title-main
+- language: en
+  script: Latn
+  content: Characteristics, structures and requirements (ISO 13972:2022)
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Clinical information models - Characteristics, structures
+    and requirements (ISO 13972:2022)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:70524,6232&cs=1C09F8A39BC908E63CD64613C9216BD97
+docidentifier:
+- content: EN ISO 13972:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-10-20'
+- type: issued
+  at: '2022-03-09'
+- type: announced
+  at: '2022-06-30'
+- type: published
+  at: '2022-09-30'
+- type: obsoleted
+  at: '2022-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document:
+    —    Specifies clinical information models (CIMs) as health and care concepts that can be used to define and to structure information for various purposes in health care, also enabling information reuse;
+    —    Describes requirements for CIMs content, structure and context and specification of their data elements, data element relationships, meta-data and versioning, and provides guidance and examples;
+    —    Specifies key characteristics of CIMs used in conceptual and logical analysis for use cases such as (reference) architectures, information layers, EHR and PHR systems, interoperability, systems integration in the health domain, and secondary use of data including for public health reporting;
+    —    Defines a Quality Management System (QMS) for a systematic and effective governance, quality management, and measurement of CIMs through their lifecycle of development, testing, distribution, application and maintenance;
+    —    Provides principles for the transformation and application of clinical information models through the wide variation of health information technology.
+    This document excludes:
+    —    Requirements on the content or application of any particular clinical information model or clinical information modelling methodology;
+    —    Specific applications of clinical information models such as for dynamic modelling of workflow;
+    —    Specifications for modelling entire domains or aggregates of many CIMs such as complete assessment documents or discharge summaries. It does not specify CIMs compositions;
+    —    Specification of how to involve specific clinicians, how to carry out governance including information governance, or how to ensure patient safety.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 13972:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:39322&cs=13E7C59FD6582BBA8778045F791241450
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13972'

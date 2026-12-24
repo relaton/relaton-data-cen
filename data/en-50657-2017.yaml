@@ -1,0 +1,150 @@
+---
+id: EN506572017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railways Applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling stock applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Software on Board Rolling Stock
+  type: title-part
+- language: en
+  script: Latn
+  content: Railways Applications - Rolling stock applications - Software on Board
+    Rolling Stock
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61081,1257173&cs=1E2B936C77627D0A410AF18F4757558A6
+docidentifier:
+- content: EN 50657:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-05-08'
+- type: issued
+  at: '2017-08-11'
+- type: announced
+  at: '2017-11-08'
+- type: published
+  at: '2018-05-08'
+- type: obsoleted
+  at: '2020-05-08'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tThis European Standard specifies the process and technical requirements
+    for the development of software for programmable electronic systems for use in
+    rolling stock applications. \r\nOutside the scope of this standard is software
+    that:\r\n-\tis part of signalling equipment (CENELEC sub-committee SC9XA applications)
+    installed on board trains, or\r\n-\tdoes not contribute to, and is segregated
+    from Rolling Stock operational functions.\r\n1.2\tThis European Standard is applicable
+    exclusively to software and the interaction between software and the system of
+    which it is part.\r\n1.3\tEntry intentionally left empty\r\n1.4\tThis European
+    Standard applies to safety-related as well as non-safety-related software, including
+    for example:\r\n-\tapplication programming,\r\n-\toperating systems,\r\n-\tsupport
+    tools,\r\n-\tfirmware.\r\nApplication programming comprises high level programming,
+    low level programming and special purpose programming (for example: programmable
+    logic controller ladder logic).\r\n1.5\tThis European Standard also addresses
+    the use of pre-existing software and tools. Such software may be used, if the
+    specific requirements in 7.3.4.7 and 6.5.4.16 on pre-existing software and for
+    tools in 6.7 are fulfilled.\r\n1.6\tSoftware developed according to a valid version
+    of EN 50128 is considered as compliant to this standard. Software previously developed
+    in accordance with any version of EN 50128 is also considered as compliant and
+    not subject to the requirements on pre-existing software. SIL1-SIL4 software developed
+    under EN 50657 also complies with EN 50128:2011.\r\n1.7\tThis European Standard
+    considers that modern application design often makes use of software that is suitable
+    as a basis for various applications. Such software is then configured by application
+    data for producing the executable software for the application. This European
+    Standard applies to such software. In addition, specific requirements for application
+    data will be given.\r\n1.8\tEntry intentionally left empty\r\n1.9\tThis European
+    Standard is not intended to be retrospective. It therefore applies primarily to
+    new developments and only applies in its entirety to existing systems if these
+    are subjected to major modifications. For minor changes, only 9.2 applies. However,
+    application of this European Standard during upgrades and maintenance of existing
+    software is recommended.\r\n1.10\tThe relevant sections of this software standard
+    are also applicable to programmable components (e.g. FPGA and CPLD), in addition
+    to the applicable hardware standard (e.g. EN 50129, EN 50155, EN 61508 2). However,
+    requirements of this software standard that are already covered by the applicable
+    hardware standard do not need to be re-addressed.\r\nWhen it is possible to exhaustively
+    test the programmable logic for all possible inputs and internal logic states,
+    this European Standard does not apply."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50716:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:72410&cs=11DF9877F65753447446120FE89105B65
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:61081&cs=19B46D77B05D2F0ED93CB0913F3D227F1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.080'
+    text: Software
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50657'

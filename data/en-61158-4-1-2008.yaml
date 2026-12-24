@@ -1,0 +1,124 @@
+---
+id: EN61158412008
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-1: Data-link layer protocol specification -- Type 1 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-1:
+    Data-link layer protocol specification -- Type 1 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:44911,1257871&cs=184CCF3AB39EF267BF3969D556D28CC56
+docidentifier:
+- content: EN 61158-4-1:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-02-01'
+- type: issued
+  at: '2008-02-29'
+- type: announced
+  at: '2008-05-01'
+- type: published
+  at: '2008-11-01'
+- type: obsoleted
+  at: '2011-02-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The data-link layer provides basic time-critical messaging communications
+    between devices in an automation environment. This protocol provides the data-link
+    service by making use of the services available from the physical layer. The relationship
+    between the International Standards for fieldbus data-link service, fieldbus data-link
+    protocol, fieldbus physical service and systems management is described in IEC/TR
+    61158 1. It includes the following significant changes with respect to the previous
+    edition deletion of the former Type 6 fieldbus, and the placeholder for a Type
+    5 fieldbus data-link layer, for lack of market relevance; addition of new types
+    of fieldbuses; division of this part into multiple parts numbered.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43983&cs=144DCCF957725BE681D9A66938627BD0E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42235&cs=1184D489E775EC4DC820EE9E6431BEF90
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '4:1'

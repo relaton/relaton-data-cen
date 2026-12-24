@@ -1,0 +1,135 @@
+---
+id: ENIEC60749372022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 37: Board level drop test method using an accelerometer'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 37:
+    Board level drop test method using an accelerometer'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72603,3289823&cs=1F60A547C74109D372A2240FD3837944E
+docidentifier:
+- content: EN IEC 60749-37:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-11-16'
+- type: issued
+  at: '2022-11-18'
+- type: announced
+  at: '2023-02-16'
+- type: published
+  at: '2023-08-16'
+- type: obsoleted
+  at: '2025-11-16'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60749-37:2022 is available as IEC 60749-37:2022 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 60749-37:2022 provides a test method that is intended to evaluate and compare drop performance of surface mount electronic components for handheld electronic product applications in an accelerated test environment, where excessive flexure of a circuit board causes product failure. The purpose is to standardize the test board and test methodology to provide a reproducible assessment of the drop test performance of surface-mounted components while producing the same failure modes normally observed during product level test. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - correction of a previous technical error concerning test conditions;
+
+    - updates to reflect improvements in technology.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-37:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55774&cs=1043F27B9218C5095AE410139DC8B581D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60749-10:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:73738&cs=128898D0BEBA806FA3C50B9CCF0E677E1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60749-20
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60749-20,72603&cs=16F0C844D7A31C83E0D3B001ED43CEF44
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60749-20-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60749-20-1,72603&cs=1F019AC902FD2288773DCEBD28BDD4AAF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60749'
+    partnumber: '37'

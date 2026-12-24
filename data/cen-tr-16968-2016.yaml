@@ -1,0 +1,111 @@
+---
+id: CENTR169682016
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic Fee Collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Assessment of security measures for applications using Dedicated Short-Range
+    Communication
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic Fee Collection - Assessment of security measures for applications
+    using Dedicated Short-Range Communication
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:58692,6259&cs=196F400AFC6CA1D2EE3559D8533896E7F
+docidentifier:
+- content: CEN/TR 16968:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-04-11'
+- type: issued
+  at: '2016-05-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Report includes a threat analysis, based on ISO/TS 19299
+    (EFC - Security Framework), of the CEN DSRC link as used in EFC applications according
+    to the following Standards and Technical Specification \r\n-\tEN 15509:2014,\r\n-\tISO
+    12813:2015,\r\n-\tISO 13141:2015,\r\n-\tCEN/TS 16702-1:2014.\r\nThis Technical
+    Report contains:\r\n-\ta qualitative risk analysis in relation to the context
+    (local tolling system, interoperable tolling environment, EETS); \r\n-\tan assessment
+    of the current recommended or defined security algorithms and measures to identify
+    existing and possible future security leaks;\r\n-\tan outline of potential security
+    measures which might be added to those already defined for DSRC;\r\n-\tan analysis
+    of effects on existing EFC systems and interoperability clusters;\r\n-\ta set
+    of recommendations on how to revise the current standards, or proposal for new
+    work items, with already made implementations taken into account.\r\nThe security
+    analysis in this Technical Report applies only to Security level 1, with Access
+    Credentials and Message authentication code, as defined in EN 15509:2014.\r\nIt
+    is outside the scope of this Technical Report to examine Non DSRC (wired or wireless)
+    interfaces to the OBE and RSE."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:58692&cs=1F8E1CE87E3853E80CD6B0A8EFFF8D536
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16968'

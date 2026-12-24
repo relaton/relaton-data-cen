@@ -1,0 +1,109 @@
+---
+id: CENISOTS251102008
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interface definition for on-board account using integrated circuit card
+    (ICC) (ISO/TS 25110:2008)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Interface definition for on-board account using
+    integrated circuit card (ICC) (ISO/TS 25110:2008)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:28848,6259&cs=1E4F89E39CAB45496098A03A0AAE3D3E0
+docidentifier:
+- content: CEN ISO/TS 25110:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-11-03'
+- type: issued
+  at: '2008-11-15'
+- type: announced
+  at: '2009-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO/TS 25110:2008 defines the data transfer models between roadside equipment
+    (RSE) and ICC, and the interface descriptions between RSE and OBE for on-board
+    account using ICC. It also provides examples of interface definitions and transactions
+    deployed in several countries.\r\nISO/TS 25110:2008 covers:\r\ndata transfer models
+    between RSE and ICC which correspond to the categorized operational requirements,
+    and the data transfer mechanism for each model; \r\ninterface definition between
+    RSE and OBE based on each data transfer model; \r\ninterface definition for each
+    model comprises \r\nfunctional configuration, \r\nRSE command definitions for
+    ICC access, and \r\ndata format and data element definitions of RSE commands;
+    \r\ntransaction examples for each model in Annex B. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 25110:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38937&cs=18D4698888394D5A1228BCB1576A9E82C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '25110'

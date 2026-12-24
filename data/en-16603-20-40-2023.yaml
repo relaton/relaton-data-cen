@@ -1,0 +1,142 @@
+---
+id: EN1660320402023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: ASIC, FPGA and IP Core engineering
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - ASIC, FPGA and IP Core engineering
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72124,887985&cs=108650053239D5938DA20549E06BE97DC
+docidentifier:
+- content: EN 16603-20-40:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-12-03'
+- type: issued
+  at: '2023-12-20'
+- type: announced
+  at: '2024-03-31'
+- type: published
+  at: '2024-06-30'
+- type: obsoleted
+  at: '2024-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This activity w ill be the parallel development of EN 16603-20-40 and
+    ECSS-E-ST-20-40C.\r\nThe scope shall cover the areas of existing ASIC and FPGA
+    engineering chapter 5 of ECSS-Q-ST-60-02C, but w ith w ider breadth and greater
+    depth, covering engineering requirements of end-to-end development flow s, from
+    specification of requirements to validation of prototypes, of the follow ing monolithic
+    devices for its use in space:\r\n• ASICs (distinguishing digital, analogue and
+    mixed-signal development flow s)\r\n• FPGAs (distinguishing three technology families:
+    SRAM, FLASH and anti-fuse technologies)\r\n• ASIC and FPGA System-on-Chip embedding
+    processor cores w hich have external “softw are programme” dependencies to be
+    addressed during the SoC development, resulting in SW-HW co-design requirements."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-60-03C
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ECSS-Q-ST-60-03C,72124&cs=14A06745DFA31BBCB91184CA6E60DBF13
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16601-00-01
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16601-00-01,72124&cs=1747DD9DBBFCD2D192A40715E54FBC58A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-30
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16602-30,72124&cs=19C2C5773B72768029700B95167B5DA7F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-40
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16602-40,72124&cs=1DC3766164BCDCCBA4D49F17B323999D2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:72124&cs=1ABD860F80CE0115AD91A6F49259C47DE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16603'
+    partnumber: '20:40'

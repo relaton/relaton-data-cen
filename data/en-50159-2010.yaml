@@ -1,0 +1,162 @@
+---
+id: EN501592010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication, signalling and processing systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety-related communication in transmission systems
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Communication, signalling and processing systems
+    - Safety-related communication in transmission systems
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55462,1257173&cs=1F3A6C711A2280F2BDA34532026F38690
+docidentifier:
+- content: EN 50159:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-09-01'
+- type: issued
+  at: '2010-09-17'
+- type: announced
+  at: '2011-03-01'
+- type: published
+  at: '2011-09-01'
+- type: obsoleted
+  at: '2013-09-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard is applicable to safety-related electronic systems
+    using for digital communication purposes a transmission system which was not necessarily
+    designed for safety-related applications and which is –	under the control of the
+    designer and fixed during the lifetime, or –	partly unknown or not fixed, however
+    unauthorised access can be excluded, or –	not under the control of the designer,
+    and also unauthorised access has to be considered. Both safety-related equipment
+    and non safety-related equipment can be connected to the transmission system.
+    This standard gives the basic requirements needed to achieve safety-related communication
+    between safety-related equipment connected to the transmission system. This European
+    Standard is applicable to the safety requirement specification of the safety-related
+    equipment connected to the transmission system, in order to obtain the allocated
+    safety integrity requirements. Safety requirements are generally implemented in
+    the safety-related equipment, designed according to EN 50129. In certain cases
+    these requirements may be implemented in other equipment of the transmission system,
+    as long as there is control by safety measures to meet the allocated safety integrity
+    requirements. The safety requirement specification is a precondition of the safety
+    case of a safety-related electronic system for which the required evidence is
+    defined in EN 50129. Evidence of safety management and quality management has
+    to be taken from EN 50129. The communication-related requirements for evidence
+    of functional and technical safety are the subject of this standard. This European
+    Standard is not applicable to existing systems, which had already been accepted
+    prior to the release of this standard. This European Standard does not specify
+    –	the transmission system, –	equipment connected to the transmission system, –	solutions
+    (e.g. for interoperability), –	which kind of data are safety-related and which
+    are not. A safety-related equipment connected through an open transmission system
+    can be subjected to many different IT security threats, against which an overall
+    program has to be defined, encompassing management, technical and operational
+    aspects. In this European Standard however, as far as IT security is concerned,
+    only intentional attacks by means of messages to safety-related applications are
+    considered. This European Standard does not cover general IT security issues and
+    in particular it does not cover IT security issues concerning –	ensuring confidentiality
+    of safety-related information, –	preventing overloading of the transmission system.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50159-1:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52125&cs=1ED45CAEDB8DFC119B17EBAB38A30E74E
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50159-2:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42307&cs=15DCC20E6A4C8333A72E9507A0D7766FC
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50159:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:79342&cs=17E84B20F7193E6ADF909927507AA5555
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:55462&cs=198D617914AAC34C2BD5780991228BEDA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50159'

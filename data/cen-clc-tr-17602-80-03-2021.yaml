@@ -1,0 +1,171 @@
+---
+id: CENCLCTR1760280032021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Software dependability and safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Software dependability and safety
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73111,887985&cs=1B8BD36FF9CFF2FDD1063B7D85E8BAE79
+docidentifier:
+- content: CEN/CLC/TR 17602-80-03:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-09-13'
+- type: issued
+  at: '2021-10-06'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Handbook provides guidance on the application of the dependability
+    and safety requirements relevant to software defined in EN 16602-80 (equivalent
+    of ECSS-Q-ST-80).\r\nThis Handbook provides support for the selection and application
+    of software dependability and safety methods and techniques that can be used in
+    the development of software-intensive space systems.\r\nThis Handbook covers all
+    of the different kinds of software for which EN 16602-80 (equivalent of ECSS-Q-ST-80)
+    is applicable. Although the overall software dependability and safety workflow
+    description is mainly targeted to the development of spacecraft, the described
+    approach can be adapted to projects of different nature (e.g. launchers, ground
+    systems).\r\nThe methods and techniques described in the scope of this Handbook
+    are limited to assessment aspects, not including development and implementation
+    techniques for dependability and safety (e.g. fault tolerance techniques, or development
+    methods like coding standards, etc.).\r\nAlthough dependability is a composite
+    term, including reliability, availability and maintainability, this Handbook addresses
+    in particular the reliability aspects. Software maintainability and availability
+    are not covered in depth by this handbook, because the relevant methods and techniques
+    are still undergoing improvement. Nevertheless, whenever a link can be made to
+    either of these two characteristics, it is explicitly mentioned in the corresponding
+    section."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16601-00-01
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16601-00-01,73111&cs=175BEBF62ACDAC13DBAB8FDF87ABD22BD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-30
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16602-30,73111&cs=15D3DDCD22BA1FA412878684C47276D04
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-30-02
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16602-30-02,73111&cs=1B3D3C59EEC6CEC2B2E6705D34E25EBE4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-30-09
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16602-30-09,73111&cs=1F3192943710DAB315567CC9F8FFE3920
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-40
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16602-40,73111&cs=13759F705DB17A602DD30951F34AEABA6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-40-12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16602-40-12,73111&cs=16C1C4E7B1C9C9790B9F915E536E91A89
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-80
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16602-80,73111&cs=17727019B5FB5AE3F5EAB23BCF9485502
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:73111&cs=1224E06ECC86E5D6C9D250906EF725B96
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17602'
+    partnumber: '80:03'

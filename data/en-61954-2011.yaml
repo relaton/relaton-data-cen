@@ -1,0 +1,137 @@
+---
+id: EN619542011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Static VAR compensators (SVC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Testing of thyristor valves
+  type: title-main
+- language: en
+  script: Latn
+  content: Static VAR compensators (SVC) - Testing of thyristor valves
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:46778,1258337&cs=10D9D22D3EE1FB302320486CC5A1C7CAE
+docidentifier:
+- content: EN 61954:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-05-26'
+- type: issued
+  at: '2011-06-10'
+- type: announced
+  at: '2011-08-26'
+- type: published
+  at: '2012-02-26'
+- type: obsoleted
+  at: '2014-05-26'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power electronics
+      identifier:
+      - type: number
+        content: 22X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61954:2011 defines type, production and optional tests on thyristor
+    valves used in thyristor controlled reactors (TCR), thyristor switched reactors
+    (TSR) and thyristor switched capacitors (TSC) forming part of static VAR compensators
+    (SVC) for power system applications. The requirements of the standard apply both
+    to single valve units (one phase) and to multiple valve units (several phases).
+    This edition includes the following significant technical changes with respect
+    to the previous edition:   a) Definitions of terms ''thyristor level'', ''valve
+    section'', ''valve base electronics'' and ''redundant thyristor levels'' have
+    been changed for clarification;   b) Conditions of testing thyristor valve sections
+    instead of a complete thyristor valve have been defined;   c) The requirement
+    has been added that if, following a type test, one thyristor level has become
+    short-circuited, then the failed level shall be restored and this type test repeated;   d)
+    The time period of increasing the initial test voltage from 50 % to 100 % during
+    type a.c. dielectric tests on TSC, TCR or TSR valves has been set equal to approximately
+    10 s;   e) The duration of test voltage Uts2 during type a.c.-d.c. dielectric
+    tests between TSC valve terminals and earth as well as the duration of test voltage
+    Utvv2 during dielectric tests between TSC valves (for MVU only) has been changed
+    from 30 min to 3 h;   f) The reference on the number of pulses per minute of the
+    periodic partial discharge recorded during a.c.-d.c. dielectric tests on TSC valves
+    and exceeding the permissible level has been deleted.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61954:1999
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53353&cs=1973A45F4A2B5DD16245AA1D7269B4C78
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61954:1999/A1:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47495&cs=10167B39E1BE7EC0DB5D85B5D09D2E122
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61954:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:72568&cs=118D38FACD7AE0DE83ABE324628A34871
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 31.080.20
+    text: Thyristors
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61954'

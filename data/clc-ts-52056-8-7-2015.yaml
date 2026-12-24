@@ -1,0 +1,121 @@
+---
+id: CLCTS52056872015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8-7: AMC-SS PLC communication profile for neighbourhood networks'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS/COSEM suite - Part 8-7:
+    AMC-SS PLC communication profile for neighbourhood networks'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:44703,1257151&cs=172BD6DACA1BC5395A49A0751B025FB3E
+docidentifier:
+- content: CLC/TS 52056-8-7:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-11-11'
+- type: issued
+  at: '2015-04-24'
+- type: announced
+  at: '2015-07-24'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification is part of the EN 62056 / 52056 DLMS/COSEM
+    suite and specifies the DLMS/COSEM communication profile for compatibly extendable
+    power line carrier neighbourhood networks using Adaptive Multi-Carrier Spread-Spectrum
+    (AMC-SS).\r\nThe physical layer provides a modulation technique that efficiently
+    utilizes the allowed bandwidth within the CENELEC A band (3 kHz – 95 kHz), offering
+    a very robust communication in the presence of narrowband interference, impulsive
+    noise, and frequency selective attenuation. The physical layer of AMC-SS is defined
+    in Clause 5 of CLC/FprTS 50590:2014.\r\nThe data link (DL) layer consists of three
+    parts, the ‘Medium Access Control’ (MAC) sub-layer, the Logical Link Control (LLC)
+    sub-layer and the ‘Convergence’ sub-layer. The data link layer allows the transmission
+    of data frames through the use of the power line physical channel. It provides
+    data services, frame integrity control, routing, registration, multiple access,
+    and cell change functionality. The MAC sub-layer and the LLC sub-layer of AMC-SS
+    are defined in Clause 6 of CLC/FprTS 50590:2014. The Convergence sub-layer is
+    defined in this document.\r\nThe transport layer, the application layer and the
+    data model are as specified in the EN 62056 DLMS/COSEM suite.  "
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:44703&cs=172242F5F1678EDFC9880DA662ED01240
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '52056'
+    partnumber: '8:7'

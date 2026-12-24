@@ -1,0 +1,114 @@
+---
+id: ENISOIEC1978822026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology for learning, education and training
+  type: title-intro
+- language: en
+  script: Latn
+  content: Metadata for learning resources
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Dublin Core properties (ISO/IEC 19788-2:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology for learning, education and training - Metadata
+    for learning resources - Part 2: Dublin Core properties (ISO/IEC 19788-2:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:81780,580446&cs=1ED230301CF7FD43AD7EAFA7AA6D640C9
+docidentifier:
+- content: EN ISO/IEC 19788-2:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-11-08'
+- type: issued
+  at: '2026-09-16'
+- type: announced
+  at: '2026-12-31'
+- type: published
+  at: '2027-03-31'
+- type: obsoleted
+  at: '2027-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Technologies supporting education and learning processes
+      identifier:
+      - type: number
+        content: '353'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides a set of properties for the description of learning
+    resources from ISO 15836-1 and ISO 15836-2 using the framework provided in ISO/IEC 19788-1.
+    This document specifies properties whose codomain is "literal" (as considered
+    in early Dublin Core) and properties whose codomain is a resource class; the ISO
+    15836 series implicitly allowing both. This provides full interoperability at
+    the time of expressing existing Dublin Core records with MLR, while allowing a
+    linked data approach for the description of learning resources.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 19788-2:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38258&cs=1ABDE056D5BF478A7945079117D6EBB80
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  - code: 35.240.90
+    text: IT applications in education
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19788'
+    partnumber: '2'

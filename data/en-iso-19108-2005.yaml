@@ -1,0 +1,131 @@
+---
+id: ENISO191082005
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Temporal schema (ISO 19108:2002)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Temporal schema (ISO 19108:2002)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:24036,6268&cs=1C8031223F5A71129569B6BA32000C85D
+docidentifier:
+- content: EN ISO 19108:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-12-24'
+- type: issued
+  at: '2005-01-19'
+- type: announced
+  at: '2005-04-30'
+- type: published
+  at: '2005-07-31'
+- type: obsoleted
+  at: '2005-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 19108:2002 defines concepts for describing temporal characteristics
+    of geographic information. It depends upon existing information technology standards
+    for the interchange of temporal information. It provides a basis for defining
+    temporal feature attributes, feature operations, and feature associations, and
+    for defining the temporal aspects of metadata about geographic information. Since
+    this International Standard is concerned with the temporal characteristics of
+    geographic information as they are abstracted from the real world, it emphasizes
+    valid time rather than transaction time.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 19108 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:32323&cs=1978568F483AE0579CFFCF6876D7B711A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19107
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19107,24036&cs=1F4915AA69F50DF8ACC46CD9A320DFF41
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19115
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19115,24036&cs=1782C7F0DE123950B9EB528CA9ABF3131
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:24036&cs=10B6F82D4D8A2C0DC293828DD8878E98B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19108'

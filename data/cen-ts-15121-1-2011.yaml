@@ -1,0 +1,123 @@
+---
+id: CENTS1512112011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal Services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hybrid Mail
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Secured electronic postal services (SePS) interface specification
+    -- Concepts, schemas and operations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Postal Services - Hybrid Mail - Part 1: Secured electronic postal services
+    (SePS) interface specification -- Concepts, schemas and operations'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:34376,6301&cs=1636B00DE2D5EAEB397281888E89A37F3
+docidentifier:
+- content: CEN/TS 15121-1:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-08-09'
+- type: issued
+  at: '2011-01-19'
+- type: announced
+  at: '2011-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies a standard XML interface that will enable software
+    applications to call a secured electronic postal service (SePS), provided by a
+    postal service, which is based on the concepts, schemas and operations described
+    herein.\r\nThe specification provides:\r\n-\ta definition of standard operations
+    which can be combined to support secured electronic postal services;\r\n-\ta full
+    description of all mandatory and optional request parameters required for use
+    of these operations;\r\n-\ta full description of all response elements and the
+    detailed circumstances under which they are returned.\r\nThe specification also
+    describes the functionality and edit rules of the actual technical specification
+    artifacts, which are represented by an XML Schema (XSD) and an associated Web
+    Services Definition Language (WSDL) specification. The versions of these applicable
+    at the date of publication of this version of the specification are contained
+    in this document as Annex A and Annex B respectively. These can also be obtained
+    in electronic format from the UPU Technical Standards CD-ROM or from the UPU Standards
+    Secretariat.\r\nIn case of any conflict between Annex A and other provisions of
+    this specification, Annex A shall be regarded as definitive.\r\nThe SePS schema
+    specification in Annex A is discreet and version specific. Postal Services are
+    free to select which discrete interface versions they support. However, except
+    in the case of upgrades to V1.15 adopted to ensure cross-border compatibility,
+    postal services who upgrade from older versions of the schema (e.g. from V1.14)
+    to a newer one are required to support backward compatibility of previously supported
+    versions of the SePS interface specification as it applies to both processing
+    requests/responses and honoring previously issued PostMarkedReceipts. Individual
+    posts are free to address this backward compatibility challenge as they see fit.\r\n(....)"
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN/TS 15121-1 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:79607&cs=1074F01E048071FB2CAA34AEB21C13E67
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.240'
+    text: Postal services
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15121'
+    partnumber: '1'

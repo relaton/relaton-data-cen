@@ -1,0 +1,134 @@
+---
+id: CLCTS52056852015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8-5: Narrow-band OFDM G3-PLC communication profile for neighbourhood
+    networks'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS/COSEM suite - Part 8-5:
+    Narrow-band OFDM G3-PLC communication profile for neighbourhood networks'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:46871,1257151&cs=1C3239E2D2939CAB2F474B534357B3602
+docidentifier:
+- content: CLC/TS 52056-8-5:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-11-11'
+- type: issued
+  at: '2015-04-24'
+- type: announced
+  at: '2015-07-24'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification specifies the EN 62056 DLMS/COSEM communication
+    profile for metering purposes based on the Recommendations ITU-T G.9901: Narrowband
+    Orthogonal Frequency Division Multiplexing Power Line Communication Transceivers
+    – Power Spectral Density Specification and ITU-T G.9903 Narrow-band orthogonal
+    frequency division multiplexing power line communication transceivers for G3-PLC
+    networks, an Orthogonal Frequency Division Multiplexing (OFDM) Power Line Communications
+    (PLC) protocol.\r\nThe physical layer provides a modulation technique that efficiently
+    utilizes the allowed bandwidth within the CENELEC A band (3 kHz – 95 kHz) (although
+    ITU-T G.9903 defines the protocol for CENELEC B, ARIB and FCC bands as well),
+    thereby allowing the use of advanced channel coding techniques. This combination
+    enables a very robust communication in the presence of narrowband interference,
+    impulsive noise, and frequency selective attenuation.\r\nThe medium access control
+    (MAC) layer allows the transmission of MAC frames through the use of the power
+    line physical channel. It provides data services, frame validation control, node
+    association and secure services.\r\nThe 6LoWPAN adaptation sublayer enables an
+    efficient interaction between the MAC and the IPv6 network layers. The IPv6 network
+    protocol; the latest generation of IP (Internet Protocol), widely opens the range
+    of potential applications and services for metering purposes (but not limited
+    to metering purposes).\r\nThe transport layer, the application layer and the data
+    model are as specified in the EN 62056 DLMS/COSEM suite."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-8-5:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:63510&cs=151A59EA95BFA1CBEEA55922ECF52F2EF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:46871&cs=1A4404B70201535128C5AE413DC00BD9A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '52056'
+    partnumber: '8:5'

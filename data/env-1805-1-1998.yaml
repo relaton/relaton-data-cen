@@ -1,0 +1,113 @@
+---
+id: ENV180511998
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data Communication for HVAC Application Management Net
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Building Automation and Control Networking (BACnet)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Data Communication for HVAC Application Management Net - Part 1: Building
+    Automation and Control Networking (BACnet)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:11526,6228&cs=1888F5646BEC2AB6B30B0B03BD72694FE
+docidentifier:
+- content: ENV 1805-1:1998
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1997-04-14'
+- type: issued
+  at: '1998-01-21'
+- type: announced
+  at: '1998-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: '2.1 This protocol provides a comprehensive set of messages for conveying
+    encoded binary, analog, and alphanumeric data between devices including, but notlimited
+    to: (a) hardware binary input and output values, (b) hardware analog input and
+    output values, (c) sofware binary and analog values, (d) text string values, (e)
+    schedule information, (f) alarm and event information, (g) files, and (h) control
+    logic.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16484-5:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:21725&cs=169440DC9737E5BF3951D50C52DC30137
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:11526&cs=188F5F06D607B1E7D4996B8144165E1FE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '1805'
+    partnumber: '1'

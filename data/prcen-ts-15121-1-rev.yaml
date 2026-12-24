@@ -1,0 +1,116 @@
+---
+id: prCENTS151211rev
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal Services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hybrid Mail
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Secured electronic postal services (SePS) interface specification
+    -- Concepts, schemas and operations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Postal Services - Hybrid Mail - Part 1: Secured electronic postal services
+    (SePS) interface specification -- Concepts, schemas and operations'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:79607,6301&cs=1962A565026C979FAFA845B5447EB48BA
+docidentifier:
+- content: prCEN/TS 15121-1 rev
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies a standard XML interface that will enable software
+    applications to call a secured electronic postal service (SePS), provided by a
+    postal service, which is based on the concepts, schemas and operations described
+    herein.\r\nThe specification provides:\r\n-\ta definition of standard operations
+    which can be combined to support secured electronic postal services;\r\n-\ta full
+    description of all mandatory and optional request parameters required for use
+    of these operations;\r\n-\ta full description of all response elements and the
+    detailed circumstances under which they are returned.\r\nThe specification also
+    describes the functionality and edit rules of the actual technical specification
+    artifacts, which are represented by an XML Schema (XSD) and an associated Web
+    Services Definition Language (WSDL) specification. The versions of these applicable
+    at the date of publication of this version of the specification are contained
+    in this document as Annex A and Annex B respectively. These can also be obtained
+    in electronic format from the UPU Technical Standards CD-ROM or from the UPU Standards
+    Secretariat.\r\nIn case of any conflict between Annex A and other provisions of
+    this specification, Annex A shall be regarded as definitive.\r\nThe SePS schema
+    specification in Annex A is discreet and version specific. Postal Services are
+    free to select which discrete interface versions they support. However, except
+    in the case of upgrades to V1.15 adopted to ensure cross-border compatibility,
+    postal services who upgrade from older versions of the schema (e.g. from V1.14)
+    to a newer one are required to support backward compatibility of previously supported
+    versions of the SePS interface specification as it applies to both processing
+    requests/responses and honoring previously issued PostMarkedReceipts. Individual
+    posts are free to address this backward compatibility challenge as they see fit.\r\n(....)"
+status:
+  stage:
+    content: Under Drafting
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15121-1:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:34376&cs=1302DBB108CA67F53CA8208892C96AF8B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

@@ -1,0 +1,150 @@
+---
+id: EN127952003
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dedicated Short Range Communication (DSRC)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'DSRC data link layer: medium access and logical link control'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road transport and traffic telematics - Dedicated Short Range Communication
+    (DSRC) - DSRC data link layer: medium access and logical link control'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:20573,6259&cs=181C7EFAC049CAAD4D5949774865C5EB6
+docidentifier:
+- content: EN 12795:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2002-12-04'
+- type: issued
+  at: '2003-03-12'
+- type: announced
+  at: '2003-06-30'
+- type: published
+  at: '2003-09-30'
+- type: obsoleted
+  at: '2003-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard:\r\n-\tdefines the Data Link Layer of DSRC;\r\n-\tis
+    positioned with respect to other related standards by the layers defined in OSI
+    Basic Reference Model [EN ISO/IEC 7498-1] as adopted for DSRC;\r\n-\tsupports
+    broadcast and half-duplex transmission modes;\r\n-\tsupports a variety of fixed
+    equipment configurations. It supports configurations where one fixed equipment
+    communicates with one mobile equipment unit, as well as configurations where one
+    fixed equipment can communicate with several mobile equipment units;\r\n-\ttakes
+    into account that the mobile equipment communicates with the fixed equipment while
+    passing through a limited communication zone;\r\n-\tdefines neither any specific
+    configuration nor the layout of the communication zone; \r\n-\tdoes not define
+    to what extent different instances of fixed equipment, operating in the vicinity
+    of each other, need to be synchronised with each other;\r\n-\tdefines parameters
+    to be used in negotiation procedures taking place between fixed equipment and
+    mobile equipment.\r\nBy defining two distinct sublayers, namely the medium access
+    control sublayer and the logical link control sublayer, this standard defines:\r\na)\tmedium
+    access control procedures for the shared physical medium;\r\nb)\taddressing rules
+    and conventions;\r\nc)\tdata flow control procedures;\r\nd)\tacknowledgement procedures;\r\ne)\terror
+    control procedures;\r\nf)\tservices provided to application layer.\r\nThe MAC
+    sublayer is specific to the DSRC. The LLC services offered are unacknowledged
+    and acknowledged connectionless services based on [ISO/IEC 8802-2].\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12795:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14007&cs=1FDB259D3D4698642363CAE5B20180A92
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 3309
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-3309,20573&cs=1C941478B06673654ADF2D594BD40665F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8802-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8802-2,20573&cs=129B26041422541FCECC7FC6BAED6730C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:20573&cs=13504A6AED6E70818A528BC8F1CCA424F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12795'

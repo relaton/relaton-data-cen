@@ -1,0 +1,177 @@
+---
+id: ENIEC607302142025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automatic electrical controls
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-14: Particular requirements for electric actuators'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Automatic electrical controls - Part 2-14: Particular requirements for
+    electric actuators'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:79492,1257165&cs=137BE42DB2ABBE3BE606E169C90EA086E
+docidentifier:
+- content: EN IEC 60730-2-14:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-05-15'
+- type: issued
+  at: '2025-06-06'
+- type: announced
+  at: '2025-12-31'
+- type: published
+  at: '2026-06-30'
+- type: obsoleted
+  at: '2028-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Automatic electrical controls
+      identifier:
+      - type: number
+        content: '72'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60730-2-14: 2025 applies to automatic electric actuators
+
+    • for use in, on, or in association with equipment for household appliance and similar use;
+
+    NOTE 1 Throughout this document, the word "equipment" means "appliance and equipment" and "control" means "electric actuator".
+
+    EXAMPLE 1 Electric actuators for appliances within the scope of IEC 60335.
+
+    • for building automation within the scope of ISO 16484 series and IEC 63044 series (HBES/BACS);
+
+    EXAMPLE 2 Independently mounted electric actuators for use in smart grid systems and for building automation systems within the scope of ISO 16484-2.
+
+    for equipment that is used by the public, such as equipment intended to be used in shops, offices, hospitals, farms and commercial and industrial applications;
+
+    EXAMPLE 3 Electric actuators for commercial catering, heating, and air-conditioning equipment.
+
+    • that are smart enabled;
+
+    • that are AC or DC powered electric actuators with a rated voltage not exceeding 690 V AC or 600 V DC;
+
+    • used in, on, or in association with equipment that use electricity, gas, oil, solid fuel, solar thermal energy, etc., or a combination thereof;
+
+    • utilized as part of a control system or controls which are mechanically integral with multifunctional controls having non-electrical outputs;
+
+    • using NTC or PTC thermistors and to discrete thermistors, requirements for which are contained in Annex J;
+
+    • that are mechanically or electrically operated, responsive to or controlling such characteristics as temperature, pressure, passage of time, humidity, light, electrostatic effects, flow, or liquid level, current, voltage, acceleration, or combinations thereof; as well as manual controls when such are electrically and/or mechanically integral with automatic controls.
+
+    NOTE 2 Requirements for manually actuated mechanical switches not forming part of an automatic control are contained in IEC 61058-1-1.
+
+    This document applies to
+
+    – the inherent safety of automatic electric actuators, and
+
+    – functional safety of automatic electric actuators and safety related systems,
+
+    – controls where the performance (for example the effect of EMC phenomena) of the product can impair the overall safety and performance of the controlled system,
+
+    – the operating values, operating times, and operating sequences where such are associated with equipment safety.
+
+    This document specifies the requirements for construction, operation and testing of automatic electric actuators used in, on, or in association with an equipment.
+
+    This document does not
+
+    • apply to automatic electric actuators intended exclusively for industrial process applications unless explicitly mentioned in the relevant part 2 or the equipment standard. However, this document can be applied to evaluate automatic electric actuators intended specifically for industrial applications in cases where no relevant safety standard exists;
+
+    • take into account the response value of an automatic action of an electric actuator, if such a response value is dependent upon the method of mounting the electric actuator in the equipment. Where a response value is of significant purpose for the protection of the user, or surroundings, the value defined in the appropriate equipment standard or as determined by the manufacturer will apply;
+
+    • address the integrity of the output signal to the network devices, such as interoperability with other devices unless it has been evaluated as part of the control syst
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60730-2-14:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:61421&cs=16F3C4F2E58D719E31018CD6FD51823E6
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60730-2-14:2019/A1:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:74365&cs=15B3F5196A8EB345570B3392586BAB19F
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60730-2-14:2019/A2:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:72778&cs=12795AD80EF1DA28FC2487A07AC1234AA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60730-1:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72683&cs=1D2E483E2F27C1D810F58DFD7D837A885
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.120.01
+    text: Electrical accessories in general
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60730'
+    partnumber: '2'

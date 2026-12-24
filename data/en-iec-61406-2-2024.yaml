@@ -1,0 +1,130 @@
+---
+id: ENIEC6140622024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification link
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Types/models, lots/batches, items and characteristics'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Identification link - Part 2: Types/models, lots/batches, items and characteristics'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77152,1257871&cs=1BBDC88517B8245CE952D5CA4B39F6B82
+docidentifier:
+- content: EN IEC 61406-2:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-06-12'
+- type: issued
+  at: '2024-06-14'
+- type: announced
+  at: '2024-09-12'
+- type: published
+  at: '2025-03-12'
+- type: obsoleted
+  at: '2027-06-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61406-2:2024 complements IEC 61406-1 by providing additional requirements for those cases where data elements are encoded within the Structured Identification Link string with standardized syntax and semantics.
+
+    In addition, this document covers cases where the uniqueness relates to product types/models or lots/batches. The default assumption is that the Identification Link identifies unique objects such as unique serialized products, assets, persons or packages, unless otherwise identified.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ANSI MH 10.8.2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ANSI-SPACE-MH-SPACE-10.8.2,77152&cs=11DD567AC1F17AC4EF6BAA6F19B5B818F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61406-1:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:75312&cs=14FC74C5907AB397450774D382DF6B5DD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-351
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-351,77152&cs=13C6AE31E2E1CEFF0A7E547A874B8C857
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15418
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-15418,77152&cs=161F5CCDABEB49153065936AF96731A2B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61406'
+    partnumber: '2'

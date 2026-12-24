@@ -1,0 +1,135 @@
+---
+id: EN1375772025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Transport and security services'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters - Part 7: Transport and security services'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77306,6275&cs=1D07ED38681DAC1F98E7CD23B9B7F9519
+docidentifier:
+- content: EN 13757-7:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-02-24'
+- type: issued
+  at: '2025-04-02'
+- type: announced
+  at: '2025-07-31'
+- type: published
+  at: '2025-10-31'
+- type: obsoleted
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication systems for meters
+      identifier:
+      - type: number
+        content: '294'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies transport and security services for communication systems for meters, sensors, and actuators, used to provide metering services.
+    This document specifies secure communication capabilities by design and supports the building of a secure system architecture.
+    This document is applicable to the protection of consumer data to ensure privacy.
+    This document is intended to be used with the lower layer specifications determined in the relevant parts of the EN 13757 series.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-7:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61822&cs=10B6F0973239A401C22DC8D74F5082A12
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-3:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:77307&cs=1B6AF1D3F7910C9A9F846D2F70EF78087
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-13757-5,77306&cs=1DA106E070EED7E924DE609F9C4A1AE4B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:77306&cs=1A7FD7937AB05B49B4353A7375A0FE5A3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.10
+    text: Physical layer
+  - code: 35.100.20
+    text: Data link layer
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13757'
+    partnumber: '7'

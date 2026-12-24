@@ -1,0 +1,171 @@
+---
+id: EN1209812022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Controls for heating systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Control equipment for hot water heating systems -- Modules M3-5,
+    6, 7, 8'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy performance of buildings - Controls for heating systems - Part
+    1: Control equipment for hot water heating systems -- Modules M3-5, 6, 7, 8'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72332,6228&cs=12309F0EED687C9300B2772DD517B6077
+docidentifier:
+- content: EN 12098-1:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-09-26'
+- type: issued
+  at: '2022-11-30'
+- type: announced
+  at: '2023-02-28'
+- type: published
+  at: '2023-05-31'
+- type: obsoleted
+  at: '2023-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document is applicable to electronic control equipment for heating systems with water as the heating medium and a supply water temperature up to 120 °C.
+    This control equipment controls the distribution and/or the generation of heat in relation to the outside temperature and time and other reference variables.
+    This document also is also applicable to controllers that contain an integrated optimum start or an optimum start-stop control function.
+    Safety requirements on heating systems remain unaffected by this document.
+    The dynamic behaviour of the valves and actuators are not covered in this document.
+    A multi-distribution and/or multi-generation system needs a coordinated solution to prevent undesired interaction and is not part of this document.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12098-5:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41061&cs=10D0E3047C5374AD1684CEB95E77DCFA6
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12098-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41060&cs=1C57C12B1ED29CB5132089C9B2057613C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60038
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60038,72332&cs=102D0AA9C8BDE64097E1FA174BB2D81B8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60529,72332&cs=18344A8FB124C7B1D9BC80E49D9296F4B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60730-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60730-1,72332&cs=1E499AC049FC5D8C07275D67E7DB5F767
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 52000-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:39126&cs=1A72CA612D5670FBF367E947D0CEEAF60
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 7345
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-7345,72332&cs=1D43D378A600AF08E1523B2AB7CA4B5FE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:72332&cs=1FA9F9ABEB3CDBCCC63F95F52BEC69992
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.140.10
+    text: Central heating systems
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12098'
+    partnumber: '1'

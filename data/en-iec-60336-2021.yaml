@@ -1,0 +1,182 @@
+---
+id: ENIEC603362021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: X-ray tube assemblies for medical diagnosis
+  type: title-main
+- language: en
+  script: Latn
+  content: Focal spot dimensions and related characteristics
+  type: title-part
+- language: en
+  script: Latn
+  content: Medical electrical equipment - X-ray tube assemblies for medical diagnosis
+    - Focal spot dimensions and related characteristics
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66809,1257161&cs=1092BED985E9BEDF6CB7B1E2EA07FDC85
+docidentifier:
+- content: EN IEC 60336:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-01-21'
+- type: issued
+  at: '2021-02-05'
+- type: announced
+  at: '2021-04-21'
+- type: published
+  at: '2021-10-21'
+- type: obsoleted
+  at: '2024-01-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical equipment in medical practice
+      identifier:
+      - type: number
+        content: '62'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60336:2020 applies to FOCAL SPOTS in medical diagnostic X-RAY TUBE ASSEMBLIES for medical use, operating at X-RAY TUBE VOLTAGES up to and including 150 kV.
+
+    This document describes the test methods employing digital detectors for determining:
+
+    a) FOCAL SPOT dimensions in terms of NOMINAL FOCAL SPOT VALUES, ranging from 0,1 to 3,0;
+
+    b) LINE SPREAD FUNCTIONS;
+
+    c) one-dimensional MODULATION TRANSFER FUNCTIONS;
+
+    d) FOCAL SPOT PINHOLE RADIOGRAMS,
+
+    and the means for indicating compliance.
+
+    In informative annexes, STAR PATTERN imaging and BLOOMING VALUE are described.
+
+    IEC 60336:2020 cancels and replaces the fourth edition published in 2005. This edition constitutes a technical revision.
+
+    The significant changes of this fifth edition with respect to the previous edition are detailed in Clause E.6. These changes are:
+
+    a) introduction of digital detectors and discretization errors;
+
+    b) fewer normative requirements;
+
+    c) support for both SLIT CAMERA and PINHOLE CAMERA;
+
+    d) reintroduction of distorted (skewed) FOCAL SPOT;
+
+    e) keeping of STAR PATTERNS and BLOOMING VALUE as informative.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60336:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:54645&cs=17AD0F9D534DF8C6A1B291C0332D64548
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1-3:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42731&cs=1879240034AAC624F8F0358BC7FB21F83
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1-3:2008/A1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51061&cs=1B6B0BB15FE2DCD89E64CDCD036B9F1F5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1/A1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60601-1%2FA1,66809&cs=11810C106F73411AE96AB0C57F441D2A2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42463&cs=15078DF503CF799C4AEB4B6166369116F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60613:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55716&cs=1E98F5CE9639634B3D099257DC7DF83F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 243 S12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:HD-SPACE-243-SPACE-S12,66809&cs=1DED523990EB12EF1DB7A5ECC0AC741AB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60336'

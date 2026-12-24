@@ -1,0 +1,132 @@
+---
+id: EN1489022008
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application Interface for smart cards used as Secure Signature Creation
+    Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Additional Services'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application Interface for smart cards used as Secure Signature Creation
+    Devices - Part 2: Additional Services'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:26840,6205&cs=107432A76DB796303C93D29EA72E8FA57
+docidentifier:
+- content: EN 14890-2:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-10-05'
+- type: issued
+  at: '2008-11-12'
+- type: announced
+  at: '2009-02-28'
+- type: published
+  at: '2009-05-31'
+- type: obsoleted
+  at: '2009-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "Part 2 of this series contains Identification, Authentication and Digital
+    Signature (IAS) services in addition to the SSCD services already described in
+    Part 1 to enable interoperability and usage for IAS on a national or European
+    level.\r\nThis part describes additional functionality to support generic Identification,
+    Authentication and Digital Signature (IAS) services. It contains the functionality
+    of Part 2 of CEN CWA 14890. This covers key decipherment and client (card holder)
+    server authentication, signature verification and related cryptographic token
+    information.\r\n\tAdditionally this document is enhanced in respect to\r\n\tClient-Server
+    (C/S) Authentication Protocols with ELC and their description in DF.CIA\r\n\tIdentity
+    management on base of C/S Authentication\r\n\tCard capability description and
+    Application Capability Description\r\nThe following items are out of scope:\r\n1.\tThe
+    physical, electrical and transport protocol characteristics of the card,\r\n2.\tThe
+    error handling process."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CWA 14890-2:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:24087&cs=1A71C41F8527D05F91BA3DCE23E414E73
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 419212-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:33928&cs=167F37DA40EBBE1D6E8FB3C6578677725
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:26840&cs=1609F924CA2FC8A838460A59ED7EADA50
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14890'
+    partnumber: '2'

@@ -1,0 +1,171 @@
+---
+id: EN50152332016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Particular requirements for a.c. switchgear -- Part 3-3: Measurement,
+    control and protection devices for specific use in a.c. traction systems -- Voltage
+    transformers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Fixed installations - Particular requirements for
+    a.c. switchgear -- Part 3-3: Measurement, control and protection devices for specific
+    use in a.c. traction systems -- Voltage transformers'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:59020,1257173&cs=111D7BB66980A20CA0F6F4F4B36F4CC3F
+docidentifier:
+- content: EN 50152-3-3:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-04-25'
+- type: issued
+  at: '2016-06-10'
+- type: announced
+  at: '2016-10-25'
+- type: published
+  at: '2017-04-25'
+- type: obsoleted
+  at: '2019-04-25'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This EN 50152 3 3 is applicable to new voltage transformers which are:\r\n-\tintended
+    for use in indoor or outdoor fixed installations in tractions systems, and\r\n-\toperated
+    with an a.c. line voltage and frequency as specified in EN 50163.\r\nNOTE 1\tEN
+    50163 specifies the a.c. traction systems 15 kV 16,7 Hz and 25 kV 50 Hz.\r\nNOTE
+    2\tAs rails of a.c. traction systems are typically connected to earth and included
+    in the return current path, all phase to earth voltages are subject to the limits
+    as given in EN 50163. Nevertheless conductor to conductor voltages are some times
+    higher e.g. in autotransformer systems.\r\nVoltage transformers are mainly used
+    with:\r\n-\tmeasuring instruments,\r\n-\tprotective devices.\r\nThis EN 50152
+    3 3 also applies to voltage transformers other than inductive types as far as
+    reasonably possible. Requirements of this EN 50152 3 3 have priority.\r\nNOTE
+    3\tCombined current and voltage transformers also capacitive voltage transformers
+    are typically not used in fixed installations in traction systems."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50152-3-3:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56521&cs=1B04AB50932E205D7AF2F1FCF296580CA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50125-2:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50131&cs=18F1D4A1D8EFF8F61FB12AF59751F8BEA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50152 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50152-SPACE-series,59020&cs=1C9385561DA9E386C918002B3C8791241
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50163:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56643&cs=10744D9A090E1F83007549F4C4A5CBEBF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61869-1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43110&cs=15D87ADA38877630BEDD368B5B68B5960
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61869-3:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54283&cs=12BC8AF4AE2AE25604CFA0E35A165B047
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:59020&cs=161C2A9704846D73943EE5F45DAD55B9B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50152'
+    partnumber: '3:3'

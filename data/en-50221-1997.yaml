@@ -1,0 +1,124 @@
+---
+id: EN502211997
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Common interface specification for conditional access and other digital
+    video broadcasting decoder applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Common interface specification for conditional access and other digital
+    video broadcasting decoder applications
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42906,1258737&cs=1A4434FCF6B76E4A38D4491880ACB1C53
+docidentifier:
+- content: EN 50221:1997
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1997-02-15'
+- type: issued
+  at: '1997-02-26'
+- type: announced
+  at: '1997-04-01'
+- type: published
+  at: '1997-10-01'
+- type: obsoleted
+  at: '1997-10-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: A set of standards has been designed to be used in digital video broadcasting.
+    These standards include source coding, channel coding, service information and
+    decoder interfaces. In addition, a conditional access system is used when there
+    is a need to control access to a broadcast service. It has been decided that the
+    conditional access system need not be standardized, although a common scrambling
+    algorithm is provided. It remains for broadcasters to access decoders with different
+    conditional access systems and to ensure that they have choice of supply of such
+    systems. A solution is to use the common scrambling algorithm and to execute solutions
+    for access based on commercial agreements between opera-tors. This solution can
+    operate with single CA systems embedded in decoders. A second solution is based
+    on a standardized interface between a module and a host where CA and more generally
+    defined proprietary functions may be implemented in the module. This solution
+    also allows broadcasters to use modules con-tainting solutions from different
+    suppliers in the same broadcast system, thus increasing their choice and anti-piracy
+    options. The scope of this document is to describe this common interface. The
+    decoder, referred to in this specification as the host, includes those functions
+    that are necessary to receive MPEG-2 video, audio and data in the clear. This
+    specification defines the interface between the host and the scrambling and CA
+    applications, which will operate on an external module
+status:
+  stage:
+    content: Published
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 50221
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52736&cs=1BA59862FDF007809A8E9F8B7E329BEEA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:42906&cs=14463CE72AF577F93FA2E3C16330CAA48
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50221'

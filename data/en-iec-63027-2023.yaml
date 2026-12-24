@@ -1,0 +1,143 @@
+---
+id: ENIEC630272023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic power systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: DC arc detection and interruption
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic power systems - DC arc detection and interruption
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65609,1258463&cs=1463C33907D93E7EECF73E9059F3EFFAF
+docidentifier:
+- content: EN IEC 63027:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-06-07'
+- type: issued
+  at: '2023-06-09'
+- type: announced
+  at: '2023-09-07'
+- type: published
+  at: '2024-03-07'
+- type: obsoleted
+  at: '2026-06-07'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Solar photovoltaic energy systems
+      identifier:
+      - type: number
+        content: '82'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63027:2023 applies to equipment used for the detection and optionally the interruption of electric DC arcs in photovoltaic (PV) system circuits. The document covers test procedures for the detection of series arcs within PV circuits, and the response times of equipment employed to interrupt the arcs.
+
+    The document defines reference scenarios according to which the testing is conducted. This document covers equipment connected to systems not exceeding a maximum PV source circuit voltage of 1 500 V DC. This document provides requirements and testing procedures for arc-fault protection devices used in PV systems to reduce the risk of igniting an electrical fire.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60730-1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47124&cs=14E37E1E9E461DD799DF0FC39010BD5CC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60730-1:2016/A1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59847&cs=1D921000F5506D56BE02B771A434EC8E0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60730-1:2016/A2:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67139&cs=16DCC136F2908E670CBB87C05F3CD3447
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61508-SPACE-series,65609&cs=198382C1FB5C638014364D4EB7529AE7A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63872&cs=172EB29A4220201D359CF5C861D8F3544
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-3:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64491&cs=1BF3BD36AD6B8639C35F831F8B173E744
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63027'

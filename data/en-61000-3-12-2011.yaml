@@ -1,0 +1,163 @@
+---
+id: EN610003122011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-12: Limits'
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits for harmonic currents produced by equipment connected to public
+    low-voltage systems with input current > 16 A and <= 75 A per phase
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 3-12: Limits - Limits for harmonic
+    currents produced by equipment connected to public low-voltage systems with input
+    current > 16 A and <= 75 A per phase'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:43659,1258289&cs=1BDCD39D6397C296FB5FD047024292E12
+docidentifier:
+- content: EN 61000-3-12:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-06-16'
+- type: issued
+  at: '2011-12-16'
+- type: announced
+  at: '2011-09-16'
+- type: published
+  at: '2012-06-16'
+- type: obsoleted
+  at: '2014-06-16'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61000-3-12:2011 deals with the limitation of harmonic currents injected
+    into the public supply system. The limits given in this International Standard
+    are applicable to electrical and electronic equipment with a rated input current
+    exceeding 16 A and up to and including 75 A per phase, intended to be connected
+    to public low-voltage a.c. distribution systems of the following types:  - nominal
+    voltage up to 240 V, single-phase, two or three wires;  - nominal voltage up to
+    690 V, three-phase, three or four wires;  - nominal frequency 50 Hz or 60 Hz.
+    Other distribution systems are excluded. The limits given in this edition apply
+    to equipment when connected to 230/400 V, 50 Hz systems. This standard applies
+    to equipment intended to be connected to low-voltage systems interfacing with
+    the public supply at the low-voltage level. It does not apply to equipment intended
+    to be connected only to private low-voltage systems interfacing with the public
+    supply only at the medium- or high-voltage level. This standard defines:  a) requirements
+    and emission limits for equipment;  b) methods for type tests and simulations.
+    Tests according to this International Standard are type tests of complete pieces
+    of equipment. Conformity with this standard can also be determined by validated
+    simulations. This second edition cancels and replaces the first edition published
+    in 2004 and constitutes a technical revision. The significant technical changes
+    with respect to the previous edition are:  - the replacement of the reference
+    fundamental current I1 by the reference current Iref for the calculation of emission
+    limits; - a new added table of current emission limits (Table 5);  - a new added
+    annex (Annex A) to define test conditions for some types of equipment;  - Deletion
+    of the former Annexes B (Approximate interpolation formulas) and D (Information
+    on the PWHD factor).'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-12:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46587&cs=1BC8B24E37C711BEC4C3C4EF6CE76826B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60038:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55078&cs=1D4E1DA58E7F4B5AC3240EE81165AB16E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-2:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47660&cs=1843AB64D04222DA00B4EBD93905D4772
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-4:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56172&cs=170ADAE7C5A90231CF71633ACABDC23AC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-7:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51499&cs=174ED97E1DBA6301082E5E63D55692173
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '3:12'

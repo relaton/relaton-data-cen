@@ -1,0 +1,95 @@
+---
+id: prEN154303
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Winter and road service area maintenance equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data acquisition and transmission
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Protocol for data transfer between application servers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Winter and road service area maintenance equipment - Data acquisition
+    and transmission - Part 3: Protocol for data transfer between application servers'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76231,399006&cs=1DBBDFDD2B911A2F61A03254F28E9B7B1
+docidentifier:
+- content: prEN 15430-3
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Road operation equipment and products
+      identifier:
+      - type: number
+        content: '337'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The function of EN 15430 is to combine any vehicle equipment with different
+    board computers to any client application server. \r\nThis document specifies
+    the interface and protocol needed between the information supplier server and
+    the client application server (flow 3 as illustrated in Figure 1) to allow distribution
+    of data without any restrictions to the technology used to gather the data like
+    manufacturer specific protocols, WLANS systems, memory cards, etc."
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '43.160'
+    text: Special purpose vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15430'
+    partnumber: '3'

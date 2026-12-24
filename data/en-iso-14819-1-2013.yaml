@@ -1,0 +1,127 @@
+---
+id: ENISO1481912013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Traffic and travel information messages via traffic message coding
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Coding protocol for Radio Data System -- Traffic Message Channel
+    (RDS-TMC) using ALERT-C  (ISO 14819-1:2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - Traffic and travel information messages
+    via traffic message coding - Part 1: Coding protocol for Radio Data System --
+    Traffic Message Channel (RDS-TMC) using ALERT-C  (ISO 14819-1:2013)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:36540,6259&cs=11C7B5FF6690EB31EB320A001C8133746
+docidentifier:
+- content: EN ISO 14819-1:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-10-26'
+- type: issued
+  at: '2013-12-04'
+- type: announced
+  at: '2014-03-31'
+- type: published
+  at: '2014-06-30'
+- type: obsoleted
+  at: '2014-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 14819-1:2013 describes the ALERT-C protocol concept and message structure
+    used to achieve densely coded messages to be carried in the RDS-TMC feature.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14819-1:2003/AC:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:24340&cs=1A9FEB37222A6A81960C3BF79FCDA3B15
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14819-1:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14066&cs=1A17910E94257383B291FFFE30DDE68BC
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14819-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:68229&cs=1CC72FF8F427688745BAD608EA9279D53
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14819'
+    partnumber: '1'

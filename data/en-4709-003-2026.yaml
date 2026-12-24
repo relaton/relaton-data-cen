@@ -1,0 +1,123 @@
+---
+id: EN47090032026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Unmanned Aircraft Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 003: Geo-awareness requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Unmanned Aircraft Systems - Part 003: Geo-awareness
+    requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72430,3222426&cs=1C002766223465CFC59EF33F2AA2FABF9
+docidentifier:
+- content: EN 4709-003:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-26'
+- type: issued
+  at: '2026-03-18'
+- type: announced
+  at: '2026-06-30'
+- type: published
+  at: '2026-09-30'
+- type: obsoleted
+  at: '2026-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Unmanned aircraft systems
+      identifier:
+      - type: number
+        content: '471'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    This document provides means to demonstrate compliance with:
+    —	the “geo-awareness” requirements specified in Part 2 points (13), Part 3 points (15) and Part 4 points (10) of the Commission Delegated Regulation (EU) 2019/945; and to
+    —	the requirement on the smooth interaction of the optional geofencing function with the flight control system of the UA set by Part 2 points (14), Part 3 points (16) and Part 4 points (11) on the optional geofencing function.
+    This document specifies the minimum performance required from this “geo-awareness” function, without prescribing its design and implementation as far as possible.
+    Compliance with this document is recommended as one means of assuring that the geo-awareness function will perform its intended sub-functions satisfactorily under all conditions normally encountered in routine aeronautical operation.
+    Compliance to the “smooth interaction” requirement is, for a large part, addressed by 6.3 on safe controllability of EN 4709-001:2026. This document will therefore refer to it to a large extend.
+    NOTE	In this document, we will use “function” to designate the objects of this specification, and “equipment” to identify the entity implementing this function in whatever form.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4709-001:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:68772&cs=153C4EABBF581895172AFABE4ECE8078B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:72430&cs=17435BE2630F8F3900DB7391B8C53A75F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.50
+    text: Air transport
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '4709'
+    partnumber: '003'

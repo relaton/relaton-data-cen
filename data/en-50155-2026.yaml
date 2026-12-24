@@ -1,0 +1,386 @@
+---
+id: EN501552026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic equipment
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Rolling stock - Electronic equipment
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76619,1257173&cs=186E2EDCF2192614AACBEDD6E921F9CAC
+docidentifier:
+- content: EN 50155:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-03-09'
+- type: issued
+  at: '2026-05-08'
+- type: announced
+  at: '2026-11-30'
+- type: published
+  at: '2027-05-31'
+- type: obsoleted
+  at: '2029-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document is applicable to all electronic equipment for control, regulation,
+    protection, diagnostic, energy supply installed on railway vehicles and any relevant
+    elements of rolling stock subsystems (e.g. external doors, On-Board ETCS functionality,
+    wheel slide protection).\r\nFor the purpose of this document, electronic equipment
+    is defined as equipment composed of electronic components (e.g. resistors, capacitors,
+    transistors, diodes, integrated circuits, hybrids, application specific integrated
+    circuits, wound components and relays), and recognized associated components (e.g.
+    connectors, mechanical parts). These components are mainly mounted on printed
+    circuit boards.\r\nSensors (e.g. current, voltage, speed) and semiconductor drive
+    units for power electronic devices are covered by this document. Complete semiconductor
+    drive units and power converters are covered by EN 61287 1.\r\nThis document covers
+    the requirements for operating conditions, design, documentation, testing and
+    integration of electronic equipment, as well as hardware and software requirements
+    considered necessary for compliant and reliable equipment.\r\nSpecific requirements
+    related to practices necessary to ensure defined safety integrity level or functional
+    safety are not covered by this document. Nevertheless, this document is applicable
+    to the hardware of all rolling stock electronic equipment or systems performing
+    safety-related functions.\r\nThe software development requirements for on-board
+    railway equipment are specified by EN 50716."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50155:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66327&cs=19C920414B2E52FA88DBA037C092E4024
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 45545-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:34522&cs=11BB14413DF73B1C203F767D7D61132CA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 45545-2:2020+A1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:78270&cs=16E0BA47B1DD9744C91D8308A383A8331
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 45545-5:2013+A1:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61094&cs=1B831088B8764132BC9612C135B4110C0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-3-2:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61983&cs=1FE1E98064B6F7CB148933E1177D725E2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-3-2:2016/A1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67161&cs=100A32FAD52E27B7DC5F3956B0EDBAA86
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50124-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54497&cs=128AFAA1CD81CA4F7DBAD610997C02150
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50125-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:58169&cs=136012FD22EF710E4BC212168FE25B199
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50126-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60236&cs=134D12468A549F402D2113E0411AE4455
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50126-1:2017/A1:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72022&cs=1E9BAA7DEF6B4A435916740BD22646A59
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50153:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42500&cs=134FE124C251388671FF8FDF94E865946
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50153:2014/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61084&cs=106E96F168F49C35ADCDA1989790DC9B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50163:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56643&cs=10744D9A090E1F83007549F4C4A5CBEBF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50163:2004/A1:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56797&cs=1EAEA3A742B223FCB32297BCC0B21FBA0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50163:2004/A2:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:70140&cs=1B10F775D46F881F8FC00F242A3F260BE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50163:2004/A3:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:71565&cs=1F57C8A9EFA4B527F2EF5CC9381E0FF20
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50343:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43046&cs=1F24D8DB0A591773C297FDF94F042DC7F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50343:2014/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60937&cs=1C709A91BB9DCD1C008FC9F5340EFC9E8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50533:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57204&cs=18C6D0D486DC370E2F34E1112A4C093A9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50533:2011/A1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63228&cs=103B20270A66832D392EE0F3352BB2F20
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50716:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72410&cs=11DF9877F65753447446120FE89105B65
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-1:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57980&cs=111E15C52D1966D1AF608FDA455B1E727
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-2:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42921&cs=11931A49D4B156FA02C4E49C451DF9B33
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60297-3-100:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48668&cs=1FD6289F9512F512CABEC3226D7687D9A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60297-3-101:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53241&cs=192A3FA5F0CB0188952B6222F4EB963CF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46983&cs=1F6A89AE9BE57E1C7CE4875E391556EEC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991/A1:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44848&cs=1379236D4E11FEE16179BE627971546F7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991/A2:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43747&cs=11FE9EE88319BBD80603154B8174C2F01
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61373:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55991&cs=15EA31A8AED17F827A17C0880164A50C7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60068-2-11:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:68851&cs=1D39EA6B1D0441666860311CD7DBCE873
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60068-2-30:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77566&cs=154D0414BF3B71F1505A9FA4FCECEF683
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13732-1:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:29573&cs=17837E1013E2C7329DA715836F2DC2174
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IPC 7711/21D
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IPC-SPACE-7711%2F21D,76619&cs=112B7AC95BDFA6D347E24214B90D38398
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:76619&cs=18AD8D84867325DDD7DDFED8BC21B139E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50155'

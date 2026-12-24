@@ -1,0 +1,126 @@
+---
+id: CLCIECTS62443622025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security for industrial automation and control systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6-2: Security evaluation methodology for IEC 62443-4-2'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Security for industrial automation and control systems - Part 6-2: Security
+    evaluation methodology for IEC 62443-4-2'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:81375,1257871&cs=12D423FF30F4C21C8D3B57DC94A1EA205
+docidentifier:
+- content: CLC/IEC TS 62443-6-2:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-10-13'
+- type: issued
+  at: '2025-10-13'
+- type: announced
+  at: '2026-04-30'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    This document specifies the evaluation methodology to support achieving repeatable and
+    reproducible evaluation results for IACS components under evaluation against IEC 62443-4-2
+    requirements.
+    This document does not specify the definition of a complete certification scheme or certification
+    program.
+    This document does not specify the process evaluations of the secure development lifecycle
+    according to IEC 62443-4-1. The existing secure development lifecycle according to
+    IEC 62443-4-1 is a prerequisite in this evaluation methodology.
+    This document does not specify particular tools, e.g. for the use in vulnerability or penetration
+    testing.
+    This document does not focus on lACS components which were not developed according to the
+    lifecycle process of IEC 62443-4-1.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-4-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62564&cs=19A1D0F795E9265807E392D1BE1CFC606
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-4-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64827&cs=1CBBEB92FEB430CDF210D9CE7DC6D5FD1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:81375&cs=1B95C59B89CFB240310360AF74647FB3C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - CEN

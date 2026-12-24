@@ -1,0 +1,289 @@
+---
+id: ENIEC6180432020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Devices and integration in enterprise systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Function blocks (FB) for process control and electronic device description
+    language (EDDL)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: EDDL syntax and semantics'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Devices and integration in enterprise systems - Function blocks (FB) for
+    process control and electronic device description language (EDDL) - Part 3: EDDL
+    syntax and semantics'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68236,1257871&cs=16F8AB12BE04D94448091E944519F064A
+docidentifier:
+- content: EN IEC 61804-3:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-29'
+- type: issued
+  at: '2020-08-28'
+- type: announced
+  at: '2020-10-29'
+- type: published
+  at: '2021-04-29'
+- type: obsoleted
+  at: '2023-07-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61804-3:2020 specifies the electronic device description language (EDDL) technology, which enables the integration of real product details using the tools of the engineering life cycle.
+
+    This document specifies EDDL as a generic language for describing the properties of automation system components. EDDL is capable of describing
+
+    • device parameters and their dependencies;
+
+    • device functions, for example, simulation mode, calibration;
+
+    • graphical representations, for example, menus;
+
+    • interactions with control devices;
+
+    • graphical representations:
+
+    – enhanced user interface,
+
+    – graphing system;
+
+    • persistent data store.
+
+    EDDL is used to create electronic device description (EDD) for e.g. concrete devices, common usable profiles or libraries. This EDD is used with appropriate tools to generate an interpretative code to support parameter handling, operation, and monitoring of automation system components such as remote I/Os, controllers, sensors, and programmable controllers. Tool implementation is outside the scope of this document.
+
+    This document specifies the semantic and lexical structure in a syntax-independent manner. A specific syntax is defined in Annex A, but it is possible to use the semantic model also with different syntaxes.
+
+    IEC 61804-4 specifies EDD interpretation for EDD applications and EDDs to support EDD interoperability.
+
+    IEC 61804-5 specifies the EDDL builtin library and provides the profiles of the various fieldbuses.
+
+    This fourth edition cancels and replaces the third edition published in 2015. This edition constitutes a technical revision.
+
+    This edition was developed by merging material from multiple variants of existing EDDL specifications including those from FieldComm Group (FOUNDATION™ Fieldbus , HART® ), PROFIBUS™ Nutzerorganisation e.V. (PNO), and ISA100_Wireless™ Compliance Institute (ISA100 WCI). Any places where there may be a profile deviation are now indicated in the context where the related deviation is found. As a result, the formatting and numbering of this edition may be different from any of the individual specifications from which this edition was derived.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    • Communication profiles ISA100 and GPE were added.
+
+    • EDD Identification Information has a new LAYOUT_TYPE attribute.
+
+    • New construct SEMANTIC_MAP was added.
+
+    • CLASS attribute values LOCAL_A and LOCAL_B were added.
+
+    • Extended LIST functionality to support device managed lists.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61804-3:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44554&cs=10B80BD59A0C15614DB53177ECC209976
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61804-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61804-2,68236&cs=119119DB8005728430672542A7F6BCC58
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61804-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61804-4,68236&cs=1326B336F1CF0455DD093147E7959C9DE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61804-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61804-5,68236&cs=10463ED28D40A65D3C0DF29EE4125CAAC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,68236&cs=1FC4083BB7D06E5E875C152F9ED65FCD8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 3166-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-3166-1,68236&cs=1B7CEA9EE6AC3C5A9178CF987C907392C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-351
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-351,68236&cs=18CEF4F50979A81E100D7A79E173ABE33
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE 754
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-754,68236&cs=15CFEF2C250BF13C006EFDB27F2AECFBB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639,68236&cs=1238911B891B994172FC898285C11ED1F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10646,68236&cs=12C245E525F0620AB796301E361E71DC8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10918-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10918-1,68236&cs=1BF723BB9F8E8EAABB891F4E2743A5AF9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15948
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-15948,68236&cs=1FF1DCF525599F68EC6D00B424B729C68
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-1,68236&cs=1C1EEE17C15C59BCD0EF5563A0FA55F33
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-1,68236&cs=155858832721D10EA8FD6D854D1C17CDD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9834-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9834-8,68236&cs=10EF05D0E57C2EF3DE9455E60E3371A7F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9899
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9899,68236&cs=10217DEA52C3AEE0840BFCC3527CB09E6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 29002-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-29002-5,68236&cs=1A697836E935DFD8E70C3F2C6A00B87CE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 3629
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-3629,68236&cs=18FEEE9F730F2DF8637D2213B78F6ADED
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61804'
+    partnumber: '3'

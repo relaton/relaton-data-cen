@@ -1,0 +1,100 @@
+---
+id: EN62766222017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Consumer terminal function for access to IPTV and open internet multimedia
+    services
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-2: HTTP adaptive streaming'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Consumer terminal function for access to IPTV and open internet multimedia
+    services - Part 2-2: HTTP adaptive streaming'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:60492,1258737&cs=1D79188DC48C98034A409578CF08DE8E1
+docidentifier:
+- content: EN 62766-2-2:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-01-18'
+- type: issued
+  at: '2017-04-21'
+- type: announced
+  at: '2017-07-21'
+- type: published
+  at: '2017-10-21'
+- type: obsoleted
+  at: '2020-04-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |2
+    
+    	IEC 62766-2-2:2016 specifies media formats for adaptive unicast content streaming over HTTP. Two HTTP adaptive streaming formats are specified. The first is based entirely on MPEG DASH. The second is the OIPF “HTTP adaptive streaming” (HAS) format, which is based upon 3GPP’s release 9 adaptive HTTP streaming (AHS) format, with some profiling and extensions to add the features of media components and support for MPEG-2 transport stream content segment format. The latter format was specified before MPEG DASH had been published. It is retained due to usage in some legacy applications.
+
+    	Key words: Internet
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.170'
+    text: Television and radio broadcasting
+  - code: 35.240.95
+    text: Internet applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62766'
+    partnumber: '2:2'

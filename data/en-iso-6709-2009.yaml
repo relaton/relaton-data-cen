@@ -1,0 +1,111 @@
+---
+id: ENISO67092009
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard representation of geographic point location by coordinates (ISO
+    6709:2008, including Cor 1:2009)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard representation of geographic point location by coordinates (ISO
+    6709:2008, including Cor 1:2009)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:32063,6268&cs=1909D71AA057C87A432DB72787D3890D6
+docidentifier:
+- content: EN ISO 6709:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-06-12'
+- type: issued
+  at: '2009-06-24'
+- type: announced
+  at: '2009-09-30'
+- type: published
+  at: '2009-12-31'
+- type: obsoleted
+  at: '2009-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 6709:2008 is applicable to the interchange of coordinates describing geographic point location. It specifies the representation of coordinates, including latitude and longitude, to be used in data interchange. It additionally specifies representation of horizontal point location using coordinate types other than latitude and longitude. It also specifies the representation of height and depth that can be associated with horizontal coordinates. Representation includes units of measure and coordinate order.
+    ISO 6709:2008 is not applicable to the representation of information held within computer memories during processing and in their use in registers of geodetic codes and parameters.
+    ISO 6709:2008 supports point location representation through the eXtensible Markup Language (XML) and, recognizing the need for compatibility with the previous version of this International Standard, ISO 6709:1983, allows for the use of a single alpha-numeric string to describe point locations.
+    For computer data interchange of latitude and longitude, ISO 6709:2008 generally suggests that decimal degrees be used. It allows the use of sexagesimal notations: degrees, minutes and decimal minutes or degrees, minutes, seconds and decimal seconds.
+    ISO 6709:2008 does not require special internal procedures, file-organization techniques, storage medium, languages, etc., to be used in its implementation.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6709:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:66349&cs=1CBF4A50C1830AB8BAB78AE6FD6748749
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:32063&cs=1543E778B8BA3FFE2DC61AAA9CA438C33
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '6709'

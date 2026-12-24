@@ -1,0 +1,126 @@
+---
+id: EN611586122014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6-12: Application layer protocol specification -- Type 12 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 6-12:
+    Application layer protocol specification -- Type 12 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:59135,1257871&cs=16225356A9DF214003BFCCBE833C85695
+docidentifier:
+- content: EN 61158-6-12:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-09-23'
+- type: issued
+  at: '2014-10-24'
+- type: announced
+  at: '2014-12-23'
+- type: published
+  at: '2015-06-23'
+- type: obsoleted
+  at: '2017-09-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61158-6-12:2014 defines the protocol provided to define the  \nwire-representation
+    of the service primitives defined in IEC     \n61158-5-12, and define the externally
+    visible behavior associated\nwith their transfer. This standard specifies the
+    protocol of the \nType 12 fieldbus application layer, in conformance with the
+    OSI  \nBasic Reference Model (ISO/IEC 7498-1) and the OSI application layer\nstructure
+    (ISO/IEC 9545). This third edition cancels and replaces   the second edition published
+    in 2010 and constitutes a technical    revision. The main changes are:\n\n- bug
+    fixes;\n\n- editorial improvements;\n\n- support of Explicit Device Identification
+    added in ESM.             \n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-12:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50280&cs=1FF5F7716A382A34B226247497AEE7AE8
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-6-12:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:70053&cs=1B65D8DBE11014D3AC796029F00ABB57C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '6:12'

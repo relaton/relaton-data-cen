@@ -1,0 +1,129 @@
+---
+id: ENISO1987012026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydrogen technologies
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methodology for determining the greenhouse gas emissions associated with
+    the hydrogen supply chain
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Emissions associated with the production of hydrogen up to the
+    production gate (ISO 19870-1:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Hydrogen technologies - Methodology for determining the greenhouse gas
+    emissions associated with the hydrogen supply chain - Part 1: Emissions associated
+    with the production of hydrogen up to the production gate (ISO 19870-1:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:81419,2121095&cs=127FFD96B562E934C31238D66CC3C331C
+docidentifier:
+- content: EN ISO 19870-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-04-19'
+- type: issued
+  at: '2026-04-22'
+- type: announced
+  at: '2026-07-31'
+- type: published
+  at: '2026-10-31'
+- type: obsoleted
+  at: '2026-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Hydrogen in energy systems
+      identifier:
+      - type: number
+        content: '6'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    There are numerous pathways to produce hydrogen. This document specifies a methodology for different hydrogen production pathways for determining the greenhouse gases (GHG) emissions associated with the hydrogen supply chain from the raw material extraction up to the production gate.
+    This document considers the GHG emissions associated with hydrogen production up to the production gate. This document applies to and includes every step within the production process up to the production gate (see Figure 2 in the Introduction).
+    NOTE            Complementary documents in the ISO 19870 series will consider hydrogen conditioning, conversion and transport methods.
+    ISO 14044 requires the goal and scope of a life cycle assessment (LCA) be clearly defined and be consistent with the intended application. Due to the iterative nature of LCAs, it is possible that the LCA scope needs to be refined during the study. According to ISO 14040:2006, A.2, the goals and scope of LCAs correspond to one of the following two approaches:
+
+    an approach that assigns elementary flows and potential environmental impacts to a specific product system, typically as an account of the history of the product (see 4.1.2);
+    an approach that studies the environmental consequences of possible (future) changes between alternative product systems (see 4.1.3).
+
+    In this document, approach a) is referred to as an attributional approach, while approach b) is referred to as a consequential approach. Complementary information is accessible in the ILCD handbook[4].
+    A carbon footprint of a product (CFP) (3.1.2) or partial CFP (3.1.3) as defined by ISO 14067 can be estimated using either the attributional or the consequential approach, the latter corresponding to the use of “system expansion via substitution” to avoid allocation when a unit process yields multiple co-products. This document applies to the CFP for hydrogen production.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14067
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14067,81419&cs=1C2FAA2259B44920385D1398F088EB8F5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14071
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14071,81419&cs=1A28C44A34D690CF249F111EEBA304B8A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 13.020.40
+    text: Pollution, pollution control and conservation
+  - code: '27.075'
+    text: Hydrogen technologies
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19870'
+    partnumber: '1'

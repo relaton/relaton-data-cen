@@ -1,0 +1,144 @@
+---
+id: EN124352006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Expression of results of measurements in health sciences
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Expression of results of measurements in health sciences
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12613,6232&cs=1D86AA5BFAC1027D1001B9AC8D88C327D
+docidentifier:
+- content: EN 12435:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-12-14'
+- type: issued
+  at: '2006-01-25'
+- type: announced
+  at: '2006-04-30'
+- type: published
+  at: '2006-07-31'
+- type: obsoleted
+  at: '2006-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document is intended for use by parties to the design, development,
+    acquisition, use and monitoring of health-care related information and information
+    systems. It provides a list of units of measurement to be used in representing
+    values of measurable quantities in health sciences. \r\nThe International System
+    of Units forms the basis for this EN. Units with their associated kinds-of-quantity
+    are arranged in order of dimension in Tables 1, 2 and 4 (Clause 5), and in Annex
+    A.\r\nDifferent kinds-of-quantity may apply to a given combination of component(s)
+    and system. Often the different quantities are interconvertible and examples of
+    such interconvertibility are given in Annex C.\r\nTables of conversion factors
+    (Annex A) are provided from units in current use to SI units or their multiples.\r\nTo
+    represent the result of a measurement (Clause 6), this EN addresses requirements
+    for the following:\r\n¾\trelational operator (Clause 4)\r\n¾\tnumerical value
+    (Subclause 6.1)\r\n¾\tuncertainty of measurement (Subclause 6.2; Annex D)\r\n¾\tunit
+    of measurement (Clause 5).\r\nThis EN covers the requirements for representation
+    of these data elements in displayed and printed form, and provides an approach
+    for support of languages in non-Roman alphabets (Clause 7).\r\nThe scope of this
+    standard is limited to textual representation. Support is not provided for the
+    display or printing of images or graphs. \r\nThis standard does not cover the
+    requirements for expression of the results of measurements in speech, speech synthesis
+    or handwriting. It does not cover the form and syntax of requests for clinical
+    measurements, nor detailed aspects of data transmission. It refers the user to
+    other CEN standards that address the detailed specification of the interchange
+    format. It does not address the syntax for recording of natural-language statements
+    about quantities, such as those used in recording information about drugs dispensed
+    or about treatment of patients. It does not cover the units of financial quantitie"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12435:1999
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12518&cs=12084F45F47D0BD3A24CE5915C40F2353
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 31-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-31-11,12613&cs=12FC6E414B0004FA1D4A4903D61F8949E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12613&cs=18AFD5E40819C008752F8DFCBFEA8CC73
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 11.020.20
+    text: Medical science
+  - code: 35.240.70
+    text: IT applications in science
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12435'

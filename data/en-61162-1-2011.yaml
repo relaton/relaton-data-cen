@@ -1,0 +1,127 @@
+---
+id: EN6116212011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital interfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Single talker and multiple listeners'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems - Digital
+    interfaces - Part 1: Single talker and multiple listeners'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:43785,1258049&cs=1CAE9D5063AD16B6B137ABF0BAEB1C03B
+docidentifier:
+- content: EN 61162-1:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-01-01'
+- type: issued
+  at: '2011-01-07'
+- type: announced
+  at: '2011-04-01'
+- type: published
+  at: '2011-10-01'
+- type: obsoleted
+  at: '2014-01-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Maritime navigation and radiocommunication equipment and systems
+      identifier:
+      - type: number
+        content: '80'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61162-1:2010(E) contains the requirements for data communication between
+    maritime electronic instruments, navigation and radiocommunication equipment when
+    interconnected via an appropriate system. Is intended to support one-way serial
+    data transmission from a single talker to one or more listeners. This data is
+    in printable ASCII form and may include information such as position, speed, depth,
+    frequency allocation, etc. Typical messages may be from about 11 to a maximum
+    of 79 characters in length and generally require transmission no more rapidly
+    than one message per second. For applications where a faster transmission rate
+    is necessary, reference should be made to IEC 61162-2. The main changes with respect
+    to the previous edition are listed below:  - certain sentences have been removed
+    as they are not used by other standards prepared by technical committee 80;  -
+    new sentences have been added; corrections have been made to certain sentences
+    (ABK, BBM, DOR, FIR, SSD, TUT, and VTG);  - new fields have been added to certain
+    sentences;  - three additional tests have been added to Annex B.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61162-1:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45020&cs=1DAC01B4976B5C026938655B297ACB5D6
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61162-1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60755&cs=1BBA8BCF80D0F0A5DC3E9D07FF5046C95
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61162'
+    partnumber: '1'

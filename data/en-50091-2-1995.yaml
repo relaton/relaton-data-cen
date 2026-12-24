@@ -1,0 +1,126 @@
+---
+id: EN5009121995
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Uninterruptible power systems (UPS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: EMC requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Uninterruptible power systems (UPS) - Part 2: EMC requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:54471,1258337&cs=1458EE5AEC3D52A5040F93FF9621439FB
+docidentifier:
+- content: EN 50091-2:1995
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1995-03-06'
+- type: issued
+  at: '1995-09-18'
+- type: announced
+  at: '1995-09-01'
+- type: published
+  at: '1996-03-01'
+- type: obsoleted
+  at: '1999-03-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power electronics
+      identifier:
+      - type: number
+        content: 22X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This EMC Standard applies to single UPS units or UPS systems comprising
+    a number of interconnected UPS and associated control/switchgear forming a single
+    power system, intended to be installed in any operator accessible area or in separated
+    electrical locations, connected to either industrial or public low voltage supply
+    networks. This product EMC Standard will take precedence over all aspects of the
+    Generic Standards and no additional testing is necessary. The requirements have
+    been selected so as to ensure an adequate level of electromagnetic compatibility
+    (EMC) for UPS at public and industrial locations. These levels cannot however
+    cover extreme cases which may occur in any location, but with extremely low probability.
+    It takes account of the differing test conditions necessary to encompass the range
+    of physical sizes and power ratings of UPS. A UPS unit or system shall meet the
+    relevant requirements of this Standard as a stand-alone product. EMC phenomena
+    produced by any customers' load connected to the output of the UPS equipment shall
+    not be taken into account. Special installation environments are not covered nor
+    are fault conditions of UPS taken into account. This Standard does not cover DC
+    supplied electronic ballasts (IEC 924 and IEC 925) or UPS based on rotating machines.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1995'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62040-2:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55122&cs=1BA3F6A9CB7772C398C2B86C36C2F3417
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:54471&cs=11EDA9C351B1C4999E1AB4470FB832FCE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50091'
+    partnumber: '2'

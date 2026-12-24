@@ -1,0 +1,155 @@
+---
+id: ENISO1192922025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of the characteristic limits (decision threshold, detection
+    limit and limits of the coverage interval) for measurements of ionizing radiation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fundamentals and application
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Advanced applications (ISO/DIS 11929-2:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Determination of the characteristic limits (decision threshold, detection
+    limit and limits of the coverage interval) for measurements of ionizing radiation
+    - Fundamentals and application - Part 2: Advanced applications (ISO/DIS 11929-2:2025)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80919,1222800&cs=141091D09F22F5CBBF23BC15BA77A872D
+docidentifier:
+- content: EN ISO 11929-2:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-12-01'
+- type: issued
+  at: '2025-12-17'
+- type: announced
+  at: '2026-03-31'
+- type: published
+  at: '2026-06-30'
+- type: obsoleted
+  at: '2026-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Nuclear energy, nuclear technologies, and radiological protection
+      identifier:
+      - type: number
+        content: '430'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    The ISO 11929 series specifies a procedure, in the field of ionizing radiation metrology, for the calculation of the “decision threshold”, the “detection limit” and the “limits of the coverage interval” for a non-negative ionizing radiation measurand when counting measurements with preselection of time or counts are carried out. The measurand results from a gross count rate and a background count rate as well as from further quantities on the basis of a model of the evaluation. In particular, the measurand can be the net count rate as the difference of the gross count rate and the background count rate, or the net activity of a sample. It can also be influenced by calibration of the measuring system, by sample treatment and by other factors.
+    ISO 11929 has been divided into four parts covering elementary applications in ISO 11929-1, advanced applications on the basis of the GUM Supplement 1 in this document, applications to unfolding methods in ISO 11929-3, and guidance to the application in ISO 11929-4.
+    ISO 11929-1 covers basic applications of counting measurements frequently used in the field of ionizing radiation metrology. It is restricted to applications for which the uncertainties can be evaluated on the basis of the ISO/IEC Guide 98-3 (JCGM 2008). In ISO 11929-1:2025, Annex A, the special case of repeated counting measurements with random influences is covered, while measurements with linear analogous ratemeters are covered in ISO 11929-1:2025, Annex B.
+    ISO 11929-3 deals with the evaluation of measurements using unfolding methods and counting spectrometric multi-channel measurements if evaluated by unfolding methods, in particular, for alpha- and gamma‑spectrometric measurements. Further, it provides some advice on how to deal with correlations and covariances.
+    ISO 11929-4 gives guidance to the application of ISO 11929, summarizes shortly the general procedure and then presents a wide range of numerical examples. Information on the statistical roots of ISO 11929 and on its current development may be found elsewhere[30][31].
+    ISO 11929 also applies analogously to other measurements of any kind especially if a similar model of the evaluation is involved. Further practical examples can be found, for example, in ISO 18589[1], ISO 9696[2], ISO 9697[3], ISO 9698[4], ISO 10703[5], ISO 7503[6], ISO 28218[7] and ISO 11665[8].
+    NOTE            A code system, named UncertRadio, is available for calculations according to ISO 119291 to ISO 11929-3. UncertRadio[27][28] can be downloaded for free from https://www.thuenen.de/en/institutes/fisheries-ecology/fields-of-activity/marine-environment/coordination-centre-of-radioactivity/uncertradio. The download contains a setup installation file which copies all files and folders into a folder specified by the user. After installation one has to add information to the PATH of Windows as indicated by a pop‑up window during installation. English language can be chosen and extensive “help” information is available. Another tool is the package ‘metRology’[32] which is available for programming in R. It contains the two R functions ‘uncert’ and ‘uncertMC’ which perform the GUM conform uncertainty propagation, either analytically or by the Monte Carlo method, respectively. Covariances/correlations of input quantities are included. Applying these two functions within iterations for decision threshold and the detection limit calculations simplifies the programming effort significantly. It is also possible to imp
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11929-2:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:72264&cs=14406B68881828AA4068815E6A163E0E6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3534-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3534-1,80919&cs=1DE65CCBDED2DE63C669E3B3F6F8A4629
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 80000-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-80000-1,80919&cs=1875D9F360A6615F33AC335027E38D957
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 80000-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-80000-10,80919&cs=1D757CC15B3CA7408B4CA2106E9D0EF47
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC Guide 98-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-Guide-SPACE-98-3,80919&cs=14AEA051C54B6198F6D4B46B61F56BC4A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC Guide 99
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-Guide-SPACE-99,80919&cs=1CA3FFDB7C67E8A9114997B85F1B6A923
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11929'
+    partnumber: '2'

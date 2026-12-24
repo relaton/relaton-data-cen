@@ -1,0 +1,135 @@
+---
+id: CENTS159132007
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Flanges and their joints
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design rules for gasketed circular flange connections
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Calculation method for metal to metal contact type flanged joint'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Flanges and their joints - Design rules for gasketed circular flange connections
+    - Part 3: Calculation method for metal to metal contact type flanged joint'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:21741,6057&cs=128C92D5E6F889294A2FF227CAF8205ED
+docidentifier:
+- content: CEN/TS 1591-3:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-06-16'
+- type: issued
+  at: '2007-07-25'
+- type: announced
+  at: '2007-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Flanges and their joints
+      identifier:
+      - type: number
+        content: '74'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The aim of this Technical Specification is to describe a calculation method
+    dedicated to Bolted Flange Connections (BFC) with metal to metal contact (MMC).
+    It is dedicated to BFC where MMC occurs in a region between the outside diameter
+    of the gasket and the inside diameter of the bolt hole region. For MMC inside
+    the gasket and for MMC outside the bolt hole region, the present method is not
+    appropriate.\r\nThe calculation method proposed in this Technical Specification
+    is mainly based on the method described in EN 1591-1, dedicated to floating type
+    BFC. The behaviour of the complete flanges-bolts-gasket system is considered.
+    In assembly condition as well as for all the subsequent load conditions, the BFC
+    components are maintained together by internal forces. This leads to deformations
+    and forces balances (see Annex F) which gives the basic relations between the
+    forces variations in the BFC.\r\nThe calculation of BFC with MMC leads to the
+    consideration of an additional force compared to the EN 1591-1 calculation method:
+    the reaction force in the MMC area. It explains why two compliance equations are
+    required in this Technical Specification (in the EN 1591-1 calculation method
+    just one compliance equation is needed to determine the internal forces in all
+    the load conditions).\r\nUnlike EN 1591-1 where the internal forces variations
+    are determined with the compliance relation between the assembly and the considered
+    load condition, here, the internal forces variations are determined by using the
+    compliance relations between two consecutive load conditions.\r\nThis method does
+    not treat non-gasketed pipe joints.\r\n1.1\tRequirement for use of the Method\r\nWhere
+    permitted, the Method is an alternative to design validation by other means e.g.\r\n-\tspecial
+    testing;\r\n-\tproven practice.\r\n-\tUse of standard flanges within permitted
+    conditions\r\n1.2\tGeometry\r\nThe Method is applicable to the configurations
+    having:\r\n-\tflanges whose section is given or may be assimilated to those given
+    in Figures"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1591-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1591-2,21741&cs=16CC733C893F02647BC50F99588E87759
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:21741&cs=1B64A33580D36C6EFBE7B4A78FC773A80
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 23.040.60
+    text: Flanges, couplings and joints
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '1591'
+    partnumber: '3'

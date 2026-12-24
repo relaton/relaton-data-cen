@@ -1,0 +1,96 @@
+---
+id: prEN5009044
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Home and Building Electronic Systems (HBES)- Part -4-4 HBES IoT Point API
+  type: title-main
+- language: en
+  script: Latn
+  content: Home and Building Electronic Systems (HBES)- Part -4-4 HBES IoT Point API
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:84620,1258281&cs=187FD360A187BD6E2CBA9DA585D9D2489
+docidentifier:
+- content: prEN 50090-4-4
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Home and Building Electronic Systems (HBES)
+      identifier:
+      - type: number
+        content: '205'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The Point API provides a mapping of HBES AL data to a RESTful resource
+    model and CBOR/JSON based data representation that is used to communicate over
+    IP. Using this API, a client can read/write values or can subscribe to Point events
+    (e.g., switch on/off). \nThe HBES IoT Point API is based on the following building
+    blocks:\n1.\tDiscovery\n2.\tS-Mode Messaging\n3.\tPoint Read, Write and Publish/Subscribe\n4.\tSecurity\nThis
+    version of the HBES IoT Point API specification solely considers the use of CoAP
+    as application protocol. \nCompared to the previous 2024 version, this version
+    has been brought in line with the state of affairs of the specifications at the
+    CLC cooperating partner, KNX. \n"
+status:
+  stage:
+    content: Committee stage
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50090-4-4:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:76630&cs=12B737C60EE6B92590CAD96B0E1CD72EC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50090'
+    partnumber: '4:4'

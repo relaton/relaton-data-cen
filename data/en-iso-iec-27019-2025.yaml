@@ -1,0 +1,124 @@
+---
+id: ENISOIEC270192025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information security controls for the energy utility industry (ISO/IEC
+    27019:2024)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection - Information
+    security controls for the energy utility industry (ISO/IEC 27019:2024)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:82081,2307986&cs=1F63F26DC6695A65E7D06AFEA4E7D4B19
+docidentifier:
+- content: EN ISO/IEC 27019:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-12-07'
+- type: issued
+  at: '2025-12-10'
+- type: announced
+  at: '2026-03-31'
+- type: published
+  at: '2026-06-30'
+- type: obsoleted
+  at: '2026-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document provides information security controls for the energy utility industry, based on ISO/IEC 27002:2022, for controlling and monitoring the production or generation, transmission, storage and distribution of electric power, gas, oil and heat, and for the control of associated supporting processes. This includes in particular the following:
+    —    central and distributed process control, monitoring and automation technology as well as information systems used for their operation, such as programming and parameterization devices;
+    —    digital controllers and automation components such as control and field devices or programmable logic controllers (PLCs), including digital sensor and actuator elements;
+    —    all further supporting information systems used in the process control domain, e.g. for supplementary data visualization tasks and for controlling, monitoring, data archiving, historian logging, reporting and documentation purposes;
+    —    communication technology used in the process control domain, e.g. networks, telemetry, telecontrol applications and remote-control technology;
+    —    Advanced metering infrastructure (AMI) components, e.g. smart meters;
+    —    measurement devices, e.g. for emission values;
+    —    digital protection and safety systems, e.g. protection relays, safety PLCs, emergency governor mechanisms;
+    —    energy management systems, e.g. for distributed energy resources (DER), electric charging infrastructures, and for private households, residential buildings or industrial customer installations;
+    —    distributed components of smart grid environments, e.g. in energy grids, in private households, residential buildings or industrial customer installations;
+    —    all software, firmware and applications installed on above-mentioned systems, e.g. distribution management system (DMS) applications or outage management systems (OMS);
+    —    any premises housing the abovementioned equipment and systems;
+    —    remote maintenance systems for abovementioned systems.
+    This document does not apply to the process control domain of nuclear facilities. This domain is covered by IEC 63096.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27019:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:69309&cs=13E2FFBFC7A43BD8D50CC35D7158890EC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:82081&cs=179821B243376AD2962A1B05FB1BE5CC4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '27019'

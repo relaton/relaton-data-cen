@@ -1,0 +1,128 @@
+---
+id: EN611584122012
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-12: Data-link layer protocol specification -- Type 12 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-12:
+    Data-link layer protocol specification -- Type 12 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57069,1257871&cs=162A2B66D742107C4DCE69BDF18B1E03F
+docidentifier:
+- content: EN 61158-4-12:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-03-28'
+- type: issued
+  at: '2012-05-25'
+- type: announced
+  at: '2012-06-28'
+- type: published
+  at: '2012-12-28'
+- type: obsoleted
+  at: '2015-03-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61158-4-12:2010(E) specifies procedures for the transfer of data and
+    control information from one data-link user entity to one or more user entity;
+    the structure of the DLPDUs used for the transfer of data and control information
+    by the protocol of this standard, and their representation as physical interface
+    data units. The procedures are defined in terms of the interactions between DL
+    entities (DLEs) through the exchange of DLPDUs; the interactions between a DL
+    service (DLS) provider and a DLS-user in the same system through the exchange
+    of DLS primitives; the interactions between a DLS-provider and the MAC services
+    of ISO/IEC 8802-3. This second edition cancels and replaces the first edition
+    published in 2007 and constitutes a technical revision. The main changes with
+    respect to the previous edition are: bug fixes and editorial improvements.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-12:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53986&cs=1301B2025519236E23ACCCA5A8D7DDD01
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-12:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:59100&cs=183EDC7BA9498B16ABA09231D99A55961
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '4:12'

@@ -1,0 +1,127 @@
+---
+id: ENISO2171912026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Personalization of on-board equipment (OBE)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Framework (ISO 21719-1:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic fee collection - Personalization of on-board equipment (OBE)
+    - Part 1: Framework (ISO 21719-1:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80925,6259&cs=1989153E2FBCA5077501945F66952C325
+docidentifier:
+- content: EN ISO 21719-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-11-14'
+- type: issued
+  at: '2026-03-18'
+- type: announced
+  at: '2026-06-30'
+- type: published
+  at: '2026-09-30'
+- type: obsoleted
+  at: '2026-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document establishes a framework and specifies electronic fee collection (EFC) functions for the personalization process of on-board equipment (OBE) used for EFC.
+    The personalization process takes place within the domain of the entity that is responsible for the application in the OBE.
+    This document is applicable to the EFC interface, e.g. using dedicated short-range communication or integrated circuit(s) card, between the personalization equipment (PE) and OBE as shown in Figure 1.
+    This document does not cover the following:
+
+    whether the personalization functionality resides completely in the PE or whether this functionality instead resides in a central system, where the PE is more or less “transparent”;
+    the exact application command or message structures for the EFC personalization functionality (these are dependent on the communication media and are described in subsequent parts of the ISO 21719 series);
+    the test procedures for evaluation of an implementation for conformity to the requirements in this document;
+    setting-up of operating organizations (e.g. toll service provider, personalization agent, trusted third party).
+
+    NOTE            Some of the issues listed above are subject to separate documents prepared by ISO/TC 204, CEN/TC 278 and the European Telecommunications Standards Institute – Electromagnetic compatibility and Radio Spectrum Matters (ETSI ERM).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 21719-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:64495&cs=1FFA07E707D11DCAA5BE649D37631634E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17573-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17573-2,80925&cs=15AE20B3DC511C20507B8877F6270442F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '21719'
+    partnumber: '1'

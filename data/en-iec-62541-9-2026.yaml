@@ -1,0 +1,215 @@
+---
+id: ENIEC6254192026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Alarms and Conditions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 9: Alarms and Conditions'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77449,1257871&cs=1A05F3BB0730730A75028B98724B3DD3C
+docidentifier:
+- content: EN IEC 62541-9:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-05-21'
+- type: issued
+  at: '2026-06-26'
+- type: announced
+  at: '2026-12-31'
+- type: published
+  at: '2027-06-30'
+- type: obsoleted
+  at: '2029-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 62541-9:2026 specifies the representation of Alarms and Conditions
+    in the OPC Unified Architecture. Included is the Information Model representation
+    of Alarms and Conditions in the OPC UA address space. Other aspects of alarm systems
+    like alarm philosophy, life cycle, alarm response times, alarm types and many
+    other details are captured in standards such as IEC 62682 and ISA 18.2. The Alarms
+    and Conditions Information Model in this document, is designed in accordance with
+    IEC 62682 and ISA 18.2. Annex C specifies a recommended mapping between OPC Classic
+    Alarm & Events (A&E) servers to the model described in this document. Annex A
+    describes recommended localized names for Alarm states. Annex B describes examples
+    (e.g. Event sequences, Alarm areas in AddressSpace). This fourth edition cancels
+    and replaces the third edition published in 2020. This edition constitutes a technical
+    revision.\n\r\nThis edition includes the following significant technical changes
+    with respect to the previous edition:\n\r\na) addition of \"Comment\" parameter
+    to Alarm shelving methods;\n\r\nb) addition of method that allows a client to
+    get the members of a group, since it is possible that the AddressSpace does not
+    expose instances of alarms;\n\r\nc) addition of deadband properties for all limits
+    in the limit AlarmType (from which all other types described in this issue are
+    derived);\n\r\nd) addition of text explaining the disabling of alarms is no longer
+    supported in ISA 18.2 and that it is maintained in this document for backward
+    compatibility, but that it is recommended that Alarm not be disabled;\n\r\ne)
+    addition of optional severities for limit alarms;\n\r\nf) addition of new AlarmState
+    variable type that can be used to collect alarm information for displays on graphics;\n\r\ng)
+    addition of SupportsFilterRetain property to improve Client filtering;\n\r\nh)
+    removal of ConditionSubClassId and ConditionSubClassNames from the conditiontype
+    definition since they are now defined in BaseEventType."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-9:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67655&cs=183AC50553217543CEAB40A451331212F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-1,77449&cs=1246AAA7EA9A81ECF9FDD9A1050CC5E8D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-11,77449&cs=156BFD106CB40F3944469E0BB8E3B78D3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-16
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-16,77449&cs=16C7EFFA1B3CD1188652F6468859FDB18
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-3,77449&cs=170AA0FA0A9F65D13200D0C125A9DB697
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,77449&cs=19EBD3FA8DBAB3502F3139FEC6A56EC7E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-5,77449&cs=19587FC6F6B27408E1C492D51CA24D81B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-6,77449&cs=1319A6E25EFD4FA797DEA0C5A6523790E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-7,77449&cs=19BCCE164C1B524F1538BE1C896626D6E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-8,77449&cs=1D256499D49784822789A9291ADDBD9D7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62682
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62682,77449&cs=12DA1F7E60D827B8117EE19FC77B417E7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISA 18.2-2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISA-SPACE-18.2-2009,77449&cs=117FF7E30AF04DDF1320A25281170DF94
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '9'

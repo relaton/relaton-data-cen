@@ -1,0 +1,124 @@
+---
+id: ENISO120052022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lasers and laser-related equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods for laser beam parameters
+  type: title-main
+- language: en
+  script: Latn
+  content: Polarization (ISO 12005:2022)
+  type: title-part
+- language: en
+  script: Latn
+  content: Lasers and laser-related equipment - Test methods for laser beam parameters
+    - Polarization (ISO 12005:2022)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:70995,6105&cs=1B7BC020C47388325DD292979CC62C0CD
+docidentifier:
+- content: EN ISO 12005:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-05-21'
+- type: issued
+  at: '2022-06-15'
+- type: announced
+  at: '2022-09-30'
+- type: published
+  at: '2022-12-31'
+- type: obsoleted
+  at: '2022-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Lasers and photonics
+      identifier:
+      - type: number
+        content: '123'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies a method, which is a relatively quick and simple method with minimum equipment, for determining the polarization status and, whenever possible, the degree of polarization of the beam from a continuous wave (cw) laser. It can also be applied to repetitively pulsed lasers, if their electric field vector orientation does not change from pulse to pulse.
+    This document also specifies the method for determining the direction of the electric-field vector oscillation in the case of (completely or partially) linearly polarized laser beams. It is assumed that the laser radiation is quasimonochromatic and sufficiently stable for the purpose of the measurement. This document is applicable to radiation that has uniform polarization over its cross-sectional area.
+    The knowledge of the polarization status can be very important for some applications of lasers with a high divergence angle, for instance when the beam of such a laser shall be coupled with polarization dependent devices (e.g. polarization maintaining fibres). This document is applicable not only for a narrow and almost collimated laser beam but also for highly divergent beams as well as for beams with large apertures.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12005:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:3639&cs=12290E71F78C718DCFCB5E415FF6250C9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11145
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11145,70995&cs=1042EBF39A01B25BFE61361B0319631A3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11554
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11554,70995&cs=1E68021933F598EA02BF1FBBF7FB4AAEB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12005'

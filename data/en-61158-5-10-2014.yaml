@@ -1,0 +1,141 @@
+---
+id: EN611585102014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-10: Application layer service definition -- Type 10 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 5-10:
+    Application layer service definition -- Type 10 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:59115,1257871&cs=18367CEB562852F08D89E32279702B8C2
+docidentifier:
+- content: EN 61158-5-10:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-09-22'
+- type: issued
+  at: '2014-10-17'
+- type: announced
+  at: '2014-12-22'
+- type: published
+  at: '2015-06-22'
+- type: obsoleted
+  at: '2017-09-22'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61158-5-10:2014 defines the services provided to the FAL user at the boundary between the user and the application layer of the fieldbus reference model, and Systems Management at the boundary between the application layer and Systems Management of the fieldbus reference model. This standard specifies the structure and services of the IEC fieldbus application layer, in conformance with the OSI Basic Reference Model (ISO/IEC 7498-1) and the OSI application layer structure (ISO/IEC 9545). This third edition cancels and replaces the second edition published in 2010 and constitutes a technical revision. The main changes are:
+
+    - Change from MRP integration to MRP reference;
+
+    - Integration of dynamic frame packing, fragmentation and fast forwarding;
+
+    - Integration of autoconfiguration;
+
+    - Integration of seamless media redundancy MRPD;
+
+    - Basic integration of the System Redundancy Layer;
+
+    - Basic integration of the Configure In Run functionality;
+
+    - Optimization of RT_CLASS_3 startup and forwarding;
+
+    - Optimization of the startup time from power down;
+
+    - New fiber cable type GI-PCF;
+
+    - Removal of MRRT;
+
+    - Update of the LLDP-EXT-MIB.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-10:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46032&cs=12CFE398258D82B267967694D1F6FF1F9
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-5-10:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69559&cs=16E976C6CC7743AC5DE5749E73860156C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '5:10'

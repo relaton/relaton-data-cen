@@ -1,0 +1,148 @@
+---
+id: EN5061712024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technical parameters of train detection systems for the interoperability
+    of the trans-European railway system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Track circuits'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Technical parameters of train detection systems
+    for the interoperability of the trans-European railway system - Part 1: Track
+    circuits'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71560,1257173&cs=1AF12597A7A4455DE5D471E07A7B40E8B
+docidentifier:
+- content: EN 50617-1:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-08-19'
+- type: issued
+  at: '2024-11-15'
+- type: announced
+  at: '2025-05-31'
+- type: published
+  at: '2025-11-30'
+- type: obsoleted
+  at: '2027-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the technical parameters of track circuits associated
+    with the interference current emissions limits for RST in the context of interoperability
+    defined in the form of Frequency Management in ERA/ERTMS/033281 v4.0. The limits
+    for compatibility between rolling stock and track circuits addressed in this document
+    allow provision for known interference phenomena linked to traction power supply
+    including associated protection (over voltage, short-circuit current and basic
+    transient effects like in-rush current and power cut-off), and other known sources
+    of interference.\r\nThis document is intended to be used to assess compliance
+    of track circuits and other forms of train detection systems using the rails as
+    part of their detection principles, in the context of the European Directive on
+    the interoperability of the trans-European railway system and the associated technical
+    specification for interoperability relating to the control-command and signalling
+    track-side subsystems.\r\nThe document describes technical parameters to consider
+    for achieving the compatibility of the track circuit with the emissions limits
+    defined in the frequency management for rolling stock (ERA/ERTMS/033281 v4.0).
+    These parameters are structured and allocated according to their basic references
+    as follows:\r\n- technical track circuit parameters;\r\n- train based parameters;\r\n-
+    track based parameters;\r\n- environmental and other parameters including EMC.\r\nEach
+    parameter is defined by a short general description, the definition of the requirement,
+    the relation to other standards and a procedure to show the fulfilment of the
+    requirement as far as necessary. An overview of the safety relevance of each parameter
+    is given - in the context of this document - in a separate table.\r\nThis document
+    is applicable to track circuits on all lines, including non-electrified lines.
+    However, for track circuits intended to be installed only on non-electrified lines,
+    some parameters can be disapplied."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50617-1:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44698&cs=1A2FEEE27CEE811E763C671208FE0B1DF
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 50617-1:2027
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:82458&cs=138E2E5D96C251951381D04E5796700AE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:71560&cs=1FB2A9A1669243078E28E958A5A449A01
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.260.99
+    text: Other electrical equipment for working in special conditions
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50617'
+    partnumber: '1'

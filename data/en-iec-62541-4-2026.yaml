@@ -1,0 +1,232 @@
+---
+id: ENIEC6254142026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Services'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 4: Services'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77438,1257871&cs=1F13ACDE027A0A9A7C91CC6A391CE1877
+docidentifier:
+- content: EN IEC 62541-4:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-20'
+- type: issued
+  at: '2026-02-06'
+- type: announced
+  at: '2026-08-31'
+- type: published
+  at: '2027-02-28'
+- type: obsoleted
+  at: '2029-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62541-4:2025 is available as IEC 62541-4:2025 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 62541-4:2025 defines the OPC Unified Architecture (OPC UA) Services. The Services defined are the collection of abstract Remote Procedure Calls (RPC) that are implemented by OPC UA Servers and called by OPC UA Clients. All interactions between OPC UA Clients and Servers occur via these Services. The defined Services are considered abstract because no particular RPC mechanism for implementation is defined in this document. IEC 62541‑6 specifies one or more concrete mappings supported for implementation. For example, one mapping in IEC 62541‑6 is to UA-TCP UA-SC UA-Binary. In that case the Services described in this document appear as OPC UA Binary encoded payload, secured with OPC UA Secure Conversation and transported via OPC UA TCP. Not all OPC UA Servers implement all of the defined Services. IEC 62541‑7 defines the Profiles that dictate which Services must be implemented in order to be compliant with a particular Profile. A BNF (Backus-Naur form) for browse path names is described in Annex A. This fourth edition cancels and replaces the third edition published in 2020. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) addition of new definitions to Method Call Service to allow optional Method arguments;
+
+    b)addition of reference to SystemStatusChangeEventType for event monitored item error scenarios;
+
+    c) enhancement of the general description of how determining if a Certificate is trusted;
+
+    d) addition of support for ECC;
+
+    e) addition of revisedAggregateConfiguration to AggregateFilterResult structure;
+
+    f) addition of INVALID to the BrowseDirection enumeration data type;
+
+    g) addition of INVALID to the TimestampsToReturn enumeration data type;
+
+    h) addition of definitions that make sure the subscription functionality works if retransmission queues are optional;
+
+    i) addition of client checks has been added to be symmetric to the Server Certificate check has been added;
+
+    j) clarification that ‘local’ top level domain is not appended by server into certificate and not checked by client when returned from LDS-ME;
+
+    k) addition of a definition for expiration behaviour of IssuedIdentityTokens;
+
+    l) addition of status code Good_PasswordChangeRequired to ActivateSession;
+
+    m) restriction of AdditionalInfo to servers in debug mode;
+
+    n) addition of new status code Bad_ServerTooBusy;
+
+    o) addition of definition for cases where server certificate must be contained in GetEndpoints response.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67640&cs=12C9F8A4F4D1DBCA9BA2402F3CEDEA101
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-1,77438&cs=1BAE51DF0C38AB6ADC1124D2936387FBA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-11,77438&cs=13CD007D01C3E1C3A4693DE638B90BA46
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-12,77438&cs=1E231DA120A5CA2C4D976524BD54FC19E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-13
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-13,77438&cs=1AE18E8AB679EFC604757EE053345D7EE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-18
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-18,77438&cs=183CEFFFA0AB0AB41961773532E8CD41C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-2,77438&cs=16209FC729292E7FEF879733AF73FB004
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-3,77438&cs=1BD42CC3F96C0673676A60B9757C2CF59
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-5,77438&cs=1CD51D8F3D86B7815BD09C52FA12ADACA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-6,77438&cs=12A32B719A2CD08B59F603CCB5D4943A0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-7,77438&cs=15355358892542775C2D6EBB4693370D2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-8,77438&cs=1964295D5C861262666065DB9A77D91D5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-9,77438&cs=119F5F17596D06A95E4E953C33BC477AB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '4'

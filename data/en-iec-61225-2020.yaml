@@ -1,0 +1,127 @@
+---
+id: ENIEC612252020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumentation, control and electrical power systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for static uninterruptible DC and AC power supply systems
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear power plants - Instrumentation, control and electrical power systems
+    - Requirements for static uninterruptible DC and AC power supply systems
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69202,1258679&cs=1A22DBF4AEA0EDA2194EE3EDDBFE36A36
+docidentifier:
+- content: EN IEC 61225:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-02-17'
+- type: issued
+  at: '2020-03-27'
+- type: announced
+  at: '2020-06-17'
+- type: published
+  at: '2020-09-17'
+- type: obsoleted
+  at: '2023-09-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Instrumentation, control and electrical power systems of nuclear
+          facilities
+      identifier:
+      - type: number
+        content: 45AX
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61225:2019 specifies the performance and the functional characteristics of the low voltage static uninterruptible power supply (SUPS) systems in a nuclear power plant and, for applicable parts, in general for nuclear facilities. An uninterruptible power supply is an electrical equipment which draws electrical energy from a source, stores it and maintains supply in a specified form by means inside the equipment to output terminals. A static uninterruptible power supply (SUPS) has no rotating parts to perform its functions.
+
+    This third edition cancels and replaces the second edition published in 2005. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a)  the principal objective of this edition is to address the requirements on the static uninterruptible power supplies in nuclear power plants;
+
+    b)  in addition to Instrumentation and Control (I&C) power supplies include all static uninterruptible power supplies;
+
+    c)  emphasize that the static uninterruptible power supplies shall protect the connected equipment (loads) from transients on the on-site AC distribution system (the immunity concept);
+
+    d)  in accordance with the defence-in-depth concept, this standard applies to static uninterruptible power supplies for all equipment, not only for equipment important to safety, with a graded approach to verification and validation;
+
+    e) addition of the requirement that, when batteries are connected in parallel under abnormal operating conditions, they shall be properly protected with isolation devices to avoid any failure that may impair more than one division of the uninterruptible power supply.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61225:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:82662&cs=1410BCD6C1F0E30D64FCA4EA41C4241B0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:69202&cs=150189C01B377ECDD71BF0E282253722A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61225'

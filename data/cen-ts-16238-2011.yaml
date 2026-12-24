@@ -1,0 +1,135 @@
+---
+id: CENTS162382011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Open Interface between Machine Control and Reading Coding System
+  type: title-main
+- language: en
+  script: Latn
+  content: MC/RC-Interface
+  type: title-part
+- language: en
+  script: Latn
+  content: Postal services - Open Interface between Machine Control and Reading Coding
+    System - MC/RC-Interface
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:32557,6301&cs=1AECCFAD4D8114CB2B6DAC8D3065A2B8B
+docidentifier:
+- content: CEN/TS 16238:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-06-04'
+- type: issued
+  at: '2011-09-14'
+- type: announced
+  at: '2011-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification describes the “Open Standard Interface between
+    Image Processor, Machine Control and Image Controller” (IP/MC/IC Interface) in
+    the context of postal automation equipment. \r\nThe following architectural overview
+    is the basis for this interface standardization:\r\nIt was agreed to unify the
+    interfaces between\r\na) Image Processor and Image Controller,\r\nb) Image Processor
+    and Machine Control and\r\nc) Machine Control and Image Controller\r\nand to produce
+    one common specification for this so-called IP/MC/IC Interface.\r\nThe communication
+    partners of this interface will be called Machine or Machine Control (MC) on the
+    one side and Reading/Coding (RC) System on the other side.\r\nThere may be several
+    instances of this interface, depending on the implementation of the MC and the
+    connected RC.\r\nNOTE\tinterfaces for synchronizing the lifted images with their
+    mailpiece_IDs provided by the machine are not shown in the figure above and are
+    not subject of standardization within the first release of this interface. \r\nFrom
+    the customer point of view the following two scenarios are relevant. The systems
+    MACHINE and RC SYSTEM are to be considered as \"black boxes\" thus not detailing
+    internal system structure and interfaces.\r\n1) The Machine already includes Camera
+    and Image Processor and will be connected to a 3rd-party RC System including Image
+    Controller and Enrichment Devices.\r\n2) The Machine will be connected to a 3rd-party
+    RC System including Camera, Image Processor, Image Controller and Enrichment Devices.
+    The Camera and (possibly) the Image Processor will have to be mechanically integrated
+    into the machine. \r\nNOTE\tThe camera can be provided by any 3rd-party. This
+    should not impede on the IP/MC/IC interfaces !\r\nThis standard is arranged under
+    4 main clauses as described in Figure 4. \r\n- UCM (Use Case Model) describes
+    the use cases for the IP/MC/IC Interface using sequence diagrams with messages.\r\n-
+    IDD (Interface Design Description) defines the data model (...)"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15448
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-15448,32557&cs=11F5A0089201B35615A66C92E8CBA13C7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:32557&cs=12286AA337E5299ECC79FDA1606784A75
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.240'
+    text: Postal services
+  - code: 35.240.69
+    text: IT applications in postal services
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16238'

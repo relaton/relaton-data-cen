@@ -1,0 +1,143 @@
+---
+id: EN1314912004
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Road vehicle scheduling and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: WORLDFIP definition and application rules for onboard data transmission'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Road vehicle scheduling and control systems - Part
+    1: WORLDFIP definition and application rules for onboard data transmission'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:23151,6259&cs=143E47F597BFF364C8FCA5788BE4C56F9
+docidentifier:
+- content: EN 13149-1:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-04-01'
+- type: issued
+  at: '2004-08-18'
+- type: announced
+  at: '2004-11-30'
+- type: published
+  at: '2005-02-28'
+- type: obsoleted
+  at: '2005-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The present document specifies the choice and the general application's
+    rules of an onboard data transmission bus between the different equipment for
+    service operations and monitoring of the fleet. This applies to equipment installed
+    onboard buses, trolleybuses and tramways only as part of a bus fleet operation.
+    It excludes tramways when they are operated as part of a train, subway or metro
+    operation. The equipment includes operations aid systems, automatic passenger
+    information systems, fare collection systems, etc....\r\nThe equipment directly
+    related to the functioning of the vehicle (driver dashboard, engine management,
+    brake systems, door opening systems, etc...) are excluded from the scope of the
+    present document and are dealt with in other standardisation bodies.\r\nTwo alternative
+    transmission buses will be accepted. This document refers to the so called WORLDFIP
+    bus. A second set of documents will be published for the second solution (so called
+    CAN). There is no ranking between the two solutions and the selected bus system,
+    between the two standardised alternatives, shall be subject to an agreement between
+    each transport operating organisation and its equipment providers.\r\nThe present
+    document refers to the so called OSI transmission model and covers OSI layers
+    1,2,7, the other layers are not used in our applications.\r\nThe present document
+    covers the link between equipment inside a single vehicle. Although it could be
+    applied to multiple vehicles, this application is not explicitly covered by this
+    document.\r\nThe present document is the first part of a set of standards, related
+    to the onboard transmission bus, which will comprise, for each allowed transmission
+    bus, the following set of documents:\r\na)\tchoice of the bus and general application's
+    rules (EN 13149-1)\r\nb)\tcabling specifications (EN 13149-2)\r\nc)\tmessage's
+    content specifications (prENV 13149-3)\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 13149-1:1999
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:13973&cs=18D27F1B9F2A469BE61FCFA314FC195B6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:23151&cs=1B3F89572BC6B5DC0066CF596F1422092
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.160'
+    text: Microprocessor systems
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.080.20
+    text: Buses
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13149'
+    partnumber: '1'

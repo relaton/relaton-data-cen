@@ -1,0 +1,125 @@
+---
+id: CLCTS5049172024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General requirements for Home and Building Electronic Systems (HBES) and
+    Building Automation and Control Systems (BACS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: IT security and data protection -- User Guide'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'General requirements for Home and Building Electronic Systems (HBES) and
+    Building Automation and Control Systems (BACS) - Part 7: IT security and data
+    protection -- User Guide'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75291,1258281&cs=1E227ACAE2D9ABB07939326246850DD1F
+docidentifier:
+- content: CLC/TS 50491-7:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-10-21'
+- type: issued
+  at: '2024-11-15'
+- type: announced
+  at: '2025-05-31'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Home and Building Electronic Systems (HBES)
+      identifier:
+      - type: number
+        content: '205'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document provides guidance to set-up and manage/update a cybersecure
+    HBES/BACS connected to Internet.\r\nThis document provides:\r\n1)\tcategories
+    of HBES/BACS networks related to cybersecurity updates:\r\n-\tmanaged networks;\r\n-\tunmanaged
+    networks;\r\n2)\trisk analysis guide for the above-mentioned categories:\r\n-\tat
+    device level for both managed and unmanaged networks;\r\n-\tat system level for
+    managed ones only.\r\nFor manufacturers, the document provides a classification
+    based on the security levels from existing standards (ETSI EN 303 645, EN IEC
+    62443 (all parts)).\r\nFor installers, system integrators and administrators of
+    HBES/BACS this document provides guidance for each responsible actor, as listed
+    below:\r\n-\tsystem integrators and administrators:\r\n-\ta generic method for
+    assessment of the security risk for each product in the perspective of the overall
+    system. The result of the evaluation gives the minimum required security level
+    on product level corresponding to the manufacturer classification;\r\n-\tbest
+    practice measures on the system security level;\r\n-\ta guide to enhance the maturity
+    level of the cyber security management process.\r\n-\tinstallers, system integrators
+    and administrators:\r\n-\ta guide to select products to comply with the required
+    security level during configuration and operation.\r\nIn some commercial applications,
+    dedicated standards can apply per country that are not covered by this document,
+    e.g.:\r\n-\tfire (e.g. detection, alarm);\r\n-\tmedical;\r\n-\tsecurity applications:
+    Intruder alarms, video surveillance, access control;\r\n-\tcritical infrastructure;\r\n-\tAAL
+    (Active assisted living).\r\nFor such applications not covered by this document
+    the specification could be used as guidance."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:75291&cs=1B7416DE392CE8962E252A370FD96B1E3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50491'
+    partnumber: '7'

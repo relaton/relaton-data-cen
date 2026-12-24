@@ -1,0 +1,103 @@
+---
+id: prEN17997rev
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Braking
+  type: title-main
+- language: en
+  script: Latn
+  content: Definition of ETCS brake curve parameters for Gamma trains
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Braking - Definition of ETCS brake curve parameters
+    for Gamma trains
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:84156,6237&cs=1912BD571CB463B4B05AF81854F6FC4A0
+docidentifier:
+- content: prEN 17997 rev
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Railway applications
+      identifier:
+      - type: number
+        content: '256'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the methodology to define the train related braking
+    model and required emergency and service brake on-board parameters to enable speed
+    and distance monitoring for trains equipped and operated on railway lines using
+    ETCS Baseline 3. \r\nThis document is only applicable for ETCS Gamma braking model
+    trains (i.e. the train is said to be a “gamma” train). This document does not
+    specify the way these parameters are transferred to and can be used by the ETCS
+    on-board system (e.g. during start of mission - SoM). \r\nThe ETCS “conversion
+    models” are not covered by this document and are described in EN 16834:2019, Annex
+    F. The ETCS “conversion models” are intended for use with trains where the braking
+    performance is expressed using braked weight percentages (“lambda” train). \r\nAny
+    trackside related input parameters, including national values, are not covered
+    in this document. Information can be found in the SUBSET-026 (see [11]).\r\n"
+status:
+  stage:
+    content: Preliminary
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17997:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:70583&cs=137CD9F00E9E504C935CBD2A76D3B9EF5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

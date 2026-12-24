@@ -1,0 +1,131 @@
+---
+id: ENIEC61326232021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical equipment for measurement, control and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-3: Particular requirements -- Test configuration, operational conditions
+    and performance criteria for transducers with integrated or remote signal conditioning'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical equipment for measurement, control and laboratory use - EMC
+    requirements - Part 2-3: Particular requirements -- Test configuration, operational
+    conditions and performance criteria for transducers with integrated or remote
+    signal conditioning'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68574,1257871&cs=133804CFA42E20B8F598B228B073D35C8
+docidentifier:
+- content: EN IEC 61326-2-3:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-11-30'
+- type: issued
+  at: '2021-06-04'
+- type: announced
+  at: '2021-09-04'
+- type: published
+  at: '2021-12-04'
+- type: obsoleted
+  at: '2024-06-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61326-2-3:2020 is available as IEC 61326-2-3:2020 RLV which contains
+    the International Standard and its Redline version, showing all changes of the
+    technical content compared to the previous edition.IEC 61326-2-3:2020 specifies
+    more detailed test configurations, operational conditions and performance criteria
+    for transducers with integrated or remote signal conditioning. This document applies
+    only to transducers characterized by their ability to transform, with the aid
+    of an auxiliary energy source, a non-electric quantity to a process-relevant electrical
+    signal, and to output the signal at one or more PORTS. This document includes
+    transducers for electrochemical and biological measured quantities. The transducers
+    covered by this document can be powered by AC or DC voltage and/or by battery
+    or with internal power supply.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61326-2-3:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43364&cs=1F5D07A8E363E4E3D0609A0E6B23861FB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61326-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:66916&cs=19FD12C6BDFC040064EBF92F817A914FD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61326'
+    partnumber: '2'

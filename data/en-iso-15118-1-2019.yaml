@@ -1,0 +1,180 @@
+---
+id: ENISO1511812019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vehicle to grid communication interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General information and use-case definition (ISO 15118-1:2019)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Vehicle to grid communication interface - Part 1: General
+    information and use-case definition (ISO 15118-1:2019)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:61047,6282&cs=156FA44532576B279A9B59453F8B9CEFF
+docidentifier:
+- content: EN ISO 15118-1:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-03-16'
+- type: issued
+  at: '2019-05-01'
+- type: announced
+  at: '2019-08-31'
+- type: published
+  at: '2019-11-30'
+- type: obsoleted
+  at: '2019-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Road vehicles
+      identifier:
+      - type: number
+        content: '301'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document, as a basis for the other parts of the ISO 15118 series, specifies terms and definitions, general requirements and use cases for conductive and wireless HLC between the EVCC and the SECC.
+    This document is applicable to HLC involved in conductive and wireless power transfer technologies in the context of manual or automatic connection devices.
+    This document is also applicable to energy transfer either from EV supply equipment to charge the EV battery or from EV battery to EV supply equipment in order to supply energy to home, to loads or to the grid.
+    This document provides a general overview and a common understanding of aspects influencing identification, association, charge or discharge control and optimisation, payment, load levelling, cybersecurity and privacy. It offers an interoperable EV-EV supply equipment interface to all e-mobility actors beyond SECC.
+    The ISO 15118 series does not specify the vehicle internal communication between battery and other internal equipment (beside some dedicated message elements related to the energy transfer).
+    NOTE 1    Electric road vehicles specifically are vehicles in categories M (used for carriage of passengers) and N (used for carriage of goods) (compare ECE/TR ANS/WP.29/78 ev.2). This does not prevent vehicles in other categories from adopting the ISO 15118 series as well.
+    NOTE 2    This document is destined to orientate the message set of ISO 15118‑2 and ISO 15118‑20[1]. The absence of any particular use case in this document does not imply that it will not be put into practice, with the required messages.
+    NOTE 3    This document, ISO 15118‑2 and ISO 15118‑20 are designed to work independent of data transfer medium used. However, the ISO 15118 series is made for fitting the specified data link layers in the corresponding documents in this series.
+
+    [1] Under preparation. Stage at the time on publication: ISO/DIS 15118-20:2019.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15118-1:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40099&cs=1B553B9FF7343024787C6191893FF5CBA
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 15118-1 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:83429&cs=1D513500EBF1B1956D39B75A102A27218
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50549-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50549-1,61047&cs=1124199EA5673E1508410DDB9EA88A1D0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61851-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61851-1,61047&cs=12699B4F6548E80DA4842249AC57EC31C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61980-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61980-2,61047&cs=19F7D797ED60F1E535CD8A0A4F524734E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15118-20
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-15118-20,61047&cs=1B17B488255BD422DEBF3D773549B7C3F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15118-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-15118-3,61047&cs=1FB67FCA716A3B5E89E368D68F48C4D17
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15118-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-15118-8,61047&cs=1CBFD7704EEF7D6EE0B58ECE1BCAFF2A4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TR 8713
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTR-SPACE-8713,61047&cs=1410945A6C568F54EA3A4C09371B15104
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15118'
+    partnumber: '1'

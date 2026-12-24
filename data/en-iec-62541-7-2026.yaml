@@ -1,0 +1,282 @@
+---
+id: ENIEC6254172026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC Unified Architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Profiles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC Unified Architecture - Part 7: Profiles'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77435,1257871&cs=1A3599920A2912ACEF3E9C312E1BC3D89
+docidentifier:
+- content: EN IEC 62541-7:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-20'
+- type: issued
+  at: '2026-02-06'
+- type: announced
+  at: '2026-08-31'
+- type: published
+  at: '2027-02-28'
+- type: obsoleted
+  at: '2029-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62541-7: 2025 specifies value and structure of Profiles in the OPC Unified Architecture.
+
+    OPC UA Profiles are used to segregate features with regard to testing of OPC UA products and the nature of the testing. The scope of this document includes defining functionality that can only be tested. The definition of actual TestCases is not within the scope of this document, but the general categories of TestCases are covered by this document.
+
+    Most OPC UA applications will conform to several, but not all of the Profiles.
+
+    This fourth edition cancels and replaces the third edition published in 2020. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) Profiles and ConformanceUnits are not part of this document, but are solely managed in a public database as described in Clause 1.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-7:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67652&cs=1D98B77BFCA8362A0317994322BCF0585
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-1,77435&cs=1BE4D1F9BB24A50F55751B2C218A732DF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-10,77435&cs=101E7DB828FC88BA80FEA657E530007B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-11,77435&cs=1EA3C84B201ACBF63E0AB77C581F89112
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-12,77435&cs=1277B733CDD537BD70EF0726A657F7F77
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-13
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-13,77435&cs=18BC495C1ABA12417A44402D1182B106A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-14,77435&cs=1C0F3E0D9CEE525078FEFFA9900CDFDE8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-15
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-15,77435&cs=16A83A3B6B7A267A00F723C30112C9C0D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-16
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-16,77435&cs=11EE816F3A996D297E9E85E3F90E243D3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-17
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-17,77435&cs=19F99B1F48E26B4E209445C1A92EF762E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-18
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-18,77435&cs=1B44043A1082BDC104773EA0E3B3ACCD7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-19
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-19,77435&cs=15A4D02913476B24D0E5289EDB0DAC3D3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-2,77435&cs=181B3D584D8033D0ADC4EB2EB32812EC2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-20
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-20,77435&cs=1704EE7F67995AADE4B77E5C2F4606649
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-22
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-22,77435&cs=19DB37FAB79A411304584C420B4DBC020
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-24
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-24,77435&cs=1441B28E1147C26AA2061DE0087DFFBE6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-3,77435&cs=1523ADCFD7B08422CEE58D27957DF9C8D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,77435&cs=1812E2F61634E19A987186BCFD56F6B4A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-5,77435&cs=10DFE35C01EAA9A6A21B25B37A288DF70
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-6,77435&cs=18565508B7AF92FB4E2FAB44D0D1731D0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-8,77435&cs=1B674902C7E24FDA6341B0286300A2DA5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-9,77435&cs=1FBE515CBA709A74503A1902071FA8A62
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '7'

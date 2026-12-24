@@ -1,0 +1,137 @@
+---
+id: EN61000452006
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-5: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Surge immunity test
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-5: Testing and measurement
+    techniques - Surge immunity test'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:44018,1258289&cs=18686FC05FF248A75F3A42126AE4C8D03
+docidentifier:
+- content: EN 61000-4-5:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-10-01'
+- type: issued
+  at: '2006-11-15'
+- type: announced
+  at: '2007-01-01'
+- type: published
+  at: '2007-07-01'
+- type: obsoleted
+  at: '2009-10-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Relates to the immunity requirements, test methods, and range of recommended
+    test levels for equipment to unidirectional surges caused by overvoltages from
+    switching and lightning transients. Several test levels are defined which relate
+    to different environment and installation conditions. These requirements are developed
+    for and are applicable to electrical and electronic equipment. The object of this
+    standard is to establish a common reference for evaluating the immunity of electrical
+    and electronic equipment when subjected to surges. The test method documented
+    in this part of IEC 61000 describes a consistent method to assess the immunity
+    of an equipment or system against a defined phenomenon. This standard defines:
+    - a range of test levels; - test equipment; - test setups; - test procedures.
+    The task of the described laboratory test is to find the reaction of the EUT under
+    specified operational conditions, to surge voltages caused by switching and lightning
+    effects at certain threat levels. It is not intended to test the capability of
+    the EUT''s insulation to withstand high-voltage stress. Direct injections of lightning
+    currents, i.e, direct lightning strikes, are not considered in this standard.
+    It has the status of a basic EMC publication in accordance with IEC Guide 107.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:1995
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48932&cs=14D3C25670CFB228C1B722749AE45346E
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:1995/A1:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47194&cs=1281DE0D25B884C9CD18D1A48F5EA5FE5
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56414&cs=13E8D47F318FF390A8668AB8CB5FBF563
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '4:5'

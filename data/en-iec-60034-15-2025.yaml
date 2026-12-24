@@ -1,0 +1,126 @@
+---
+id: ENIEC60034152025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 15: Impulse voltage withstand levels of form-wound stator coils for
+    rotating a.c. machines'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 15: Impulse voltage withstand levels
+    of form-wound stator coils for rotating a.c. machines'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76379,1257145&cs=1A1932B50BDA6FE41DA192F649C181BB4
+docidentifier:
+- content: EN IEC 60034-15:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-07-11'
+- type: issued
+  at: '2025-08-01'
+- type: announced
+  at: '2026-02-28'
+- type: published
+  at: '2026-08-31'
+- type: obsoleted
+  at: '2028-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Rotating machinery
+      identifier:
+      - type: number
+        content: '2'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60034-15: 2025 relates to AC machines incorporating form-wound stator coils that are intended to be connected to a standard grid supply. It specifies the test procedures and voltages to be applied to sample coils, as well as routine tests performed on coils mounted in the stator core. The purpose of this document is to show the ability of a stator winding to resist voltage transients originating from the grid the machine is connected to. Annex A gives further information. The stator windings and coils for converter-fed machines are excluded from the scope of this document. This document is not intended for use on complete windings since it is difficult to determine when the turn insulation has failed due to the test.
+
+    This fourth edition cancels and replaces the third edition published in 2009. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - harmonize the standard test levels with IEEE Std 522TM [2];
+
+    - introduce an enhanced surge impulse voltage withstand level;
+
+    - introduce the option to test up to the point of electrical breakdown;
+
+    - improve the evaluation of the recorded impulses in case of oscillations and overshoot;
+
+    - indicate that converter fed machines are excluded from the scope;
+
+    - provide guidance on the execution of impulse tests.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-15:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43336&cs=119EBD7448271275920A0911377A3C385
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60060-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43645&cs=19F038D3C1B015190C8913458D1144991
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60034'
+    partnumber: '15'

@@ -1,0 +1,145 @@
+---
+id: EN610004182007
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-18: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Damped oscillatory wave immunity test
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-18: Testing and measurement
+    techniques - Damped oscillatory wave immunity test'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:53574,1258289&cs=1D385E0EF091EE21FAD6C3E09691752D2
+docidentifier:
+- content: EN 61000-4-18:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-03-01'
+- type: issued
+  at: '2007-04-13'
+- type: announced
+  at: '2007-06-01'
+- type: published
+  at: '2007-12-01'
+- type: obsoleted
+  at: '2010-03-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This part of IEC 61000-4 relates to the immunity requirements and test methods for electrical and electronic equipment, under operational conditions, with regard to:
+
+    a) repetitive damped oscillatory waves occurring mainly in power, control and signal cables installed in high voltage and medium voltage (HV/MV) substations;
+
+    b) repetitive damped oscillatory waves occurring mainly in power, control and signal cables installed in gas insulated substations (GIS) and in some cases also air insulated substations (AIS) or in any installation due to HEMP phenomena.
+
+    The object of this basic standard is to establish the immunity requirements and a common reference for evaluating in a laboratory the performance of electrical and electronic equipment intended for residential, commercial and industrial applications, as well as of equipment intended for power stations and substations, as applicable.
+
+    The purpose of this standard is to define:
+
+    - test voltage and current waveforms;
+
+    - ranges of test levels;
+
+    - test equipment;
+
+    - test setup;
+
+    - test procedure.
+
+    The object of this standard is to establish a common reference for evaluating the immunity of electrical and electronic equipment when subjected to damped oscillatory waves. The test method documented in this part of IEC 61000 describes a consistent method to assess the immunity of an equipment or system against a defined phenomenon.
+
+    It has the status of a basic EMC publication in accordance with IEC Guide 107.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-12:1995
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44836&cs=1F6AE200EB87B23BFB1BCC113E0725C46
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-12:1995/A1:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43982&cs=14246EFD848E55BA67C8D4658E1A7EA60
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-18:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:65047&cs=16F6A796DA762654650874D9C5EFF495A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '4:18'

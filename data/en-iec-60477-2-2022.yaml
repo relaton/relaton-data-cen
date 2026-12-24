@@ -1,0 +1,142 @@
+---
+id: ENIEC6047722022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Laboratory resistors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Laboratory AC resistors'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Laboratory resistors - Part 2: Laboratory AC resistors'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72900,1258743&cs=1823F05A2B4B97CD6A5EFFE36B2AAFC57
+docidentifier:
+- content: EN IEC 60477-2:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-05-04'
+- type: issued
+  at: '2022-05-13'
+- type: announced
+  at: '2022-08-04'
+- type: published
+  at: '2023-02-04'
+- type: obsoleted
+  at: '2025-05-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Measuring equipment for electrical and electromagnetic quantities
+      identifier:
+      - type: number
+        content: 85X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 60477 applies to resistors intended as laboratory AC
+    resistors for use over a range of frequencies from DC up to a stated frequency
+    which is not in excess of 1 MHz. Such resistors are hereinafter referred to as
+    \"AC resistors\".\r\nIn addition to satisfying the requirements of IEC 60477,
+    resistors satisfying the requirements of this standard are designed to have a
+    small variation of resistance and a small phase displacement over the stated frequency
+    range.\r\nBecause of the uncertainties in AC properties which can result from
+    stray inductances, stray capacitances, eddy currents, dielectric absorption effects
+    and skin effect, the AC resistors to which this standard applies are classified
+    according to their construction (see Annex D), as follows:\r\na) Two-terminal
+    resistor which each of one terminal both for current and potential;\r\nb) Three-terminal
+    resistor which has one more shield terminal (also could be called as guard terminal)
+    connected to the electric screen than the two-terminal resistor to reduce the
+    stray capacitances effect;\r\nc) Four-terminal resistor which has independent
+    current terminals and potential terminals to reduce the stray inductances and
+    contact resistances;\r\nd) Five-terminal resistor which has one more shield terminal
+    than the four-terminal resistor;\r\ne) Four-terminal coaxial resistor which has
+    two terminal-pairs with the outer shield conductors working as the low terminal
+    of current or potential;\r\nf) Two-terminal-pair resistor which has two terminal-pairs
+    with the outer shield conductors working as the return path for the signal current
+    (not grounded);\r\ng) Four-terminal-pair resistor which has four terminal-pairs
+    with the outer shield conductors working as the return path for the signal current
+    (not grounded) to eliminate the effect of mutual coupling between the current
+    and potential leads."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60477-2:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50961&cs=13993396C5E1E8C872A0BF048365E6D24
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60477-2:1997/A1:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47176&cs=12059B31A7D9FF86D3517FA376B6502F6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60477-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60477-1,72900&cs=1DEFEB5CDDA8E0E88B598161AD13A3C48
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 31.040.01
+    text: Resistors in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60477'
+    partnumber: '2'

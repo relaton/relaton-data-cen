@@ -1,0 +1,314 @@
+---
+id: EN61850812011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 8-1: Specific communication service mapping (SCSM)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Mappings to MMS (ISO 9506-1 and ISO 9506-2) and to ISO/IEC 8802-3
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems for power utility automation - Part
+    8-1: Specific communication service mapping (SCSM) - Mappings to MMS (ISO 9506-1
+    and ISO 9506-2) and to ISO/IEC 8802-3'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55330,1258723&cs=17644F03C66417CF444D707F02CF50717
+docidentifier:
+- content: EN 61850-8-1:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-07-22'
+- type: issued
+  at: '2011-09-02'
+- type: announced
+  at: '2011-10-22'
+- type: published
+  at: '2012-04-22'
+- type: obsoleted
+  at: '2014-07-22'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61850-8-1:2011 specifies a method of exchanging time-critical and
+    non-time-critical data through local-area networks by mapping ACSI to MMS and
+    ISO/IEC 8802-3 frames. Defines a standardized method of using the ISO 9506 services
+    to implement the exchange of data. For those ACSI services defined in IEC 61850-7-2
+    that are not mapped to MMS, this part defines additional protocols. It describes
+    real utility devices with respect to their external visible data and behaviour
+    using an object oriented approach. The objects are abstract in nature and may
+    be used to a wide variety of applications. The use of this mapping goes far beyond
+    the application in the utility communications. The main changes with respect to
+    the previous edition are listed below:  - the support of gigabit Ethernet,   -
+    the link layer redundancy,  - the extension of the length of the object reference,  -
+    the extension of the reason for inclusion type for comprehensive logging,  - the
+    mapping of the tracking services,  - a second mapping of the objectReference when
+    used in the tracking services, or as linking,  - the extension of the AdditionalCause
+    enumeration,  - the simulation of GOOSE telegram,  - the so-called fixed-length
+    encoded GOOSE,  - the removal of the SCL Control Block.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-8-1:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52483&cs=1964A3DEB99981080E7737CC06C930231
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-5,55330&cs=1E5EF6509E6FABD2346E1E5BA912801B7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-6:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46174&cs=121E1B7238C364B4C18C0A15C2EA09C11
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-1:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50244&cs=1AA1E2F797385A60F170CDAD6DC5C9845
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57530&cs=1A419BE1E61F9D39E35FED45A271F5AE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-3:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44825&cs=197449B546337B41FEA89489BB4EED5A9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-4:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43175&cs=1A6E698D63D06D56E2132BCEA18747E41
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-9-2:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54757&cs=1427AA3811D72A9BC68128A70F20B4119
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61850-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61850-2,55330&cs=13D7EC460752B3ADB2467FD03F974FE86
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62351-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62351-6,55330&cs=19290FA08F59BAD15194C964B60A21985
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 1006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-1006,55330&cs=1DE9919547B8B8EE71C9A25DC5EC2C764
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 1112
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-1112,55330&cs=1CC0D628EC1F68223A3C07505756E47E0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 1122
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-1122,55330&cs=1676258D7CBCCE3A5E651DAF9E0E4F7E8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 1123
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-1123,55330&cs=14A5C33F8CCAB46B4CEC6B41DFF00298F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 768
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-768,55330&cs=1C90D627FCD8B715EEC68920FD9D782D4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 791
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-791,55330&cs=1C9885068F6E05B3C86442411F79B625F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 792
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-792,55330&cs=133F46F01CAA51FF292461C90AE4CAA79
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 793
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-793,55330&cs=182B5DDF89D6F47FCD1A282568DDF1914
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 826
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-826,55330&cs=1D7547900BE428F9BD8E8BD8EECEBECE4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 894
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-894,55330&cs=1C8B5053DD6B677C7AF6FA0E6BADE8D2B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 922
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-922,55330&cs=171F4F63F21420D6ECA8A98707E058763
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 950
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-950,55330&cs=17202AEB430F81967246FD278C3C9488C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 4330
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-4330,55330&cs=1538013BAEC7311A367364111571119C6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 614
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-614,55330&cs=135709A9E6D111B32EAF580B838E74F3C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 640
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-640,55330&cs=134900A6D1216FE5C68CA300F25B7EDFD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61850'
+    partnumber: '8:1'

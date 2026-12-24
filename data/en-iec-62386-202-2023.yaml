@@ -1,0 +1,134 @@
+---
+id: ENIEC623862022023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital addressable lighting interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 202: Particular requirements for control gear -- Self-contained emergency
+    lighting (device type 1)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Digital addressable lighting interface - Part 202: Particular requirements
+    for control gear -- Self-contained emergency lighting (device type 1)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67308,2317905&cs=1E3BA53821F3346A37E08FFB76677785B
+docidentifier:
+- content: EN IEC 62386-202:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-01-19'
+- type: issued
+  at: '2023-02-03'
+- type: announced
+  at: '2023-04-19'
+- type: published
+  at: '2023-10-19'
+- type: obsoleted
+  at: '2026-01-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Lighting
+      identifier:
+      - type: number
+        content: '34'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 62386-202:2022 is applicable to control gear for control by digital signals of electronic lighting equipment which is associated with self-contained emergency lighting as described in IEC 61347-2-7 with additional control interface for configuring emergency operation.
+
+    This second edition cancels and replaces the first edition published in 2009. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    	scope updated,
+    	hardwired switch operation can be disabled,
+    	installation inhibit feature added,
+    	memory bank added,
+    	modes of operation clarified, with some changes and additions,
+    	command added to enter extended emergency mode,
+    	command added to extend time in duration test mode.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62386-202:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46263&cs=187812D6764140CA51B27605E138F1468
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62386-101:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72974&cs=18AC074EE12C63212C584D8E92C6AC759
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62386-102:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72971&cs=1FDD3F4B07051BBFB1C44F9D4315EF2DC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62386'
+    partnumber: '202'

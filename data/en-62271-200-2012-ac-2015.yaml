@@ -1,0 +1,133 @@
+---
+id: EN622712002012AC2015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 200: AC metal-enclosed switchgear and controlgear for rated voltages
+    above 1 kV and up to and including 52 kV'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 200: AC metal-enclosed
+    switchgear and controlgear for rated voltages above 1 kV and up to and including
+    52 kV'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:60843,1258623&cs=1DA985CE2FF8A870C9017435AE5C1BAB0
+docidentifier:
+- content: EN 62271-200:2012/AC:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+  at: '2015-06-05'
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: High-voltage switchgear and controlgear
+      identifier:
+      - type: number
+        content: 17AC
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61162-1:2016 is available as IEC 61162-1:2016 \nRLV which contains
+    the International Standard and its Redline \nversion, showing  all changes of
+    the technical content compared to\nthe previous edition.\n\n\nIEC 61162-1:2016(E)
+    contains the requirements for data communication between maritime electronic instruments,
+    navigation and radiocommunication equipment when interconnected via an appropriate
+    system. This part of IEC 61162 is intended to support one-way serial data transmission
+    from a single talker to one or more listeners. These data are in printable ASCII
+    form and may include information such as position, speed, depth, frequency allocation,
+    etc. Typical messages may be from about 11 to a maximum of 79 characters in length
+    and generally require transmission no more rapidly than one message per second.
+    The electrical definitions in this standard are not intended to accommodate high-bandwidth
+    applications such as radar or video imagery, or intensive database or file transfer
+    applications. Since there is no provision for guaranteed delivery of messages
+    and only limited error checking capability, this standard should be used with
+    caution in all safety applications. For applications where a faster transmission
+    rate is necessary, reference should be made to IEC 61162-2. For applications to
+    shore based equipment of the automatic identification system (AIS) reference should
+    be made to the IEC 62320 series. This fifth edition cancels and replaces the fourth
+    edition published in 2010, and constitutes a technical revision. This edition
+    includes the following significant technical changes with respect to the previous
+    edition:\n\n- new identifiers have been added to Table 4;\n\n- the sentences CBR
+    and MEB have been removed as they are now solely used by AIS shore based equipment;\n\n-
+    new sentences ACN, ALC, ALF, ARC, EPV, HCR, HRM, MOB, NSR, RLM, RRT, SM1, SM2,
+    SM3, SM4, SMB, SPW and TRL have been added;\n\n- revisions have been made to ABK,
+    ABM, GNS, NAK, NRM, RMC, ROR and TTD;\n\n- the methods of testing in Annex B have
+    been revised."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62271-200:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67744&cs=152EF3E9A27DA4E6258E37140BDCE1622
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:60843&cs=1A05E87A0342CF9CF23892D64502C0DCD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62271'
+    partnumber: '200'

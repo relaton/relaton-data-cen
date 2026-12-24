@@ -1,0 +1,129 @@
+---
+id: EN50065462004
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-6: Low voltage decoupling filters'
+  type: title-main
+- language: en
+  script: Latn
+  content: Phase coupler
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz - Part 4-6: Low voltage decoupling filters - Phase coupler'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:48192,2798242&cs=1AFB8A18116E273C4A10C8BFC89CE6692
+docidentifier:
+- content: EN 50065-4-6:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-03-01'
+- type: issued
+  at: '2004-07-14'
+- type: announced
+  at: '2004-09-01'
+- type: published
+  at: '2005-03-01'
+- type: obsoleted
+  at: '2007-03-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Mains communicating systems
+      identifier:
+      - type: number
+        content: '219'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard applies to phase couplers in a mains communication
+    system for phase to neutral voltage not exceeding 250 V a.c. and a nominal current
+    not exceeding 125 A, intended for household and similar fixed installation including
+    residential, commercial and light industrial buildings.\r\nThis European Standard
+    applies to phase couplers used to control the coupling of communication signals
+    between phases or sections of a mains communication system.\r\nA “phase coupler”
+    may be used to achieve coupling between the phases of a multiphase installation,
+    or to provide bridging of signals around other system components.\r\nThe standard
+    defines\r\n\tthe requirements to ensure a minimum coupling between the sections,
+    and\r\n\tthe requirements to ensure no change on the safety of the electrical
+    installation.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-4-6:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:69662&cs=171DEB4571B96DD96B22D3104A556E3F1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:48192&cs=1FCCA2778ABB3D175AF8023A0F8208A21
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.160'
+    text: Electric filters
+  - code: 33.040.30
+    text: Switching and signalling systems
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50065'
+    partnumber: '4:6'

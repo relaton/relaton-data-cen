@@ -1,0 +1,162 @@
+---
+id: ENIEC621382019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumentation and control systems important to safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Software aspects for computer-based systems performing category B or C
+    functions
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear power plants - Instrumentation and control systems important to
+    safety - Software aspects for computer-based systems performing category B or
+    C functions
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68128,1258679&cs=1009D6A44D146029F8046E223943D7471
+docidentifier:
+- content: EN IEC 62138:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-09-09'
+- type: issued
+  at: '2019-09-27'
+- type: announced
+  at: '2020-03-09'
+- type: published
+  at: '2020-09-09'
+- type: obsoleted
+  at: '2022-09-09'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Instrumentation, control and electrical power systems of nuclear
+          facilities
+      identifier:
+      - type: number
+        content: 45AX
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies requirements for the software of computer-based
+    instrumentation and\r\ncontrol (I&C) systems performing functions of safety category
+    B or C as defined by\r\nIEC 61226. It complements IEC 60880 which provides requirements
+    for the software of\r\ncomputer-based I&C systems performing functions of safety
+    category A.\r\nIt is consistent with, and complementary to, IEC 61513. Activities
+    that are mainly system level\r\nactivities (for example, integration, validation
+    and installation) are not addressed exhaustively\r\nby this document: requirements
+    that are not specific to software are deferred to IEC 61513.\r\nThe link between
+    functions categories and system classes is given in IEC 61513. Since a\r\ngiven
+    safety-classified I&C system may perform functions of different safety categories
+    and\r\neven non safety-classified functions, the requirements of this document
+    are attached to the\r\nsafety class of the I&C system (class 2 or class 3).\r\nThis
+    document is not intended to be used as a general-purpose software engineering
+    guide. It\r\napplies to the software of I&C systems of safety classes 2 or 3 for
+    new nuclear power plants\r\nas well as to I&C upgrading or back-fitting of existing
+    plants.\r\nFor existing plants, only a subset of requirements is applicable and
+    this subset has to be\r\nidentified at the beginning of any project.\r\nThe purpose
+    of the guidance provided by this document is to reduce, as far as possible, the\r\npotential
+    for latent software faults to cause system failures, either due to single software\r\nfailures
+    or multiple software failures (i.e. Common Cause Failures due to software).\r\nThis
+    document does not explicitly address how to protect software against those threats\r\narising
+    from malicious attacks, i.e. cybersecurity, for computer-based systems. IEC 62645\r\nprovides
+    requirements for security programmes for computer-based systems. "
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62138:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46198&cs=142B94CD121E3E39B954800C4DC393103
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60880:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57743&cs=1D906CBD95C96EEB0D80FCD470335F57E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61226
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61226,68128&cs=104F17EF85F370E7A27391B67F609FEDF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61513:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48237&cs=1A3D71661D7276798205C531F27330CD3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:68128&cs=1AB14A20327C90251D3A7F57BD29B9B13
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62138'

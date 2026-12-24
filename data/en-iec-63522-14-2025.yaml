@@ -1,0 +1,132 @@
+---
+id: ENIEC63522142025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical relays
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 14: Mould growth'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical relays - Tests and measurements - Part 14: Mould growth'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:78332,1258113&cs=1051BC2BAF204F8954CC441AE0C5CE886
+docidentifier:
+- content: EN IEC 63522-14:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-03-14'
+- type: issued
+  at: '2025-03-21'
+- type: announced
+  at: '2025-09-30'
+- type: published
+  at: '2026-03-31'
+- type: obsoleted
+  at: '2028-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical relays
+      identifier:
+      - type: number
+        content: '94'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63522-14:2025 is used for testing along with the appropriate severities and conditions for measurements and tests designed to assess the ability of DUTs to perform under expected conditions of transportation, storage and all aspects of operational use.
+
+    This document defines a test for determining the extent to which electrical relays support mould growth and how any mould growth can affect the performance and other relevant properties/functions of a relay.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-10:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46530&cs=1BBE9C65DC6F8C3D3B826F9D556E445AC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-10:2005/A1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63450&cs=1424E35C76352A022313FB2A72FB19DAE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63522-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-63522-7,78332&cs=10BDF87BEFD81ED1E2F7280855EFF110A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN IEC 63522-0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FprEN-SPACE-IEC-SPACE-63522-0,78332&cs=179C5F77816DDBB706A40D5B5F153FD8B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63522'
+    partnumber: '14'

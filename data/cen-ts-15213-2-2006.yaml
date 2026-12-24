@@ -1,0 +1,125 @@
+---
+id: CENTS1521322006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: After-theft systems for the recovery of stolen vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Common status message elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road transport and traffic telematics - After-theft systems for the recovery
+    of stolen vehicles - Part 2: Common status message elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:14049,6259&cs=1ABE87F583EF8A2D33E7B9D502D15AAA4
+docidentifier:
+- content: CEN/TS 15213-2:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-09-06'
+- type: issued
+  at: '2006-05-10'
+- type: announced
+  at: '2006-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the basic structure of the message elements, or
+    items of information, that are put together to form the common message sets used
+    in exchanging information in an After Theft System for Vehicle Recovery.\r\nParts
+    3, 4 and 5 of CEN/TS 15213 will define the content of these messages. The design
+    is such that all currently identified information can be included in an unambiguous
+    format, while allowing for additional items to be included should they either
+    be required in the future or become available in the future.\r\nThese message
+    elements can also be referenced in a unique manner and described in plain language
+    for transmission by voice, fax or e-mail. Similarly the data can be encoded in
+    XML language for electronic transmission.\r\nStandards for Automatic Vehicle Identification
+    (AVI) and Automatic Equipment Identification (AEI) are being developed by CEN/TC
+    278 WG 12 in parallel with EN ISO 14814. This ATSVR standard does not prejudice
+    that work and does not seek to establish parameters for future AVI/AEI standards.
+    DSRC and AVI standards are seen as the basic technology blocks for types of short-range
+    ATSVR systems.\r\nThis part of CEN/TS 15213 aims to identify the main elements
+    and illustrate the data concepts and way forward."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15213-2:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38489&cs=1F2DB224EEAE9D6CCE08644312D406DF1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:14049&cs=16C3F2D258C9CF0F5C406165B3A16C7C3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15213'
+    partnumber: '2'

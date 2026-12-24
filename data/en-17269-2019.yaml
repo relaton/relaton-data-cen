@@ -1,0 +1,126 @@
+---
+id: EN172692019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: The International Patient Summary
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - The International Patient Summary
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:65797,6232&cs=181B51C25E543E2F468EF04B01B7F179E
+docidentifier:
+- content: EN 17269:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-10-07'
+- type: issued
+  at: '2019-11-27'
+- type: announced
+  at: '2020-02-29'
+- type: published
+  at: '2020-05-31'
+- type: obsoleted
+  at: '2020-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard formalises the dataset required to share information about
+    the medical background and history of a patient from the patient’s country of
+    affiliation with a healthcare professional in another country where unscheduled
+    treatment is required. It uses the European guidelines (version 2, November 2016)
+    as an official source for the requirements.\r\nThe scope for the ‘Patient Summary
+    for Unscheduled, Cross-border Care’ standard is of international significance.
+    This standard, therefore, complements co-ordinated international efforts to maximise
+    its utility and value, providing an interoperable dataset specification.\r\nThe
+    dataset is minimal and non-exhaustive, providing a robust, well-defined set of
+    items that are specialty-agnostic, condition-independent and usable by all clinicians
+    for the unscheduled care of a person. The dataset will also be usable as a valuable
+    subset of data items for scheduled care. The dataset enables cross-border application
+    and it will support national communication of patient summary data, thereby providing
+    wider applicability and greater benefit from the standard for the continuity of
+    care of a person in need.\r\nThis international standard does not cover workflow
+    processes of data entry, data collection, the summarisation act nor subsequent
+    data presentation. Implementation guidance for specifically European concerns,
+    e.g., Directives, terminologies, formats etc., is in the associated Technical
+    Specification."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 27269:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:74715&cs=1FC265ED8F45D3FDA35DDA5929BAB5091
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:65797&cs=1BA259879A52358446BE44E0F54911655
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17269'

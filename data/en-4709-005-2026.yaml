@@ -1,0 +1,143 @@
+---
+id: EN47090052026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Unmanned Aircraft Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 005: Verification method for the geocaging function'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Unmanned Aircraft Systems - Part 005: Verification
+    method for the geocaging function'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:74636,3222426&cs=1FEDF529FAB9EBCBC0D5F0CE8FCAEF082
+docidentifier:
+- content: EN 4709-005:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-04-21'
+- type: issued
+  at: '2026-10-07'
+- type: announced
+  at: '2027-01-31'
+- type: published
+  at: '2027-04-30'
+- type: obsoleted
+  at: '2027-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Unmanned aircraft systems
+      identifier:
+      - type: number
+        content: '471'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies requirements, test methods and pass criteria for
+    the:\n—\timplemented static geocage function used to prevent the UA from breaching
+    the horizontal and vertical limits of the planned operational volume;\n—\tinformation
+    to be provided in the manufacturer’s instructions describing this function, its
+    limits and the required size of the contingency volume after accounting the errors,
+    reaction time and corrections.\nThis document does not cover the dynamic geocage
+    function. \nIn addition, this document only covers the termination of the flight
+    of the UA by the geo-caging function when breaching the OV. It does not address
+    the compliance to the technical requirements imposed by Regulation (EU) 2019/945
+    on the Flight Termination System which are fully addressed by standard EN 4709-006,
+    including the automatic triggering of the termination performed independently
+    from the geo-caging function.\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4709-001:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:68772&cs=153C4EABBF581895172AFABE4ECE8078B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4709-006:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:74637&cs=1FD2CE3F39472D7DFC218B55A25D9137A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4709-007:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:74638&cs=1ED64CC939A0FE72D2283984F3AB47FDC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:74636&cs=1F04343112BCC8B1456679A3663DC525F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.50
+    text: Air transport
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '4709'
+    partnumber: '005'

@@ -1,0 +1,140 @@
+---
+id: CENTS1615742014
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: DATEX II data exchange specifications for traffic management and information
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Variable Message Sign (VMS) Publications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - DATEX II data exchange specifications
+    for traffic management and information - Part 4: Variable Message Sign (VMS) Publications'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:37597,6259&cs=1B27C89F2DDDFF4AC89FB2470F6ECEF79
+docidentifier:
+- content: CEN/TS 16157-4:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-01-27'
+- type: issued
+  at: '2014-04-30'
+- type: announced
+  at: '2014-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification (CEN/TS 16157-4:2014) specifies and defines
+    component facets supporting the exchange and shared use of data and information
+    in the field of traffic and travel.\r\nThe component facets include the framework
+    and context for exchanges, the modelling approach, the data content, the data
+    structure and relationships and the communications specification.\r\nThis Technical
+    Specification is applicable to:\r\n- Traffic and travel information which is of
+    relevance to road networks (non urban and urban);\r\n- Public transport information
+    that is of direct relevance to the use of a road network (e.g. road link via train
+    or ferry service).\r\nThis Technical Specification establishes specifications
+    for data exchange between any two instances of the following actors:\r\n- Traffic
+    Information Centres (TICs);\r\n- Traffic Control Centres (TCCs);\r\n- Service
+    Providers (SPs).\r\nUse of this Technical Specification may be applicable for
+    use by other actors.\r\nThis Technical Specification includes the following types
+    of information content:\r\n- Road traffic event information – planned and unplanned
+    occurrences both on the road network and in the surrounding environment;\r\n-
+    Operator initiated actions;\r\n- Road traffic measurement data, status data and
+    travel time data;\r\n- Travel information relevant to road users, including weather
+    and environmental information;\r\n- Road traffic management information and instructions
+    relating to use of the road network.\r\nThis part of the CEN/TS 16157 series specifies
+    the informational structures, relationships, roles, attributes and associated
+    data types required for publishing variable message sign information within the
+    Datex II framework. This is specified in two parts, a DATEX II VMS Publication
+    sub-model and a VMS Table Publication sub-model.\r\nThe VMS Publication supports
+    the exchange of the graphic and textual content of one or several VMS plus any
+    status information on device configuration that aid the comprehension of the informational
+    content. This content is potentially subject to rapid change. The VMS Table Publication
+    supports the occasional exchange of tables containing generally static reference
+    information about deployed VMS which enable subsequent efficient references to
+    be made to pre-defined static information relating to those VMS. These publications
+    are not intended to support the control or configuration of VMS equipment. Each
+    is part of the DATEX II platform independent model."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16157-4:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:68227&cs=155406959C8A8CBE59FBA1C719CB1A14A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:37597&cs=1C978968A93F76EE17E01EA8946EB8F96
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16157'
+    partnumber: '4'

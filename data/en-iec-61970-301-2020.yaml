@@ -1,0 +1,151 @@
+---
+id: ENIEC619703012020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 301: Common information model (CIM) base'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    301: Common information model (CIM) base'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69441,1258723&cs=199BCFEB63AB328EF53370A12D13FD0E8
+docidentifier:
+- content: EN IEC 61970-301:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-31'
+- type: issued
+  at: '2020-08-28'
+- type: announced
+  at: '2020-10-31'
+- type: published
+  at: '2021-05-01'
+- type: obsoleted
+  at: '2023-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61970-301:2020 (E) lays down the common information model (CIM), which is an abstract model that represents all the major objects in an electric utility enterprise typically involved in utility operations. By providing a standard way of representing power system resources as object classes and attributes, along with their relationships, the CIM facilitates the integration of network applications developed independently by different vendors, between entire systems running network applications developed independently, or between a system running network applications and other systems concerned with different aspects of power system operations, such as generation or distribution management. SCADA is modeled to the extent necessary to support power system simulation and inter-control centre communication. The CIM facilitates integration by defining a common language (i.e. semantics) based on the CIM to enable these applications or systems to access public data and exchange information independent of how such information is represented internally.
+
+    This edition reflects the model content version ‘IEC61970CIM17v38’, dated ‘2020-01-21’, and includes the following significant technical changes with respect to the previous edition:
+
+    a) Added Feeder modelling;
+
+    b) Added ICCP configuration modelling;
+
+    c) Correction of issues found in interoperability testing or use of the standard;
+
+    d) Improved documentation;
+
+    e) Updated Annex A with custom extensions;
+
+    f) Added Annex B Examples of PST transformer modelling;
+
+    g) Added Annex C HVDC use cases.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-301:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60475&cs=1577A10A425EFEC03A28C9B37665459D1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 61970-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTS-SPACE-61970-2,69441&cs=12462448F9AFFC3D716C034761637EEFC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-SPACE-series,69441&cs=1F4ED40A886A928A831676EC706E60F80
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-4:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43175&cs=1A6E698D63D06D56E2132BCEA18747E41
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61968 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61968-SPACE-series,69441&cs=18E881A6AF4E0FDEA9E668060163C2BD9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61970'
+    partnumber: '301'

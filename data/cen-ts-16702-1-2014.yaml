@@ -1,0 +1,129 @@
+---
+id: CENTS1670212014
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Secure monitoring for autonomous toll systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Compliance checking'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic fee collection - Secure monitoring for autonomous toll systems
+    - Part 1: Compliance checking'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:35726,6259&cs=1C1A81C1B85F2F0DE01BDE786EF557E06
+docidentifier:
+- content: CEN/TS 16702-1:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-06-14'
+- type: issued
+  at: '2014-11-05'
+- type: announced
+  at: '2015-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification specifies transactions and data for Compliance
+    Checking - Secure Monitoring. The scope of this technical specification consists
+    of:\r\n—\tThe concept and involved processes for Secure Monitoring.\r\n—\tThe
+    definition of new transactions and data.\r\n—\tThe use of the OBE compliance checking
+    transaction as specified in CEN ISO/TS 12813:2009, for the purpose of Compliance
+    Checking - Secure Monitoring.\r\n—\tThe use of back end transactions as specified
+    in EN ISO 12855:2012, for the purpose of Compliance Checking – Secure Monitoring.
+    This includes definitions for the use of optional elements and reserved attributes.\r\n—\tA
+    specification of technical and organisational security measures involved in Secure
+    Monitoring, on top of measures provided for in the EFC Security Framework.\r\n—\tThe
+    interrelations between different options in the OBE, TSP and TC domain and their
+    high level impacts.\r\nOutside the scope of this Technical Specification are:\r\n—\tInformation
+    exchange between OBE and TR.\r\n—\tChoices related to compliance checking policies
+    e.g. which options are used, whether undetected/unexpected observations are applied,
+    whether fixed, transportable and/or mobile compliance checking are deployed, locations
+    and intensity of checking of itinerary freezing and checking of toll declaration.\r\n—\tDetails
+    of procedures and criteria for assessing the validity or plausibility of Itinerary
+    Records.\r\n—\tChoices concerning the storage location of itinerary records, and
+    data retention policy.\r\n—\tRecommendations for a single specific implementation
+    due to different applicable privacy laws. Instead, a set of options is provided."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16702-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:65303&cs=18D09D0B66F5E2AD248EB1644EBA5B52A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:35726&cs=19130BEED77535B5001C6F582D5802AEC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16702'
+    partnumber: '1'

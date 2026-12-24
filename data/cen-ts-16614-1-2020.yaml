@@ -1,0 +1,147 @@
+---
+id: CENTS1661412020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Network and Timetable Exchange (NeTEx)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Public transport network topology exchange format'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Network and Timetable Exchange (NeTEx) - Part 1: Public
+    transport network topology exchange format'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:66892,6259&cs=123E775822666D80F79792525212A0807
+docidentifier:
+- content: CEN/TS 16614-1:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-12-08'
+- type: issued
+  at: '2020-04-29'
+- type: announced
+  at: '2020-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tGeneral\r\nNeTEx is dedicated to the exchange of scheduled data (network,
+    timetable and fare information). It is based on Transmodel V6 (EN 12896 series)
+    and SIRI (CEN/TS 15531-4/-5 and EN 15531-1/-2/-3) and supports the exchange of
+    information of relevance for passenger information about public transport services
+    and also for running Automated Vehicle Monitoring Systems (AVMS).\r\nNOTE\tMany
+    NeTEx concepts are taken directly from Transmodel; the definitions and explanation
+    of these concepts are extracted directly from the respective standard and reused
+    in NeTEx, sometimes with adaptions in order to fit the NeTEx context.\r\nAlthough
+    the data exchanges targeted by NeTEx are predominantly oriented towards provisioning
+    passenger information systems and AVMS with data from transit scheduling systems,
+    it is not restricted to this purpose and NeTEx can also provide an effective solution
+    to many other use cases for transport data exchange.\r\n1.2\tTransport modes\r\nAll
+    mass public transport modes are taken into account by NeTEx, including train,
+    bus, coach, metro, tramway, ferry, and their submodes. It is possible to describe
+    airports and air journeys, but there has not been any specific consideration of
+    any additional requirements that apply specifically to air transport.\r\n1.3\tCompatibility
+    with existing standards and recommendations\r\nConcepts covered in NeTEx that
+    relate in particular to long-distance train travel include; rail operators and
+    related organizations; stations and related equipment; journey coupling and journey
+    parts; train composition and facilities; planned passing times; timetable versions
+    and validity conditions.\r\nIn the case of long distance train the NeTEx takes
+    into account the requirements formulated by the ERA (European Rail Agency) - TAP/TSI
+    (Telematics Applications for Passenger/ Technical Specification for Interoperability,
+    entered into force on 13 May 2011 as the Commission Regulation (EU) No 454/2011),
+    based on UIC directives.\r\nAs regards the other exchange protocols, a formal
+    compatibility is ensured with TransXChange (UK), VDV 452 (Germany), NEPTUNE (France),
+    UIC Leaflet, BISON (The Netherlands) and NOPTIS (Nordic Public Transport Interface
+    Standard).\r\nThe data exchange is possible either through dedicated web services,
+    through data file exchanges, or using the SIRI exchange protocol as described
+    in part 2 of the SIRI documentation."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16614-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:36786&cs=12066B1C195FA2104E7AB5C58F89A83CC
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16614-1:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:80166&cs=115451F234E48DBF4343EF9E8AB384D5B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:66892&cs=158B80EC96FE452C8344E747980E06345
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16614'
+    partnumber: '1'

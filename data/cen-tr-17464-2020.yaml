@@ -1,0 +1,120 @@
+---
+id: CENTR174642020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space
+  type: title-intro
+- language: en
+  script: Latn
+  content: Use of GNSS-based positioning for road Intelligent Transport System (ITS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Security attacks modelling and definition of performance features and metrics
+    related to security
+  type: title-part
+- language: en
+  script: Latn
+  content: Space - Use of GNSS-based positioning for road Intelligent Transport System
+    (ITS) - Security attacks modelling and definition of performance features and
+    metrics related to security
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69983,887985&cs=10C7DBED3979B02737B2E9BC66E95B379
+docidentifier:
+- content: CEN/TR 17464:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-02-03'
+- type: issued
+  at: '2020-08-05'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The objective is to analyse the security issues that can occur at the
+    GNSS SIS level. In order to do so, a full taxonomy of the GNSS SIS attacks are
+    proposed and GNSS SIS attack security model are elaborated and classified. Security
+    metrics for the validation of the GBPT robustness performances are defined.\r\nThe
+    proposed methodology for this technical report consists in three distinct steps
+    that are described hereunder:\r\nI. The first step consists in providing a full
+    taxonomy of the possible GNSS Signal in Space attacks (voluntary or not) to be
+    considered and identify their impact at GBPT level;\r\nII. The second step consists
+    in regrouping narrow sets of previouslyidentified GNSS SIS attacks into security
+    attack models. For each security attack model, an assessment of the dangerousness
+    based on beforehand identified key parameters and methodology will be provided;\r\nIII.
+    The third step consists in providing definition of performance objectives, security
+    control, security metrics, and a specific procedure for a robustness evaluation
+    of a GBPT against the identified security attack models at step II.\r\nThe results
+    will benefit to the EN16803-3 \"Assessment of security performances of GNSS based
+    positioning terminals\""
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:69983&cs=1714DD57736D91B131BC8BCF25ED3B26E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17464'

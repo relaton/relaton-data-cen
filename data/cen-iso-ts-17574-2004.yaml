@@ -1,0 +1,113 @@
+---
+id: CENISOTS175742004
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic Fee Collection (EFC)
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for EFC security protection profiles
+  type: title-part
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics - Electronic Fee Collection (EFC)
+    - Guidelines for EFC security protection profiles
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:14059,6259&cs=1996EF7162C913A1A98B43C94F3A94324
+docidentifier:
+- content: CEN ISO/TS 17574:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2003-10-30'
+- type: issued
+  at: '2004-11-01'
+- type: announced
+  at: '2005-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document gives guidelines for the preparation and evaluation of security
+    requirements specifications, referred to as Protection Profiles (PP) in ISO/IEC
+    15408 Evaluation criteria for IT security and ISO/IEC PDTR 15446 Guide for the
+    production of protection profiles and security target. By a Protection Profile
+    (PP) is meant a set of security requirements for a category of products or systems
+    which meet specific needs. A typical example would be a PP for OBEs to be used
+    in an EFC system and in this case the PP would be an implementation-independent
+    set of security requirements for the OBEs meeting the operators and users needs
+    for security.\r\nThe document uses an OBE with an integrated circuit(s) card (ICC)
+    as an example describing both the structure of the PP as well as the proposed
+    content. \r\nFigure 1 shows how this document fits in the overall picture of EFC
+    security architecture. The shaded boxes are the aspects mostly related to the
+    preparation of PPs for EFC systems."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 17574:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:31774&cs=1C261C2871AA7755872B9A9ED0AF056D6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17574'

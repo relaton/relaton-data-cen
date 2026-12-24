@@ -1,0 +1,114 @@
+---
+id: CENTS172622018
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Personal identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Robustness against biometric presentation attacks
+  type: title-main
+- language: en
+  script: Latn
+  content: Application to European Automated Border Control
+  type: title-part
+- language: en
+  script: Latn
+  content: Personal identification - Robustness against biometric presentation attacks
+    - Application to European Automated Border Control
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:62504,6205&cs=109762E0F86D24CEDB7A190265D66C078
+docidentifier:
+- content: CEN/TS 17262:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-09-10'
+- type: issued
+  at: '2018-12-05'
+- type: announced
+  at: '2019-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document is an application profile for the International Standard
+    ISO/IEC 30107. It provides requirements and recommendations for the implementation
+    of Automated Border Control (ABC) systems in Europe with Presentation Attack Detection
+    (PAD) capability.\r\nThis document covers the evaluation of countermeasures from
+    the Biometrics perspective as well as privacy, data protection and usability aspects.
+    Technical descriptions of countermeasures are out of scope. Enrolment, issuance
+    and verification applications of electronic Machine Readable Travel Documents
+    (eMRTD) other than border control are not in scope. In particular, presentation
+    attacks at enrolment are out of scope.\r\nThe biometric reference data can be
+    stored in an eMRTD and/or in a database of registered travellers.\r\nThis document
+    covers:\r\n- biometric impostor attacks and\r\n- biometric concealer attacks in
+    a watchlist scenario.\r\nThis document addresses PAD for facial and fingerprint
+    biometrics only."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:62504&cs=18C5E2C2645BA8561C0DA870DA33D7B84
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17262'

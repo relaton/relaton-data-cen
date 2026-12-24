@@ -1,0 +1,101 @@
+---
+id: prENISO25237
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pseudonymization (ISO/DIS 25237:2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Pseudonymization (ISO/DIS 25237:2026)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78524,6232&cs=1C47739AB5144FCFCC26987F29354512E
+docidentifier:
+- content: prEN ISO 25237
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 25237:2017 contains principles and requirements for privacy protection using pseudonymization services for the protection of personal health information. This document is applicable to organizations who wish to undertake pseudonymization processes for themselves or to organizations who make a claim of trustworthiness for operations engaged in pseudonymization services.
+    ISO 25237:2017
+    - defines one basic concept for pseudonymization (see Clause 5),
+    - defines one basic methodology for pseudonymization services including organizational, as well as technical aspects (see Clause 6),
+    - specifies a policy framework and minimal requirements for controlled re-identification (see Clause 7),
+    - gives an overview of different use cases for pseudonymization that can be both reversible and irreversible (see Annex A),
+    - gives a guide to risk assessment for re-identification (see Annex B),
+    - provides an example of a system that uses de-identification (see Annex C),
+    - provides informative requirements to an interoperability to pseudonymization services (see Annex D), and
+    - specifies a policy framework and minimal requirements for trustworthy practices for the operations of a pseudonymization service (see Annex E).
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 25237:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:60823&cs=18E1A16F9475A7170628394749A5A8532
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '25237'

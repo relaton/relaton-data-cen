@@ -1,0 +1,170 @@
+---
+id: ENIEC6271442020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Engineering data exchange format for use in industrial automation systems
+    engineering '
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automation markup language
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part  4: Logic'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Engineering data exchange format for use in industrial automation systems
+    engineering  - Automation markup language - Part  4: Logic'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67992,1257871&cs=19734757FFA4C843A660B27A45C91857D
+docidentifier:
+- content: EN IEC 62714-4:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-21'
+- type: issued
+  at: '2020-08-07'
+- type: announced
+  at: '2020-10-21'
+- type: published
+  at: '2021-04-21'
+- type: obsoleted
+  at: '2023-07-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62714-4:2020 specifies the integration of logic information as part of an AML model for the data exchange in a heterogenous engineering tool landscape of production systems.
+
+    This document specifies three types of logic information: sequencing, behaviour, and interlocking information.
+
+    This document deals with the six following sequencing and behaviour logic models (covering the different phases of the engineering process of production systems) and how they are integrated in AML: Gantt chart, activity-on-node network, timing diagram, Sequential Function Chart (SFC), Function Block Diagram (FBD), and mathematical expression.
+
+    This document specifies how to model Gantt chart, activity-on-node network, and timing diagram and how they are stored in Intermediate Modelling Layer (IML).
+
+    This document specifies how interlocking information is modelled (as interlocking source and target groups) in AML. The interlocking logic model is stored in Function Block Diagram (FBD).
+
+    This document specifies the AML logic XML schema that stores the logic models by using IEC 61131-10.
+
+    This document specifies how to reference PLC programs stored in PLCopen XML documents.
+
+    This document does not define details of the data exchange procedure or implementation requirements for the import/export tools.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62714-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:82700&cs=1591DECC8AC80A1C39F3595608A741768
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61131-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61131-3,67992&cs=1E2E06FE634D6EFB3CB6C3F2B0375C706
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61131-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61131-10,67992&cs=1B67C2C084AD99EA754B530AFFECE54F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4122
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4122,67992&cs=155D368939B2DC96CA4B191D0069A5F52
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5646,67992&cs=1B15B5C69F95307C1CCE80465F6983613
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C,67992&cs=1C432C95B6449D39A551AC139B8F7D5D2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C Recommendation
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C-SPACE-Recommendation,67992&cs=19A6DDE6184FAEA9BCD7BC8A537E1D84D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62714'
+    partnumber: '4'

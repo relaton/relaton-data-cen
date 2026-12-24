@@ -1,0 +1,148 @@
+---
+id: CENTS164392013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security framework
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Security framework
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:33981,6259&cs=16C2EDADA265C519C249878B96BE6E51E
+docidentifier:
+- content: CEN/TS 16439:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-08-27'
+- type: issued
+  at: '2013-01-30'
+- type: announced
+  at: '2013-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tEFC specific scope\r\nISO 17573 defines the roles and functions as
+    well as the internal and external entities of the EFC system environment. Based
+    on the system architecture defined in ISO 17573, the security framework describes
+    a set of requirements and security measures for stakeholders to implement and
+    operate their part of an EFC system as required for a trustworthy environment
+    according to its basic information security policy. In general, the overall scope
+    is an information security framework for all organisational and technical entities
+    and in detail for the interfaces between them.\r\nFigure 3 below illustrates the
+    abstract EFC system model used to analyse the threats, define the security requirements
+    and security measures of this Technical Specification. This Technical Specification
+    is based on the assumption of an OBE which is dedicated to EFC purposes only and
+    neither considers value added services based on EFC OBE, nor more generic OBE
+    platforms (called in-vehicle ITS Stations) used to host the EFC application.\r\nThe
+    scope of this security framework comprises the following:\r\n-\tgeneral information
+    security objectives of the stakeholders;\r\n-\tthreat analysis;\r\n-\tdefinition
+    of a trust model;\r\n-\tsecurity requirements;\r\n-\tsecurity measures – countermeasures;\r\n-\tsecurity
+    specifications for interface implementation;\r\n-\tkey management;\r\n-\tsecurity
+    policies;\r\n-\tprivacy-enabled implementations.\r\nThe following is outside the
+    scope of this Technical Specification:\r\n-\ta complete risk assessment for an
+    EFC system;\r\n-\tsecurity issues rising from an EFC application running on an
+    ITS station;\r\nNOTE\tSecurity issues associated with an EFC application running
+    on an ITS station will be covered in a CEN Technical Report on \"Guidelines for
+    EFC-applications based on in vehicle ITS Stations\" that is being developed at
+    the time of publication of this document.\r\n-\tentities and interfaces of the
+    interoperability management role;\r\n-\tthe technical trust relation of the model
+    between TSP and User;\r\n-\ta complete specification and description of all necessary
+    security measures to all identified threats;\r\n-\tconcrete implementation specifications
+    for implementation of security for EFC system, e.g. European electronic toll service
+    (EETS);\r\n-\tdetailed specifications required for privacy-friendly EFC implementations.\r\nThe
+    detailed scope of the bullet points and the clause with the corresponding content
+    is given below:\r\n-\tGeneral information security objectives of the stakeholders
+    (informative, Annex C)\r\nTo derive actual security requirements and define implementations,
+    it is crucial to gain a common understanding of the possible different perspectives
+    and objectives of such stakeholders of a toll charging environment.\r\n-\tThreat
+    analysis (informative, Annex D)\r\nThe threat analysis is the basis and motivation
+    for all the security requirements resulting in this framework. The results from
+    two complementary approaches will be combined in one common set of requirements.
+    The first approach considers a number of threat scenarios from the perspective
+    of various attackers. The second approach looks in depth on threats against the
+    various identified assets (tangible and intangible entities).\r\n-\tDefinition
+    of a trust model (normative, Clause 5)\r\nThe trust model comprises all basic
+    assumptions and principles for establishing trust between the stakeholders. The
+    trust model forms the basis for the implementation of cryptographic procedures
+    to ensure confidentiality, integrity, authenticity and partly non-repudiation
+    of exchanged data.\r\n-\tSecurity requirements (normative, Clause 6)\r\n\r\n(...)\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 19299:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40745&cs=1B127002535EBBD15D17D3A9C199053CA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:33981&cs=160F00ADA44E95D9F2238507F51FC0676
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16439'

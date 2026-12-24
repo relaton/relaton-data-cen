@@ -1,0 +1,248 @@
+---
+id: EN1660350152017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: CANbus extention protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - CANbus extention protocol
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:62401,887985&cs=15D0BA2CF6CFFDE1F8E48C859F9DB63A8
+docidentifier:
+- content: EN 16603-50-15:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-05-11'
+- type: issued
+  at: '2017-06-21'
+- type: announced
+  at: '2017-09-30'
+- type: published
+  at: '2017-12-31'
+- type: obsoleted
+  at: '2017-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard is applicable to spacecraft projects that opt to use the
+    CAN Network for spacecraft on-board communications and control. It also defines
+    the optional use of the CANopen standard as an application layer protocol operating
+    in conjunction with the CAN Network data link layer.\rThis standard does not modify
+    the basic CAN Network specification and complies with ISO 11898-1/-2:2003. This
+    standard does define protocol extensions needed to meet spacecraft specific requirements.
+    \rThis standard covers the vast majority of the on-board data bus requirements
+    for a broad range of different mission types. However, there can be some cases
+    where a mission has particularly constraining requirements that are not fully
+    in line with those specified in this standard. In those cases this standard is
+    still applicable as the basis for the use of CAN Network, especially for physical
+    layer and redundancy management."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ANSI/TIA-485-A
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ANSI%2FTIA-485-A,62401&cs=196A61456974B43550A8C2915BD0B804B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CiA 102 V 2.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CiA-SPACE-102-SPACE-V-SPACE-2.0,62401&cs=13FBB66C6FF594D6DF7D48B47346A47FC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CiA 301 V 4.2.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CiA-SPACE-301-SPACE-V-SPACE-4.2.0,62401&cs=187CB8E90042EA321CD4B8BDBBE8C3023
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CiA 306 V 1.3.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CiA-SPACE-306-SPACE-V-SPACE-1.3.0,62401&cs=1B0462739C0938CA09D3376202978A662
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: DIN 41652-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:DIN-SPACE-41652-1,62401&cs=1587165D0B38129FBBB5CF8E9E8AC8353
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-20-07C
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ECSS-E-ST-20-07C,62401&cs=187E268FF94597EA997FF07444C5EA744
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-20C
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ECSS-E-ST-20C,62401&cs=11F89607E4A4B0456D543655A99AC048C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-70-08C
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ECSS-Q-ST-70-08C,62401&cs=19D680DE8D8BCD03D7C080AB3A687F534
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-70-26C
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ECSS-Q-ST-70-26C,62401&cs=1F49007FD33B87330D01E8927C0EEC524
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-S-ST-00-01C
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ECSS-S-ST-00-01C,62401&cs=14DE2A155DA7ADD3C3B6E811E10F08EE8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16601-00-01
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16601-00-01,62401&cs=13043AE882A89450D2E03D8911312B912
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-70-08
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16602-70-08,62401&cs=12F32B25DBFDF39B21DEC2A194756547B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-70-26
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16602-70-26,62401&cs=1A2A42322632BC7A1241042DCEEE0B4F9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-20-07
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16603-20-07,62401&cs=1630840C1F339E1F4F62DEA910B01DC02
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11898-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11898-1,62401&cs=1FFDDAC839C89C049D65C90C1274A52CD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11898-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11898-2,62401&cs=19C962EFA7DFD0C2228DCF584B7F2F84C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: MIL-DTL-38999
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:MIL-DTL-38999,62401&cs=170A8ED883DA16A230329DA049C77D766
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:62401&cs=1F33A2CAF6F56642687C775F0AF503489
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16603'
+    partnumber: '50:15'

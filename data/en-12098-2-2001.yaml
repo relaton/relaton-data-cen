@@ -1,0 +1,126 @@
+---
+id: EN1209822001
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Controls for heating systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Optimum start-stop control equipment for hot water heating systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Controls for heating systems - Part 2: Optimum start-stop control equipment
+    for hot water heating systems'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:11529,6228&cs=1F392BE750F4E8CE4E30BE3A598BD9FAB
+docidentifier:
+- content: EN 12098-2:2001
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2001-03-12'
+- type: issued
+  at: '2001-04-25'
+- type: announced
+  at: '2001-07-31'
+- type: published
+  at: '2001-10-31'
+- type: obsoleted
+  at: '2001-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard applies to electronic equipment which controls heating systems
+    with water as the heating medium and a flow temperature up to 120 °C. The signals
+    can be processed by using either analogue or digital techniques, or both. The
+    particular equipment to which this standard applies covers both :\r\n·\tstand-alone
+    start optimisers or start-stop optimisers, taking priority to the main controller
+    during periods.\r\n·\tcontrollers which contain an integrated optimum start or
+    an optimum start-stop control function.\r\nIt applies both to adaptive and fixed
+    parameters control functions and sets minimum acceptable standards for functions,
+    performance and documentation.\r\nNOTE\tThe optimum start-stop function can be
+    integrated within a main control device such as an outside temperature compensated
+    (OTC) controller. In this case the controller would be expected to meet both Part
+    1 and Part 2 of this standard (see EN 12098-1:1996).\r\nSafety requirements on
+    heating systems and heating control systems remain unaffected by this standard.
+    The actuators and the dynamic behaviour of the valves are not covered in this
+    standard. \r\nThis control equipment may or may not be connected to a data network.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12098-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:34314&cs=11A2341996FD8C8A2DDA8E43572B7497F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:11529&cs=1C011E23A8B0DD1B636596B536613B775
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.140.10
+    text: Central heating systems
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12098'
+    partnumber: '2'

@@ -1,0 +1,171 @@
+---
+id: ENIEC619703022024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 302: Common information model (CIM) dynamics'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    302: Common information model (CIM) dynamics'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73840,1258723&cs=1B8441E4DA1C7B220610253EBA67C3020
+docidentifier:
+- content: EN IEC 61970-302:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-03-06'
+- type: issued
+  at: '2024-03-15'
+- type: announced
+  at: '2024-06-06'
+- type: published
+  at: '2024-12-06'
+- type: obsoleted
+  at: '2027-03-06'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61970-302:2024 specifies a Dynamics package which contains part of the CIM to support the exchange of models between software applications that perform analysis of the steady-state stability (small-signal stability) or transient stability of a power system as defined by IEEE / CIGRE, Definition and classification of power system stability IEEE/CIGRE joint task force on stability terms and definitions.
+
+    The model descriptions in this document provide specifications for each type of dynamic model as well as the information that needs to be included in dynamic case exchanges between planning/study applications.
+
+    The scope of the CIM Dynamics package specified in this document includes:
+
+    • standard models: a simplified approach to describing dynamic models, where models representing dynamic behaviour of elements of the power system are contained in predefined libraries of classes which are interconnected in a standard manner. Only the names of the selected elements of the models along with their attributes are needed to describe dynamic behaviour.
+
+    • proprietary user-defined models: an approach providing users the ability to define the parameters of a dynamic behaviour model representing a vendor or user proprietary device where an explicit description of the model is not provided by this document. The same libraries and standard interconnections are used for both proprietary user-defined models and standard models. The behavioural details of the model are not documented in this document, only the model parameters.
+
+    • A model to enable exchange of models’ descriptions. This approach can be used to describe user defined and standard models.
+
+    • A model to enable exchange of simulation results.
+
+    This second edition cancels and replaces the first edition published in 2018. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) The majority of issues detected in IEC 61970-302:2018 are addressed;
+
+    b) IEEE 421.5-2016 on Excitation systems is fully covered;
+
+    c) The IEEE turbine report from 2013 was considered and as a result a number of gas, steam and hydro turbines/governors are added;
+
+    d) IEC 61400-27-1:2020 on wind turbines is fully incorporated;
+
+    e) WECC Inverter-Based Resource (IBR) models, Hybrid STATCOM models and storage models are added;
+
+    f) The user defined models are enhanced with a model which enables modelling of detailed dynamic model;
+
+    g) A model to enable exchange of simulation results is added;
+
+    h) The work on the HVDC models is not complete. The HVDC dynamics models are a complex domain in which there are no models that are approved or widely recognised on international level, i.e. there are only project-based models. At this stage IEC 61970-302:2022 only specifies some general classes. However, it is recognised that better coverage of HVDC will require a further edition of this document;
+
+    i) Models from IEEE 1547-2018 "IEEE Standard for Interconnection and Interoperability of Distributed Energy Resources with Associated Electric Power Systems Interfaces" are added.
+
+    j) Statements have been added to certain figures, tables, schemas, and enumerations throughout the document that indicate that they are reproduced with the permission of the UCA International User Group (UCAIug). These items are derived from the CIM.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61970-302:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:62426&cs=1D2E652B32E50B860F5F6B6417EFF87E4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 61970-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTS-SPACE-61970-2,73840&cs=1C416E944049A51267D4CCDD94EE3411B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61970-301:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:69441&cs=1EAB63841B6A5641E66018A9C13C6877D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61970-301:2020/A1:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:73670&cs=1CB2FEF104AFA88C31818E8FFBF188904
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-SPACE-series,73840&cs=1A71608DF3032045785BDB0A0042B1AB5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61970'
+    partnumber: '302'

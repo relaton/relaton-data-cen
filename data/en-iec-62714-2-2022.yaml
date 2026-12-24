@@ -1,0 +1,148 @@
+---
+id: ENIEC6271422022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Engineering data exchange format for use in industrial automation systems
+    engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automation markup language
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Semantics libraries'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Engineering data exchange format for use in industrial automation systems
+    engineering - Automation markup language - Part 2: Semantics libraries'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71555,1257871&cs=1963EDC0F86E0E1A493A549E7DD30B696
+docidentifier:
+- content: EN IEC 62714-2:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-11-24'
+- type: issued
+  at: '2022-11-25'
+- type: announced
+  at: '2023-02-24'
+- type: published
+  at: '2023-08-24'
+- type: obsoleted
+  at: '2025-11-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The IEC 62714 series specifies an engineering data exchange format for
+    use in industrial automation systems.\r\nThis part of IEC 62714 specifies normative
+    as well as informative AML libraries for the modelling of engineering information
+    for the exchange between engineering tools in the plant automation area by means
+    of AML. Moreover, it presents additional user defined libraries as an example.
+    Its provisions apply to the export/import applications of related tools.\r\nThis
+    part of IEC 62714 specifies AML role class libraries and AML attribute type libraries.
+    Role classes provide semantics to AML objects, attribute types provide semantics
+    to AML attributes. The association of role classes to AML objects or attribute
+    types to AML attributes represent the possibility to add (also external) semantic
+    to it. By associating a role class to an AML object or an attribute type to an
+    AML attribute,it gets a semantic.This part of IEC 62714 does not define details
+    of the data exchange procedure or implementation requirements for the import/export
+    tools."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62714-2:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55893&cs=17BDA7AF57AC453F0F5888B0AA3E5E05F
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62714-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:82702&cs=104FB2C621099D333FB327545CD6FFC51
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62424:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55426&cs=15CA2AB42224EA137904AC08DB536FC85
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62714-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63595&cs=1356279C5D2DAFEF2176DD81A102FE0A4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.060'
+    text: Languages used in information technology
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62714'
+    partnumber: '2'

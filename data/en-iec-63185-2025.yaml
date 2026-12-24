@@ -1,0 +1,109 @@
+---
+id: ENIEC631852025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of the complex permittivity for low-loss dielectric substrates
+    balanced-type circular disk resonator method
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of the complex permittivity for low-loss dielectric substrates
+    balanced-type circular disk resonator method
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76529,1258597&cs=1C796140F477F615F8DD057A31ACFD931
+docidentifier:
+- content: EN IEC 63185:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-04-23'
+- type: issued
+  at: '2025-05-02'
+- type: announced
+  at: '2025-11-30'
+- type: published
+  at: '2026-05-31'
+- type: obsoleted
+  at: '2028-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: RF and microwave passive components
+      identifier:
+      - type: number
+        content: 46F
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63185:2025 relates to a measurement method for complex permittivity of dielectric substrates at microwave and millimeter-wave frequencies. This method has been developed to evaluate the dielectric properties of low-loss materials used in microwave and millimeter-wave circuits and devices. It uses higher-order modes of a balanced-type circular disk resonator and provides broadband measurements of dielectric substrates by using one resonator, where the effect of excitation holes and that of fringing fields are taken into account accurately on the basis of the mode-matching analysis.
+
+    This second edition cancels and replaces the first edition published in 2020. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) the upper limit of the applicable frequency range has been extended from 110 GHz to 170 GHz;
+
+    b) circular disk resonators used for the measurements now include one with waveguide interfaces;
+
+    c) in calculating the complex permittivity from the measured resonant properties, the fringing fields are now accurately taken into account based on the mode-matching analysis.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63185:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67179&cs=1835241176D9B0DE20DACCE72ACDCA086
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63185'

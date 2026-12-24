@@ -1,0 +1,180 @@
+---
+id: ENISO224182020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fast service announcement protocol (FSAP) for general purposes in ITS (ISO
+    22418:2020)
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Fast service announcement protocol (FSAP)
+    for general purposes in ITS (ISO 22418:2020)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68345,6259&cs=16CE26A1C291031E441D0DCD949F6BF91
+docidentifier:
+- content: EN ISO 22418:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-03-01'
+- type: issued
+  at: '2020-06-10'
+- type: announced
+  at: '2020-09-30'
+- type: published
+  at: '2020-12-31'
+- type: obsoleted
+  at: '2020-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the fast service announcement protocol (FSAP) for general purposes in ITS. It references and supports all features of ISO/TS 16460, especially supporting the service response message (SRM) and related features in addition to the service announcement message (SAM), which enables only very basic features.
+    FSAP supports locally advertised ITS services uniquely identified by an ITS application identifier (ITS-AID).
+    This document specifies message formats and related basic protocol procedures by reference to ISO/TS 16460, and further related protocol requirements for operation of FSAP in the context of an ITS station specified in ISO 21217.
+    This document illustrates its relations to service announcement protocols specified by ETSI TC ITS and IEEE.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17419
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17419,68345&cs=10011F038336D836A420E59664D88A942
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17423
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17423,68345&cs=1FCB529B425088E7E45C595BCB59B3EDD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 21217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-21217,68345&cs=14201CA1B8B90A0F66DCA6CCF3CD8E500
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 24102-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-24102-3,68345&cs=1A7E66F595602A6F065DC33AFD16C652F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 24102-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-24102-4,68345&cs=1E74FFDA1DA5F055DB985B3D61B9AB11B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 24102-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-24102-6,68345&cs=1F12E4572F13445CDF69C4E91FA05BD69
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 29281-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-29281-1,68345&cs=1D3C3F3D1A80A1AECEA6DB86E1F742CD0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-2,68345&cs=14A3604C3FB84A0FE8D8CCE38344E6666
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-7,68345&cs=1D319EDCF2C8408A2D38922BE36C99908
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 16460
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-16460,68345&cs=1AD4169A7CB1D15838094129BE1CA0D8E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '22418'

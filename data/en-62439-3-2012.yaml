@@ -1,0 +1,128 @@
+---
+id: EN6243932012
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: High availability automation networks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Parallel Redundancy Protocol (PRP) and High-availability Seamless
+    Redundancy (HSR)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - High availability automation networks
+    - Part 3: Parallel Redundancy Protocol (PRP) and High-availability Seamless Redundancy
+    (HSR)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:43072,1257871&cs=1A9E85E777376D6D09C9714B578D2C3AB
+docidentifier:
+- content: EN 62439-3:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-08-09'
+- type: issued
+  at: '2012-09-21'
+- type: announced
+  at: '2012-11-09'
+- type: published
+  at: '2013-05-09'
+- type: obsoleted
+  at: '2015-08-09'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62439-3:2012 specifies two redundancy protocols designed to provide
+    seamless recovery in case of single failure of an inter-bridge link or bridge
+    in the network, which are based on the same scheme: duplication of the LAN, resp.
+    duplication of the transmitted information. This second edition cancels and replaces
+    the first edition published in 2010. It constitutes a technical revision. The
+    main changes with respect to the previous edition are:  - specification of the
+    interconnection of PRP and HSR networks;  - introduction of a suffix for PRP frames;  -
+    clarification and modification of specifications to ensure interoperability;  -
+    slackening of the specifications to allow different implementations;  - consideration
+    of clock synchronization according to IEC 61588;  - introduction of test modes
+    to simplify testing and maintenance.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439-3:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44336&cs=1A95463C1E96A1C9350B55D2A97DE759B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62439-3:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66054&cs=197743DA3D545555D50CB841A6313CDEC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62439'
+    partnumber: '3'

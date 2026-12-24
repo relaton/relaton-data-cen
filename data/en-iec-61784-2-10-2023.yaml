@@ -1,0 +1,176 @@
+---
+id: ENIEC617842102023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-10: Additional real-time fieldbus profiles based on ISO/IEC/IEEE
+    8802-3 -- CPF 10'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial networks - Profiles - Part 2-10: Additional real-time fieldbus
+    profiles based on ISO/IEC/IEEE 8802-3 -- CPF 10'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77832,1257871&cs=1F23D35AB4997D25FC544C82314DDE104
+docidentifier:
+- content: EN IEC 61784-2-10:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-04-26'
+- type: issued
+  at: '2023-04-28'
+- type: announced
+  at: '2023-07-26'
+- type: published
+  at: '2024-01-26'
+- type: obsoleted
+  at: '2026-04-26'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61784-2-10:2023 defines Communication Profile Family 10 (CPF 10). CPF 10 specifies a Real-Time Ethernet (RTE) communication profile (CP) and related network components based on the IEC 61158 series (Type 17), ISO/IEC/IEEE 8802-3 and other standards.
+
+    For each RTE communication profile, this document also specifies the relevant RTE performance indicators and the dependencies between these RTE performance indicators.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64470&cs=15A8D1509DDE92862AF1FDEA660D78771
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-3-17:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55432&cs=1CCA774DA723E32D2E389E1FF11E776FB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-17:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50883&cs=1ABB0D881803CF317C8788BAD57C1682B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-17:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48261&cs=177A812758677DA4FCC074031086C7F75
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-17:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:49261&cs=19EC3FAD681727426B71E7925F29E1AFA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61158-SPACE-series,77832&cs=1F6D8863EF30A395231F60DC5B40F117A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-2-0:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77833&cs=1C996F1C04FF5F1B6B70901B76F77BB1B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8802-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8802-2,77832&cs=15C4A56BF0047BD407034BAE4F829EB20
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC/IEEE 8802-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC%2FIEEE-SPACE-8802-3,77832&cs=124CCB2B3983A44417B568F6DF163B60A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61784'
+    partnumber: '2'

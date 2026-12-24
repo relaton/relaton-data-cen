@@ -1,0 +1,119 @@
+---
+id: ENISO191122005
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spatial referencing by geographic identifiers (ISO 19112:2003)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Spatial referencing by geographic identifiers
+    (ISO 19112:2003)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:24044,6268&cs=16BBB535341997A8A3B0E0EED2FB549B3
+docidentifier:
+- content: EN ISO 19112:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-12-24'
+- type: issued
+  at: '2005-01-19'
+- type: announced
+  at: '2005-04-30'
+- type: published
+  at: '2005-07-31'
+- type: obsoleted
+  at: '2005-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 19112:2003 defines the conceptual schema for spatial references based
+    on geographic identifiers. It establishes a general model for spatial referencing
+    using geographic identifiers, defines the components of a spatial reference system
+    and defines the essential components of a gazetteer. Spatial referencing by coordinates
+    is not addressed in this document; however, a mechanism for recording complementary
+    coordinate references is included.\r\nISO 19112:2003 assists users in understanding
+    the spatial references used in datasets. It enables gazetteers to be constructed
+    in a consistent manner and supports the development of other standards in the
+    field of geographic information. It is applicable to digital geographic data,
+    and its principles may be extended to other forms of geographic data such as maps,
+    charts and textual documents."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19112:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:62228&cs=1AC72ADE2250B49FF3C3030117DB3DE48
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:24044&cs=1CD76A47EDA1775EE788BD3277C8DAAAA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19112'

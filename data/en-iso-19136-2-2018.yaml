@@ -1,0 +1,125 @@
+---
+id: ENISO1913622018
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Geography Markup Language (GML)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Extended schemas and encoding rules (ISO 19136-2:2015)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Geography Markup Language (GML) - Part 2: Extended
+    schemas and encoding rules (ISO 19136-2:2015)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:63090,6268&cs=1517E235B7DD13C1EF4FC41A584473047
+docidentifier:
+- content: EN ISO 19136-2:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-03-10'
+- type: issued
+  at: '2018-09-26'
+- type: announced
+  at: '2018-12-31'
+- type: published
+  at: '2019-03-31'
+- type: obsoleted
+  at: '2019-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    The Geography Markup Language (GML) is an XML encoding in compliance with ISO 19118 for the transport and storage of geographic information modelled in accordance with the conceptual modelling framework used in the ISO 19100‑ series of International Standards and including both the spatial and non-spatial properties of geographic features.
+    ISO 19136-2:2015 defines the XML Schema syntax, mechanisms and conventions that:
+    ?   provide an open, vendor-neutral framework for the description of geospatial application schemas for the transport and storage of geographic information in XML;
+    ?   allow profiles that support proper subsets of GML framework descriptive capabilities;
+    ?   support the description of geospatial application schemas for specialized domains and information communities;
+    ?   enable the creation and maintenance of linked geographic application schemas and datasets;
+    ?   support the storage and transport of application schemas and datasets;
+    ?   increase the ability of organizations to share geographic application schemas and the information they describe.
+    Implementers may decide to store geographic application schemas and information in GML, or they may decide to convert from some other storage format on demand and use GML only for schema and data transport.
+    ISO 19136-2:2015 builds on ISO 19136:2007 (GML 3.2), and extends it with additional schema components and requirements.
+    NOTE          If an ISO 19109 conformant application schema described in UML is used as the basis for the storage and transportation of geographic information, this part of ISO 19136 provides normative rules for the mapping of such an application schema to a GML application schema in XML Schema and, as such, to an XML encoding for data with a logical structure in accordance with the ISO 19109 conformant application schema.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: OGC 09-144r2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:OGC-SPACE-09-144r2,63090&cs=19FD9A69651ADB611CD128CB2C3C424A2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:63090&cs=1D460E4ED2702195B266C9BA908FBF3EC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19136'
+    partnumber: '2'

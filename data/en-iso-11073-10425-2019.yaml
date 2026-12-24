@@ -1,0 +1,126 @@
+---
+id: ENISO11073104252019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Personal health device communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10425: Device specialization -- Continuous glucose monitor (CGM)
+    (ISO/IEEE 11073-10425:2019)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Personal health device communication - Part 10425:
+    Device specialization -- Continuous glucose monitor (CGM) (ISO/IEEE 11073-10425:2019)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67778,6232&cs=1723C0EB9AF77E54ADF32054B51A443F8
+docidentifier:
+- content: EN ISO 11073-10425:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-02-22'
+- type: issued
+  at: '2019-04-17'
+- type: announced
+  at: '2019-07-31'
+- type: published
+  at: '2019-10-31'
+- type: obsoleted
+  at: '2019-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard establishes a normative definition of communication between
+    personal health continuous glucose monitor (CGM) devices (agents) and managers
+    (e.g., cell phones, personal computers, personal health appliances, set top boxes)
+    in a manner that enables plug-and-play interoperability. It leverages work done
+    in other ISO/IEEE 11073 standards including existing terminology, information
+    profiles, application profile standards, and transport standards. It specifies
+    the use of specific term codes, formats, and behaviors in telehealth environments,
+    restricting optionality in base frameworks in favor of interoperability. This
+    standard defines a common core of communication functionality of CGM devices.
+    In this context, CGM refers to the measurement of the level of glucose in the
+    body on a regular (typically 5 minute) basis through a sensor continuously attached
+    to the person.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11073-10425:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:60670&cs=192AEAE546ABB867E99F2FF75DE05EE72
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEEE 11073-10425:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:78941&cs=17A78112975334D5EF7BC2C4B76BDD797
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11073'
+    partnumber: '10425'

@@ -1,0 +1,118 @@
+---
+id: CLCTS506072013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Satellite signal distribution over a single coaxial cable
+  type: title-intro
+- language: en
+  script: Latn
+  content: Second generation
+  type: title-main
+- language: en
+  script: Latn
+  content: Satellite signal distribution over a single coaxial cable - Second generation
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55222,1258287&cs=1DFBC65058955330D5117B8CD8996B09E
+docidentifier:
+- content: CLC/TS 50607:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-09-04'
+- type: issued
+  at: '2013-09-06'
+- type: announced
+  at: '2014-03-04'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cable networks for television signals, sound signals and interactive
+          services
+      identifier:
+      - type: number
+        content: '209'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This Technical Specification describes: 	the system physical structure;
+    	the system control signals, which implement a set of messages using DiSEqC physical
+    layer but not the DiSEqC message structure;  	the definition of identified configurations;
+    	the management of the potential collisions in the control signals traffic. Figure
+    1 illustrates the physical system configuration considered in this Technical Specification.
+    Several satellite signal demodulators can receive signals from any of the input
+    signal banks (Bank 1, Bank 2,  Bank M, with M  256) of the LNB or the switch.
+    The signals selected by the demodulators (or receivers) are transported via a
+    single cable to these demodulators (Receiver 1, Receiver 2,  Receiver N, with
+    N  32).  To achieve these single cable distributions, the Single Cable Interface
+    (SCIF, likely embedded in a LNB or a Switch) features some specific functions
+    and characteristics. '
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50607:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51476&cs=18880B96775A9BF9297D05F3CCFCB1738
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:55222&cs=14BF645D6ACE3A4154FEDE4E1AEF0BABC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50607'

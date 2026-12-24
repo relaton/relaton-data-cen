@@ -1,0 +1,98 @@
+---
+id: EN627402015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Root cause analysis (RCA)
+  type: title-main
+- language: en
+  script: Latn
+  content: Root cause analysis (RCA)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42553,1258073&cs=1D61B360621C44EDA1E7A452113DF7BE2
+docidentifier:
+- content: EN 62740:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-03-20'
+- type: issued
+  at: '2015-04-03'
+- type: announced
+  at: '2015-06-20'
+- type: published
+  at: '2015-12-20'
+- type: obsoleted
+  at: '2018-03-20'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Dependability
+      identifier:
+      - type: number
+        content: '56'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 62740:2015 describes the basic principles of root cause analysis (RCA) and specifies the steps that a process for RCA should include. This standard identifies a number of attributes for RCA techniques which assist with the selection of an appropriate technique. It describes each RCA technique and its relative strengths and weaknesses. RCA is used to analyse the root causes of focus events with both positive and negative outcomes, but it is most commonly used for the analysis of failures and incidents. Causes for such events can be varied in nature, including design processes and techniques, organizational characteristics, human aspects and external events. RCA can be used for investigating the causes of non-conformances in quality (and other) management systems as well as for failure analysis, for example in maintenance or equipment testing. RCA is used to analyse focus events that have occurred, therefore this standard only covers a posteriori analyses. It is recognized that some of the RCA techniques with adaptation can be used proactively in the design and development of items and for causal analysis during risk assessment; however, this standard focuses on the analysis of events which have occurred. The intent of this standard is to describe a process for performing RCA and to explain the techniques for identifying root causes. These techniques are not designed to assign responsibility or liability, which is outside the scope of this standard.
+    Keywords: root cause analysis (RCA), RCA techniques
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-SPACE-series,42553&cs=1D46C5DF11A746374DC3DCE5B1BA8750B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62740'

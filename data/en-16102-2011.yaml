@@ -1,0 +1,135 @@
+---
+id: EN161022011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: eCall
+  type: title-main
+- language: en
+  script: Latn
+  content: Operating requirements for third party support
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - eCall - Operating requirements for third
+    party support
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:32119,6259&cs=17BB86063A41E395DA00BC6395BBB92EA
+docidentifier:
+- content: EN 16102:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-10-22'
+- type: issued
+  at: '2011-12-14'
+- type: announced
+  at: '2012-03-31'
+- type: published
+  at: '2012-06-30'
+- type: obsoleted
+  at: '2012-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The objective of implementing a 'Third Party' emergency call is to provide
+    emergency assistance and an automated notification of a traffic accident, using
+    'Third Party Services' packages where such services are supported between the
+    vehicle and a Third Party Service Provider in countries where such notification
+    of an emergency are supported by PSAPs.\r\nThe first objective of this TPS-eCall
+    is to transfer an emergency message from a vehicle to a Third Party Service Provider
+    (TPSP) in the event of a crash or an emergency, and to establish a voice channel
+    between the in-vehicle equipment and the TPSP.\r\nThe second objective of this
+    TPS-eCall is, in case of an emergency likely to require assistance from the emergency
+    services, for the TPSP to transfer an emergency message including the data of
+    the Minimum Set of Data (MSD) (as defined in EN 15722) from the TPSP to the most
+    appropriate PSAP and to make best efforts to establish a direct voice contact
+    between that PSAP and the occupants of the vehicle if required by the PSAP.\r\nThis
+    European Standard specifies the general operating requirements and intrinsic procedures
+    for an in-vehicle eCall via the services of a Third Party Service Provider (TPSP).\r\nThis
+    European Standard also provides definition of the service(s) provided to the PSAP
+    and the method and form of service delivery.\r\nNOTE\tAn important part of the
+    TPS-eCall is the Minimum Set of Data (MSD). The operating requirements for the
+    MSD are determined in this European Standard, but the form and data content of
+    the MSD is not defined herein. The common European MSD for eCall is determined
+    in EN 15722. Additional data concepts may also be transferred, and it is recommended
+    that any such data concepts be registered using a data registry as defined in
+    EN ISO 24978 to ensure that they can be understood by the recipient.\r\n\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 16102 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41809&cs=19B69B08114DFD9A23D5DB03831A6822F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:32119&cs=1D5091C8412579F9931BE95CAC7B2D5F9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16102'

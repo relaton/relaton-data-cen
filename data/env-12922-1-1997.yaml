@@ -1,0 +1,111 @@
+---
+id: ENV1292211997
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical Image Management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Storage Commitment Service Class'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical Image Management - Part 1: Storage Commitment Service Class'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12538,6232&cs=148A3E8610A1BB2901BF4AB3D336D401F
+docidentifier:
+- content: ENV 12922-1:1997
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1997-11-01'
+- type: issued
+  at: '1997-11-19'
+- type: announced
+  at: '1998-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Prestandard specifies network services to control the safe
+    storage of medical images and related data in a networked and media interchange
+    environment. It is an extension of the MEDICOM standard. This European Prestandard
+    does not cover the issue of data ownership. More specifically it does not provide
+    management of master copies of data. The term "Storage Commitment" implies that
+    it must be possible at a later time (within the time frame specified in the Conformance
+    Statement of the implementation) to retrieve the data.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12052:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12608&cs=1FCEF2BB8A0AE7D7204A989E38CA7EBE9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12538&cs=16E4DC4574912B0BBAB57783553573C7D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12922'
+    partnumber: '1'

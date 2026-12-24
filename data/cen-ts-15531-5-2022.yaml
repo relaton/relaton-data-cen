@@ -1,0 +1,150 @@
+---
+id: CENTS1553152022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service interface for real-time information relating to public transport
+    operations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Functional service interfaces situation exchange: Situation exchange'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Service interface for real-time information relating
+    to public transport operations - Part 5: Functional service interfaces situation
+    exchange: Situation exchange'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:71696,6259&cs=1581C41ACAEC85AFAAE8012E42D10E299
+docidentifier:
+- content: CEN/TS 15531-5:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-06-20'
+- type: issued
+  at: '2022-08-10'
+- type: announced
+  at: '2022-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The SIRI Situation Exchange service (SIRI-SX) allows the efficient exchange
+    of data about Situations caused by planned and unplanned incidents and events
+    and is intended to support the use cases identified in Annex C. Situations are
+    actual or potential perturbations to normal operation of a transport network.
+    The SIRI-SX service uses the common SIRI communication framework and services
+    which are described in EN 15531-1 and not repeated in this document.\r\nThe Situation
+    Exchange service has a rich Situation model, allowing a structured description
+    of all aspects of multimodal travel Situations, including cause, scope, effect
+    and rules for distribution to an audience. The structured values enabling computer
+    based distribution through a wide variety of channels, and the presentation of
+    data in different formats for different device and different audiences. The Situation
+    Exchange Service allows the exchange of incident and event information between,
+    amongst others:\r\n-\tControl centres;\r\n-\tOperations Staff;\r\n-\tPublic Information
+    systems;\r\n-\tAlert systems and personalised alert systems;\r\n-\tUTMC systems;\r\n-\tJourney
+    planners;\r\n-\tAVMS (Automatic Vehicle Management Systems).\r\nSIRI-SX uses a
+    network model based on the CEN Transmodel conceptual model for Public Transport
+    networks, schedules and operations, along with the CEN Identification of Fixed
+    Objects in Public Transport (IFOPT) model for describing physical transport interchanges
+    that is an integrated part of CEN Transmodel conceptual model for Public Transport
+    networks.\r\nThe Situation Exchange service is envisaged as a 'back office' capture
+    and exchange service that will feed other public facing travel information dissemination
+    systems in particular those using the TPEG format. Transport Protocol Expert Group
+    (TPEG) is a European Broadcasting Union fostered standard for broadcasting travel
+    data over Digital Assisted Broadcasting (DAB) radio and other channels. TPEG is
+    maintained by the Traveller Information Services Association (TISA). To this end,
+    the SIRI-SX situation classification model has been harmonized as far as possible
+    with that of TPEG and DATEX2 so that full interoperability can be achieved. Uses
+    of structured elements from TPEG, for which translations already exist in most
+    European languages, also facilitates human readability in different national languages.
+    Maintaining and improving a harmonization with TPEG will be a continuing objective.
+    In addition to the TPEG exchangeable content, SIRI-SX messages contain additional
+    structured information which allows them to be processed in additional ways.\r\nSituation
+    and computer systems and applications are typically distributed, that is information
+    will be captured on one system and exchanged with others for dissemination and
+    further processing. This means that a message design is needed that allows the
+    management of the identity of distributed messages over time and across different
+    systems, so that subsequent updates to a Situation can be reconciled by different
+    systems over a network, and obsolete messages can be retired automatically. The
+    SIRI-SX SITUATION model is designed to support the distributed management of Situations.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15531-5:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:59030&cs=1AB130B2BE028A10150B7422D91E99B27
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:71696&cs=1A027BC5536C405A3A6E0CC8FCF979876
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15531'
+    partnumber: '5'

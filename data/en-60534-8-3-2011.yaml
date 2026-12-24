@@ -1,0 +1,123 @@
+---
+id: EN60534832011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process control valves
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 8-3: Noise considerations'
+  type: title-main
+- language: en
+  script: Latn
+  content: Control valve aerodynamic noise prediction method
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial-process control valves - Part 8-3: Noise considerations - Control
+    valve aerodynamic noise prediction method'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:47622,1257871&cs=1018311B0A3D2CA5E871B7AA28E49C042
+docidentifier:
+- content: EN 60534-8-3:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-01-01'
+- type: issued
+  at: '2011-01-21'
+- type: announced
+  at: '2011-04-01'
+- type: published
+  at: '2011-10-01'
+- type: obsoleted
+  at: '2014-01-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60534-8-3:2010 establishes a theoretical method to predict the external
+    sound-pressure level generated in a control valve and within adjacent pipe expanders
+    by the flow of compressible fluids. This method considers only single-phase dry
+    gases and vapours and is based on the perfect gas laws. It is assumed that the
+    downstream piping is straight for a length of at least 2 m from the point where
+    the noise measurement is made. The method is applicable to the following single-stage
+    valves:  - globe (straight pattern and angle pattern),  - butterfly,  - rotary
+    plug (eccentric, spherical),  - ball, and  - valves with cage trims.  Specifically
+    excluded are the full bore ball valves where the product FpC exceeds 50 % of the
+    rated flow coefficient. This third edition cancels and replaces the second edition
+    published in 2000. This edition constitutes a technical revision. The significant
+    technical changes with respect to the previous edition are as follows:  - predicting
+    noise as a function of frequency;  - using laboratory data to determine the acoustical
+    efficiency factor.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60534-8-3:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48276&cs=12638CCDCA71E13008BB21540241E91CB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: 23.060.40
+    text: Pressure regulators
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60534'
+    partnumber: '8:3'

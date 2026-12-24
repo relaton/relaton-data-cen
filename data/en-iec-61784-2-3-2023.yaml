@@ -1,0 +1,192 @@
+---
+id: ENIEC61784232023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-3: Additional real-time fieldbus profiles based on ISO/IEC/IEEE
+    8802-3 -- CPF 3'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial networks - Profiles - Part 2-3: Additional real-time fieldbus
+    profiles based on ISO/IEC/IEEE 8802-3 -- CPF 3'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77857,1257871&cs=13E9F74941DAE52F0DEAD4DA240A00855
+docidentifier:
+- content: EN IEC 61784-2-3:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-05-03'
+- type: issued
+  at: '2023-05-05'
+- type: announced
+  at: '2023-08-03'
+- type: published
+  at: '2024-02-03'
+- type: obsoleted
+  at: '2026-05-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61784-2-3:2023 defines extensions of Communication Profile Family 3 (CPF 3) for Real-Time Ethernet (RTE). CPF 3 specifies a set of Real-Time Ethernet (RTE) communication profiles (CPs) and related network components based on the IEC 61158 series (Type 10), ISO/IEC/IEEE 8802-3 and other standards.
+
+    For each RTE communication profile, this document also specifies the relevant RTE performance indicators and the dependencies between these RTE performance indicators.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64470&cs=15A8D1509DDE92862AF1FDEA660D78771
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-6-SPACE-series,77857&cs=176305262E2C9DC7F2035E51B36FFA86B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-5-10:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77863&cs=11216F0B493ACD0D65DA3DA365EF71D4A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-6-10:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77839&cs=1DBE8978B19F66EBB229A8AA5BA1D99FE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-1-3:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77825&cs=1471FDF5AB3646FA26E179BAA57AC8387
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-2-0:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77833&cs=1C996F1C04FF5F1B6B70901B76F77BB1B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-3-3:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:73969&cs=10219EA64CF3E68F2C03CE9FD977D3A73
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-5-3:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64847&cs=1F11CC6523424BDECFA82DAA089D2C11B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62439-2:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:69740&cs=16A2E2C8721EC6C0EF8D02827F10CBEB1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC/IEEE 8802-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC%2FIEEE-SPACE-8802-3,77857&cs=1FA4BF13C0F5164FA87B993613C36002F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: The Open Group - Publication C706
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:The-SPACE-Open-SPACE-Group-SPACE---SPACE-Publication-SPACE-C706,77857&cs=14711E3B7B97923E7285193AF11E2F5EA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61784'
+    partnumber: '2'

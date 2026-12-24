@@ -1,0 +1,123 @@
+---
+id: ENIEC606332019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage direct current (HVDC) transmission
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: High-voltage direct current (HVDC) transmission - Vocabulary
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65182,1258337&cs=13101C5475773B4E6371629577E8DADA2
+docidentifier:
+- content: EN IEC 60633:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-05-30'
+- type: issued
+  at: '2019-07-05'
+- type: announced
+  at: '2019-08-30'
+- type: published
+  at: '2020-02-28'
+- type: obsoleted
+  at: '2022-05-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power electronics
+      identifier:
+      - type: number
+        content: 22X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 60633:2019 is available as IEC 60633:2019 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 6033:2019 defines terms for high-voltage direct current (HVDC) power transmission systems and for HVDC substations using electronic power converters for the conversion from AC to DC or vice versa. This document is applicable to HVDC substations with line commutated converters, most commonly based on three-phase bridge (double way) connections (see Figure 2) in which unidirectional electronic valves, for example semiconductor valves, are used. For the thyristor valves, only the most important definitions are included in this document. A more comprehensive list of HVDC valve terminology is given in IEC 60700-2. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - 40 terms and definitions have been amended and 31 new terms and definitions have been added mainly on converter units and valves, converter operating conditions, HVDC systems and substations and HVDC substation equipment;
+
+    - a new Figure 13 on capacitor commutated converter configurations has been added.
+
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60633:1999
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47285&cs=1E5E73D28B7BC9228E2D8E6DE45A1606E
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60633:1999/A1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55707&cs=1D5752418161B66E986A8BE7B731658CA
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60633:1999/A2:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51626&cs=1730F50882AC3ECFAB733380B82AB2A07
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60633'

@@ -1,0 +1,581 @@
+---
+id: ENIEC611586102023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6-10: Application layer protocol specification -- Type 10 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 6-10:
+    Application layer protocol specification -- Type 10 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77839,1257871&cs=19326A51839333C356D9BFCA9FF7391FB
+docidentifier:
+- content: EN IEC 61158-6-10:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-04-28'
+- type: issued
+  at: '2023-05-05'
+- type: announced
+  at: '2023-07-28'
+- type: published
+  at: '2024-01-28'
+- type: obsoleted
+  at: '2026-04-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61158-6-10:2023 provides common elements for basic time-critical and
+    non-time-critical messaging communications between application programs in an
+    automation environment and material specific to Type 10 fieldbus. The term “time-critical”
+    is used to represent the presence of a time window, within which one or more specified
+    actions are required to be completed with a defined level of certainty. Failure
+    to complete specified actions within the time window risks failure of the applications
+    requesting the actions, with attendant risk to equipment, plant and possibly human
+    life.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-6-10:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64475&cs=124691C483755B0F7282A066883141E0D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC IEC/TS 60079-47:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:73122&cs=164DAE2A027243592ECC639F92814CBDA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61131-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61131-9,77839&cs=1AD659F2D890D43F82CDE5455C4461C51
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72141&cs=146025C3534624FEB15889C7F7EBDF411
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-5-10:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77863&cs=11216F0B493ACD0D65DA3DA365EF71D4A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-6-3:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:70051&cs=11067E9AB371E07C662F28E817B71D54F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62439-2:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:69740&cs=16A2E2C8721EC6C0EF8D02827F10CBEB1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE 802.3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-802.3,77839&cs=15D7FC1FEEB08B7E18676DED9E8AB97C7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE Std 802
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-Std-SPACE-802,77839&cs=1BF464DD8A0257CB0D9943F300AF53AEB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE Std 802.1AB
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-Std-SPACE-802.1AB,77839&cs=13069B8684B9610C9D8D9549B30E13C6E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 1034
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-1034,77839&cs=1AD2A8F6B0C03548B4D2681D3832A66CA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 1213
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-1213,77839&cs=151AD6B515F1E53E990BD5ECD5319293A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2131
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2131,77839&cs=1BF38233F756261D0E49884BDE316ADFC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2132
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2132,77839&cs=11B94D5640F7687612FE36CA17B712195
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2236
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2236,77839&cs=19EEBDC68807049CFFB9F4E7C9CB54E49
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2365
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2365,77839&cs=1EE43F0DAF7302B7DA80DFA02A8B7EF75
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2474
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2474,77839&cs=17784AAC651F9430BC3EBD8395E7FF4F9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2475
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2475,77839&cs=1F04125B1E09E8F38A0E1CDE4C672DA67
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2674
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2674,77839&cs=165BB4FA99CC56AEA14A4BE521E160CC7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2863
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2863,77839&cs=150AA89A851868F34EF2D1410DB232977
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 3418
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-3418,77839&cs=1A6CB448D4EED7ED70117257409221066
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 3535
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-3535,77839&cs=1DC626982D1020D2802CE778920CC8591
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 3621
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-3621,77839&cs=123F87A911CB958FC24B09E9A6825D458
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4361
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4361,77839&cs=14CCDD5746D74C720E2DD0A8F60A36A6A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4363
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4363,77839&cs=1F71E4B56237F106A6EB350099785A529
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4604
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4604,77839&cs=1A2A38E3D59A28F749BD1398AEE6065BE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4632
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4632,77839&cs=13720486ADCAD7E0C549F61B2AD03FEB6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4836
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4836,77839&cs=1F423CEE5FB447FCC43F387DEFE7B2919
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4944
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4944,77839&cs=1E55FD6CEECB483D675B5F88C96FEEA8F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5227
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5227,77839&cs=150DED55A9BD0ADEE8BADF951639995E6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5277
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5277,77839&cs=18279A0585771CBE9A853538C2361A773
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5539
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5539,77839&cs=187F819B22E7E4760F7F2289F25EBC671
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5890
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5890,77839&cs=17125698286BAE55C63839706683EE8A1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5905
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5905,77839&cs=172BA9AE536CC73E502A3F59F2E776747
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6020,77839&cs=132F8FD6781FD9595AA838DBA104DFE23
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6021,77839&cs=1F44A4C83C06A4A15397FC0FFF824D543
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6087
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6087,77839&cs=123F1DEA17B80F218728C0F46F3D725E6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6110
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6110,77839&cs=18EB5A456097BEED7B71F80FACE50C50F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6151
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6151,77839&cs=17D5203817003B1CD1AFA989E22C73969
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6241
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6241,77839&cs=18A8AC1C71053877617CED70F63BD1AD5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6243
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6243,77839&cs=1517C63E6D09E61753B8A4CFF97337317
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6244
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6244,77839&cs=119C312EDA78FBB7CC47097A56C0B5912
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6470
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6470,77839&cs=10D00B80A7B857181C7EF1941A96DFF51
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6536
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6536,77839&cs=1527FA09CEF6D7DE7134026A70312730B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6890
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6890,77839&cs=1BD42C78CBAF9A430FE8B45A164EABF48
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6918
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6918,77839&cs=1BAF4FEF71AE0BFB6C477738A7151FA4A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 768
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-768,77839&cs=10515FAB285F4615F1F6806E92B5119DE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 791
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-791,77839&cs=1B9F173C80079E215DE5A5C4BF11494D4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 792
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-792,77839&cs=1C788DE617F5CDFF492D5C79FA377B851
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 826
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-826,77839&cs=1D1589A036302901A4A385162DC5C24CF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 8342
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-8342,77839&cs=10810538C9BC628EA183502C0550D9C98
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10646,77839&cs=19C17ED3C6CCB4F0427E894772829D353
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10731,77839&cs=111F66C236BE3F956452D04B82372DD00
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-646,77839&cs=19B5D8C4F6C4792D6B081ED0A07AA19DB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-1,77839&cs=1D31ACD03F78E864E0789361B0080549D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-1,77839&cs=15F08B5A48DC77C40DDF94516089E7F83
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9545
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9545,77839&cs=11E13EA1309374B9B7876E588CBDF88C2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9834-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9834-8,77839&cs=1EB49BDC8821DF6CCFDF0FFE7B4CA4FA6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-T G.781
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-T-SPACE-G.781,77839&cs=1B148351287FFC471E19CA239F9830557
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '6'

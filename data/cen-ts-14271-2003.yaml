@@ -1,0 +1,107 @@
+---
+id: CENTS142712003
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: File exchange format for vital signs
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - File exchange format for vital signs
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:23285,6232&cs=1699B4F9FD25103E36BA12F72C6EA7595
+docidentifier:
+- content: CEN/TS 14271:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2001-10-18'
+- type: issued
+  at: '2003-11-26'
+- type: announced
+  at: '2004-02-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard covers the off-line storage of biosignals, time-stamped
+    measurements, events, enumerations and alerts as expressed in the CEN/TC251 prestandard
+    Vital Signs Information Representation (ENV 13734). This standard defines a file
+    data structure and not a message data structure. This standard does not support
+    data compression. This standard includes a method to encapsulate or refer to one
+    or many medical images, digital video and audio files but the intention is neither
+    to define a new format for medical or other images, video nor audio. Figure 1.1
+    defines the scope of this prestandard with respect to ENV 13734.\r\n\r\nFigure
+    1.2 defines the scope of this standard with respect to the archival subject in
+    ENV 13734. This standard does not address the specification of the multipatient
+    archive nor the patient archive. The ancillary object in this standard is the
+    multimedia section."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:23285&cs=178F7941F2EA833EEC1491D2EDE3A2687
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14271'

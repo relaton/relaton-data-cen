@@ -1,0 +1,110 @@
+---
+id: prEN5009034
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "‘Home and Building Electronic Systems (HBES)- Part -3-4 Secure Application
+    Layer, Secure Service, Secure configuration and security Resources’"
+  type: title-main
+- language: en
+  script: Latn
+  content: "‘Home and Building Electronic Systems (HBES)- Part -3-4 Secure Application
+    Layer, Secure Service, Secure configuration and security Resources’"
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:84589,1258281&cs=1EDADDE9C5BDD70D0167CA7FDC3F95F67
+docidentifier:
+- content: prEN 50090-3-4
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Home and Building Electronic Systems (HBES)
+      identifier:
+      - type: number
+        content: '205'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard defines security for HBES communication. It is
+    based on ISO/IEC 24767-2, Home network security / Secure Communication Protocol
+    Middleware (SCPM). Having a secure HBES solution has several advantages. - It
+    makes the HBES RF Communication Medium more secure: HBES RF Radio Frames in plain
+    communication can easily be traced (by sniffer for example). - It allows for secure
+    applications. Secure communication is interesting in shutter - and door control
+    and anti-intrusion security, in order to prevent intrusive commands (burglars...).
+    It is also interesting in metering to protect for example electrical consumption
+    data. This document does not define any type of application.\nCompared to the
+    previous version of the standard (2017), the specifications have been brought
+    in line with the latest specifications from the partner organization KNX and a
+    new section with specifications for a standardized firmware update has been added.
+    \n"
+status:
+  stage:
+    content: Committee stage
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50090-3-4:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58780&cs=1AF18A225BFBCD0339EB3D202AE1FCAA0
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50090-3-4:2017/AC:2018-05
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66795&cs=11CD4383236D35AA412E5C03D00DCEE03
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50090'
+    partnumber: '3:4'

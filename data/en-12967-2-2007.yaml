@@ -1,0 +1,145 @@
+---
+id: EN1296722007
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Information viewpoint'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Service architecture - Part 2: Information viewpoint'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:25187,6232&cs=120FB97F3D46447B06194C940FF3E175F
+docidentifier:
+- content: EN 12967-2:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-09-16'
+- type: issued
+  at: '2007-10-24'
+- type: announced
+  at: '2008-01-31'
+- type: published
+  at: '2008-04-30'
+- type: obsoleted
+  at: '2008-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "TThis standard specifies the fundamental characteristics of the information
+    model to be implemented by a specific architectural layer (i.e. the middleware)
+    of the information system to provide a comprehensive and integrated storage of
+    the common enterprise data and to support the fundamental business processes of
+    the healthcare Organisation, as defined in part 1 of this standard “Health Informatics
+    – Service Architecture - Part 1: Enterprise viewpoint”.\r\nThe information model
+    is specified without any –explicit or implicit- assumption on the physical technologies,
+    tools or solutions to be adopted for its physical implementation in the various
+    target scenarios. The specification is nevertheless formal, complete and non-ambiguous
+    enough to allow implementers to derive an efficient design of the system in the
+    specific technological environment that will be selected for the physical implementation.\r\nThis
+    specification does not aim at representing a fixed, complete, specification of
+    all possible data that may be necessary for any requirement of any healthcare
+    enterprise. It specifies only a set of characteristics –in terms of overall Organisation
+    and individual information objects- identified as fundamental and common to all
+    healthcare Organisations, and that shall be satisfied by the information model
+    implemented by the middleware.\r\nPreserving the consistency with the provisions
+    of this standard, physical implementations shall allow extensions to the standard
+    information model in order to support additional and local requirements. Extensions
+    shall include both the definition of additional attributes in the objects of the
+    standard model, and the implementation of entirely new objects.\r\nAlso this standard
+    specification shall be extensible over time according to the evolution of the
+    applicable standardisation initiatives. \r\nThe specification of extensions shall
+    be carried out according to the methodology defined in  part 1 of this standard
+    EN 12967-1, clause 7, “Methodology"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12967-1:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12508&cs=1C3FE2894C2F44C53A41C5BA09BF4A41B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12967-2:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:35361&cs=1269096E4030C71BB43C0A286E343958F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:25187&cs=168C649C8CB17E982F213FEED59208E9B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12967'
+    partnumber: '2'

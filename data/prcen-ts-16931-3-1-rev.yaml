@@ -1,0 +1,90 @@
+---
+id: prCENTS1693131rev
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Syntax binding methodology for EN 16931-1 and CEN/TS 16931-8
+  type: title-main
+- language: en
+  script: Latn
+  content: Syntax binding methodology for EN 16931-1 and CEN/TS 16931-8
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:83247,1883209&cs=1C814CF10A1062FA8E3D643CFC3870582
+docidentifier:
+- content: prCEN/TS 16931-3-1 rev
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronic Invoicing
+      identifier:
+      - type: number
+        content: '434'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This CEN Technical Specification (TS) specifies the methodology of the
+    mapping between the semantic model of an electronic invoice and an e-receipt,
+    included in EN 16931-1 and CEN/TS16931-8 and a syntax. For each element in the
+    semantic model \r\n(including sub-elements or supplementary components such as
+    Identification scheme identifiers) it shall be defined which element in the syntax
+    is to be used to contain its information contents. Any mismatches between semantics,
+    format, cardinality or structure are indicated. The way this is documented is
+    described in this Technical Specification.\r\n"
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16931-3-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:63739&cs=13325F5476DC1C437F9435A21F8638CB4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

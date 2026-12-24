@@ -1,0 +1,111 @@
+---
+id: ENIEC60749182019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 18: Ionizing radiation (total dose)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 18:
+    Ionizing radiation (total dose)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66786,3289823&cs=15E3E45295AC0E5A2AF76B5CB1F546196
+docidentifier:
+- content: EN IEC 60749-18:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-05-15'
+- type: issued
+  at: '2019-05-31'
+- type: announced
+  at: '2019-08-15'
+- type: published
+  at: '2020-02-15'
+- type: obsoleted
+  at: '2022-05-15'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60749-18:2019 is available as IEC 60749-18:2019 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 60749-18:2019 provides a test procedure for defining requirements for testing packaged semiconductor integrated circuits and discrete semiconductor devices for ionizing radiation (total dose) effects from a cobalt-60 (60Co) gamma ray source. Other suitable radiation sources can be used. This document addresses only steady-state irradiations, and is not applicable to pulse type irradiations. It is intended for military- and aerospace-related applications. It is a destructive test. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - updates to subclauses to better align the test method with MIL-STD 883J, method 1019, including the use of enhanced low dose rate sensitivity (ELDRS) testing;
+
+    - addition of a Bibliography, which includes ASTM standards relevant to this test method.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-18:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:41949&cs=18306F59A9B7B88D37A94F0E7904FB423
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60749'
+    partnumber: '18'

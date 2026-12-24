@@ -1,0 +1,110 @@
+---
+id: EN629482017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wireless communication network and communication profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: WIA-FA
+  type: title-part
+- language: en
+  script: Latn
+  content: Industrial networks - Wireless communication network and communication
+    profiles - WIA-FA
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61944,1257871&cs=1A293BD61971781EF7A151B4E2C6D767F
+docidentifier:
+- content: EN 62948:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-08-31'
+- type: issued
+  at: '2017-12-01'
+- type: announced
+  at: '2018-03-01'
+- type: published
+  at: '2018-06-01'
+- type: obsoleted
+  at: '2020-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 62948:2017(E) specifies the system architecture and communication
+    protocol of WIA-FA (Wireless Networks for Industrial Automation - Factory Automation)
+    based on IEEE STD 802.11-2012 physical layer (PHY). This document applies to wireless
+    network systems for factory automation measuring, monitoring and control.\n\n\t\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61588
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61588,61944&cs=1FA231A41610210FC73D3F4020BCAAE50
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62948'

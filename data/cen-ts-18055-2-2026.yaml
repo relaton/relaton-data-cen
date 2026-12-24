@@ -1,0 +1,127 @@
+---
+id: CENTS1805522026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Harmonized track and trace events
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Return flow'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Postal services - Harmonized track and trace events - Part 2: Return flow'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78207,6301&cs=1B1BC8F848510DFDEF80625C5D622DC8A
+docidentifier:
+- content: CEN/TS 18055-2:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-09-14'
+- type: issued
+  at: '2026-10-21'
+- type: announced
+  at: '2027-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document covers the track and trace events for the return flow of
+    e-Commerce items, more specifically, the events that are most useful to the original
+    recipient (if any) and the E-Commerce company that sent the item in the first
+    place.\r\nIt provides a minimum set of events formulated in language that is understood
+    by sellers and buyers of E-Commerce products. The logistic service providers (LSPs)
+    involved can \"map\" their own internal events to the events described in this
+    document.\r\nA return flow is always linked to a forward flow that is the subject
+    of CEN/TS 18055-1.\r\nThis document aims to describe only those events that are
+    related to the returns flow. Therefore, this document defines and describes the
+    exact moment that the forward flows stop and the associated return flow starts.\r\nThis
+    document covers the following four cases of return flows:\r\n-\tunsuccessful delivery
+    (item remains in possession of the last mile operator);\r\n-\treturn to sender
+    or equivalent party (delivered and later returned parcel);\r\n-\ta service for
+    recipients to send (parts of) a received shipment back;\r\n-\treturns caused by
+    failure to meet regulatory or cross-border procedure requirements.\r\nEach of
+    these cases will be covered in separate clauses of the document.\r\nNOTE\tThere
+    are some processes in case 3 that need to occur before the parcel enters into
+    the Returns Flow and they are generally executed by the E-Commerce company (or
+    a party acting on its behalf) ).\r\nThis document will not describe those \"precursor\"
+    processes in any detail, but it will describe the minimum requirements in terms
+    of information needed by the first LSP to be able to start to execute the Return
+    Flow effectively and efficiently. The precursor process is similar to the RMA
+    (= Return Materials Authorization) process used in business-to-business environments.\r\nThis
+    document does not cover the logistical flows within the facilities of the producers
+    and sellers of the items. These fall outside the responsibility of the CEN/TC
+    331 domain.\r\nThis document does not cover all events necessary for an LSP to
+    track items within its own facilities."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:78207&cs=1A0ECFD234E15964A62543457E2FE46BE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.240'
+    text: Postal services
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18055'
+    partnumber: '2'

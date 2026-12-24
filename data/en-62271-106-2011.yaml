@@ -1,0 +1,148 @@
+---
+id: EN622711062011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 106: Alternating current contactors, contactor-based controllers
+    and motor-starters'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 106: Alternating current
+    contactors, contactor-based controllers and motor-starters'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:44918,1258623&cs=1FF6FF7D93B56663BFB0D8E913D67126B
+docidentifier:
+- content: EN 62271-106:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-09-23'
+- type: issued
+  at: '2011-10-07'
+- type: announced
+  at: '2011-12-23'
+- type: published
+  at: '2012-06-23'
+- type: obsoleted
+  at: '2014-09-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: High-voltage switchgear and controlgear
+      identifier:
+      - type: number
+        content: 17AC
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62271-106:2011 is applicable to a.c. contactors and/or contactor-based
+    controllers and motor-starters designed for indoor installation and operation
+    at frequencies up to and including 60 Hz on systems having voltages above 1 000
+    V but not exceeding 24 000 V. It is applicable only to three-pole devices for
+    use in three-phase systems, and single-pole devices for use in single-phase systems.
+    Two-pole contactors and starters for use in single-phase systems are subject to
+    agreement between manufacturer and user. This standard cancels and replaces the
+    second edition of IEC 60470 published in 1999. It constitutes a technical revision.
+    This edition includes the following significant technical changes with respect
+    to IEC 60470:1999:   - Scope and object: The voltage range covered by the standard
+    was expanded from 12 kV to 24 kV. Overload relay calibration and testing is not
+    covered by this standard.  - 3 Terms and definitions: Added definitions for capacitor
+    switching classes.  - 4.1 Rated voltage: Added 15, 17,5 and 24 kV as standard
+    voltage values.  - 4.109.2 Starting duty of reduced-voltage starters: Added ratings
+    for autotransformer and reactor starters (was in the testing section).  - 4.112
+    Rated capacitive switching currents: Added capacitor switching current ratings.  -
+    5.101 Protective relays: Removed the requirements for overload relays. This section
+    is obsolete since there are only a few MV starters fitted with thermal overload
+    relays and electronic relays have their own standards.  - 6.2.5 Application of
+    the test voltage and test conditions (former 6.2.2 b)): Changed wording of requirement
+    for impulse across the open gap of vacuum contactors.  - 6.4.2 Auxiliary circuits:
+    The requirement for resistance checks of auxiliary circuits was deleted.  - 6.5.5.104
+    Temperature rise of the auto transformer or reactor for two step auto transformer
+    or reactor starters: Reworded to transfer ratings to subclause 4.109.2.   - 6.102.9
+    Condition following making and breaking tests: Gave specific direction as to what
+    the tolerance should be based on where the resistance was to be checked.  - 6.104
+    Short-circuit current making and breaking tests: Clarified test conditions for
+    short-circuit testing.  - 6.109 Capacitive current switching tests: Added capacitive
+    current switching tests.  - Annex B: Added Table B.1 - Tolerances on test quantities
+    for type test.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60470:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46586&cs=14236A6B78A7F6C2E9E9DB3A26D759ABF
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60470:2000/corrigendum Jun. 2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45739&cs=160836ED307490FB8CD4BE86CCFDE1276
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62271-106:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67409&cs=12A24DBE2D06DE3798639B8E3C7C77914
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62271'
+    partnumber: '106'

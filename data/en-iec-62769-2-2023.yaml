@@ -1,0 +1,244 @@
+---
+id: ENIEC6276922023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field Device Integration (FDI®)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Client'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field Device Integration (FDI®) - Part 2: Client'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75028,1257871&cs=191063D6952A1651422E6B3FEF3FF8DDA
+docidentifier:
+- content: EN IEC 62769-2:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-05-09'
+- type: issued
+  at: '2023-05-12'
+- type: announced
+  at: '2023-08-09'
+- type: published
+  at: '2024-02-09'
+- type: obsoleted
+  at: '2026-05-09'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62769-2:2023 is available as IEC 62769-2:2023 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 62769-2:2023 specifies the FDI®[1] Client. See Annex C for some typical FDI® Client use cases. The overall FDI® architecture is illustrated in Figure 1. The architectural components that are within the scope of this document have been highlighted in Figure 1.
+
+
+
+    [1] FDI® is a registered trademark of the non-profit organization Fieldbus Foundation, Inc. This information is given for the convenience of users of this document and does not constitute an endorsement by IEC of the trademark holder or any of its products. Compliance does not require use of the trade name. Use of the trade name requires permission of the trade name holder.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-2:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66963&cs=1774E09762CCAD9066183D05F2882D722
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62769-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62769-1,75028&cs=1EEC76DFFE25C6B94249F943B5A524954
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61804-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61804-3,75028&cs=1B3F4C5EE859D4986292D14FBFF71DB0E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61804-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61804-4,75028&cs=1CE2167E6E9A50FDBA798BFBFF5A852CF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-3-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62443-3-3,75028&cs=17AD5AE19296A522F3B403F012C1A6F0F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-3,75028&cs=1A5998B31289886C44D8C0CA5EA13285C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,75028&cs=12A3A5A912383C97302C399AC57FAD4FA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62769-SPACE-series,75028&cs=1ED2425704E3B25B4956E648E65A297F7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62769-3,75028&cs=16325C38D6C0C94DC5987324410C13FE4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62769-4,75028&cs=1278ED4196BFFAB69D1735262DF2644BA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62769-5,75028&cs=1CAAA045926586D05802B9C3CDB2928BB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE 754
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-754,75028&cs=1B93AA2A8E418A1E47DB225205E3AEE87
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2083
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2083,75028&cs=138131C28CD2327DE906A6E1DA474B41F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 3066
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-3066,75028&cs=163EA8FBEEE0D2A20C6AD351D4E7243EF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3166
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3166,75028&cs=16DC998AFA225B27D3C498C803CB1F739
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639,75028&cs=181F2D6519BDEDAEE08450BCC1C17E932
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10918-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10918-1,75028&cs=1CEAA193610D76D356BD973729A69633F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15948
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-15948,75028&cs=12426C08E7E42F9F09AF66A70B9B838FE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62769'
+    partnumber: '2'

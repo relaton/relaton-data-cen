@@ -1,0 +1,117 @@
+---
+id: ENISO7482021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydrometry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of liquid flow in open channels
+  type: title-main
+- language: en
+  script: Latn
+  content: Velocity area methods using point velocity measurements (ISO 748:2021)
+  type: title-part
+- language: en
+  script: Latn
+  content: Hydrometry - Measurement of liquid flow in open channels - Velocity area
+    methods using point velocity measurements (ISO 748:2021)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:64696,6299&cs=18EF6DB3E9E5943E26CE895FF37C24099
+docidentifier:
+- content: EN ISO 748:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-10-24'
+- type: issued
+  at: '2021-12-01'
+- type: announced
+  at: '2022-03-31'
+- type: published
+  at: '2022-06-30'
+- type: obsoleted
+  at: '2022-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Hydrometry
+      identifier:
+      - type: number
+        content: '318'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies methods for determining the velocity and cross-sectional area of water flowing in open channels and for calculating the discharge employing point velocity measurement devices.
+    It is applicable to methods using rotating-element current meters, acoustic doppler velocimeters (ADVs), acoustic doppler current profiler (ADCP) stationary method, surface velocity measurement including floats and other surface velocity systems.
+    Although some general procedures are discussed, this document does not describe in detail how to use or deploy these systems.
+    NOTE         For detailed procedures, refer to guidelines from instrument manufacturers and the appropriate public agencies.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 748:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:23452&cs=19D7711377CB70A673B7B8DB3FFB67CE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 772
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-772,64696&cs=1CDF12BC97D1DF0F582723B809CC25937
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.120.20
+    text: Flow in open channels
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '748'

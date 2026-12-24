@@ -1,0 +1,107 @@
+---
+id: ENIEC6317312021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: S-421 route plan based on S-100'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems - Data
+    interface - Part 1: S-421 route plan based on S-100'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67794,1258049&cs=160344100496F569582E65D2DFD49B1DB
+docidentifier:
+- content: EN IEC 63173-1:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-07-21'
+- type: issued
+  at: '2021-08-13'
+- type: announced
+  at: '2021-10-21'
+- type: published
+  at: '2022-04-21'
+- type: obsoleted
+  at: '2024-07-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Maritime navigation and radiocommunication equipment and systems
+      identifier:
+      - type: number
+        content: '80'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 63173 specifies an S-100 compliant product specification
+    for route plan intended for exchange of information. It specifies the content,
+    structure, and metadata needed for creating fully S-100 compliant route plan information
+    and its portrayal within an S-100-based application. The IHO manages all numbers
+    for S-100 compliant product specifications and has assigned S-421 for this route
+    plan IEC standard.\r\nThis document specifies only a data format for the route
+    plan exchange. This document does not specify a data format of vessel monitoring
+    and logging information. This information can be provided by other mechanisms
+    or be specified in other standards.\r\nThe format of the route plan exchange includes
+    some limited vessel static information. When more static information is required,
+    it can be obtained by other methods such as AIS."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63173'
+    partnumber: '1'

@@ -1,0 +1,167 @@
+---
+id: EN173582020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: ESafety
+  type: title-main
+- language: en
+  script: Latn
+  content: eCall OAD for multiple Optional Additional Datasets
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - ESafety - eCall OAD for multiple Optional
+    Additional Datasets
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:67123,6259&cs=1C5174CF5ED21D790CEBCFEAC8F54054E
+docidentifier:
+- content: EN 17358:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-05'
+- type: issued
+  at: '2020-08-26'
+- type: announced
+  at: '2020-11-30'
+- type: published
+  at: '2021-02-28'
+- type: obsoleted
+  at: '2021-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines an additional data concept that may be transferred
+    as an ‘optional additional data concept’ as defined in EN 15722, eCall MSD, that
+    may be transferred from a vehicle to a PSAP in the event of a crash or emergency
+    via an eCall communication session.\r\nThe purpose of this document is simply
+    to enable the existing MSD to house multiple OADs. This is achieved by providing
+    a short optional additional data concept, which facilitates the inclusion of multiple
+    additional data sets within the currently defined MSD of 140 bytes (Every OAD
+    still requires its own specification).\r\nThis document can be seen as an addendum
+    to EN 15722; it contains as little redundancy as possible.\r\nNOTE 1\tThe communications
+    media protocols and methods for the transmission of the eCall message are not
+    specified in this document.\r\nNOTE 2\tAdditional data concepts can also be transferred,
+    and it is advised to register any such data concepts using a data registry as
+    defined in EN ISO 24978. See www.esafetydata.com for an example."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 17184
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-17184,67123&cs=1F7C2D73EEAE3D8AF07B91B8ACEEEC921
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 17240
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-17240,67123&cs=17BD8D689153F68437F6A11894DC1ADC2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15722:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:67105&cs=12AD9D669B6352C0905D3E7B8892B3B24
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16062
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16062,67123&cs=1A0D3EC734C588B7B5D7A694838216413
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16072
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16072,67123&cs=12615E2B597ADB37B4C1932031D3461E3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-2,67123&cs=1B3AD89C2F2889B1B777CF326D3005ABD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:67123&cs=1EF2407165EB78C8BAA0883BF13FF0D54
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17358'

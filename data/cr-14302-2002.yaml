@@ -1,0 +1,121 @@
+---
+id: CR143022002
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Framework for security requirements for intermittently connected devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Framework for security requirements for intermittently
+    connected devices
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12600,6232&cs=1860883611557EE8E61CE994EE988242E
+docidentifier:
+- content: CR 14302:2002
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2001-12-14'
+- type: issued
+  at: '2002-01-16'
+- type: announced
+  at: '2002-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This CEN Report is aimed at providing a basis for a planned European Standard
+    on the same subject, work item Security Requirements for Intermittently Connected
+    Devices. The reason for processing this document as a formal CEN Report is that
+    it has been requested as immediate guidance to the current work of CEN TC224/WG12
+    in its preparation of standards specifying the mechanisms for implementing security
+    requirements in systems using machine readable cards in health care. The scope
+    of this report is also to serve as guidance, without being normative, to the many
+    large projects using cards in health care for both patients, professionals and
+    other persons working in the health care sector, presently under development in
+    Europe. \r\n\r\nThis report defines a framework of security requirements in systems
+    with intermittently connected devices and discusses requirements for the following
+    security services for ICD-systems:\r\n\r\nData Integrity protection\r\nData Origin
+    and Entity Authentication\r\nAccess Control\r\nConfidentiality protection\r\n\r\nThe
+    report defines security requirements on the ICD-interchange interface between
+    an application system and an ICD-System.  However, the overall security requirements
+    can only be met if certain requirements on the devices themselves are also followed.
+    \r\n\r\nRequirements for establishment of secure sessions with various types of
+    ICDs as well as object related security services are defined. \r\n\r\nThe report
+    particularly defines how access to different types of data on intermittently connected
+    devices could be restricted to different classes of health care persons (professionals
+    and other types of personnel) or to the patients, especially when multinational
+    access should be allowed. The rights to read, add, change and delete must be defined
+    separately.\r\n\r\nThe security policies proposed should also guarantee the authenticity
+    of identification, administrative and clinical information that may have important
+    implications.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12600&cs=12D97ADB75D4884E20F52D57F7C611285
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14302'

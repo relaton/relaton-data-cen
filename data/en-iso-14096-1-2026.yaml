@@ -1,0 +1,134 @@
+---
+id: ENISO1409612026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Qualification of radiographic film digitisation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Definitions, quantitative measurements of image quality parameters,
+    standard reference film and qualitative control (ISO 14096-1:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Non-destructive testing - Qualification of radiographic film digitisation
+    systems - Part 1: Definitions, quantitative measurements of image quality parameters,
+    standard reference film and qualitative control (ISO 14096-1:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78393,6120&cs=19B8797CC20DB59AE05A13993463A08F5
+docidentifier:
+- content: EN ISO 14096-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-08-22'
+- type: issued
+  at: '2026-09-16'
+- type: announced
+  at: '2026-12-31'
+- type: published
+  at: '2027-03-31'
+- type: obsoleted
+  at: '2027-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Non-destructive testing
+      identifier:
+      - type: number
+        content: '138'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies procedures for the evaluation of basic performance parameters of the radiographic film digitisation process, such as spatial resolution and spatial linearity, density range, density contrast sensitivity and characteristic transfer curve, which are applied in ISO 14096-2. These procedures can be integrated into the system software, and together with a standard reference film (see Annex B), used for quality control of the digitisation process. This reference film provides a series of test targets for performance evaluation. The test targets are suitable for evaluating a digitisation system with a basic spatial resolution down to 10 µm, a density contrast sensitivity down to 0,02 optical density, a density range of 0,5 to 4,5 and a film size capacity of (350 × 430) mm2.
+    This document does not address signal processing and display of the digitised data.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14096-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:69093&cs=1F01465E1AC8CE1410C6AFEE5F4654B0A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11699-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11699-1,78393&cs=1211B077FC58DF36043787E12167A4CF5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14096-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14096-2,78393&cs=14CAE9DC2DF2F217A2BA4E67B5C5B0CCB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19232-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19232-5,78393&cs=1321E02164664ED7C821881E8B433A352
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 37.040.25
+    text: Radiographic films
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14096'
+    partnumber: '1'

@@ -1,0 +1,152 @@
+---
+id: EN93001102018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: LOTAR -LOng Term Archiving and Retrieval of digital technical product documentation
+    such as 3D, CAD and PDM data
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 110: CAD mechanical 3D Explicit geometry information'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - LOTAR -LOng Term Archiving and Retrieval of digital
+    technical product documentation such as 3D, CAD and PDM data - Part 110: CAD mechanical
+    3D Explicit geometry information'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:63942,6378&cs=15A6F54A2538E1A907B0EDA2D79D05292
+docidentifier:
+- content: EN 9300-110:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-09-25'
+- type: issued
+  at: '2018-06-27'
+- type: announced
+  at: '2018-09-30'
+- type: published
+  at: '2018-12-31'
+- type: obsoleted
+  at: '2018-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tIntroduction\r\nThis document defines the requirements on a digital
+    archive to preserve for the long term the 3D explicit geometry of single CAD parts.
+    The goal is to preserve the 3D information without loss with respect to the geometry
+    produced by the original CAD system, following the principles laid down in EN
+    9300-003 \"Fundamentals and Concepts\" including the use of an open data format.\r\n1.2\tIn
+    scope\r\nThe following is in scope of this part of EN 9300:\r\n-\tbusiness specification
+    for long term archiving and retrieval of CAD 3D explicit geometry (see Clause
+    5);\r\n-\tessential information of CAD 3D explicit geometry (solids, curves, surfaces,
+    and points) to be preserved (see Clause 6);\r\n-\tdata structures detailing the
+    main fundamentals and concepts of CAD 3D explicit geometry (see Clause 7);\r\n-\tverification
+    rules to check CAD 3D explicit geometry for consistency and data quality (see
+    Clause 8);\r\n-\tvalidation rules to be stored with the CAD 3D explicit geometry
+    in the archive to check essential characteristics after retrieval (see Clause
+    9).\r\nNOTE\tThis includes the geometrical external shape resulting from CAD disciplines
+    3D entities (e.g., 3D Structural components, 3D Tubing, 3D electrical harness,
+    3D composite, etc.).\r\n1.3\tOut of scope\r\nThe following is outside the scope
+    of this part of EN 9300:\t\r\n-\tthe formal definition of validation and verification
+    rules to check 3D explicit geometry for consistency and data quality using a machine-readable
+    syntax;\r\n-\timplicit or parametric geometry;\r\n-\tGeometric Dimensioning &
+    Tolerancing (GD&T), Product & Manufacturing Information (PMI);\r\n-\tassembly
+    structures;\r\n-\tpresentation of explicit geometry."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN 9300-110
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:82300&cs=133E53950F37F203821353D366F58EC96
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9300 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-9300-SPACE-series,63942&cs=1E0852FDD950C3795C16162148CEB3860
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FAR 14 CFR 21
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FAR-SPACE-14-SPACE-CFR-SPACE-21,63942&cs=15817804969BEEE90F96799F00D1D9799
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:63942&cs=15EF2D601367AA7B9EB95E151906F8600
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '9300'
+    partnumber: '110'

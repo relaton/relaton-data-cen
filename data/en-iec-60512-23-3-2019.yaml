@@ -1,0 +1,151 @@
+---
+id: ENIEC605122332019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electrical and electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 23-3: Screening and filtering tests -- Test 23c: Shielding effectiveness
+    of connectors and accessories -- Line injection method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electrical and electronic equipment - Tests and measurements
+    - Part 23-3: Screening and filtering tests -- Test 23c: Shielding effectiveness
+    of connectors and accessories -- Line injection method'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:64597,1258221&cs=1051CE6D47E118BD3D16A680E2CFF96C3
+docidentifier:
+- content: EN IEC 60512-23-3:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-01-18'
+- type: issued
+  at: '2019-03-01'
+- type: announced
+  at: '2019-04-18'
+- type: published
+  at: '2019-10-18'
+- type: obsoleted
+  at: '2022-01-18'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical connectors
+      identifier:
+      - type: number
+        content: 48B
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 60512 defines a standard test method for measuring the
+    shielding\r\neffectiveness SE of a shielded connector, or of a connector not provided
+    with integral shield\r\nonce fitted with a shielding accessory and terminated
+    with a screened cable.\r\nThe complete assembly has a continuous 360° shielding
+    capability throughout its length.\r\nNOTE 1 Practically, continuous 360° shielding
+    is not always achievable based on the geometry of the connector.\r\nNOTE 2 Shielding\"
+    is used in this document with the same meaning as \"screening\".\r\nThis test
+    method can be applied to shielded connectors and to connector accessories with
+    shielding capability. The following different connector designs can be tested:\r\n-
+    circular connectors;\r\n- rectangular connectors;\r\n- connectors for printed
+    boards;\r\n- connector shielding accessories.\r\nNOTE 3 For the definition of
+    \"accessory\" see IEV 581-24-10. A shielding accessory i.e. an accessory that
+    confers shielding to a non-inherently shielded connector, may be a suitable set
+    of shielded housings providing electrical continuity, along the mated connector
+    set, between the screen of the (screened) cable at the cable outlet of the free
+    cable connector housing and the metallic mounting surface for the fixed connector
+    housing. The free connector housing is provided with a cable screen clamp.\r\nThis
+    test method utilizes the principle that the intrinsic shielding property of the
+    connector/accessory/cable assembly is its surface transfer impedance ZT which
+    can be expressed as the longitudinal voltage inside the shield, relative to the
+    current flow on the outside shell.\r\nThis test method is based on two impedance-matched
+    circuits. See Figure 1 for the measurement principle. The connector specimen under
+    test is integrated into the secondary circuit 02. The impedance-matched injection
+    line of the primary circuit 01, which activates the electromagnetic field, runs
+    parallel to the surface of the specimen under test.\r\nThis test is also suitable
+    for measuring the shielding effectiveness of a connector fitted with triaxial
+    contacts terminated with shielded, twisted pair cables, as used in data bus systems.\r\nNOTE
+    4 This standard has been adopted by ASD-STAN (formerly known as AECMA) as EN 2591-212."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60512-23-3:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44948&cs=10336927571584E1F205F4EA9502FBD0E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60512-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60512-1,64597&cs=10A5FA673E565309F1BC40DEC854F9F3B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-581
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-581,64597&cs=1D4E5F1D9BE67991DEC1210366D1C836F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.220.01
+    text: Electromechanical components in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60512'
+    partnumber: '23'

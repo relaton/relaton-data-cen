@@ -1,0 +1,109 @@
+---
+id: CENTR183622026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for building multimodal travel purchase APIs based on Transmodel
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for building multimodal travel purchase APIs based on Transmodel
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:81080,6259&cs=12EA0812D58CFA7FB71172C7D75396383
+docidentifier:
+- content: CEN/TR 18362:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-08-03'
+- type: issued
+  at: '2026-08-05'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The scope of the proposed work item will be:\r\n-\tThe context of the
+    work done within CoRoM,\r\n-\tThe data information flow and steps required for
+    purchasing any multimodal travel (including basic after sale), from the perspective
+    of travellers,\r\n-\tHow to use Transmodel (EN 12896) to represent them (only
+    Transmodel based concepts and data structure should be taken into account),\r\n-\tA
+    study of a range of existing APIs and their functionalities, which include OSDM,
+    TOMP-API, BoB, Entur API, FerryGateway, (EU) 454/2011 (TAP TSI) etc.\r\n-\tThe
+    implication of such study for Transmodel (EN 12896)\r\n-\tThe implication of such
+    study on the purchase APIs taking into account the Transmodel approach. \r\nThe
+    last part of this proposed work item will inform the revision of Transmodel Parts
+    5 and 6 (EN 12896-5 and EN 12896-6) and NeTEx Part 3 (TS 16614-3).\r\n\r\nThis
+    TR covers the following functional scope: \r\n-\tProvision of a catalogue / fares
+    consultation \r\n-\tRequest for specific fare offers (including criteria) \r\n-\tSelection
+    of a formal offer by the customer (pre-purchase)\r\n-\tInitiate the purchase\r\n
+    \       o\tcommitment to buy\r\n        o\treservation\r\n        o\tevidence
+    of the purchase\r\n-\tManage after purchase (basic after-sale actions)\r\n-\tAll
+    interactions can be related to persistent identity\r\n\r\nThe following items
+    are not in scope: \r\n-\tcreation and distribution of the travel document\r\n-\ttravel
+    planning\r\n-\tpayment as interface with bank SI\r\n-\taccess right validation\r\n-\taccess
+    right control"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:81080&cs=14C817B1CF07373BC12D20C79D43F4D61
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18362'

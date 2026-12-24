@@ -1,0 +1,133 @@
+---
+id: EN50121312026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-1: Rolling stock -- Train and complete vehicle'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Electromagnetic compatibility - Part 3-1: Rolling
+    stock -- Train and complete vehicle'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:79749,1257173&cs=16591AE6F05CC02B8F4A39E2A6E4485D9
+docidentifier:
+- content: EN 50121-3-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-12-07'
+- type: issued
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the emission limits and immunity requirements
+    for all types of rolling stock. It covers traction stock, hauled stock and trainsets
+    including urban vehicles for use in city streets.\r\nThe scope of this part of
+    the standard ends at the interface of the rolling stock with its respective energy
+    inputs and outputs. In the case of locomotives, trainsets, trams etc., this is
+    the current collector (pantograph, shoe gear). In the case of hauled stock, this
+    is the AC or DC auxiliary power connector. However, since the current collector
+    is part of the traction stock, it is not entirely possible to exclude the effects
+    of this interface with the power supply line. The slow moving test has been designed
+    to minimize these effects.\r\nThe frequency range from 150 kHz to 1 GHz is considered
+    sufficient to protect the environment in the whole frequency range from 0 Hz (DC)
+    to 400 GHz. For demonstration of compatibility in this document only measurements
+    at the specified frequencies are required.\r\n"
+status:
+  stage:
+    content: Approved
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-3-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:61982&cs=103AFC10B5AC0960F8FB7ED8F4E83B61C
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-3-1:2017/A1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67150&cs=1B45D2A07953148C4512B2D4DD9C552D2
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 50121-3-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:85230&cs=18A1661ACFA46E4A96115FD7FB84218DA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  - code: '45.140'
+    text: Metro, tram and light rail equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50121'
+    partnumber: '3:1'

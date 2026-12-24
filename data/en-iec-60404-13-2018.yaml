@@ -1,0 +1,159 @@
+---
+id: ENIEC60404132018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Magnetic materials
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 13: Methods of measurement of resistivity, density and stacking factor
+    of electrical steel strip and sheet'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Magnetic materials - Part 13: Methods of measurement of resistivity, density
+    and stacking factor of electrical steel strip and sheet'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:64828,1258017&cs=1DB2D8049CCDA2562F4B5F12D1C337985
+docidentifier:
+- content: EN IEC 60404-13:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-08-14'
+- type: issued
+  at: '2018-10-26'
+- type: announced
+  at: '2018-11-14'
+- type: published
+  at: '2019-05-14'
+- type: obsoleted
+  at: '2021-08-14'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Magnetic alloys and steels
+      identifier:
+      - type: number
+        content: '68'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 60404-13:2018 specifies the methods used for determining the resistivity, density and stacking factor of grain-oriented and non-oriented electrical steel strip and sheet. These quantities are necessary to establish the physical characteristics of the material. Moreover, the density is necessary to allow specified values of the magnetic polarization, resistivity and stacking factor to be determined. 
+
+    Since these properties are functions of temperature, the measurements will be made at an ambient temperature of (23 ±5) °C except when specified in this document.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    	the sequence of the density and resistivity sections is changed and the title of the document revised to reflect this;
+    	the van-der-Pauw method (Method R2) is also applicable to Epstein strip specimens;
+    	the gas pyknometer method is introduced, and the liquid immersion method and the calculation method based on the chemical composition are quoted;
+    	the requirements of the stacking factor section, such as the tolerance of the dimensions of the test specimen and the repeatability of measurement, are changed;
+    	an example of the apparatus for determination of the resistivity using a rectangular sheet, which was previously part of the main body of the text, is moved to constitute informative Annex A;
+    	an example of the determination of the density by using the gas pyknometer method is added as an informative Annex B;
+    	an example of the determination of density based on the calculation of silicon and aluminium contents is added as an informative Annex C.
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60404-13:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56896&cs=1A792EBA435A37FCE516E84CA9E69DF1B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60404-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60404-2,64828&cs=1DE4E530677D418561F3A0F84ADC5168B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 1183-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-1183-3,64828&cs=1A9A147B22ABB77F8F311772B40FBB6DF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-121
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-121,64828&cs=19DE538715B982B35A19F885ED401E197
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-221
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-221,64828&cs=1987F386CAC741FA0F61E34116E4EA581
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60404-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60404-3,64828&cs=1CD1C2BD828B3C184D8B06E9B8858244C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '29.030'
+    text: Magnetic materials
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60404'
+    partnumber: '13'

@@ -1,0 +1,121 @@
+---
+id: EN1375742005
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters and remote reading of meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Wireless meter readout (Radio meter reading for operation in the
+    868 MHz to 870 MHz SRD band)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters and remote reading of meters - Part 4:
+    Wireless meter readout (Radio meter reading for operation in the 868 MHz to 870
+    MHz SRD band)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:20601,6275&cs=1E035E573C33C512D23877BADB3F87021
+docidentifier:
+- content: EN 13757-4:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-02-21'
+- type: issued
+  at: '2005-06-29'
+- type: announced
+  at: '2005-09-30'
+- type: published
+  at: '2005-12-31'
+- type: obsoleted
+  at: '2005-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication systems for meters
+      identifier:
+      - type: number
+        content: '294'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the requirements of parameters for the
+    physical and the link layer for systems using radio to read remote Meters. The
+    primary focus is to use the Short Range Devices (SRD) unlicensed telemetry band,
+    868 MHz to 870 MHz. The standard encompasses systems for walk-by, drive-by and
+    fixed installations. As a broad definition, this European Standard can be applied
+    to various application layers.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-4:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:36149&cs=1BF7EBDCD95AD50774850BB09888508B0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:20601&cs=1F807B2C6ADA4DF4F8E8421E36FBF95CC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.10
+    text: Physical layer
+  - code: 35.100.20
+    text: Data link layer
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13757'
+    partnumber: '4'

@@ -1,0 +1,114 @@
+---
+id: CENCLCTR182022025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Layer model of Quantum Computing
+  type: title-main
+- language: en
+  script: Latn
+  content: Layer model of Quantum Computing
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:79068,3197951&cs=1AD95A99614B71D70399ABBDC30570754
+docidentifier:
+- content: CEN/CLC/TR 18202:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-08-11'
+- type: issued
+  at: '2025-09-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Quantum Technologies
+      identifier:
+      - type: number
+        content: '22'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines a layer model that covers the entire stack of universal
+    gate-based quantum computers. The group of lower-level (hardware) layers are organized
+    in different hardware stacks tailored to different hardware architectures, while
+    the group of higher-level (software) layers are built on top of these and expected
+    to be common for all quantum computing systems. The higher-up in the stack, the
+    more agnostic it will be from underlying layers. Reducing the dependencies between
+    higher and lower layers is a crucial point for optimized quantum computations.
+    A co-requisite point is to allow for a free but well-defined flow of information
+    up and down the higher and lower layers to allow for co-designing hardware and
+    software.\r\nThe scope of this Technical Report is restricted to a universal gate-based
+    quantum-computing model, also known as a digital or circuit quantum-computing
+    model, on multiple physical systems such as transmon, spin-qubit, ion-trap, neutral-atom,
+    and others. This document does not apply to technologies like the universal adiabatic
+    quantum-computing model and its heuristic form quantum annealing, if they do not
+    correspond to a gate-based quantum circuit. Due to major architecture differences
+    in lower layers, it does not apply either to the universal photonic one-way quantum
+    computing model even though it is fully compatible with gate-based quantum-computing
+    model. Moreover, quantum computing models that are not universal, such as quantum
+    simulators and special purposes, are also out of scope.\r\nLimiting the scope
+    to a universal gate-based quantum computing model is justified by expected commonalities
+    at the higher layers, mainly above the hardware abstraction layer (HAL), up to
+    the service layer. These commonalities imply a market for software products usable
+    for this wide range of quantum computing technologies.\r\nThe present Technical
+    Report is focussed on a high-level (functional) description of the layers involved.
+    Additional details of the individual layers are reserved for other future CEN/CLC/TRs."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:79068&cs=196B0ADE273FC505C37F8D5562FDEB0D8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18202'

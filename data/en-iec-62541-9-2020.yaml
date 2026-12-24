@@ -1,0 +1,214 @@
+---
+id: ENIEC6254192020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC Unified Architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Alarms and Conditions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC Unified Architecture - Part 9: Alarms and Conditions'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67655,1257871&cs=1A1B234001D17EE2B87E31FB967B7CB00
+docidentifier:
+- content: EN IEC 62541-9:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-23'
+- type: issued
+  at: '2020-08-07'
+- type: announced
+  at: '2020-10-23'
+- type: published
+  at: '2021-04-23'
+- type: obsoleted
+  at: '2023-07-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62541-9:2020 is available as IEC 62541-9:2020 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 62541-9:2020 specifies the representation of Alarms and Conditions in the OPC Unified Architecture. Included is the Information Model representation of Alarms and Conditions in the OPC UA address space. Other aspects of alarm systems such as alarm philosophy, life cycle, alarm response times, alarm types and many other details are captured in documents such as IEC 62682 and ISA 18.2. The Alarms and Conditions Information Model in this specification is designed in accordance with IEC 62682 and ISA 18.2.
+
+    This third edition cancels and replaces the second edition published in 2015. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) added optional engineering units to the definition of RateOfChange alarms;
+
+    b) to fulfill the IEC 62682 model, the following elements have been added:
+
+    - AlarmConditionType States: Suppression, Silence, OutOfService, Latched;
+
+    - AlarmConditionType Properties: OnDelay, OffDelay, FirstInGroup, ReAlarmTime;
+
+    - New alarm types: DiscrepencyAlarm, DeviationAlarm, InstrumentDiagnosticAlarm, SystemDiagnosticAlarm.
+
+    c) added Annex that specifies how the concepts of this OPC UA part maps to IEC 62682 and ISA 18.2;
+
+    d) added new ConditionClasses: Safety, HighlyManaged, Statistical, Testing, Training;
+
+    e) added CertificateExpiration AlarmType;
+
+    f) added Alarm Metrics model.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-9:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57916&cs=1C682F40A709DC4ADEFC4D35DB6B590E7
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-9:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:77449&cs=158419AF24B793864C8BB23A0323AAC79
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TR 62541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTR-SPACE-62541-1,67655&cs=1D7BA806D40868802E64F16DCF5348B1E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EEMUA 191
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EEMUA-SPACE-191,67655&cs=1640EF653AC98C1F9AB2F365A1E5ED2AF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-11,67655&cs=1DAB190291C68D6870E7C87514667E363
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-3,67655&cs=1914B9D3AE0BA78E408AB937A1378CE1A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,67655&cs=1E0C9D18E6E0CCADEEB00645F1E7CD3A1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-5,67655&cs=197E053810EE9DAD7BD081A8613A90BE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-6,67655&cs=1601978901BF364C58777F8E4A55F7C26
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-7,67655&cs=100564CDCA99D60916665B7DE9DDD4B47
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-8,67655&cs=1083CEB60F7E6DA7A29364120FF6D2ADC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62682
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62682,67655&cs=19A26EE0B49E8FF359E52C4AF4161A3A2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '9'

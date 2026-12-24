@@ -1,0 +1,128 @@
+---
+id: ENISO781712024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building Information Modelling
+  type: title-intro
+- language: en
+  script: Latn
+  content: Level of Information Need
+  type: title-main
+- language: en
+  script: Latn
+  content: Part 1 Concepts and principles (ISO 7817-1:2024)
+  type: title-part
+- language: en
+  script: Latn
+  content: Building Information Modelling - Level of Information Need - Part 1 Concepts
+    and principles (ISO 7817-1:2024)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76710,1991542&cs=15F47B4556DF4223F9A1697D0DC45E6DE
+docidentifier:
+- content: EN ISO 7817-1:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-06-18'
+- type: issued
+  at: '2024-07-03'
+- type: announced
+  at: '2024-10-31'
+- type: published
+  at: '2025-01-31'
+- type: obsoleted
+  at: '2025-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Information Modelling (BIM)
+      identifier:
+      - type: number
+        content: '442'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies concepts and principles to establish a methodology for specifying level of information need and information deliveries in a consistent way when using building information modelling (BIM).
+    This document specifies the characteristics of different levels used for defining the detail and extent of information required to be exchanged and delivered throughout the life cycle of built assets. It gives guidelines for principles required to specify information needs.
+    The concepts and principles in this document can be applied for a general information exchange and while in progress, for a generally agreed way of information exchange between parties in a collaborative work process, as well as for an appointment with specified information delivery.
+    This document is applicable to the whole life cycle of any built asset, including strategic planning, initial design, engineering, development, documentation and construction, day-to-day operation, maintenance, refurbishment, repair and end-of-life.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17412-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:64241&cs=15ECAB7617A974F74398E66AEA3CB31A4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 29481-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-29481-1,76710&cs=1879293FCBC54E47BB2FFB8C610E96427
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6707-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-6707-1,76710&cs=10EAEF129EA8CE6825E36A54D2CAE1322
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.010.01
+    text: Construction industry in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '7817'
+    partnumber: '1'

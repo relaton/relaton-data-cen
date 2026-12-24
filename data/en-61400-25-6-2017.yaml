@@ -1,0 +1,171 @@
+---
+id: EN614002562017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 25-6: Communications for monitoring and control of wind power plants'
+  type: title-main
+- language: en
+  script: Latn
+  content: Logical node classes and data classes for condition monitoring
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 25-6: Communications for monitoring
+    and control of wind power plants - Logical node classes and data classes for condition
+    monitoring'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62255,1258461&cs=16E61828CECB2773DCE0DD22D7395ACF1
+docidentifier:
+- content: EN 61400-25-6:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-01-20'
+- type: issued
+  at: '2017-04-07'
+- type: announced
+  at: '2017-04-20'
+- type: published
+  at: '2017-10-20'
+- type: obsoleted
+  at: '2020-01-20'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Wind turbines
+      identifier:
+      - type: number
+        content: '88'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |2
+    
+    	IEC 61400-25-6:2016(E) specifies the information models related to condition monitoring for wind power plants and the information exchange of data values related to these models. This standard is to be used with other standards of the IEC 61400-25 series. This new edition includes the following significant technical changes with respect to the previous edition:
+
+    	- major restructuring of the data model to accommodate flexibility; removal of UFF58 format;
+
+    	- access to data using the standard reporting and logging functions;
+
+    	- recommendations for creating data names to accommodate flexibility.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-25-6:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44787&cs=15318A648B87A7964D6928EDC3ADDB8C6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-25-2:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51231&cs=197D138FCDAE18A71AD9E43C6B814D4F6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-25-3:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54152&cs=1091689590EE769AA82A8C8A94F23D0CD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-25-4:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60326&cs=101B1536EDFBCC5E4E1F0A7863EAE1CB4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-25-5:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62936&cs=12142ED8EFFFC12EA1DED61F7BC2B7EE0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-1:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50244&cs=1AA1E2F797385A60F170CDAD6DC5C9845
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57530&cs=1A419BE1E61F9D39E35FED45A271F5AE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-3:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44825&cs=197449B546337B41FEA89489BB4EED5A9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61400'
+    partnumber: '25:6'

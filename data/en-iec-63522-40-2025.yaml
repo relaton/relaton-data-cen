@@ -1,0 +1,117 @@
+---
+id: ENIEC63522402025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical relays
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 40: Short circuit testing'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical relays - Tests and measurements - Part 40: Short circuit testing'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75362,1258113&cs=10E8993BF0CDBED5380E7C3CA44704480
+docidentifier:
+- content: EN IEC 63522-40:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-05-22'
+- type: issued
+  at: '2025-06-06'
+- type: announced
+  at: '2025-12-31'
+- type: published
+  at: '2026-06-30'
+- type: obsoleted
+  at: '2028-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical relays
+      identifier:
+      - type: number
+        content: '94'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63522-40:2025 This document is used for testing along with the appropriate
+    severities and conditions for measurements and tests designed to assess the ability
+    of DUTs to perform under expected conditions of transportation, storage and all
+    aspects of operational use. This document defines a standard test method for short
+    circuit testing.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63522-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-63522-4,75362&cs=1E7270AFDE47995F00EB2BCAB82A6A044
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN IEC 63522-0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FprEN-SPACE-IEC-SPACE-63522-0,75362&cs=1EB46897DAC9DA3E4E15C553C77CCB7AB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63522'
+    partnumber: '40'

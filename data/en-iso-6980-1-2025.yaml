@@ -1,0 +1,126 @@
+---
+id: ENISO698012025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear energy
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference beta-particle radiation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Methods of production (ISO 6980-1:2023)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Nuclear energy - Reference beta-particle radiation - Part 1: Methods of
+    production (ISO 6980-1:2023)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:81563,1222800&cs=15772D1A1B9B73655496C967D2F4FD650
+docidentifier:
+- content: EN ISO 6980-1:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-09-22'
+- type: issued
+  at: '2025-09-24'
+- type: announced
+  at: '2025-12-31'
+- type: published
+  at: '2026-03-31'
+- type: obsoleted
+  at: '2026-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Nuclear energy, nuclear technologies, and radiological protection
+      identifier:
+      - type: number
+        content: '430'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the requirements for reference beta radiation fields produced by radioactive sources to be used for the calibration of personal and area dosemeters and dose-rate meters to be used for the determination of the quantities Hp(0,07), H'(0,07;Ω), Hp(3) and H'(3;Ω), and for the determination of their response as a function of beta particle energy and angle of incidence. The basic quantity in beta dosimetry is the absorbed-dose rate in a tissue-equivalent slab phantom. This document gives the characteristics of radionuclides that have been used to produce reference beta radiation fields, gives examples of suitable source constructions and describes methods for the measurement of the residual maximum beta particle energy and the dose equivalent rate at a depth of 0,07 mm in the International Commission on Radiation Units and Measurements (ICRU) sphere. The energy range involved lies between 0,22 MeV and 3,6 MeV maximum beta energy corresponding to 0,07 MeV to 1,2 MeV mean beta energy and the dose equivalent rates are in the range from about 10 µSv·h-1 to at least 10 Sv·h-1.. In addition, for some sources, variations of the dose equivalent rate as a function of the angle of incidence are given. However, as noted in ICRU 56[5], the ambient dose equivalent, H*(10), used for area monitoring, and the personal dose equivalent, Hp(10), as used for individual monitoring, of strongly penetrating radiation, are not appropriate quantities for any beta radiation, even that which penetrates 10 mm of tissue (Emax > 2 MeV).
+    This document is applicable to two series of reference beta radiation fields, from which the radiation necessary for determining the characteristics (calibration and energy and angular dependence of response) of an instrument can be selected.
+    Series 1 reference radiation fields are produced by radioactive sources used with beam-flattening filters designed to give uniform dose equivalent rates over a large area at a specified distance. The proposed sources of 106Ru/106Rh, 90Sr/90Y, 85Kr, 204Tl and 147Pm produce maximum dose equivalent rates of approximately 200 mSv·h–1.
+    Series 2 reference radiation fields are produced without the use of beam-flattening filters, which allows large area planar sources and a range of source-to-calibration plane distances to be used. Close to the sources, only relatively small areas of uniform dose rate are produced, but this series has the advantage of extending the energy and dose rate ranges beyond those of series 1. The series also include radiation fields using polymethylmethacrylate (PMMA) absorbers to reduce the maximum beta particle energy. The radionuclides used are those of series 1; these sources produce dose equivalent rates of up to 10 Sv·h–1.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 29661
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-29661,81563&cs=11476A2A24D22667E0BF86054322DDCFA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC Guide 99
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-Guide-SPACE-99,81563&cs=1FFA6225091BE65305AAA997A060214D7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:81563&cs=19156AAC1BC49EF73D7A90587404D99B7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '6980'
+    partnumber: '1'

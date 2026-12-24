@@ -1,0 +1,91 @@
+---
+id: FprCENISOTS191234
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Schema for coverage geometry and functions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Tiling Schema (ISO/DTS 19123-4:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Schema for coverage geometry and functions -
+    Part 4: Tiling Schema (ISO/DTS 19123-4:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80118,6268&cs=17945946786969AEBC7E4564C15A05D4C
+docidentifier:
+- content: FprCEN ISO/TS 19123-4
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-11-16'
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies tiling schema that is suitable for binding tiled
+    grid space and coverage models based on ISO 19123-1 [16]. Only tiling in multi-dimensional
+    hyperrectangles are addressed in this document, since rare data encoding formats
+    support the partitioning in other shapes, such as hexagons, Thiessen polygon,
+    tetrahedron, icosahedron, dodecahedron, and et al.
+status:
+  stage:
+    content: Approved
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN

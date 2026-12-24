@@ -1,0 +1,130 @@
+---
+id: EN611584192012
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-19: Data-link layer protocol specification -- Type 19 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-19:
+    Data-link layer protocol specification -- Type 19 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:49162,1257871&cs=10AF8378CD217799550FCDDBCF35006E0
+docidentifier:
+- content: EN 61158-4-19:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-03-28'
+- type: issued
+  at: '2012-05-25'
+- type: announced
+  at: '2012-06-28'
+- type: published
+  at: '2012-12-28'
+- type: obsoleted
+  at: '2015-03-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61158-3-19:2010(E) specifies procedures for the timely transfer of
+    data and control information from one data-link user entity to a peer user entity,
+    and among the data-link entities forming the distributed data-link service provider
+    and the structure of the fieldbus DLPDUs used for the transfer of data and control
+    information by the protocol of this standard, and their representation as physical
+    interface data units. This second edition cancels and replaces the first edition
+    published in 2007 and constitutes a technical revision. The main changes with
+    respect to the previous edition are:  - increasing the number of supported devices
+    (511 instead of 254);  - introducing a communication version identification;  -
+    adding a mechanism for remote address allocation;  - introducing enhanced parameter
+    addressing (32 bit instead of 16 bit);  - restructuring control and status word;  -
+    improving the redundancy and hotplug features;  - improving the error handling;  -
+    adding a multiplexing protocol (SMP: Type 19 Messaging Protocol).'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-19:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46227&cs=107D32A9ABA04EBD6B2C7C01F5DC36580
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-19:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:59103&cs=1C773897A3DE8E841521EC8EB4EA43D2E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '4:19'

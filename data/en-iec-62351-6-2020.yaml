@@ -1,0 +1,217 @@
+---
+id: ENIEC6235162020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data and communications security
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Security for IEC 61850'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power systems management and associated information exchange - Data and
+    communications security - Part 6: Security for IEC 61850'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67980,1258723&cs=1071435A613A01DC112C6D64F8EBEF1B5
+docidentifier:
+- content: EN IEC 62351-6:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-11-24'
+- type: issued
+  at: '2020-12-04'
+- type: announced
+  at: '2021-02-24'
+- type: published
+  at: '2021-08-24'
+- type: obsoleted
+  at: '2023-11-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62351-6:2020 specifies messages, procedures, and algorithms for securing the operation of all protocols based on or derived from the IEC 61850 series. This document applies to at least those protocols listed below:
+
+    IEC 61850-8-1 Communication networks and systems for power utility automation – Part 8-1: Specific communication service mapping (SCSM) – Mappings to MMS (ISO/IEC 9506-1 and ISO/IEC 9506-2) and to ISO/IEC 8802-3
+
+    IEC 61850-8-2 Communication networks and systems for power utility automation – Part 8-2: Specific communication service mapping (SCSM) – Mapping to Extensible Messaging Presence Protocol (XMPP)
+
+    IEC 61850-9-2 Communication networks and systems for power utility automation – Part 9-2: Specific communication service mapping (SCSM) – Sampled values over ISO/IEC 8802-3
+
+    IEC 61850-6 Communication networks and systems for power utility automation – Part 6: Configuration description language for communication in power utility automation systems related to IEDs
+
+    The initial audience for this document is intended to be the members of the working groups developing or making use of the protocols listed in Table 1. For the measures described in this specification to take effect, they must be accepted and referenced by the specifications for the protocols themselves. This document is written to enable that process.
+
+    The subsequent audience for this document is intended to be the developers of products that implement these protocols.
+
+    Portions of this document may also be of use to managers and executives in order to understand the purpose and requirements of the work.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-6,67980&cs=12525CAD2345C0A82A585CD80E76E3B42
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-7-3,67980&cs=16BD688221B63ED23FEF869FB42D3165F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-8-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-8-1,67980&cs=19D62025D2F4ACE28EF730A6A8B84EAB8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-9-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-9-2,67980&cs=1101414208F4EAE784B9EE406DBB71862
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62351-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62351-9,67980&cs=13F32FCCF86A0F5EB9FB7588D11FDC9B6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61850-8-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61850-8-2,67980&cs=1981D8464F00D84428F462BBA52757F22
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62351-4,67980&cs=10B0DCD5D3F18E6E57ED408301003F0EA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62351-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62351-1,67980&cs=13F0D503AB3F438DBF208F37DE57CE892
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62351-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62351-2,67980&cs=120B49BF7DED764FD8251E1B609166239
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 13239
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-13239,67980&cs=1ACE4D6B2F422605C22D7BA2E7D44FB35
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9594-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9594-8,67980&cs=156B522DB1C71E488CAE2C700DBB16B19
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: NIST SP 800-38D
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:NIST-SPACE-SP-SPACE-800-38D,67980&cs=109E305E6FFDB70D8853C72522EE04F71
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 5905
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-5905,67980&cs=1BBD3242E593379C8DBAB72347B3D7EF1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62351'
+    partnumber: '6'

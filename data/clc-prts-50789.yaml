@@ -1,0 +1,93 @@
+---
+id: CLCprTS50789
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Charge Point Interface 2.3.0
+  type: title-main
+- language: en
+  script: Latn
+  content: Open Charge Point Interface 2.3.0
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:84153,1258145&cs=1B52D733A9CA6555B1F404B0F8236DB73
+docidentifier:
+- content: CLC/prTS 50789
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical systems for electric road vehicles
+      identifier:
+      - type: number
+        content: 69X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    This document specifies requirements for an open and interoperable interface supporting roaming services for electric vehicle (EV) charging.
+    The interface enables the exchange of information and operational interaction between Charge Point Operators (CPOs), e‑Mobility Service Providers (eMSPs) and, where applicable, roaming intermediaries.
+    This document covers, in particular:
+        • authorisation of EV charging sessions across different networks;
+        • exchange of charge point and location information, including static data and dynamic status information;
+        • exchange of transaction-related information before, during and after charging sessions, including charge detail records and notification data records;
+        • remote commands related to charging sessions;
+        • exchange of information related to smart charging;
+        • exchange of information with payment terminals to support Ad Hoc charging
+        • mechanisms enabling remote access to charging infrastructure without prior registration with the charge point operator.
+    This document supports bilateral roaming arrangements and roaming via intermediaries and defines data models, message structures and communication procedures relevant for roaming purposes.
+    This document does not specify requirements for:
+        • physical charging equipment or electrical installation;
+        • communication between the EV and the charge point;
+        • payment instruments, billing rules or financial settlement;
+        • business, contractual or regulatory arrangements between parties.
+status:
+  stage:
+    content: Committee stage
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

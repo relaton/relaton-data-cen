@@ -1,0 +1,98 @@
+---
+id: prCENTS1615714
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Datex II data exchange specifications for road and traffic information
+    — Part 14: TN-ITS road attribute update exchanges'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - Datex II data exchange specifications
+    for road and traffic information — Part 14: TN-ITS road attribute update exchanges'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:79234,6259&cs=10C9F79DA4FBEF3A206A22EB03D6CDBEA
+docidentifier:
+- content: prCEN/TS 16157-14
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines the content specification for the exchange of road-related
+    static spatial data, and especially updates thereof. Based on the content specification,
+    this document defines also a physical exchange format (structure and encoding)
+    for the actual data exchange. In addition, it defines web services that are needed
+    to make the coded data on updates available. Exchange of dynamic information is
+    not in the scope of this document.\r\nAlthough the focus of this document is on
+    providing information on updates, the technology described in this document in
+    principle also enables the exchange of full datasets, either concerning the whole
+    road network in a coverage area, including all geometry and all attributes, or
+    a subset, concerning for instance all instances of one or more specific attributes.\r\n"
+status:
+  stage:
+    content: Under Drafting
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 17268:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:65889&cs=1A1818B948FF2B85405323B55B0C425F0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

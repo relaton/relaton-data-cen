@@ -1,0 +1,128 @@
+---
+id: CENTS171182024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Open API for distributed journey planning
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Public transport - Open API for distributed
+    journey planning
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78019,6259&cs=1BCB5F33092FB7B280D77F8246D8353CD
+docidentifier:
+- content: CEN/TS 17118:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-05-26'
+- type: issued
+  at: '2024-12-11'
+- type: announced
+  at: '2025-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The Technical Specification will be adapted in the following way: \n•\tOJP
+    will be realigned with the latest Transmodel version and NeTEx issues, where appropriate
+    (e.g. \n        New Modes) \n•\tThe integration of new modes especially the conceptual
+    equivalency to major multi-modal standards \n        shall be studied and if necessary,
+    adaptions to OJP occur. The idea is to study OSDM, TOMP, TRIAS \n        and GBFS/GOFS.
+    The interactions should be smooth. Interaction between OJP and distribution \n
+    \       features will be settled. \n•\tOJP is extended as far into the distribution
+    area as it is considered a good idea. For the actual \n        booking and purchase
+    steps, OSDM, TOMP, TRIAS and/or GOFS are to be used. The line we think to \n        draw
+    is: booking. OJP should not transfer personalized information. This results in
+    the following \n        proposed adaptions to fit OJP into a full MaaS roaming
+    environment: \no\tAn availability request (with response) \no\tToken/id handling
+    for trips and trip legs (for hand-over) and pushed information during trips. We
+    will \n        need to model bookable items on some level. \no\tOJPFare needs
+    to be extended/adapted. \no\tTripInfoRequest and -Response need to be updated
+    to reflect, information about trips and trip legs \n        and not only vehicle
+    and journey. \n•\tAll work prepared under the heading OJP 1.1 will be finalised.
+    \n•\tEPIAP (Accessibility) minimal profile will be used to verify that the trip
+    planning can make use of it. \n•\tThe provision of an OpenAPI and REST/JSON derived
+    directly from the XSD shall be studied \n        (eventually using a converter). "
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 17118:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:62236&cs=1266A24804C46ED6D0037EA0DFAE53E57
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:78019&cs=18892150895DE2A8F71BDBEED32F3C19C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17118'

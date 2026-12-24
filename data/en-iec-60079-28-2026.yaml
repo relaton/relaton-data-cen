@@ -1,0 +1,204 @@
+---
+id: ENIEC60079282026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Explosive atmospheres
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 28: Protection of equipment and transmission systems using optical
+    radiation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Explosive atmospheres - Part 28: Protection of equipment and transmission
+    systems using optical radiation'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:78777,1257157&cs=1500F9DE732C11B2A65C12269511C2859
+docidentifier:
+- content: EN IEC 60079-28:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-12-26'
+- type: issued
+  at: '2026-02-13'
+- type: announced
+  at: '2026-08-31'
+- type: published
+  at: '2027-02-28'
+- type: obsoleted
+  at: '2029-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical apparatus for potentially explosive atmospheres
+      identifier:
+      - type: number
+        content: '31'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60079-28:2025 specifies additional requirements for Ex Equipment, Ex associated equipment or Ex Components containing optical systems emitting optical radiation, which is exposed to explosive atmospheres. These additional requirements are applicable for all equipment groups and all Equipment Protection Levels (EPL).
+
+    This document contains requirements for optical radiation in the wavelength range from 380 nm to 10 µm. It covers the following ignition mechanisms:
+
+    • Optical radiation is absorbed by surfaces or particles, causing them to heat up, and under certain circumstances this might allow them to attain a temperature which will ignite a surrounding explosive atmosphere.
+
+    • In rare special cases, direct laser induced breakdown of the gas at the focus of a strong beam, producing plasma and a shock wave both eventually acting as ignition source. These processes can be supported by a solid material close to the breakdown point.
+
+    • Annex A provides guidance when considering ignition mechanisms that influence the hazard of optics in explosive atmospheres.
+
+    This document applies to
+
+    a) laser equipment; and
+
+    b) optical fibre equipment; and
+
+    c) any optical system that converts light into convergent beams with focal points within the hazardous area only.
+
+    This document does not apply to:
+
+    d) laser equipment for EPL Mb, Gb, Gc, Db or Dc applications which complies with Class 1 limits in accordance with IEC 60825-1; or
+
+    e) Single or multiple optical fibre cables not part of optical fibre equipment if the cables:
+
+    1) comply with the relevant industrial standards for optical fibre cables, along with additional protective means, for example robust cabling, conduit or raceway (for EPL Gb, Db, Mb, Gc or Dc); or
+
+    2) comply with the relevant industrial standards for optical fibre cables (for EPL Gc or Dc); or
+
+    f) Optical radiation sources as defined in i) to iii) above where the optical radiation is fully contained in an enclosure complying with one of the following Types of Protection suitable for the EPL, or the minimum ingress protection rating specified:
+
+    1) flameproof "d" enclosures (IEC 60079-1); or
+
+    2) pressurized "p" enclosures (IEC 60079-2); or
+
+    3) restricted breathing "nR" enclosure (IEC 60079-15); or
+
+    4) dust protection "t" enclosures" (IEC 60079-31); or
+
+    5) an enclosure that provides a minimum ingress protection of IP 6X and where no internal absorbers are to be expected and complying with "Tests of enclosures" in IEC 60079-0.
+
+    This document does not cover ignition by ultraviolet radiation and by absorption of the radiation in the explosive mixture itself. Explosive absorbers or absorbers that contain their own oxidizer as well as catalytic absorbers are also outside the scope of this document.
+
+    This document supplements and modifies the general requirements of IEC 60079-0. Where a requirement of this document conflicts with a requirement of IEC 60079-0, the requirement of this document takes precedence.
+
+    This third edition cancels and replaces the second edition published in 2015. This edition constitutes a technical revision
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-28:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43772&cs=1B3FB83EC123EC9606CDA08B9AB1AA7D8
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-28:2015/A11:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:75726&cs=1788FB6607EB590398B096BFE5B26C9A6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60079-1,78777&cs=1B3AE67F31F2DC9E7CEF1B0B400FA6A7A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60079-7,78777&cs=14E4F194360B483870228E675C3ABE046
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60079-0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60079-0,78777&cs=1B9C73A03E006712563C592F25A61FF54
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60079-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60079-11,78777&cs=126D8C7A5D11DCA9F5C9D3768BAD7848D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60079-15
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60079-15,78777&cs=1A0C3E4020F2D8F4B876926A960AEC55A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60825-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60825-2,78777&cs=1309C840D8E1346904B928E72F0D7AC14
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60079'
+    partnumber: '28'

@@ -1,0 +1,134 @@
+---
+id: ENISO1360612012
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic health record communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Reference model (ISO 13606-1:2008)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Electronic health record communication - Part 1:
+    Reference model (ISO 13606-1:2008)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:37863,6232&cs=121D47EC7E94968BB508001A8AB25B34C
+docidentifier:
+- content: EN ISO 13606-1:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-08-24'
+- type: issued
+  at: '2012-10-03'
+- type: announced
+  at: '2013-01-31'
+- type: published
+  at: '2013-04-30'
+- type: obsoleted
+  at: '2013-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 13606-1:2008 specifies the communication of part or all of the electronic
+    health record (EHR) of a single identified subject of care between EHR systems,
+    or between EHR systems and a centralized EHR data repository.\r\nIt may also be
+    used for EHR communication between an EHR system or repository and clinical applications
+    or middleware components (such as decision support components) that need to access
+    or provide EHR data, or as the representation of EHR data within a distributed
+    (federated) record system.\r\nISO 13606-1:2008 will predominantly be used to support
+    the direct care given to identifiable individuals, or to support population monitoring
+    systems such as disease registries and public health surveillance. Use of health
+    records for other purposes such as teaching, clinical audit, administration and
+    reporting, service management, research and epidemiology, which often require
+    anonymization or aggregation of individual records, are not the focus of ISO 13606-1:2008
+    but such secondary uses might also find this document useful."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13606-1:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:21974&cs=1A2ADE6B35FB07835473380AD2FB41D04
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13606-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:59524&cs=1AE3D9697783767B51CEE5CED1AB57D06
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:37863&cs=1D1345B0B7C1738928C17C41B42C80344
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13606'
+    partnumber: '1'

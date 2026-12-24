@@ -1,0 +1,101 @@
+---
+id: ENISO1911532023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Metadata
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: XML schema implementation for fundamental concepts (ISO 19115-3:2023)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Metadata - Part 3: XML schema implementation
+    for fundamental concepts (ISO 19115-3:2023)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:74627,6268&cs=1E4E0822DF9ED1F5C4FA8C13E3C316F9E
+docidentifier:
+- content: EN ISO 19115-3:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-07-18'
+- type: issued
+  at: '2023-08-30'
+- type: announced
+  at: '2023-11-30'
+- type: published
+  at: '2024-02-29'
+- type: obsoleted
+  at: '2024-02-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines an integrated XML implementation of ISO 19115-1 and ISO 19115-2 by defining the following artefacts:
+    —     a set of XML schema required to validate metadata instance documents conforming to conceptual model elements defined in ISO 19115-1 and ISO 19115-2; and
+    —     a set of ISO/IEC 19757-3 (Schematron) rules that implement validation constraints in the ISO 19115-1 and ISO 19115-2 UML models that are not validated by the XML schema.
+    This document describes the procedure used to generate XML schemas from ISO geographic information conceptual models related to metadata. The XML schemas are generated directly from the conceptual UML model (8.5).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19115'
+    partnumber: '3'

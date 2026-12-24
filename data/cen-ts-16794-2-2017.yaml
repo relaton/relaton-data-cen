@@ -1,0 +1,147 @@
+---
+id: CENTS1679422017
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication between contactless readers and fare media
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Test plan for ISO/IEC 14443'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Communication between contactless readers and fare
+    media - Part 2: Test plan for ISO/IEC 14443'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:61271,6259&cs=16196291EAC0474AD06F9FBBE23EF9F3B
+docidentifier:
+- content: CEN/TS 16794-2:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-04-17'
+- type: issued
+  at: '2017-07-12'
+- type: announced
+  at: '2017-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification comes as a complement to the technical requirements
+    expressed in CEN/TS 16794-1, for ensuring contactless communication interoperability
+    between Public Transport (PT) devices or between PT devices compliant to CEN/TS
+    16794-1 and NFC mobiles devices compliant to NFC Forum specifications.\r\nThis
+    document lists all the test conditions to be performed on a PT reader or a PT
+    object in order to ensure that all the requirements specified in CEN/TS 16794-1
+    are met for the PT device under test.\r\nThis document applies to PT devices only:\r\n—\tPT
+    readers which are contactless fare management system terminals acting as a PCD
+    contactless reader based on ISO/IEC 14443 standard series;\r\n—\tPT objects which
+    are contactless fare media acting as a PICC contactless object based on ISO/IEC
+    14443 standard series.\r\nThis document applies solely to the contactless communication
+    layers described in parts 1 to 4 of the ISO/IEC 14443 standard series. Application-to-application
+    exchanges executed once contactless communication has been established at RF level
+    fall outside the scope of this document. However, a transport ticketing application
+    will need to be used so as to make end-to-end transactions during tests on the
+    RF communication layer.\r\nThis document does not duplicate the contents of ISO/IEC
+    14443 standard series or ISO/IEC 10373 6 standard. It makes reference to the ISO/IEC
+    10373 6 applicable test methods, specifies the test conditions to be used and
+    describes the additional specific test conditions that may be run.\r\nThe list
+    of test conditions applicable to the PT device under test will be conditioned
+    by the Information Conformance Statement (ICS) declaration made by the device
+    manufacturer. For each test case, the test conditions are clearly specified in
+    order to determine the pertinence to run or not the test case in accordance with
+    the device capabilities or in accordance with the device manufacturer’s choice.\r\nIn
+    order to facilitate the test report issuance, a test report template is included
+    in Annex A of this document.\r\nAlthough this document aims at becoming the primary
+    basis for certification of contactless communication protocol applicable to PT
+    readers and PT objects, it does not describe any certification or qualification
+    processes as such processes should be defined between local or global transit
+    industry stakeholders."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16794-2:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41723&cs=1C7218992F19761E2656ED2600FCDF36B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16794-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:66332&cs=12213A5FC75AAE8AD01A201B6795B83CC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:61271&cs=1E19418EDD982C7932F19DA2C5DC305BE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16794'
+    partnumber: '2'

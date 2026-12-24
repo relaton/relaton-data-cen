@@ -1,0 +1,172 @@
+---
+id: EN156242021A12024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Braking
+  type: title-main
+- language: en
+  script: Latn
+  content: Empty-loaded changeover devices
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Braking - Empty-loaded changeover devices
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80284,6237&cs=1266E69B5252214387A94CAC391BFA964
+docidentifier:
+- content: EN 15624:2021+A1:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-08-01'
+- type: issued
+  at: '2024-09-25'
+- type: announced
+  at: '2024-12-31'
+- type: published
+  at: '2025-03-31'
+- type: obsoleted
+  at: '2025-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Railway applications
+      identifier:
+      - type: number
+        content: '256'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document is applicable to empty-loaded changeover devices. The purpose of such devices is the generation of a load-related signal which causes the brake performance to be adjusted to the current vehicle mass.
+    The manually operated empty-loaded changeover devices change their output signal according to the position of the handles which together with the associated changeover plates serve as interfaces. The changeover plates read the required information for the operation of the empty-loaded changeover devices, i.e. brake weights for each position and the relevant changeover mass of the vehicle.
+    Automatic empty-loaded changeover devices sense a certain load threshold of the vehicle to automatically adjust the output signal when the mass of a vehicle reaches a defined value. This threshold is the changeover mass. Below this mass the vehicle’s brake system provides a reduced brake force. For the changeover mass or more the high brake force applies.
+    This document specifies the requirements for the design, testing and quality assurance of empty-loaded changeover devices.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15624:2021/FprA1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:75279&cs=106E46934FD14185429C010DD4E40C64A
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15624:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:67620&cs=1ABD6F42CA57DC4D8FEBDF51B80E0166F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15625:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:67621&cs=177A4164F74882FED905CB49BFA2F4C25
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 45545-2:2020+A1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:78270&cs=18FF283DD82FE636F5B38609A17A86927
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60721-3-5:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:52575&cs=1653A5DFEDF9BDCCD22D443427DF94FE9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61373:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:55991&cs=1C7EE5D6728DFDBA2F6A9103D3994DCBF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 228-1:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:20061&cs=11F20D1728EB0BD43B147AF9979FF3384
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 17025:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:59387&cs=11C059DB7B37318E6D8FD6F21FCF1D637
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:80284&cs=19E5DDF1E976A9C1F3C571ABD1BDC154D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '45.040'
+    text: Materials and components for railway engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15624'

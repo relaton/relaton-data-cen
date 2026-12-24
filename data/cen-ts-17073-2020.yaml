@@ -1,0 +1,180 @@
+---
+id: CENTS170732020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interfaces for cross border parcels
+  type: title-main
+- language: en
+  script: Latn
+  content: Postal services - Interfaces for cross border parcels
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:66297,6301&cs=10469FB7FD9DD40B1E080D42A6787725D
+docidentifier:
+- content: CEN/TS 17073:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-11-26'
+- type: issued
+  at: '2020-02-19'
+- type: announced
+  at: '2020-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document will specify the interface between the e-merchant (any commercial
+    customer sending parcels) and the first logistic operator, including both public
+    and private carriers. For the application of this document, a cross border parcel
+    is a parcel crossing a border into and within Europe.\r\nThe interface composed
+    on two items:\r\n- the physical label attached on the parcel: contents, sizes,
+    minimum requirements to guarantee the quality and efficiency of the logistic process
+    (sorting, delivery).\r\n- the electronic exchanges between the sender and the
+    logistic operator with the description of the data to be provided, the forma of
+    the exchanges.\r\nWhile designated operators of UPU have drawn up business requirements
+    using proprietary standards and related data components, online merchants have
+    developed open, not‐for‐profit standards for final delivery which are integrated
+    into their existing supply chain management environment.\r\nThe document aims
+    to specify the interface between the e‐merchant (any commercial customer sending
+    parcels) and the first logistic operator composed by incorporating the 3 elements:\r\n-
+    physical label attached to the parcel with information for item identification;\r\n-
+    electronic exchanges between the sender and the logistic operator concerning parcels
+    dispatch;\r\n- data needed for various delivery chain parts, in particular final
+    delivery to the recipient, in order to facilitate exchange between the item‐specific
+    identifiers.\r\nNOTE 1 The last element enables the growth of integrated, data‐driven
+    systems which support highly efficient and customer‐driven cross‐border ecommerce.
+    This reflects the current trend to B‐to‐B‐to‐C delivery solutions in the European
+    and international cross border e‐commerce markets. Delivery from original source
+    to final consumer can be split over more than one service provider.\r\nNOTE 2
+    C‐to‐B‐to‐B‐to‐C solutions will be an extension, in particular when returns are
+    specified. The “first C” would indicate that consumers wishing to return items,
+    or induct items themselves, will be able to print labels following the fundamentals
+    specified in this standard.\r\nE‐merchant exchange data with logistic operators
+    (i.e. the postal operators, but not limited to those designated to fulfil the
+    rights and obligations of UPU member countries) to help, simplify and enable the
+    consequential logistic and transactional tasks. The establishment of common definitions
+    and electronic formats, safeguards the reliability and decreases the overall costs
+    by avoiding software development costs, multiple printing equipment, over‐labelling
+    during the process, and the manual sorting. reliability and decreases the overall
+    costs by avoiding software development costs, multiple printing equipment, over‐labelling
+    during the process, and the manual sorting."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 17073:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:59667&cs=12AFC09282193BB92A23CF73E2DD26108
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19160-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-19160-4,66297&cs=1E1FE7C196F91FB09C416075E1E20E956
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 15416
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO%2FIEC-SPACE-15416,66297&cs=12CA03903228E9CBA946C41883014732C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15394
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-15394,66297&cs=113DA0D4438A9A950FE31BE743198ADA1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15415
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-15415,66297&cs=1F887BC644954440C58D1341FDA9C2B8A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15459-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-15459-1,66297&cs=1618CA913B3582B13882C16D100B08C06
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:66297&cs=1970EB9AFD55A689879A27D145E1702C0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.240'
+    text: Postal services
+  - code: 35.240.69
+    text: IT applications in postal services
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17073'

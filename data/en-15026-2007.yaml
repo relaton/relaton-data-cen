@@ -1,0 +1,127 @@
+---
+id: EN150262007
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hygrothermal performance of building components and building elements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Assessment of moisture transfer by numerical simulation
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygrothermal performance of building components and building elements -
+    Assessment of moisture transfer by numerical simulation
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:2329,6072&cs=1640F02A784B1FDD3DA78520C3A88F970
+docidentifier:
+- content: EN 15026:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2007-02-28'
+- type: issued
+  at: '2007-04-11'
+- type: announced
+  at: '2007-07-31'
+- type: published
+  at: '2007-10-31'
+- type: obsoleted
+  at: '2007-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Thermal performance of buildings and building components
+      identifier:
+      - type: number
+        content: '89'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard specifies the equations to be used in a simulation method
+    for calculating the non steady transfer of heat and moisture through building
+    structures.  \r\nIt also provides a benchmark example intended to be used for
+    validating a simulation method claiming conformity with this standard, together
+    with the allowed tolerances.\r\nThe equations in this standard take account of
+    the following storage and one-dimensional transport phenomena:\r\n-\theat storage
+    in dry building materials and absorbed water;\r\n-\theat transport by moisture-dependent
+    thermal conduction;\r\n-\tlatent heat transfer by vapour diffusion;\r\n-\tmoisture
+    storage by vapour sorption and capillary forces;\r\n-\tmoisture transport by vapour
+    diffusion; \r\n-\tmoisture transport by liquid transport (surface diffusion and
+    capillary flow).\r\nThe equations described in this standard account for the following
+    climatic variables:\r\n-\tinternal and external temperature;\r\n-\tinternal and
+    external humidity;\r\n-\tsolar and longwave radiation;\r\n-\tprecipitation (normal
+    and driving rain);\r\n-\twind speed and direction.\r\nThe hygrothermal equations
+    described in this standard shall not be applied in cases where:\r\n-\tconvection
+    takes place through holes and cracks;\r\n-\ttwo-dimensional effects play an important
+    part (e.g. rising damp, conditions around thermal bridges, effect of gravitational
+    forces);\r\n•\thydraulic, osmotic, electrophoretic forces are present;\r\ndaily
+    mean temperatures in the component exceed 50 °C.\r\n\r\n\r\n\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15026:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:73650&cs=1C8A2A49B37270A79C5301F015C9C344E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:2329&cs=196497C4757AE1BF41759F8C9929CBA95
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.120.01
+    text: Protection of and in buildings in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15026'

@@ -1,0 +1,154 @@
+---
+id: ENIEC628552021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical power systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical power systems analysis
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear power plants - Electrical power systems - Electrical power systems
+    analysis
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73226,1258679&cs=1D9625739960BD0DE318E4314842538E9
+docidentifier:
+- content: EN IEC 62855:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-07-05'
+- type: issued
+  at: '2021-07-16'
+- type: announced
+  at: '2022-01-05'
+- type: published
+  at: '2022-07-05'
+- type: obsoleted
+  at: '2024-07-05'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Instrumentation, control and electrical power systems of nuclear
+          facilities
+      identifier:
+      - type: number
+        content: 45AX
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 62855 provides the electrotechnical engineering guidelines for analysis
+    of AC and DC\r\nelectrical power systems in nuclear power plants (NPPs) in order
+    to demonstrate that the\r\npower sources and the distribution systems have the
+    capability for safe operation and shut\r\ndown of the NPP, bringing it to a controlled
+    state after an anticipated operational occurrence\r\nor accident conditions and
+    finally reaching a safe state.\r\nThe analytical studies discussed in this document
+    provide assurance that the design bases\r\nare satisfied to meet their functional
+    requirements under the conditions produced by the\r\napplicable design basis events.
+    The studies provide assurance that the electrical power\r\nsystem is capable of
+    supporting safety functions during all required plant conditions.\r\nNOTE The
+    safety functions are described in IAEA Specific Safety Requirements SSR-2/1 related
+    to the design of\r\nthe nuclear power plants..\r\nAnalytical studies validate
+    the robustness and adequacy of design margins and demonstrate\r\nthe capability
+    of electrical power systems to support plant operation for normal, abnormal,\r\ndegraded
+    and accident conditions.\r\nThe analyses are used to verify that the electrical
+    power system can withstand minor\r\ndisturbances and that the consequences of
+    major disturbances or failures do not degrade the\r\ncapability of the electrical
+    power systems to support safe shutdown of the plant and maintain\r\nthe plant
+    in shutdown condition.\r\nThe analyses are performed with one or more of\r\n•
+    simulation tools (software and hardware) that have been verified and validated,\r\n•
+    hand calculations, and\r\n• tests.\r\nThis document provides guidance on the types
+    of analyses required to demonstrate that the\r\nplant's auxiliary power system
+    can perform the required safety functions. This document does\r\nnot provide specific
+    details on how the analysis should be conducted.\r\nThis document does not cover
+    digital controllers (such as controllers for rectifiers, inverters,\r\nsequencers
+    and electrical protection devices) used in electrical power systems. IEC 61513\r\ngives
+    recommendations that apply to the electronic controls and protective elements
+    of the\r\nelectrical power systems.\r\nThis document does not include environmental
+    conditions (i.e. temperature, humidity, etc.) or\r\nexternal events (seismic,
+    flooding, fire, high energy electromagnetic pulse, etc.) that may\r\nimpact equipment
+    sizing or protection requirements. The external events lightning and\r\ngeomagnetic
+    storms are included.\r\nThis document does not cover additional or unique requirements
+    for stand-alone power\r\nsystem, such as power supplies for security measures
+    in NPPs. Pertinent clauses of this\r\ndocument may be used as a guideline for
+    such systems.\r\nRedundancy in the power system design can increase the availability
+    of electrical power to\r\ncritical plant equipment. Performing a probabilistic
+    risk assessment (PRA) is a method of\r\nassessing system availability and optimizing
+    design for high reliability. This document does\r\nnot cover improving the reliability
+    of NPP electrical power systems using statistical or diverse\r\nand redundant
+    schemes.\r\nRequirements for safeguards of personnel involved with installation,
+    maintenance and\r\noperation of electrical systems and general personal safety
+    are outside the scope of this\r\ndocument. General guidance for lightning protection
+    of equipment is provided in relevant\r\nclauses of this document.\r\nThis document
+    is intended to be used:\r\n• for verification of the design of new nuclear power
+    plants,\r\n• for demonstrating the adequacy and impact of major modifications
+    of electrical power\r\nsystems in operating nuclear power plants, and\r\n• where
+    there is a requirement to assess and establish operating limits and constraints
+    for\r\nexisting plants.\r\nPertinent parts of this document can be used as guidance
+    for decommissioning stages."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:73226&cs=108874EA3147A28C4C557B041B7902F0F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62855'

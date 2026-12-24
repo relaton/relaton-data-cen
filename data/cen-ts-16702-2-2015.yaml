@@ -1,0 +1,131 @@
+---
+id: CENTS1670222015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Secure monitoring for autonomous toll systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Trusted recorder'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic fee collection - Secure monitoring for autonomous toll systems
+    - Part 2: Trusted recorder'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38637,6259&cs=1B609D6DCC919002AE9B862006C5247E7
+docidentifier:
+- content: CEN/TS 16702-2:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-01-19'
+- type: issued
+  at: '2015-03-25'
+- type: announced
+  at: '2015-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification defines the requirements for the Secure Application
+    Module (SAM) used in the secure monitoring compliance checking concept. It specifies
+    two different configurations of a SAM:\r\n—\tTrusted Recorder, for use inside
+    an OBE;\r\n—\tVerification SAM, for use in other EFC system entities.\r\nThe Technical
+    Specification describes\r\n—\tterms and definitions used to describe the two Secure
+    Application Module configurations;\r\n—\toperation of the two Secure Application
+    Modules in the secure monitoring compliance checking concept;\r\n—\tfunctional
+    requirements for the two Secure Application Modules configurations, including
+    a classification of different security levels;\r\n—\tthe interface, by means of
+    transactions, messages and data elements, between an OBE or Front End and the
+    Trusted Recorder;\r\n—\trequirements on basic security primitives and key management
+    procedures to support Secure Monitoring using a Trusted Recorder.\r\nThis Technical
+    Specification is consistent with the EFC architecture as defined in ISO 17573
+    and the derived suite of standards and Technical Specifications, especially CEN/TS
+    16702-1:2014 and CEN/TS 16439.\r\nThe following is outside the scope of this Technical
+    Specification:\r\n—\tThe life cycle of a Secure Application Module and the way
+    in which this is managed.\r\n—\tThe interface commands needed to get a Secure
+    Application Module in an operational state.\r\n—\tThe interface definition of
+    the Verification SAM.\r\n—\tDefinition of a hardware platform for the implementation
+    of a Secure Application Module.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16702-2:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:66755&cs=17E1EE01F4D22F41D77E5D00AD38C720A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:38637&cs=1B73E49354BEE1E25DB4464FE18D160F0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16702'
+    partnumber: '2'

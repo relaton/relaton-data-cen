@@ -1,0 +1,175 @@
+---
+id: ENIEC6243922022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: High availability automation networks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Media Redundancy Protocol (MRP)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - High availability automation networks
+    - Part 2: Media Redundancy Protocol (MRP)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69740,1257871&cs=1BC8E1684516BB0DFB79A0571ABE93855
+docidentifier:
+- content: EN IEC 62439-2:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-01-19'
+- type: issued
+  at: '2022-02-11'
+- type: announced
+  at: '2022-04-19'
+- type: published
+  at: '2022-10-19'
+- type: obsoleted
+  at: '2025-01-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62439-2:2021 is applicable to high-availability automation networks based on the ISO/IEC/IEEE 8802-3 (IEEE Std 802.3) (Ethernet) technology.
+
+    The IEC 62439-2:2021 specifies a recovery protocol based on a ring topology, designed to react deterministically on a single failure of an inter-switch link or switch in the network, under the control of a dedicated media redundancy manager node.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66052&cs=1FCD47346AE5BB5A94813AC3D38FA8F86
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439-2:2017/AC:2018-06
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66286&cs=187A57469190F1FEF17D579CB0DB26D8D
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62439-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:81800&cs=1CC2B4B3750D30181D5A1902536B8A13C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54575&cs=13AC99E959E6F2544E62072C99207D466
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439-1:2010/A1:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48614&cs=1A9CE352197BE39455F97287C65BD5266
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439-1:2010/A2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:58976&cs=1FD1FC8CEDE3A5E89E025757F3E31E4C9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-192
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-192,69740&cs=1C17D98230187476FF4D9A24E479E0273
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10164-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10164-1,69740&cs=10AAC3B0CA375A6CDD58E4CE75E27E3CA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC/IEEE 8802-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC%2FIEEE-SPACE-8802-3,69740&cs=1F9F35E53EEA8EC84A3D3C5B19F9F6F3B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62439'
+    partnumber: '2'

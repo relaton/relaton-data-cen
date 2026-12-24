@@ -1,0 +1,309 @@
+---
+id: ENIEC612262021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumentation, control and electrical power systems important to safety
+  type: title-main
+- language: en
+  script: Latn
+  content: " Categorization of functions and classification of systems"
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear power plants - Instrumentation, control and electrical power systems
+    important to safety -  Categorization of functions and classification of systems
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73224,1258679&cs=1E93ED1448686EB2B8467C511A234711E
+docidentifier:
+- content: EN IEC 61226:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-07-05'
+- type: issued
+  at: '2021-07-16'
+- type: announced
+  at: '2022-01-05'
+- type: published
+  at: '2022-07-05'
+- type: obsoleted
+  at: '2024-07-05'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Instrumentation, control and electrical power systems of nuclear
+          facilities
+      identifier:
+      - type: number
+        content: 45AX
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document establishes, for nuclear power plants2, a method of assignment
+    of the\r\nfunctions specified for the plant into categories according to their
+    importance to safety.\r\nSubsequent classification of the I&C and electrical power
+    systems performing or supporting\r\nthese functions, based on the assigned category,
+    then determines relevant design criteria.\r\nThe design criteria, when applied,
+    ensure the achievement of each function in accordance to\r\nits importance to
+    safety. In this document, the criteria are those of functionality, reliability,\r\nperformance,
+    environmental qualification (e.g. seismic) and quality assurance (QA).\r\nThis
+    document is applicable to:\r\n- the functions important to safety that are performed
+    by I&C systems and supported by\r\nelectrical power systems (categorization of
+    I&C functions),\r\n- the I&C systems that enable those functions to be implemented
+    (classification of I&C\r\nsystems),\r\n- the electrical power systems that support
+    those functions (classification of electrical power\r\nsystems).\r\nThe systems
+    under consideration provide automated protection, closed or open loop control,\r\ninformation
+    to the operating staff, and electrical power supply to systems. These systems\r\nkeep
+    the NPP conditions inside the safe operating envelope and provide automatic actions,
+    or\r\nenable manual actions, that prevent or mitigate accidents, or that prevent
+    or minimize\r\nradioactive releases to the site or wider environment. The I&C
+    and electrical power systems\r\nthat fulfil these roles safeguard the health and
+    safety of the NPP operators and the public.\r\nThis document follows the general
+    principles given in IAEA Safety Requirement SSR-2/1 and\r\nSafety Guides SSG-30,
+    SSG-34 and SSG-39, and it defines a structured method of applying\r\nthe guidance
+    contained in those codes and standards to the I&C and electrical power systems\r\nthat
+    perform functions important to safety in a NPP. This document is read in association
+    with\r\nthe IAEA guides together with IEC 61513 and IEC 63046 in implementing
+    the requirements of\r\nthe IEC 61508 series. The overall classification scheme
+    of structures, systems and\r\ncomponents for NPPs can be summarized as follows
+    by Figure 1. "
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61226:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47793&cs=1DEFF03D1DCFAB06DB6AE599B404A0511
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60780-323
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60780-323,73224&cs=1DF11EF3923968BB97EC3A621FCF8DA89
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60880
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60880,73224&cs=1930EAA369E3DC0A1A3EDBD4DF8387D7A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60965
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60965,73224&cs=1781E95573D46B35D94B59960C5FB89A8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-SPACE-series,73224&cs=1611967436FFEDC4D97D94732B86E5250
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61513:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48237&cs=1A3D71661D7276798205C531F27330CD3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61772
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61772,73224&cs=15E29CBFB8DC45DAD7B11846CD876178C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61839
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61839,73224&cs=16F315EBA7FCB68AA8F4782BC3A27160D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62566
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62566,73224&cs=1707D2526F4CCA2226064215A7EA2342D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60709
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60709,73224&cs=14C82B3B8A3D24C91C9E1E01379536A76
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60812
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60812,73224&cs=16879E8C196A9F7EA7EB6B0FB0F16A0C0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60964
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60964,73224&cs=11527139E22D49D994573613E902B15E2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60987
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60987,73224&cs=13BCACC278C5807F133CAB9D8564ACD21
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61500
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61500,73224&cs=1492A6126A387ECB2715DB6E4E3FAEED6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62003,73224&cs=189B4BBC9F7E6E9F3D248D306890FF0F1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62138
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62138,73224&cs=1524810A5CF06BA1310EEE97641A75C86
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62645
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62645,73224&cs=1FE49FE7FA92623D5B83D76E14080E0C3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63046
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-63046,73224&cs=170A349353DEEE13E9BAFD6DD3A1586D7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC/IEEE 60980-344
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC%2FIEEE-SPACE-60980-344,73224&cs=1236E0D281977C5B83D6633B9223044F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61771
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61771,73224&cs=145339589A6E45858A83AF56DB56231A3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62671
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-62671,73224&cs=19EF8039C2EEC289501F47C1373C83937
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62859
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-62859,73224&cs=1B73F0FDD5E01B9036AAA0DBF9ECF4A47
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:73224&cs=12BA96530A5CC9FD8989568D5F8052EF4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61226'

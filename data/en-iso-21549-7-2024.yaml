@@ -1,0 +1,122 @@
+---
+id: ENISO2154972024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Patient healthcard data
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Medication data (ISO 21549-7:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Patient healthcard data - Part 7: Medication data
+    (ISO 21549-7:2024)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77423,6232&cs=1E5C3A6C279BAFAD4585064292CB77336
+docidentifier:
+- content: EN ISO 21549-7:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-01-19'
+- type: issued
+  at: '2024-02-21'
+- type: announced
+  at: '2024-05-31'
+- type: published
+  at: '2024-08-31'
+- type: obsoleted
+  at: '2024-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document applies to situations in which such data is recorded on or transported by patient healthcards compliant with the physical dimensions of ID-1 cards defined by ISO/IEC 7810.
+    This document specifies the basic structure of the data contained within the medication data object, but does not specify or mandate particular data sets for storage on devices.
+    The purpose of this document is for cards to provide information to other health professionals and to the patient or its non-professional caregiver.
+    It can also be used to carry a new prescription from the prescriber to the dispenser/pharmacy in the design of its sets.
+    Medication data include the following four components:
+    —     medication notes: additional information related to medication and the safe use of medicines by the patient such as medication history, sensitivities and allergies;
+    —     medication prescriptions: to carry a new prescription from the prescriber to the dispenser/pharmacy;
+    —     medication dispensed: the records of medications dispensed for the patient;
+    —     medication references: pointers to other systems that contain information that makes up medication prescription and the authority to dispense.
+    The following topics are beyond the scope of this document:
+    —     physical or logical solutions for the practical functioning of particular types of data cards;
+    —     how the message is processed further “downstream” of the interface between two systems;
+    —     the form which the data takes for use outside the data card, or the way in which such data is visibly represented on the data card or elsewhere.
+    NOTE            Not only does the definition of “medicinal products” differ from country to country, but also the same name can relate to entirely different products in some countries. Therefore, it is important to consider the safety of the patient when the card is used across borders.
+    This document describes and defines the Medication data objects used within or referenced by patient-held health data cards using UML, plain text and Abstract Syntax Notation (ASN.1).
+    This document does not describe nor define the common objects defined within ISO 21549-2.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 21549-7:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:39913&cs=1CF4308F5CD11728B3F60632D45EB5445
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '21549'
+    partnumber: '7'

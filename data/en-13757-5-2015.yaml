@@ -1,0 +1,152 @@
+---
+id: EN1375752015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Wireless M-Bus relaying'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters - Part 5: Wireless M-Bus relaying'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:36150,6275&cs=1CC99A04B662FEE05C7AF1092C0153325
+docidentifier:
+- content: EN 13757-5:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-08-22'
+- type: issued
+  at: '2015-11-18'
+- type: announced
+  at: '2016-02-29'
+- type: published
+  at: '2016-05-31'
+- type: obsoleted
+  at: '2016-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication systems for meters
+      identifier:
+      - type: number
+        content: '294'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies the protocols to use when performing
+    relaying in wireless meter readout networks. This European Standard is an extension
+    to wireless meter readout specified in EN 13757-4. It supports the routing of
+    modes P and Q, and simple single-hop repeating of modes S, T, C, F and N. \r\nThe
+    main use of this standard is to support simple retransmission as well as routed
+    wireless networks for the readout of meters. \r\nNOTE\tElectricity meters are
+    not covered by this standard, as the standardisation of remote readout of electricity
+    meters is a task for IEC/CENELEC.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-5:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:27987&cs=1F773CD9FADD3EDE8873C7BAB17D088BA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEPT/ERC/REC 70-03
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEPT%2FERC%2FREC-SPACE-70-03,36150&cs=1470BAF78470124A318715F0060852F77
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60870-5-1:1993
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:53328&cs=18D45586CF3BAFE86020A4CAD38025335
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60870-5-2:1993
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:56292&cs=10C7519CB8E1DEEDD6A23A89695C89EBE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62054-21:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:49799&cs=12A8B26E70563AA9FE36FD1FD6EF6E486
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:36150&cs=1E02DFCD264DEAC5CA47D7FB60C9182F1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.10
+    text: Physical layer
+  - code: 35.100.20
+    text: Data link layer
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13757'
+    partnumber: '5'

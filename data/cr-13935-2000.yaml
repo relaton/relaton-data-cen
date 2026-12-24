@@ -1,0 +1,105 @@
+---
+id: CR139352000
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Generic NDE data format model
+  type: title-main
+- language: en
+  script: Latn
+  content: Non-destructive testing - Generic NDE data format model
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:4831,6120&cs=1C59BF3733E8D58737EE25E19D70B58C2
+docidentifier:
+- content: CR 13935:2000
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2000-05-26'
+- type: issued
+  at: '2000-07-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Non-destructive testing
+      identifier:
+      - type: number
+        content: '138'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'So far, existing formats for non-destructive examination (NDE) data are
+    specific to a given system and method, and do not include all the necessary information
+    to allow an exchange of the data. This technical report defines a format model
+    for NDE data organisation, in order for them to be exchanged (transmission, comparison,
+    remote computer-processing) and computer-processed (traceability, archiving, retrieval,
+    signal processing, comparative analysis). This format is independent of the used
+    system and method. It applies to digital data issued from the following NDE methods
+    : radiology, ultrasonics, eddy currents, penetrant testing, magnetic particle
+    testing, leak testing, acoustic emission, visual inspection. Other methods (thermography,
+    Barkhausen noise, shearography, microwave testing, ...) may comply with this model
+    with additional definitions required to ensure satisfactory performance. Interpretation
+    of data is outside the scope of this technical report.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:4831&cs=1D6BDE69C3DC0BB6640C0DE883863371A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13935'

@@ -1,0 +1,144 @@
+---
+id: EN93001002018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: LOTAR
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Long Term Archiving and Retrieval of digital technical product documentation
+    such as 3D, CAD and PDM data -- Part 100: Common concepts for Long term archiving
+    and retrieval of CAD 3D mechanical information'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - LOTAR - Long Term Archiving and Retrieval of digital
+    technical product documentation such as 3D, CAD and PDM data -- Part 100: Common
+    concepts for Long term archiving and retrieval of CAD 3D mechanical information'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:63944,6378&cs=1CBC5F3A3D800490DC8959336B64BED8D
+docidentifier:
+- content: EN 9300-100:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-10-15'
+- type: issued
+  at: '2018-07-11'
+- type: announced
+  at: '2018-10-31'
+- type: published
+  at: '2019-01-31'
+- type: obsoleted
+  at: '2019-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tIntroduction\r\nThis European Standard defines common fundamental
+    concepts for Long Term Archiving and Retrieval of CAD mechanical information for
+    elementary parts and assemblies. It details the \"fundamentals and concepts\"
+    of EN 9300-003 in the specific context of Long Term Archiving of CAD mechanical
+    models.\r\nCAD mechanical information is divided into assembly structure and geometrical
+    information, both including explicit and implicit geometrical representation,
+    Geometric Dimensioning and Tolerancing with Form Features.\r\nThe EN 9300-1XX
+    family is organized as a sequence of parts, each building on the previous in a
+    consistent way, each adding a level of complexity in the CAD data model. This
+    includes the detailing of relationships between the essential information for
+    the different types of CAD information covered by the EN 9300-1XX family.\r\nAs
+    technology matures additional parts will be released in order to support new requirements
+    within the aerospace community. \r\n1.2\tIn scope\r\nThe present part describes:\r\n-\tthe
+    fundamentals and concepts for Long Term Archiving and Retrieval of CAD 3D mechanical
+    information;\r\n-\tthe document structure of the EN 9300-1XX family, and the links
+    between all these parts;\r\n-\tthe qualification methods for long term preservation
+    of archived CAD mechanical information; more specially, principles for the CAD
+    validation properties and for verification of the quality of the CAD archived
+    file;\r\n-\tspecifications for the preservation planning of archived CAD information;\r\n-\tspecific
+    functions for administration and monitoring of CAD archived mechanical models;\r\n-\tthe
+    definition of Archive Information Packages for CAD data.\r\n1.3\tOut of Scope\r\nThe
+    following are out of scope for this part:\r\n-\tLong Term Archiving of CAD 2D
+    drawings;\r\n-\tother CAD business disciplines, such as piping, tubing, electrical
+    harnesses, composite, sheet metal design, kinematics.\r\nThis version does not
+    include:\r\n-\tfundamental and concepts for parts EN 9300-120 version 2, EN 9300-125,
+    1 EN 9300-130."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9300-100:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:78046&cs=1EC1D38623AAB32DFA37AB7DD80283DA9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:63944&cs=1686075B13F1E592DB9E903271478E569
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  - code: 35.240.10
+    text: Computer-aided design (CAD)
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '9300'
+    partnumber: '100'

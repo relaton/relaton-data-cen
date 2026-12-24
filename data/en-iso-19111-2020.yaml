@@ -1,0 +1,156 @@
+---
+id: ENISO191112020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Referencing by coordinates (ISO 19111:2019)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Referencing by coordinates (ISO 19111:2019)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:70083,6268&cs=109C396B2B8DC7EA9B9C3D7FE77CD7317
+docidentifier:
+- content: EN ISO 19111:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-03-07'
+- type: issued
+  at: '2020-03-18'
+- type: announced
+  at: '2020-06-30'
+- type: published
+  at: '2020-09-30'
+- type: obsoleted
+  at: '2020-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines the conceptual schema for the description of referencing by coordinates. It describes the minimum data required to define coordinate reference systems. This document supports the definition of:
+    —          spatial coordinate reference systems where coordinate values do not change with time. The system may:
+
+    —   be geodetic and apply on a national or regional basis, or
+    —   apply locally such as for a building or construction site, or
+    —   apply locally to an image or image sensor;
+    —   be referenced to a moving platform such as a car, a ship, an aircraft or a spacecraft. Such a coordinate reference system can be related to a second coordinate reference system which is referenced to the Earth through a transformation that includes a time element;
+
+    —          spatial coordinate reference systems in which coordinate values of points on or near the surface of the earth change with time due to tectonic plate motion or other crustal deformation. Such dynamic systems include time evolution, however they remain spatial in nature;
+    —          parametric coordinate reference systems which use a non-spatial parameter that varies monotonically with height or depth;
+    —          temporal coordinate reference systems which use dateTime, temporal count or temporal measure quantities that vary monotonically with time;
+    —          mixed spatial, parametric or temporal coordinate reference systems.
+    The definition of a coordinate reference system does not change with time, although in some cases some of the defining parameters can include a rate of change of the parameter. The coordinate values within a dynamic and in a temporal coordinate reference system can change with time.
+    This document also describes the conceptual schema for defining the information required to describe operations that change coordinate values.
+    In addition to the minimum data required for the definition of the coordinate reference system or coordinate operation, the conceptual schema allows additional descriptive information - coordinate reference system metadata - to be provided.
+    This document is applicable to producers and users of geographic information. Although it is applicable to digital geographic data, the principles described in this document can be extended to many other forms of spatial data such as maps, charts and text documents.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19111:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:25213&cs=18A523895FD6B6688E3D3289BF680577C
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19111-2:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:37057&cs=18CB83100E782BA1EBE73161B7ABB5E93
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 19111 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:80640&cs=1FDCC0A3C476C16814DEE229E1B26D776
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19103
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19103,70083&cs=10B9EE6856C9D0E1316870FC1D7D809B7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8601,70083&cs=102E53E3E89CDBA07E909450393816741
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:70083&cs=1387FAC83798C6C0D1F2931C968DD636F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19111'

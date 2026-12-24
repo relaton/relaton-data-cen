@@ -1,0 +1,139 @@
+---
+id: EN6265652017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standardized product ontology register and transfer by spreadsheets
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Interface for activity description'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Standardized product ontology register and transfer by spreadsheets -
+    Part 5: Interface for activity description'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61523,1257891&cs=1EAB7360B883A08B64125AE85E56670DD
+docidentifier:
+- content: EN 62656-5:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-07-24'
+- type: issued
+  at: '2017-10-13'
+- type: announced
+  at: '2017-10-24'
+- type: published
+  at: '2018-04-24'
+- type: obsoleted
+  at: '2020-07-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Product properties and classes and their identification
+      identifier:
+      - type: number
+        content: 3D
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62656-5:2017 specifies a method for representing activities and relations
+    among the activities by a tabular ontology representation, called “parcellized
+    activity model” or PAM for short, which is a specialized use of a generic tabular
+    ontology data model, known as the parcellized ontology model (POM) defined in
+    Part 1 of the IEC 62656 series. The activities that can be described by this document
+    include part or whole of an enterprise, an organization or a collection of services,
+    a set of events or processes which interact with each other by exchanging physical
+    or non-physical entities. This part of IEC 62656 also defines a method for uniquely
+    identifying activities, or their homologues happenings in a certain sequence.
+    In addition, this document identifies flows of information, objects or materials
+    exchanged among activities, where each of the activities is represented by a class
+    and each flow by a relation.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61360-2:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55206&cs=1F18DDC148D1D53FEA922FB9A0232E078
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62656-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62656-1,61523&cs=16EF3E89060D05954B4CB11A3BB026E54
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61360-4-DB
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-61360-4-DB,61523&cs=1E859AEFE803CDBF8E51A6FF90E5069B6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13584-24
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-13584-24,61523&cs=1B45A8C26EEBD4764F9C7E42FCFF3083F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 01.040.01
+    text: Generalities. Terminology. Standardization. Documentation (Vocabularies)
+  - code: '01.110'
+    text: Technical product documentation
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62656'
+    partnumber: '5'

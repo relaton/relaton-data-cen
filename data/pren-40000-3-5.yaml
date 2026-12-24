@@ -1,0 +1,122 @@
+---
+id: prEN4000035
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cybersecurity requirements for smartcards or similar devices, including
+    secure elements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application layer
+  type: title-main
+- language: en
+  script: Latn
+  content: Cybersecurity requirements for smartcards or similar devices, including
+    secure elements - Application layer
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:82146,6205&cs=1B0205CA9B2E6FCA77AC4B9AE41704971
+docidentifier:
+- content: prEN 40000-3-5
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "Smart Cards \r\n•\tDefinition of a Smart Card that is in the scope of
+    the Regulation (EU) 2024/2847, Annex 4, Category 41\r\no\tIn reference to TC47X/WG3
+    work on Security MCU/MPU\r\n•\tDistinction between applicative part and general
+    part of the architecture that is essential for composite evaluation\r\n•\tExpectation
+    on applicative and composite evaluation in accordance with EUCC scheme\r\n\r\nSimilar
+    Devices\r\n•\tDefinition of similar devices that are in- or out-of-scope of this
+    standardisation category – for example:\r\no\tProducts in-scope that fully comply
+    with architectural description of a compliant Smart Card but do come in different
+    packaging (e.g. SIM-card form factors, key fobs, tokens, IoT embedded ID elements),
+    etc.\r\no\tProducts out-of-scope that come packaged as a smart card but contain
+    microcontrollers with security functions or tamper resistance appropriate for
+    evaluation under other categories\r\n\r\nSecure Elements\r\n•\tDefinition of a
+    Secure Element that is on the scope of the Regulation (EU) 2024/2847, including
+    description of possible architectures and required security capabilities, in alignment
+    with TC47X\r\n•\tDistinction between applicative part and general part of the
+    architecture that is essential for composite evaluation\r\n•\tExpectation on applicative
+    and composite evaluation in accordance with EUCC scheme\r\n•\tAlignment of security
+    capabilities of secure elements with microcontrollers and microprocessors with
+    security functions and/or tamper resistance capabilities\r\n\r\nRelated remote
+    data processing\r\n•\tTechnical criteria characterizing a remote data processing\r\n•\tIdentification
+    of remote data processing e.g. life cycle management, security update services….\r\n•\tStandardized
+    expectations on lifecycle management of Smart Cards and Secure Elements\r\n\r\n\r\n\r\nAs
+    part of the work, the group will cover at least the types of PwDE and their intended
+    purposes in relation to use cases described in the list below. In addition, for
+    some types of PwDE, expertise from external organizations which are recognized
+    will be leveraged to ensure the project is relevant and in line with the reality
+    of markets.\r\n\r\nType of the Product with Digital Elements:\r\n1.\tSecure element,
+    Smart Cards and similar devices for critical use cases – high risk profile\r\n2.\tSecure
+    element, Smart Cards and similar devices for critical use cases – low risk profile\r\n3.\tRemote
+    data processing systems / services\r\n\r\nThe list above is not finite, it represents
+    initial state.\r\nThe work of the group will first focus on delivering precise
+    scope related to intended purpose and dependant use cases, in collaboration with
+    other standardisation workgroups and industry representatives.\r\n\r\nNote on
+    the use cases\r\n-\tStandard may cover specific aspects of particular use cases\r\n\r\nNote
+    on risk profile\r\n-\tThe mapping of compliance criteria with EUCC may be given\r\n-\tStandard
+    may cover aspects of newer version of Common Criteria CC:2022, and other established
+    schemes"
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '40000'
+    partnumber: '3:5'

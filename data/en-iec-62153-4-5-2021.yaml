@@ -1,0 +1,145 @@
+---
+id: ENIEC62153452021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metallic communication cable test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-5: Electromagnetic compatibility (EMC)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Screening or coupling attenuation -- Absorbing clamp method
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Metallic communication cable test methods - Part 4-5: Electromagnetic
+    compatibility (EMC) - Screening or coupling attenuation -- Absorbing clamp method'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:70382,1257241&cs=1C5C387A48065B48BDEB04CB13C7BA779
+docidentifier:
+- content: EN IEC 62153-4-5:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-09-30'
+- type: issued
+  at: '2021-10-01'
+- type: announced
+  at: '2021-12-30'
+- type: published
+  at: '2022-06-30'
+- type: obsoleted
+  at: '2024-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication cables
+      identifier:
+      - type: number
+        content: 46X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The absorbing clamp method is suitable to determine the screening- or the
+    coupling attenuation of metallic communication cables in the frequency range of
+    30 MHz to 2400 MHz, depending on the performance of the clamp. It is an alternative
+    method to the the triaxial method of IEC 62153-4-4 or IEC 62153-4-9. Due to the
+    undefined outer circuit of this absorbing clamp method, the test results obtained
+    at different places and laboratories could vary by at least ± 6dB.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-1-3:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48651&cs=1BD164DEC7F1ACF1672EB4F1E2CC82B83
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-726
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-726,70382&cs=1635FA920DFF3F3DD1F74F0A7F5028BD4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62153-4-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62153-4-1,70382&cs=10225E83D3E315979EFDF612419014326
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-T E.123
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-T-SPACE-E.123,70382&cs=1FC8164D4A3FD7B7D14F974FDAAB79C21
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-T G.168
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-T-SPACE-G.168,70382&cs=17A78D62FE31FC7D5B1736D6E06FD43BB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.10
+    text: Emission
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62153'
+    partnumber: '4'

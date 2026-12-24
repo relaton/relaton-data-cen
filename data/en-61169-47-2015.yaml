@@ -1,0 +1,136 @@
+---
+id: EN61169472015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 47: Sectional specification for radio-frequency coaxial connectors
+    with clamp coupling, typically for use in 75 Ω cable networks (type F-Quick)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 47: Sectional specification for radio-frequency
+    coaxial connectors with clamp coupling, typically for use in 75 Ω cable networks
+    (type F-Quick)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58745,1258597&cs=171AB8C31C98FD673AD20B7DD1E0564E4
+docidentifier:
+- content: EN 61169-47:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-05-04'
+- type: issued
+  at: '2015-07-10'
+- type: announced
+  at: '2015-08-04'
+- type: published
+  at: '2016-02-04'
+- type: obsoleted
+  at: '2018-05-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: RF and microwave passive components
+      identifier:
+      - type: number
+        content: 46F
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61169-47:2015(E), which is a sectional specification (SS), provides information and rules for the preparation of detail specifications (DS) for RF coaxial connectors with clamp coupling, typically for use in 75 Ω cable networks (type F-Quick). It describes the interface dimensions with gauging information, electrical and mechanical performance including the mandatory tests selected from IEC 61169-1:2013, applicable to all DS relating to type F-Quick connectors. This specification indicates the recommended performance characteristics to be considered when writing a DS and covers test schedules and inspection requirements.
+    This second edition cancels and replaces the first edition published in 2012. It constitutes a technical revision. The main changes are listed below:
+
+    - Subclause 3.2 has been updated to better define gauging.
+
+    - Table 2 has been updated for insertion and removal forces.
+
+    - Clause 4 has been updated to refer to the new edition of IEC 61169-1.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-47:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56982&cs=1888D2077A9B41ED932ACC8940359300B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47085&cs=1AB7AB0379D108AA1F3618081D7903DE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62037 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62037-SPACE-series,58745&cs=11E1243446A37BD8860E9719250B70D72
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62037-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62037-3,58745&cs=1F467C50B94C61D4419A3FC8912145D1B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61169'
+    partnumber: '47'

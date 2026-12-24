@@ -1,0 +1,129 @@
+---
+id: EN157222011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: eSafety
+  type: title-main
+- language: en
+  script: Latn
+  content: eCall minimum set of data (MSD)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - eSafety - eCall minimum set of data (MSD)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:32117,6259&cs=1327AE45F35C9B1E54F84CD6CB486D13D
+docidentifier:
+- content: EN 15722:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-05-11'
+- type: issued
+  at: '2011-06-15'
+- type: announced
+  at: '2011-09-30'
+- type: published
+  at: '2011-12-31'
+- type: obsoleted
+  at: '2011-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies the standard data concepts that comprise
+    the \"Minimum Set of Data\" (MSD) to be transferred from a vehicle to a 'Public
+    Safety Answering Point' (PSAP) in the event of a crash or emergency via an 'eCall'
+    communication session.\r\nNOTE 1\tThe communications media protocols and methods
+    for the transmission of the eCall message are not specified in this European Standard.\r\nNOTE
+    2\tAdditional data concepts may also be transferred, it is recommended any such
+    data concepts should be registered using a data registry as defined in EN ISO
+    24978.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15722:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:27135&cs=138211B5EA8CA83D72303E4F8E36034BE
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15722:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41808&cs=193894231ED0E7768DE0BB9364F935A79
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:32117&cs=1B85BD1093B285A5D9B3D6321F56E472E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15722'

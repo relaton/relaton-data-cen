@@ -1,0 +1,152 @@
+---
+id: ENIEC6243362020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: EMC IC modelling
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Models of integrated circuits for pulse immunity behavioural simulation
+    -- Conducted pulse immunity modelling (ICIM-CPI)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'EMC IC modelling - Part 6: Models of integrated circuits for pulse immunity
+    behavioural simulation -- Conducted pulse immunity modelling (ICIM-CPI)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65185,3289823&cs=1F2EFB0C3B4623F84E8237E308FF674FD
+docidentifier:
+- content: EN IEC 62433-6:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-10-27'
+- type: issued
+  at: '2020-11-06'
+- type: announced
+  at: '2021-01-27'
+- type: published
+  at: '2021-07-27'
+- type: obsoleted
+  at: '2023-10-27'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62433-6:2020 describes the extraction flow for deriving an immunity macro-model of an Integrated Circuit (IC) against conducted Electrostatic Discharge (ESD) according to IEC 61000-4-2 and Electrical Fast Transients (EFT) according to IEC 61000-4-4.
+
+    The model addresses physical damages due to overvoltage, thermal damage and other failure modes. Functional failures can also be addressed. This model allows the immunity simulation of the IC in an application. This model is commonly called "Integrated Circuit Immunity Model Conducted Pulse Immunity", ICIM-CPI.
+
+    This document provides:
+
+    - the description of ICIM-CPI macro-model elements representing electrical, thermal or logical behaviour of the IC.
+
+    - a universal data exchange format based on XML.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-2,65185&cs=1D9081F8296BAD43F28A7A3CB658D0E80
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-4,65185&cs=1F681523DCBB47EE3B0121331FAD2BE9F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62215-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62215-3,65185&cs=19ADBDF501164735FE94E36BCB90ADD8B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62433-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62433-4,65185&cs=176472C24A0A70FFE9B722278381C3ADD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62433-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62433-1,65185&cs=1843092D0FAA886363883B78ACAC1508B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62615
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-62615,65185&cs=1CB15B430F9A27F5241AB47F1D3064B76
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62433'
+    partnumber: '6'

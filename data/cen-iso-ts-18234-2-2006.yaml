@@ -1,0 +1,117 @@
+---
+id: CENISOTS1823422006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Traffic and Traveller Information (TTI)
+  type: title-intro
+- language: en
+  script: Latn
+  content: TTI via Transport Protocol Expert Group (TPEG) data-streams
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Syntax, Semantics and Framing Structure (SSF) (ISO/TS 18234-2:2006)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Traffic and Traveller Information (TTI) - TTI via Transport Protocol Expert
+    Group (TPEG) data-streams - Part 2: Syntax, Semantics and Framing Structure (SSF)
+    (ISO/TS 18234-2:2006)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:20579,6259&cs=19949D1503C0DDC23F6786DFE46859FBC
+docidentifier:
+- content: CEN ISO/TS 18234-2:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-09-28'
+- type: issued
+  at: '2006-06-01'
+- type: announced
+  at: '2006-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO TS 18234-2:2006 establishes the method of referencing used within
+    a TPEG data stream to allow a service provider to signal availability of the same
+    service on another bearer channel or similar service data from another service.\r\nTPEG
+    is a byte-oriented stream format, which may be carried on almost any digital bearer
+    with an appropriate adaptation layer. TPEG messages are delivered from service
+    providers to end-users, and are used to transfer application data from the database
+    of a service provider to a user's equipment.\r\nThe protocol is structured in
+    a layered manner and employs a general purpose framing system which is adaptable
+    and extensible, and which carries frames of variable length. This has been designed
+    with the capability of explicit frame length identification at nearly all levels,
+    giving greater flexibility and integrity, and permitting the modification of the
+    protocol and the addition of new features without disturbing the operation of
+    earlier client decoder models."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 18234-2:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38281&cs=126451660358BF2B1300675D8408CFD54
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18234'
+    partnumber: '2'

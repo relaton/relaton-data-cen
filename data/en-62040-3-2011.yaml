@@ -1,0 +1,162 @@
+---
+id: EN6204032011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Uninterruptible power systems (UPS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Method of specifying the performance and test requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Uninterruptible power systems (UPS) - Part 3: Method of specifying the
+    performance and test requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:44333,1258337&cs=197704B3051326DF40A93A4EC4A87064E
+docidentifier:
+- content: EN 62040-3:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-04-18'
+- type: issued
+  at: '2011-06-10'
+- type: announced
+  at: '2011-07-18'
+- type: published
+  at: '2012-01-18'
+- type: obsoleted
+  at: '2014-04-18'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power electronics
+      identifier:
+      - type: number
+        content: 22X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 62040-3:2011 applies to movable, stationary and fixed electronic uninterruptible
+    power systems (UPS) that deliver single or three phase fixed frequency a.c. output
+    voltage not exceeding 1 000 V a.c. and that incorporate an energy storage system,
+    generally connected through a d.c. link. This standard is intended to specify
+    performance and test requirements of a complete UPS and not of individual UPS
+    functional units. The individual UPS functional units are dealt with in IEC publications
+    referred to in the bibliography that apply so far that they are not in contradiction
+    with this standard. The primary function of the UPS covered by this standard is
+    to ensure continuity of an a.c. power source. The UPS may also serve to improve
+    the quality of the power source by keeping it within specified characteristics.
+    UPS have been developed over a wide range of power, from less than hundred watts
+    to several megawatts, to meet requirements for availability and quality of power
+    to a variety of loads. Refer to Annexes A and B for information on typical UPS
+    configurations and topologies. This standard also covers UPS test and performance
+    when power switches form integral part of a UPS and are associated with its output.
+    Included are interrupters, bypass switches, isolating switches, and tie switches.
+    These switches interact with other functional units of the UPS to maintain continuity
+    of load power. This standard does not cover:\n \n- conventional a.c. input and
+    output distribution boards or d.c. boards and their associated switches (e.g.
+    switches for batteries, rectifier output or inverter input);\n\n- stand-alone
+    static transfer systems covered by IEC 62310-3;\n\n- systems wherein the output
+    voltage is derived from a rotating machine.\n\nNOTE 1  This standard recognises
+    that power availability to information technology (IT) equipment represents a
+    major UPS application. The UPS output characteristics specified in this standard
+    are therefore also aimed at ensuring compatibility with the requirements of IT
+    equipment. This, subject any limitation stated in the manufacturer's declaration,
+    includes requirements for steady state and transient voltage variation as well
+    as for the supply of both linear and non-linear load characteristics of IT equipment.\n\nNOTE
+    2  Test loads specified in this standard simulate both linear and non-linear load
+    characteristics. Their use is prescribed with the objective of verifying design
+    and performance, as declared by the manufacturer, and also of minimising any complexity
+    and energy consumption during the tests.\n\nNOTE 3  This standard is aimed at
+    50 Hz and 60 Hz applications but does not exclude other frequency applications
+    within the domain of IEC 60196. This is subject to an agreement between manufacturer
+    and purchase in respect to any particular requirements arising.\n\nNOTE 4  Single
+    phase and three-phase voltage UPS covered by this standard include without limitation
+    UPS supplying single-phase, two-wire; single-phase, three-wire; two-phase, three-wire,
+    three-phase, three-wire and three-phase, four-wire loads.\n\nThis second edition
+    cancels and replaces first edition published in 1999 and constitutes a technical
+    revision. The significant technical changes are:\n\n- reference test load - definition
+    and application revised (3.3.5 and 6.1.1.3);\n\n- test schedule - presented as
+    a single table grouped by revised type and routine tests (see 6.1.6, Table 3);\n\n-
+    dynamic output voltage performance characteristics - guidance to measure - addition
+    (Annex H);\n\n- UPS efficiency - requirements and methods of measure - addition
+    (Annexes I and J);\n\n- functional availa"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62040-3:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56045&cs=14BC46C7E2CD1083CB625900BF6F6333A
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62040-3:2001/A11:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55461&cs=1F7ED1007CFF773F40DBFA65501951F44
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62040-3:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66459&cs=1F5B10B58BA56914DE04C2293B0D38AF6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62040'
+    partnumber: '3'

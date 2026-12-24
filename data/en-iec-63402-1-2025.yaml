@@ -1,0 +1,125 @@
+---
+id: ENIEC6340212025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy efficiency
+  type: title-intro
+- language: en
+  script: Latn
+  content: Customer energy management systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements and architecture'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy efficiency - Customer energy management systems - Part 1: General
+    requirements and architecture'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74575,1258281&cs=152DBA8475BDBA1E4F55D6093E1BD9399
+docidentifier:
+- content: EN IEC 63402-1:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-07-31'
+- type: issued
+  at: '2025-08-29'
+- type: announced
+  at: '2026-02-28'
+- type: published
+  at: '2026-08-31'
+- type: obsoleted
+  at: '2028-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Home and Building Electronic Systems (HBES)
+      identifier:
+      - type: number
+        content: '205'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63402-1:2025 specifies general requirements and the architecture between the Point of Common Coupling (PCC) and smart devices (SD) operating within the Smart Grid premises-side system (i.e. residential or commercial but not industrial premises).
+
+    This document does not include requirements for:
+
+    - safety
+
+    - electromagnetic compatibility (EMC);
+
+    - data security, as it is assumed that the underlying protocols will take the data security aspect into account
+
+    - special equipment (e.g. legacy heat pumps) with a direct physical connection to the grid, as such equipment bypasses the customer energy manager (CEM) and is not HBES/BACS enabled (covered by other standards than the IEC 63402 series).
+
+    This group EE publication is primarily intended to be used as an EE standard for the products mentioned in the scope, but is also intended to be used by TCs in the preparation of publications for products which are included in the boundary mentioned in the scope of this document.
+
+    It has the status of a group energy efficiency publication in accordance with IEC Guide 118.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50491-12-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:63376&cs=16AA0292EBDAB256ECFCD5182F2A11B2D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: '27.015'
+    text: Energy efficiency. Energy conservation in general
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63402'
+    partnumber: '1'

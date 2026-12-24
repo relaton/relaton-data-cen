@@ -1,0 +1,143 @@
+---
+id: EN1660332102014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Structural factors of safety for spaceflight hardware
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Structural factors of safety for spaceflight hardware
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:40087,887985&cs=1A0226C70EDE071896ECB6E5113A3DA8B
+docidentifier:
+- content: EN 16603-32-10:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-02-10'
+- type: issued
+  at: '2014-08-13'
+- type: announced
+  at: '2014-11-30'
+- type: published
+  at: '2015-02-28'
+- type: obsoleted
+  at: '2015-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The purpose of this Standard is to define the Factors Of Safety (FOS),
+    Design Factor and additional factors to be used for the dimensioning and design
+    verification of spaceflight hardware including qualification and acceptance tests.\rThis
+    standard is not self standing and is used in conjunction with the ECSS-E-ST-32,
+    ECSS-E-ST-32-02 and ECSS-E-ST-33-01 documents.\rFollowing assumptions are made
+    in the document: \r•\tthat recognized methodologies are used for the determination
+    of the limit loads, including their scatter, that are applied to the hardware
+    and for the stress analyses;\r•\tthat the structural and mechanical system design
+    is amenable to engineering analyses by current state-of-the-art methods and is
+    conforming to standard aerospace industry practices.\rFactors of safety are defined
+    to cover chosen load level probability, assumed uncertainty in mechanical properties
+    and manufacturing but not a lack of engineering effort.\rThe choice of a factor
+    of safety for a program is directly linked to the rationale retained for designing,
+    dimensioning and testing within the program. Therefore, as the development logic
+    and the associated reliability objectives are different for:\r•\tunmanned scientific
+    or commercial satellite, \r•\texpendable launch vehicles,\r•\tman-rated spacecraft,
+    and\r•\tany other unmanned space vehicle (e.g. transfer vehicle, planetary probe)
+    \rspecific values are presented for each of them.\r\rFactors of safety for re-usable
+    launch vehicles and man-rated commercial spacecraft are not addressed in this
+    document.\rFor all of these space products, factors of safety are defined hereafter
+    in the document whatever the adopted qualification logic: proto-flight or prototype
+    model.\rFor pressurized hardware, factors of safety for all loads except internal
+    pressure loads are defined in this standard. Concerning the internal pressure,
+    the factors of safety for pressurised hardware can be found in ECSS-E-ST-32-02.
+    For loads combination refer to ECSS-E-ST-32-02.\rFor mechanisms, specific factors
+    of safety associated with yield and ultimate of metallic materials, cable rupture
+    factors of safety, stops/shaft shoulders/recess yield factors of safety and limits
+    for peak Hertzian contact stress are specified in ECSS-E-ST-33-01.\rAlternate
+    approach\rThe factors of safety specified hereafter are applied using a deterministic
+    approach i.e. as generally applied in the Space Industry to achieve the structures
+    standard reliability objectives. Structural safety based on a probabilistic analysis
+    could be an alternate approach but it has to be demonstrated this process achieves
+    the reliability objective specified to the structure. The procedure is approved
+    by the customer.\r\rThis standard may be tailored for the specific characteristics
+    and constraints of a space project in conformance with ECSS-S-ST-00.\r"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-32-10:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:67352&cs=1B29FB29BFE63FD9B63D2CC9E6572BC60
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:40087&cs=1EB74D8F1A68A695456343C4FC877F07D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16603'
+    partnumber: '32:10'

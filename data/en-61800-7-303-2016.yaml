@@ -1,0 +1,170 @@
+---
+id: EN6180073032016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adjustable speed electrical power drive systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-303: Generic interface and use of profiles for power drive systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Mapping of profile type 3 to network technologies
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Adjustable speed electrical power drive systems - Part 7-303: Generic
+    interface and use of profiles for power drive systems - Mapping of profile type
+    3 to network technologies'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:48850,1258337&cs=165C1BF0F715EFC88F87C7BC160B9D65B
+docidentifier:
+- content: EN 61800-7-303:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-12-25'
+- type: issued
+  at: '2016-02-12'
+- type: announced
+  at: '2016-03-25'
+- type: published
+  at: '2016-09-25'
+- type: obsoleted
+  at: '2018-12-25'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power electronics
+      identifier:
+      - type: number
+        content: 22X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 61800-7-303:2015 specifies the mapping of the profile type 3 (PROFIdrive) specified in IEC 61800-7-203 onto different network technologies. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - Enhanced definition of the using of PROFINET IO Diagnosis ASE and Alarm ASE;
+
+    - Minor updates in the mapping of the Base Mode Parameter Access to PROFIBUS and PROFINET.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-7-303:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46372&cs=1388E983BF33959ED393BCE1C1983E4A5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-5-10,48850&cs=1A0DF21A3C2CE94ED0A75AA0CB07D6774
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-5-3,48850&cs=196FDEF4B61F667F0579405E8DED0908C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-6-10,48850&cs=1E4B0ADED40F70333CEEE209DEC67E31E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-6-3,48850&cs=17ED61BBBF9ECF58C684AFC0B1B445FB0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61784-1,48850&cs=16FCBC55CA53F94ADB66C207D3BE58388
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61784-2,48850&cs=1985D39504429B8A3DB098001029F16F6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-7-203:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48229&cs=14C01D6EDAA7379D421DD831762EE9B8C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61800'
+    partnumber: 7:303

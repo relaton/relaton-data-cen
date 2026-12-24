@@ -1,0 +1,131 @@
+---
+id: EN6243932010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: High availability automation networks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Parallel Redundancy Protocol (PRP) and High availability Seamless
+    Redundancy (HSR)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - High availability automation networks
+    - Part 3: Parallel Redundancy Protocol (PRP) and High availability Seamless Redundancy
+    (HSR)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:44336,1257871&cs=187FF01C1FB2BE143ADA835369CDA1F60
+docidentifier:
+- content: EN 62439-3:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-03-01'
+- type: issued
+  at: '2010-03-19'
+- type: announced
+  at: '2010-06-01'
+- type: published
+  at: '2010-12-01'
+- type: obsoleted
+  at: '2013-03-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62439-3:2010(E) is applicable to high-availability automation networks
+    based on the ISO/IEC 8802-3 (IEEE 802.3) (Ethernet) technology. It specifies two
+    redundancy protocols based on the duplication of the LAN, respectively duplication
+    of the transmitted information, designed to provide seamless recovery in case
+    of single failure of an inter-switch link or switch in the network. It cancels
+    and replaces IEC 62439 published in 2008 and constitutes a technical revision.
+    It includes the following significant technical changes with respect to IEC 62439
+    (2008): -adding a calculation method for RSTP (rapid spanning tree protocol, IEEE
+    802.1Q), - adding two new redundancy protocols: HSR (High-availability Seamless
+    Redundancy) and DRP (Distributed Redundancy Protocol), - moving former Clauses
+    1 to 4 (introduction, definitions, general aspects) and the Annexes (taxonomy,
+    availability calculation) to IEC 62439-1, which serves now as a base for the other
+    documents, - moving Clause 5 (MRP) to IEC 62439-2 with minor editorial changes,
+    -'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43996&cs=1DE2742D3126AAD63AB57FDF99A6B5D3D
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439-3:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43072&cs=1B852978B85297C788F3604E6B0C0E1A0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62439'
+    partnumber: '3'

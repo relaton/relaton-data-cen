@@ -1,0 +1,157 @@
+---
+id: ENIEC60947712025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-1: Ancillary equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminal blocks for copper conductors
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 7-1: Ancillary equipment
+    - Terminal blocks for copper conductors'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75504,1929958&cs=17D358B5AAC977EEAA1834F7B942209EC
+docidentifier:
+- content: EN IEC 60947-7-1:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-05-20'
+- type: issued
+  at: '2025-06-27'
+- type: announced
+  at: '2025-12-31'
+- type: published
+  at: '2026-06-30'
+- type: obsoleted
+  at: '2028-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Low-voltage switchgear and controlgear
+      identifier:
+      - type: number
+        content: 121A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60947-7-1:2025 specifies requirements for terminal blocks and test disconnect terminal blocks according to Annex D with screw-type or screw-less-type clamping units primarily intended for industrial or similar use and to be fixed to a support to provide electrical and mechanical connection between copper conductors. It applies to terminal blocks intended to connect round copper conductors, with or without special preparation, having a cross-section between 0,05 mm2/30 AWG and 300 mm2/600 kcmil, intended to be used in circuits of a rated voltage not exceeding 1 000 V AC up to 1 000 Hz or 1 500 V DC. The tests on terminal blocks are made with AC or DC supply as required in relevant clauses of this document.
+
+    This fourth edition cancels and replaces the third edition published in 2009. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) Scope extension for smaller conductor cross-sections;
+
+    b) Implementation of a contact pressure via insulation material (CoPI) test;
+
+    c) Introduction of new informative Annex E for larger cross-sections;
+
+    d) Reorganisation of all tables merged into two tables for electrical and mechanical values;
+
+    e) Implementation of AWG-sizes conductor types as an equivalent type of metric conductor with examples in Annex C;
+
+    f) Reorganisation of Annex D test disconnect terminal blocks to enhance readability;
+
+    g) Introduction of new informative Annex A for main characteristics of terminal blocks.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-7-1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43433&cs=1DA756F01C375ED3BED35E11506CFC938
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-1:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57980&cs=111E15C52D1966D1AF608FDA455B1E727
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-2:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42921&cs=11931A49D4B156FA02C4E49C451DF9B33
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60695-11-5:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61164&cs=18F020396EEEB8A29201BB8D7063960C3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63872&cs=172EB29A4220201D359CF5C861D8F3544
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60947'
+    partnumber: '7'

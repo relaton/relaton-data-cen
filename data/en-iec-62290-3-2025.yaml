@@ -1,0 +1,169 @@
+---
+id: ENIEC6229032025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Urban guided transport management and command/control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: System requirements specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Urban guided transport management and command/control
+    systems - Part 3: System requirements specification'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77717,1257173&cs=1661B3A472FB320EB8B52A02C195965DD
+docidentifier:
+- content: EN IEC 62290-3:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-05-05'
+- type: issued
+  at: '2025-05-16'
+- type: announced
+  at: '2025-11-30'
+- type: published
+  at: '2026-05-31'
+- type: obsoleted
+  at: '2028-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62290‑3:2025 specifies the system architecture for urban guided transport management and command/control systems (UGTMS) as defined in IEC 62290‑1 and IEC 62290‑2, and the allocation of functions and requirements defined in IEC 62290‑2 to the different UGTMS subsystems (designated as system constituents in IEC 62290‑1 and IEC 62290‑2), for use in urban guided passenger transport lines and networks.
+
+    The IEC 62290 series specifies the functional, system and interface requirements for the command, control, and management systems intended to be used on urban, guided passenger transport lines and networks.
+
+    These systems are designated herein as urban guided transport management and command/control systems (UGTMS). UGTMS cover a wide range of operations needs from non-automated (GOA1) to unattended (GOA4) operation. A line may be equipped with UGTMS on its full length or only partly equipped.
+
+    The IEC 62290 series does not specifically address security issues. However, aspects of safety requirements may apply to ensuring security within the urban guided transit system.
+
+    The main objectives of this series are as follows:
+
+    * to provide a baseline system description and functional requirements specification for a transport authority to use in a request for proposal,
+
+    * to provide recommendations for those transport authorities wishing to acquire an interoperable or interchangeable system.
+
+    It is the responsibility of the transport authority concerned to decide on how to apply the IEC 62290 series and to take into account their particular needs.
+
+    The IEC 62290 series is also intended to support applications for upgrading existing signalling and command control systems. In this case, interchangeability and compatibility could be ensured only for the additional UGTMS equipment. Checking the possibility for upgrading existing equipment and the level of interoperability is the responsibility of the transport authority concerned.
+
+    This document is applicable for new lines or for upgrading existing signalling and command control systems.
+
+    This document is applicable to applications using
+
+    * continuous data transmission,
+
+    * continuous supervision of train movements by train protection profile, and
+
+    * localisation by onboard UGTMS equipment (reporting trains), and optionally by external wayside (and optionally onboard) device.
+
+    The functional allocations of the UGTMS subsystems are mandatory (forming a sort of core system) or optional, according to the mandatory/optional functions and requirements defined in IEC 62290‑2.
+
+    This document is applicable as a basis to define FIS and FFFIS. For specific applications, some elements can be added to meet the requirements coming from additional functions or equipment.
+
+    This second edition cancels and replaces the first edition published in 2019. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) the last maintenance of IEC 62290‑1 is taken into account, in particular the changes made for describing the external environment of UGTMS;
+
+    b) the last maintenance of IEC 62290‑2 is taken into account, as IEC 62290‑3 is using the requirements defined in the latter. Therefore, the document reflects the deleted functions and requirements in IEC 62290‑2, and also the new functions and requirements.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62290-3:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64993&cs=14C69C0E9C546A614A5595A7B836194B0
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62290-3:2019/AC:2020-07
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:72234&cs=1806711C265DE572180EFC113B082635D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62290-1:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77716&cs=1705EC7BBE8368B0C0C7A3225537A58E8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62290-2:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77718&cs=135E3EB318CE988FA4A9B3CFC940E04B5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62290'
+    partnumber: '3'

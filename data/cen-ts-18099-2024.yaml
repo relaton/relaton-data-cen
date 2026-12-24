@@ -1,0 +1,141 @@
+---
+id: CENTS180992024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Biometric data injection attack detection
+  type: title-main
+- language: en
+  script: Latn
+  content: Biometric data injection attack detection
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:75913,6205&cs=1649A5A6B11BC84C8C47E98A52C90E297
+docidentifier:
+- content: CEN/TS 18099:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-10-13'
+- type: issued
+  at: '2024-11-27'
+- type: announced
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document provides an overview on:
+    -	Definitions on Biometric Data Injection Attack,
+    -	Biometric Data Injection Attack use case on main biometric system hardware for enrolment and verification,
+    -	Injection Attack Instruments on systems using one or several biometric modalities.
+    This document provides guidance on:
+    -	System for the detection of Injection Attack Instruments (defined in 3.12),
+    -	Appropriate mitigation risk of Injection Attack Instruments,
+    -	Creation of test plan for the evaluation of Injection Attack Detection system (defined in 3.9).
+    If presentation attacks testing is out of scope of this document, note that these two characteristics are in the scope of this document:
+    -	Presentation Attack Detection systems which can be used as injection attack instrument defence mechanism and/or injection attack method defence mechanism. Yet, no presentation attack testing will be performed by the laboratory to be compliant with this document (out of scope).
+    -	Bona Fide Presentation testing in order to test the ability of the Target Of Evaluation to correctly classify legitimate users.
+    The following aspects are out of scope:
+    -	Presentation Attack testing (as they are covered in ISO/IEC 30107 standards),
+    -	Biometric attacks which are not classified as Type 2 attacks (see Figure 1),
+    -	Evaluation of implementation of cryptographic mechanisms like secure elements,
+    -	Injection Attack Instruments rejected due to quality issues.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 2382-37
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO%2FIEC-SPACE-2382-37,75913&cs=130C956E7A3AC2239572BD9D4EEA2AFD9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19795-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19795-1,75913&cs=1E4759375420256F7D0BACAB6EC3F6F9A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 30107-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-30107-1,75913&cs=12064F9355180D69AA27D19DF11571729
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 30107-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-30107-3,75913&cs=1609900BF5340CD65B3EE2BE4691E1312
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:75913&cs=1D02CED5F938F639F0686D26224E162D0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18099'

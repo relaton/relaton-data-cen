@@ -1,0 +1,126 @@
+---
+id: EN6058412013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermocouples
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: EMF specifications and tolerances'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Thermocouples - Part 1: EMF specifications and tolerances'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55275,1257871&cs=19BBEA8682B51E6746FA456E9AD044117
+docidentifier:
+- content: EN 60584-1:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-10-02'
+- type: issued
+  at: '2013-12-13'
+- type: announced
+  at: '2014-01-02'
+- type: published
+  at: '2014-07-02'
+- type: obsoleted
+  at: '2016-10-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60584-1:2013 specifies reference functions and tolerances for letter-designated
+    thermocouples (Types R, S, B, J, T, E, K, N, C and A). Temperatures are expressed
+    in degrees Celsius based on the International Temperature Scale of 1990, ITS-90
+    (symbol t90), and the EMF (symbol E) is in microvolts. The reference functions
+    are polynomials which express the EMF, E in V, as a function of temperature t90
+    in °C with the thermocouple reference junctions at 0 °C. Values of EMF at intervals
+    of 1 °C are tabulated in Annex A. This third edition cancels and replaces the
+    second edition published in 1995 and constitutes a technical revision. It includes
+    the following changes:  - IEC 60584-1:1995 and IEC 60584-2:1982 have been merged;  -
+    the standard is now explicitly based on the reference polynomials which express
+    thermocouple EMF as functions of temperature. The tables derived from the polynomials
+    are given in Annex A;  - inverse polynomials expressing temperature as functions
+    of EMF are given in Annex B, but inverse tables are not given;  - the range of
+    the polynomial relating the EMF of Type K thermocouples is restricted to 1 300
+    °C;  - values of the Seebeck coefficients are given at intervals of 10 °C;  -
+    thermoelectric data (EMF and Seebeck coefficients) are given at the fixed points
+    of the ITS-90;  - some guidance is given in Annex C regarding the upper temperature
+    limits and environmental conditions of use for each thermocouple type.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60584-1:1995
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:54898&cs=1E5FE795FA7EA2062351B7C69F40BF5AE
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60584-2:1993
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46604&cs=1A7939B17905D7A5B5078AA37C3EAF6FA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.200.20
+    text: Temperature-measuring instruments
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60584'
+    partnumber: '1'

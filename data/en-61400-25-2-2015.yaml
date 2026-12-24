@@ -1,0 +1,235 @@
+---
+id: EN614002522015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind turbines
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 25-2: Communications for monitoring and control of wind power plants'
+  type: title-main
+- language: en
+  script: Latn
+  content: Information models
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind turbines - Part 25-2: Communications for monitoring and control of
+    wind power plants - Information models'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:51231,1258461&cs=14AE879A53F36D7A7D96D4349CB274AC4
+docidentifier:
+- content: EN 61400-25-2:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-08-04'
+- type: issued
+  at: '2015-11-20'
+- type: announced
+  at: '2016-02-20'
+- type: published
+  at: '2016-05-20'
+- type: obsoleted
+  at: '2018-08-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Wind turbines
+      identifier:
+      - type: number
+        content: '88'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61400-25-2:2015 specifies the information model of devices and functions related to wind power plant applications. In particular, it specifies the compatible logical node names, and data names for communication between wind power plant components. This includes the relationship between logical devices, logical nodes and data. The names defined in the IEC 61400-25 series are used to build the hierarchical object references applied for communicating with components in wind power plants. Main changes with respect to the previous edition consist of:
+
+    - harmonization with newer editions of IEC 61850 standards;
+
+    - reduction of overlap between standards and simplification by increased referencing,
+
+    - extension of data objects for operation of smart grids,
+
+    - extended and enhanced semantics for existing data objects, etc.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-25-2:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50074&cs=109D418A0ED43CBBF9FD57B254666166D
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61400-25-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:73627&cs=139F94066306F23814F9DAD7D359E008B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61400-25-2:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:84690&cs=16EFFA240729A708680B4DBD12973C895
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-25 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61400-25-SPACE-series,51231&cs=14F23241D9A66E1FC2B69999B5353E471
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-25-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61400-25-1,51231&cs=192916F66753781FA4A44201FD36AADE1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-25-3:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54152&cs=1091689590EE769AA82A8C8A94F23D0CD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-25-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61400-25-4,51231&cs=16F6C1E1E52F71354AECF86D55B5805CF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-5,51231&cs=1895FF6071D435FC422E6CA12B2EFCE8E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-1:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50244&cs=1AA1E2F797385A60F170CDAD6DC5C9845
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57530&cs=1A419BE1E61F9D39E35FED45A271F5AE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-3:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44825&cs=197449B546337B41FEA89489BB4EED5A9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-4:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43175&cs=1A6E698D63D06D56E2132BCEA18747E41
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 3166 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-3166-SPACE-series,51231&cs=154737DC63BEA13E5A2F61695696537E7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 80000-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-80000-1,51231&cs=107FC1BEAE4C32EFCB93E942C2B173464
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE 754
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-754,51231&cs=1846AE77A06AD96A87CF145651F9FA2F3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639-SPACE-series,51231&cs=147C79FB71A0AA50F871F19C4B97B4763
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61400'
+    partnumber: '25:2'

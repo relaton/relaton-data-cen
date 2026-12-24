@@ -1,0 +1,103 @@
+---
+id: EN624572008
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multimedia home networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Home network communication protocol over IP for multimedia household appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Multimedia home networks - Home network communication protocol over IP
+    for multimedia household appliances
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:53677,1258737&cs=1D5D0698D55ABF0593161A0B44631B3EC
+docidentifier:
+- content: EN 62457:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-02-01'
+- type: issued
+  at: '2008-03-27'
+- type: announced
+  at: '2008-05-01'
+- type: published
+  at: '2008-11-01'
+- type: obsoleted
+  at: '2011-02-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: specifies the requirements for the interface between the Home Network Lower
+    Layer for a country's home network of standalone-type household appliances and
+    the TCP/IP Layer for cases where it is intended to introduce a TCP/IP Layer to
+    each of the nodes comprising such home network of standalone-type household appliances.
+    The specified interface in the Home Network Lower Layer consists of 2 portions,
+    the TCP/IP Interface and the lower medium-specific Interface. Figure 3 shows the
+    composition of the Home Network Layer and the standardized portions. In Annex
+    C, this standard specifies the requirements for the lower medium-specific Interface
+    One of these layers shall be IEEE 802.15.1, short-distance radio standard additional
+    layers can be added in the future).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.040'
+    text: Telecommunication systems
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62457'

@@ -1,0 +1,186 @@
+---
+id: ENIEC608912021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Procedures for temperature and irradiance corrections to measured I-V characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic devices - Procedures for temperature and irradiance corrections
+    to measured I-V characteristics
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68855,1258463&cs=16DB01BD3E1CBE1BFEB25EC9B96420BF0
+docidentifier:
+- content: EN IEC 60891:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-12-01'
+- type: issued
+  at: '2021-12-03'
+- type: announced
+  at: '2022-03-01'
+- type: published
+  at: '2022-09-01'
+- type: obsoleted
+  at: '2024-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Solar photovoltaic energy systems
+      identifier:
+      - type: number
+        content: '82'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines procedures to be followed for temperature and irradiance
+    corrections to the measured I-V (current-voltage) characteristics (also known
+    as I-V curves) of photovoltaic (PV) devices. It also defines the procedures used
+    to determine factors relevant to these corrections. Requirements for I-V measurement
+    of PV devices are laid down in IEC 60904-1 and its relevant subparts.\r\nThe PV
+    devices include a single solar cell with or without a protective cover, a sub-assembly
+    of solar cells, or a module. A different set of relevant parameters for I-V curve
+    correction applies for each type of device. The determination of temperature coefficients
+    for a module (or subassembly of cells) may be calculated from single cell measurements,
+    but this is not the case for the internal series resistance and curve correction
+    factor, which should be separately measured for a module or subassembly of cells.
+    Refer to Annex A for alternative procedures for series resistance determination.\r\nThe
+    use of I-V correction parameters are valid for the PV device for which they have
+    been measured. Variations may occur within a production lot or the type class."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60891:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57007&cs=1DC3B640F764CBBC74A65153001F91E5C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60904-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60904-2,68855&cs=1CD3529AB70BBD7B26FE40D5E34C87174
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60904-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60904-8,68855&cs=15E2B284963AA24338D315FE6AA3EC525
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60904-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60904-1,68855&cs=197C3F6E1E4B975A1BD2246AA21F4C013
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60904-10:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67989&cs=1D035F6A5634DFB1DA8D40AB5865F439D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60904-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60904-7,68855&cs=1691A5540B2ECD642BE62BCA8C41E4CC8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60904-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60904-9,68855&cs=1B3DEBA1BA3F3F351D66C40BA200E08F7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61215-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61215-2,68855&cs=1EADB35399C9A83F62138EA40E9ABB1F2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 60904-1-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-60904-1-2,68855&cs=1302AB6561D229F87043D07B62FB43045
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61836
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61836,68855&cs=1E63F947C9ED43DEDE2206254CC05AB99
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60891'

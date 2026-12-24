@@ -1,0 +1,163 @@
+---
+id: EN120522004
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital imaging
+  type: title-main
+- language: en
+  script: Latn
+  content: Communication, workflow and data management
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Digital imaging - Communication, workflow and data
+    management
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12608,6232&cs=15944AB5E2456BE46EBB9597B6062E15B
+docidentifier:
+- content: EN 12052:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-01-02'
+- type: issued
+  at: '2004-08-18'
+- type: announced
+  at: '2004-11-30'
+- type: published
+  at: '2005-02-28'
+- type: obsoleted
+  at: '2005-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document pertains to the field of health informatics.  Within that
+    field it addresses the exchange of digital images, and information related to
+    the production and management of those images, between both medical imaging equipment
+    and systems concerned with the management and communication of that information.
+    \ \r\nThis document is intended to facilitate interoperability of medical imaging
+    equipment by specifying:\r\n-A set of protocols to be followed by devices claiming
+    conformance to the standard.\r\n-The syntax and semantics of commands and associated
+    information data models that ensure effective   communication between implementations
+    of the standard.\r\n-Information that must be supplied with an implementation
+    for which conformance to the standard is claimed.\r\nThis document does not specify:\r\n-The
+    implementation details of any features of the standard on a device for which conformance
+    is claimed.\r\n-The overall set of features and functions to be expected from
+    a system implemented by integrating a group of devices each claiming conformance
+    to the standard.\r\n-A testing/validation procedure to assess an implementation's
+    conformance to the standard.\r\nWithin health informatics, both medical imaging
+    equipment and systems concerned with the management and communication of medical
+    image data may require to interoperate with other systems in other areas of health
+    informatics; these other areas and systems are, however, outside the scope of
+    this document."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 13939:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12545&cs=13F1DE7E4AC677F14A2D187107384FE37
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12922-1:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12538&cs=18A7D196886AED5E22C958175729ACD28
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12623:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12582&cs=1552FA92B6EF7046D424C8A90276BD251
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12052:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12539&cs=1EC0E33E0BD01BE95AEB0E18EAC79356F
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12052:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:35363&cs=12DAB026E8FF1F57FA5289AD076487E3F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12608&cs=1D9FC7EB060BABFE8E17AEE37DAB2063A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12052'

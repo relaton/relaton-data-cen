@@ -1,0 +1,109 @@
+---
+id: EN6115821994
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fieldbus standard for use in industrial control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Physical layer specification and service definition'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fieldbus standard for use in industrial control systems - Part 2: Physical
+    layer specification and service definition'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42650,1257871&cs=1FC03AFCB223E6E712D7A63107065BFFC
+docidentifier:
+- content: EN 61158-2:1994
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1993-09-22'
+- type: issued
+  at: '1994-03-25'
+- type: announced
+  at: '1994-03-15'
+- type: published
+  at: '1994-12-15'
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Fieldbus is a digital serial, multidrop, data bus for communication with
+    low-level industrial control and instrumentation devices such as transducers,
+    actuators and local controllers. The Physical Layer provides for transparent transmission
+    of Data Link Layer entities across physical connections. Specifies the requirements
+    for Fieldbus component parts. Also specifies the media and network configuration
+    requirements necessary to ensure agreed levels of: a) data integrity before Data
+    Link error checking; b) interoperability between devices at the Physical Layer.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1994'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-2:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47522&cs=16AE4B26C1F2341D395DFA1C23C050C63
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.10
+    text: Physical layer
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '2'

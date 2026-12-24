@@ -1,0 +1,127 @@
+---
+id: ENISO1481962006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Traffic and Traveller Information (TTI)
+  type: title-intro
+- language: en
+  script: Latn
+  content: TTI messages via traffic message coding
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Encryption and conditional access for the Radio Data System --
+    Traffic Message Channel ALERT C coding (ISO 14819-6:2006)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Traffic and Traveller Information (TTI) - TTI messages via traffic message
+    coding - Part 6: Encryption and conditional access for the Radio Data System --
+    Traffic Message Channel ALERT C coding (ISO 14819-6:2006)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:22288,6259&cs=1E5150B1DBFEE738972693ECF32D86B2B
+docidentifier:
+- content: EN ISO 14819-6:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-03-20'
+- type: issued
+  at: '2006-04-15'
+- type: announced
+  at: '2006-07-31'
+- type: published
+  at: '2006-10-31'
+- type: obsoleted
+  at: '2006-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 14819-6:2006 establishes a method of encrypting certain elements of
+    the ALERT-C coded data carried in the RDS-TMC type 8A data group, such that without
+    application by a terminal or receiver of an appropriate keys, the information
+    conveyed is virtually worthless.\r\nBefore a terminal is able to decrypt the data,
+    the terminal requires two \"keys\". The first is given in confidence by the service
+    provider to terminal manufacturers with whom they have a commercial relationship;
+    the second is broadcast in the \"Encryption Administration Group,\" which is also
+    a type 8A group. This specification explains the purpose of the two keys and how
+    often and when the transmitted key may be changed.\r\nBefore an individual terminal
+    may present decrypted messages to the end-user, it must have been activated to
+    do so. Activation requires that a PIN code be entered. The PIN code controls access
+    rights to each service and subscription period, allowing both lifetime and term
+    business models to co-exist.\r\nThe specification also describes the considerations
+    for service providers wishing to introduce an encrypted RDS-TMC service, migrating
+    from either a \"free-to-air\" service based on public \"Location Tables\" or a
+    commercial service based on a proprietary Location Table.\r\nFinally, \"hooks\"
+    have been left in the bit allocation of the type 8A group to allow extension of
+    encryption to other RDS-TMC services."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 14819-6 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:68232&cs=1345E262D085A2E020DB6D1351AFD6536
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14819'
+    partnumber: '6'

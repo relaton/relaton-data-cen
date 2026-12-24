@@ -1,0 +1,125 @@
+---
+id: EN61300322009
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic test and measurement procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-2: Examinations and measurements -- Polarization dependent loss
+    in a single-mode fibre optic device'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Basic test
+    and measurement procedures - Part 3-2: Examinations and measurements -- Polarization
+    dependent loss in a single-mode fibre optic device'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57698,1258371&cs=15E5CA56F9886654BF3F967F35B08D58A
+docidentifier:
+- content: EN 61300-3-2:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-02-01'
+- type: issued
+  at: '2009-03-05'
+- type: announced
+  at: '2009-05-01'
+- type: published
+  at: '2009-11-01'
+- type: obsoleted
+  at: '2010-02-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic interconnect, passive and connectorised components
+      identifier:
+      - type: number
+        content: 86BXA
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61300-3-2:2009(E) specifies measurement methods to determine the dependence
+    of loss in a single-mode fibre optic device to changes in polarization. This procedure
+    focuses on measurements with a fixed wavelength source; therefore, this procedure
+    is applicable to devices whose properties at a single wavelength can represent
+    those over the broader wavelength band. Typical examples of such devices are single-mode
+    interconnecting devices and passive components, including connectors, splices,
+    branching devices, attenuators, isolators, and switches. The maximum observed
+    variation in transmission loss is referred to as polarization-dependent-loss (PDL).
+    This edition includes both the all-states method of the previous edition as well
+    as the Mueller matrix method from IEC 61300-3-12.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61300-3-12:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48123&cs=158D996401571090412B0C5D6863DC365
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61300-3-2:1999
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57027&cs=1DFD471652BD55191198B76ECDC54DF11
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61300'
+    partnumber: '3:2'

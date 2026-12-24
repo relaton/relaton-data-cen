@@ -1,0 +1,161 @@
+---
+id: EN61280442017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic communication subsystem test procedures
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-4: Cable plants and links'
+  type: title-main
+- language: en
+  script: Latn
+  content: Polarization mode dispersion measurement for installed links
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic communication subsystem test procedures - Part 4-4: Cable
+    plants and links - Polarization mode dispersion measurement for installed links'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62626,1258127&cs=1AA654D16A5154754A7E3EB4AC3DA185E
+docidentifier:
+- content: EN 61280-4-4:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-04-11'
+- type: issued
+  at: '2017-08-18'
+- type: announced
+  at: '2017-11-18'
+- type: published
+  at: '2018-02-18'
+- type: obsoleted
+  at: '2020-08-18'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic systems and active devices
+      identifier:
+      - type: number
+        content: 86C
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61280-4-4:2017(E) provides uniform methods of measuring polarization mode dispersion (PMD) of single-mode installed links. An installed link is the optical path between transmitter and receiver, or a portion of that optical path. These measurements can be used to assess the suitability of a given link for high bit rate applications, or to provide insight on the relationships of various related transmission attributes. This document focuses on the measurement methods and requirements for measuring long lengths of installed cabling that can also include other optical elements, such as splices, connectors, amplifiers, chromatic dispersion compensating modules, dense wavelength division multiplexing or multiplexer (DWDM) components, multiplexers, wavelength selective switches, re-configurable optical add drop multiplexer (ROADMS). This document focuses on the apparatus, procedures, and calculations needed to complete measurements. IEC TR 61282-9 explains the theory behind the test methods. This second edition cancels and replaces the first edition published in 2006. This second edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - theory is removed and replaced with a reference to IEC TR 61282-9;
+
+    - a new method, wavelength scanning OTDR and SOP analysis (WSOSA), is added as Annex G;
+
+    - a brief description of each method is added to Clause 5;
+
+    - Methods E and F are converted to informative Annexes E and F;
+
+    - a new Clause (6) on measurement configurations is added;
+
+    - a new Clause (7) on measurement considerations is added;
+
+    - Clause 10 on procedure is expanded;
+
+    - several of the apparatus diagrams are improved;
+
+    - several clarifications about what is measured and what is calculated have been made in Annex H.
+
+
+
+    Keywords: Polarization mode dispersion (PMD), single-mode installed links
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61280-4-4:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43987&cs=18825DC58DE58313E00056A516CE4A681
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60793-1-44
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60793-1-44,62626&cs=169FE7CEB2E52A6BF73143F119257A494
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61300-3-35
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61300-3-35,62626&cs=16567C7B3136A3A38902DA2D078E4944E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TR 61282-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTR-SPACE-61282-9,62626&cs=1693FCF45B37DD5A07A6A26CD1477FAD4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TR 62627-01
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTR-SPACE-62627-01,62626&cs=194B50FBB2310F444655DB7D3C80D08F8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.01
+    text: Fibre optic systems in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61280'
+    partnumber: '4:4'

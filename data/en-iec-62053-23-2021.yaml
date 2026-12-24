@@ -1,0 +1,188 @@
+---
+id: ENIEC62053232021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 23: Static meters for reactive energy (classes 2 and 3)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment - Particular requirements - Part 23: Static
+    meters for reactive energy (classes 2 and 3)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63675,1257151&cs=1C3B2EBF6296C5684AE58CA4AC68F0A65
+docidentifier:
+- content: EN IEC 62053-23:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-22'
+- type: issued
+  at: '2021-04-02'
+- type: announced
+  at: '2021-07-02'
+- type: published
+  at: '2021-10-02'
+- type: obsoleted
+  at: '2024-04-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 62053-23:2020 applies only to static var-hour meters of accuracy classes
+    2 and 3 for the measurement of alternating current electrical reactive energy
+    in 50 Hz or 60 Hz networks and it applies to their type tests only.\n\nFor practical
+    reasons, this document is based on a conventional definition of reactive energy
+    for sinusoidal currents and voltages containing the fundamental frequency only.\n\nThis
+    document applies to electricity metering equipment designed to:\n\n• measure and
+    control electrical energy on electrical networks (mains) with voltage up to 1
+    000 V AC;\n\n• have all functional elements, including add-on modules, enclosed
+    in, or forming a single meter case with exception of indicating displays;\n\n•
+    operate with integrated or detached indicating displays, or without an indicating
+    display;\n\n• be installed in a specified matching socket or rack;\n\n• optionally,
+    provide additional functions other than those for measurement of electrical energy.\n\nMeters
+    designed for operation with low power instrument transformers (LPITs as defined
+    in the IEC 61869 series) may be considered as compliant with this document only
+    if such meters and their LPITs are tested together and meet the requirements for
+    directly connected meters.\n\nThis document does not apply to:\n\n• meters for
+    which the voltage line-to-neutral derived from nominal voltages exceeds 1 000
+    V AC;\n\n• meters intended for connection with low power instrument transformers
+    (LPITs as defined in the IEC 61869 series) when tested without such transformers;\n\n•
+    metering systems comprising multiple devices (except LPITs) physically remote
+    from one another;\n\n• portable meters;\n\n• meters used in rolling stock, vehicles,
+    ships and airplanes;\n\n• laboratory and meter test equipment;\n\n• reference
+    standard meters;\n\n• data interfaces to the register of the meter;\n\n• matching
+    sockets or racks used for installation of electricity metering equipment;\n\n•
+    any additional functions provided in electrical energy meters.\n\nThis document
+    does not cover measures for the detection and prevention of fraudulent attempts
+    to compromise a meter’s performance (tampering).\n\nThis second edition cancels
+    and replaces the first edition published in 2003 and its amendment 1:2016. This
+    edition constitutes a technical revision.\n\nThis edition includes the following
+    significant technical changes with respect to the previous edition:\n\na) Removed
+    all meter safety requirements; the meter safety requirements are covered in IEC
+    62052-31:2015.\n\nb) Replaced Ib with In; Ib is no longer used when referencing
+    directly connected meters.\n\nc) Moved the descriptions of all general requirements
+    and test methods from IEC 62053-21: 2003, IEC 62053-22: 2003, IEC 62053-23: 2003,
+    IEC 62053-24: 2003 to IEC 62052-11:2020; IEC 62053-21:2020, IEC 62053-22:2020,
+    IEC 62053-23:2020, IEC 62053-24:2020 contain only accuracy class specific requirements.\n\nd)
+    Added new requirements and tests concerning:\n\n1) measurement uncertainty and
+    repeatability (7.3, 7.8);\n\n2) influence of fast load current variations (9.4.12);\n\n3)
+    immunity to conducted differential current disturbances in the 2 kHz to 150 kHz
+    frequency range (9.3.8).\n\ne) Meters designed for operation with low power instrument
+    transformers (LPITs) may be tested for compliance with this document as directly
+    connected meters.\n\nThe reactive energy accuracy classes 2 and 3 defined in IEC
+    62053-23 have also been added to IEC 62053-24. The TC13 "
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62053-23:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:49493&cs=110A973CEC73DE64E54E271847E9BA98F
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62053-23:2003/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60515&cs=1EBA0F55F28C50D048E1397E6C736E883
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62053-23:2003/A1:2017/AC:2018-05
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66950&cs=14760FDEE97E4516C72CEC51B28BBEFF3
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62053-23
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:81750&cs=1C4942A83DF2DDCCAC0A458A26A6678D9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60375:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:58970&cs=1712B8CA88BE17305EF82538DD0FA0F8E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62052-11:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63672&cs=168EC325DB360FFE909768B662CF2C320
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62053'
+    partnumber: '23'

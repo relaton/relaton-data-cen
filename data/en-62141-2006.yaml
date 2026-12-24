@@ -1,0 +1,128 @@
+---
+id: EN621412006
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Helical-scan digital video cassette recording format using 12,65 mm magnetic
+    tape and incorporating MPEG-4 compression
+  type: title-intro
+- language: en
+  script: Latn
+  content: Type D-16 format
+  type: title-main
+- language: en
+  script: Latn
+  content: Helical-scan digital video cassette recording format using 12,65 mm magnetic
+    tape and incorporating MPEG-4 compression - Type D-16 format
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:52647,1258737&cs=10D20E5059CFE5904F483899157121C76
+docidentifier:
+- content: EN 62141:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-05-01'
+- type: issued
+  at: '2006-06-08'
+- type: announced
+  at: '2006-11-01'
+- type: published
+  at: '2007-05-01'
+- type: obsoleted
+  at: '2009-05-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: specifies the track content, format, and recording method of the data blocks
+    containing compressed video, AES3 audio data, and associated data which form the
+    helical records on 12,65 mm tape in cassettes. This standard supports recording
+    of source picture formats using 1920   1080 pixels with the 4:4:4 and 4:2:2 sampling
+    structure specified in SMPTE 274M at the frame rate of 23,98 Hz, 24 Hz, 25 Hz
+    and 29,97 Hz, and using 1280   720 pixels with the 4:2:2 sampling structure specified
+    in SMPTE 296M at the frame rates of 50 Hz and 59,94 Hz (see note). This standard
+    also supports recording of 12 channels of AES3 audio data and 3 lines of uncompressed
+    blanking interval data. This standard includes packetizing and shuffling operations
+    supporting picture compression using the DCT and DPCM encoding methods defined
+    by ISO/IEC 14496-2 (MPEG-4 simple studio profile).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61213:1994
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46542&cs=1F13CDC13C519759974A7EE7C781DFB93
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61237-1:1994
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50555&cs=1170FAFAA9A969FD19E6D5064B8FBFF08
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:52647&cs=11CD822F0D0E7AC9C484FA30A1434BED6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62141'

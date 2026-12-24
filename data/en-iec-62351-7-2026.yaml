@@ -1,0 +1,326 @@
+---
+id: ENIEC6235172026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data and communications security
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Network and System Management (NSM) data object models'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power systems management and associated information exchange - Data and
+    communications security - Part 7: Network and System Management (NSM) data object
+    models'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76177,1258723&cs=104E6D290653F2932AD762D8D9870F9F5
+docidentifier:
+- content: EN IEC 62351-7:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-07'
+- type: issued
+  at: '2026-01-30'
+- type: announced
+  at: '2026-07-31'
+- type: published
+  at: '2027-01-31'
+- type: obsoleted
+  at: '2029-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62351-7:2025 defines network and system management (NSM) data object models that are specific to power system operations. These NSM data objects will be used to monitor the health of networks and systems, to detect possible security intrusions, and to manage the performance and reliability of the information infrastructure. The goal is to define a set of abstract objects that will allow the remote monitoring of the health and condition of IEDs (Intelligent Electronic Devices), RTUs (Remote Terminal Units), DERs (Distributed Energy Resources) systems and other systems that are important to power system operations.
+
+    Power systems operations are increasingly reliant on information infrastructures, including communication networks, IEDs, and self-defining communication protocols. Therefore, management of the information infrastructure has become crucial to providing the necessary high levels of security and reliability in power system operations.
+
+    The telecommunication infrastructure that is in use for the transport of telecontrol and automation protocols is already subject to health and condition monitoring control, using the concepts developed in the IETF Simple Network Management Protocol (SNMP) standards for network management. However, power system specific devices (like teleprotection, telecontrol, substation automation, synchrophasors, inverters and protections) need instead a specific solution for monitoring their health.
+
+    The NSM objects provide monitoring data for IEC protocols used for power systems (IEC 61850, IEC 60870-5-104) and device specific environmental and security status. As a derivative of IEC 60870-5-104, IEEE 1815 DNP3 is also included in the list of monitored protocols. The NSM data objects use the naming conventions developed for IEC 61850, expanded to address NSM issues. For the sake of generality these data objects, and the data types of which they are comprised, are defined as abstract models of data objects.
+
+    In addition to the abstract model, in order to allow the integration of the monitoring of power system devices within the NSM environment in this part of IEC 62351, a mapping of objects to the SNMP protocol of Management Information Base (MIBs) is provided.
+
+    The objects that are already covered by existing MIBs are not defined here but are expected to be compliant with existing MIB standards. For example protocols including EST, SCEP, RADIUS, LDAP, GDOI are not in scope.
+
+    This edition of IEC 62351-7 cancels and replaces IEC 62351-7 published in 2017. This new edition constitutes a technical revision and includes the following significant technical changes with respect to IEC 62351-7:
+
+    a) Reviewed and enriched the NSM object data model;
+
+    b) UML model adopted for NSM objects description;
+
+    c) SNMP protocol MIBs translation included as Code Components
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62351-7:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:62451&cs=1D72B3F00DE9EB2BF8D70BC43C64CE801
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62351-3,76177&cs=1D904C7F13B7AF09B32CFAEDB4B472B0D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62351-4,76177&cs=1DC1B57472C51BAE6B36BC1B78A114938
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-5:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72385&cs=115535046FD04B4342A9266DF1F75A104
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62351-8,76177&cs=1215EB4E29D6521935E0ED10AF9030342
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62351-9,76177&cs=1A21BEC3A1D43566ACAFEC8D7CCD39A12
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62351-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62351-1,76177&cs=131ABAD4646F2D0A4FCE8405AA58351F5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62351-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62351-2,76177&cs=120C37B544B0E5FE318A5650654DAAE1A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2578
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2578,76177&cs=140FBB35E18BB419A7A4DFA789A2AE1C6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 3414
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-3414,76177&cs=1FCAF3E3B42AD47C60E9360A9BA1A0BE2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 3826
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-3826,76177&cs=111F3AEF412502A3295A141B2B2F72103
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4022,76177&cs=1B0B9DB567673026F3171DFA2BC47E438
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4113
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4113,76177&cs=12B99EAD1A591509F01C76C9D71C4430B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4292
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4292,76177&cs=1852BCD0A586C7A44707B27F4D33314C3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4293
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4293,76177&cs=18CA3D85E1530ADD6A339ACFDC16A1559
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4898
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4898,76177&cs=1B06FBB402F376C58109E424BBA53EA54
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5132
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5132,76177&cs=16C0A06ABDA4A7A4E6B982D9C74153048
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5590
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5590,76177&cs=1718EE9FE51BB9B0BB6EE9BACD7A57BCB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5591
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5591,76177&cs=16E5DE2CC532518BAFD0F42A705F92447
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5592
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5592,76177&cs=1289D270F85416A9761156D7AF2872057
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5905
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5905,76177&cs=13DA8F840C0871B0AC6F15AA0305242A2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5953
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5953,76177&cs=105B64D56FFAD91DE4031D295D5C3A1F6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6347
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6347,76177&cs=1ABF8C86CA0A47CD845D7E0A955A7036C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 6353
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-6353,76177&cs=192373C094DC3BCC99F74D6A7C8F7AC91
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 7860
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-7860,76177&cs=128A4DCA8820C1CCBB1E006CEE4F2FFA5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 8915
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-8915,76177&cs=1DBACC983C47F67BA3AD24A8A82BA14CA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62351'
+    partnumber: '7'

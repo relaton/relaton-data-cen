@@ -1,0 +1,121 @@
+---
+id: CENTS16931342020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic invoicing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-4: Syntax binding for UN/EDIFACT INVOIC D16B'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electronic invoicing - Part 3-4: Syntax binding for UN/EDIFACT INVOIC
+    D16B'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69757,1883209&cs=1D4E9D7142104BD2D44076EE3C348855A
+docidentifier:
+- content: CEN/TS 16931-3-4:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-12-22'
+- type: issued
+  at: '2020-04-29'
+- type: announced
+  at: '2020-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronic Invoicing
+      identifier:
+      - type: number
+        content: '434'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This documents specifies the mapping between the semantic model of an electronic
+    invoice, included in EN 16931-1 and the ISO 9735 (UN/EDIFACT) syntax. For each
+    element in the semantic model (including sub-elements or supplementary components
+    such as Identification scheme identifiers) it is defined which element in the
+    syntax is to be used to contain its information contents. Any mismatches between
+    semantics, format, cardinality or structure are indicated.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16931-3-4:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:63742&cs=15FAF3F6E970D64EBEA92681114065AE7
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16931-3-4:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:83170&cs=1C8ACA0E1A9B0F96EFE918D54C05607A2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:69757&cs=13505200C370B7AE266C26BCDB3350047
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16931'
+    partnumber: '3:4'

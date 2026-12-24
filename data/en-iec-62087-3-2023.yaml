@@ -1,0 +1,149 @@
+---
+id: ENIEC6208732023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Audio, video, and related equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of power consumption
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Television sets'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Audio, video, and related equipment - Determination of power consumption
+    - Part 3: Television sets'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74729,1258737&cs=1AB326105952DB95FFF6CE56611C784A4
+docidentifier:
+- content: EN IEC 62087-3:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-03-24'
+- type: issued
+  at: '2023-03-31'
+- type: announced
+  at: '2023-06-24'
+- type: published
+  at: '2023-12-24'
+- type: obsoleted
+  at: '2026-03-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62087-3:2023 is available as IEC 62087-3:2023 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 62087-3:2023 specifies the determination of the power consumption and related characteristics of television sets. Television sets include, but are not limited to, those with LCD, OLED, or projection technologies. The operating modes and functions, as they specifically apply to television sets, are defined in detail in this part of IEC 62087. This document is limited to television sets that can be connected to an external power source. Television sets that include a non-removable, main battery are not covered by this document. Television sets can include any number of auxiliary batteries. The measuring conditions in this document represent the normal use of the equipment and can differ from specific conditions, for example as specified in safety standards. IEC 62087-3:2023 cancels and replaces the first edition published in 2015. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) it introduces measuring procedures for the determination of power consumption in the On mode while viewing static metadata HDR video content;
+
+    b) all tests for On mode power determination are performed with MDD disabled;
+
+    c) only progressive video signals are used for testing;
+
+    d) a dimmable LED reflector lamp is used as a light source for illuminating the ABC sensor to achieve specific illuminance levels;
+
+    e) a dynamic box and outline video signal is used for determining the ratio of peak luminance.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62087-3:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46492&cs=1E706A44FA33A175070385824917BA958
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62087-3:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:78764&cs=1C3B3F501749E34EFD9531DC511E4C229
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50564
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-50564,74729&cs=1FDDAD809412A12DD5F4E41309A42BB20
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62087-1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51535&cs=197B36B90FFF2078F667C191C93E94819
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62087-2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74728&cs=135E7176938BB0BA21EC754B719FB4211
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.10
+    text: Amplifiers
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62087'
+    partnumber: '3'

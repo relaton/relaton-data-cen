@@ -1,0 +1,98 @@
+---
+id: ENIEC62443422019FprAA2027
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security for automation and control systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-2: Technical security requirements for ACS components'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Security for automation and control systems - Part 4-2: Technical security
+    requirements for ACS components'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:79973,1257871&cs=1629C21EDAC5595BA640AE077CDB79474
+docidentifier:
+- content: EN IEC 62443-4-2:2019/FprAA:2027
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    This document provides detailed technical control system component requirements (CRs) associated with seven foundational requirements (FRs) including defining the requirements for control system capability security levels and their components, SL-C(component).
+
+    The seven foundational requirements (FRs) are:
+
+    a) identification and authentication control (IAC),
+    b) use control (UC),
+    c) system integrity (SI),
+    d) data confidentiality (DC),
+    e) restricted data flow (RDF),
+    f) timely response to events (TRE), and
+    g) resource availability (RA).
+status:
+  stage:
+    content: Committee stage
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN

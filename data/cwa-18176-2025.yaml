@@ -1,0 +1,116 @@
+---
+id: CWA181762025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Decision Support System for highway maintenance planning
+  type: title-main
+- language: en
+  script: Latn
+  content: Decision Support System for highway maintenance planning
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80803,3515151&cs=1BC1441C7B08A095B3757541E0B25B6A3
+docidentifier:
+- content: CWA 18176:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-10-07'
+- type: issued
+  at: '2025-01-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent Road Intervention Processes
+      identifier:
+      - type: number
+        content: IRIP
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document describes the main functionalities, features, information
+    workflow and elements of a Decision Support System for highway maintenance planning
+    related with the automation of road maintenance technologies, proposing some guidelines
+    for its implementation.\r\nIn particular, this CWA defines a Decision Support
+    System for the optimal planning of road maintenance interventions and resources,
+    moving towards advanced maintenance strategies. The Decision Support System’s
+    purpose is to provide condition analysis, prioritizations of maintenance activities
+    and to suggest maintenance plans and work orders from the analysis of data.\r\nDifferent
+    Artificial Intelligence, simulations, predictions and optimizations techniques
+    can be applied for this scope; however, the main desired functionalities can be
+    identified and some guidelines for their development are given.\r\nThe following
+    guidelines are specified:\r\n-\tGuidelines to select the needed inputs related
+    with the infrastructure condition and traffic data.\r\n-\tGuidelines to define
+    the platform components including a data analysis module.\r\n-\tGuidelines to
+    define the information flow between the components.\r\n-\tGuidelines for choosing
+    the Key Performance Indicators (KPIs) related with the traffic and the impact
+    on final users, the status of the asset or the maintenance performance.\r\n-\tGuidelines
+    for outputs visualisation by the infrastructure manager in an easy and user-friendly
+    interface.\r\nThe Decision Support System for the optimal maintenance planning
+    is developed to improve the availability and reliability of the infrastructure.
+    Infrastructure condition aspects as well as operational aspects are used in the
+    maintenance plan elaboration for predictive planning, booking of road possession
+    and work zones management. To define the active work zones, the road sections
+    to be maintained and the optimal allocation of maintenance interventions to time
+    intervals should be defined considering traffic flows.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:80803&cs=1C9B7DE83A87ECFD48B648A86A84944CF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 93.080.10
+    text: Road construction
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18176'

@@ -1,0 +1,375 @@
+---
+id: ENIEC60947412025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-1: Contactors and motor-starters'
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromechanical contactors and motor-starters
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 4-1: Contactors and motor-starters
+    - Electromechanical contactors and motor-starters'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75800,1929958&cs=1B4FDB9D1726DADF1E2D2A4470E029095
+docidentifier:
+- content: EN IEC 60947-4-1:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-07-01'
+- type: issued
+  at: '2025-09-05'
+- type: announced
+  at: '2026-03-31'
+- type: published
+  at: '2026-09-30'
+- type: obsoleted
+  at: '2028-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Low-voltage switchgear and controlgear
+      identifier:
+      - type: number
+        content: 121A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60947-4-1:2023 is applicable to the following equipment:
+
+    - electromechanical contactors and starters including motor protective switching devices (MPSD and IMPSD);
+
+    - actuators of contactor relays;
+
+    - contacts dedicated exclusively to the coil circuit of the contactor or the contactor relay;
+
+    - dedicated accessories (e.g. dedicated wiring, dedicated latch accessory);
+
+    intended to be connected to distribution circuits, motors circuits and other load circuits, the rated voltage of which does not exceed 1 000 V AC or 1 500 V DC.
+
+    This fifth edition cancels and replaces the fourth edition published in 2018. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) objective in the scope;
+
+    b) instantaneous only motor protective switching device IMPSD (3.5.33);
+
+    c) kinds of equipment (5.2.1);
+
+    d) methods of overload protection of motors (5.2.6);
+
+    e) adoption of the AC-7d from IEC 61095:2023 (in 5.4.2);
+
+    f) separately mounted overload relay of a starter (in 5.7.3 b));
+
+    g) starter and contactor suitable for use downstream to basic drive module (6.1.2 w));
+
+    h) reference to IEC TS 63058 for environmental aspects (in 6.4);
+
+    i) wiring subject to movement (in 8.1.3);
+
+    j) use of voltage transient limiting device (8.1.18);
+
+    k) accessible parts subject to temperature limits (in 8.2.2.3);
+
+    l) reference to Annex X of IEC 60947-1:2020 for the co-ordination of MPSD with SCPD (8.2.5.4);
+
+    m) reference to IEC TR 63216 with different EMC environments (8.3.1);
+
+    n) reference to IEC TR 63201 for the embedded software design (8.4);
+
+    o) reference to IEC TS 63208 for cybersecurity aspects (8.5);
+
+    p) update and completion of the measurement method of the power consumption of the electromagnet (9.3.3.2.1.2);
+
+    q) update of Annex C including rational about AC-3e;
+
+    r) determination of the critical load current for photovoltaic applications (M.8.7).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-4-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:63191&cs=13626F79B13CC4EFB36981FF953085BD4
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-4-1:2019/AC:2020-05
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:71927&cs=105836D6664C3B60FFB7E8591276A236D
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-4-1:2019/AC:2021-04
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:73932&cs=110436F62BFA7CCCC109CEFB136734E84
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC IEC/TR 63216:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:71468&cs=1A7903171AFAF9255AA17978629FD90D7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44504&cs=10AC06E6154084001D101BA6A6C9D657E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011:2016/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60347&cs=1FBA5B082925285D352F6E5EF1A911FE6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011:2016/A2:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63075&cs=1CB54F1677C6E660D1273721E37E8C46F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-12:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60472&cs=139F377E4FD0B2FF818CBE05A7555188A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-30-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43650&cs=18D3A87DF7F3D866D551DE98A0CCAEF2C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60085:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:56191&cs=103405481C60982CCF71AC1841DA8F460
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60715:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63208&cs=1CA4E10034C13FE43FAF8E3688EB0D640
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55233&cs=18E6B0D132F2B3549CCEE9D6C00A43F16
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-5-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59587&cs=1609B3B4EF27931889C9C3187741FFE9B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61140:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43881&cs=12550317C8FD3709609A0FFD3B6C21FF6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61810-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61810-1,75800&cs=1C758592085AB52BC60EAF812B534985E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60068-2-14:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:74989&cs=1F384FFB5A9C33CAEE2B0B8650A9CB3CC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60079-14
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60079-14,75800&cs=1B4C6079AD3DB5BD6B713CD5834258C79
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60730-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60730-1,75800&cs=16CB50D65D9EE8E3E955EB91DE12216B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63872&cs=172EB29A4220201D359CF5C861D8F3544
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61051-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61051-2,75800&cs=1D85B877203AAAAEE09845FB7CA68648E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61095:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:75196&cs=13B4F8D9E2AF957E2509444071873EC8F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61439 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61439-SPACE-series,75800&cs=16DBDE254C447E49CC4963038C1C77ADF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61643-331
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61643-331,75800&cs=159EEFBEB19025CF8D467946E5656D036
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61800-5-1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:66444&cs=127FAFBEE760C4CDA2B34C043F1AD2193
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-1:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50152&cs=1313DCA84FA4F4CA90C9DBE68D39BCD81
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 63058
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-63058,75800&cs=146B113A2B2497FAE92EB220A6955937B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 63208
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-63208,75800&cs=14998184DC3ABCC7F800CC067688E2AFC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3864-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3864-2,75800&cs=1917D1C60EAA3A791B5E983B09F98BE59
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.120.99
+    text: Other electrical accessories
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60947'
+    partnumber: '4'

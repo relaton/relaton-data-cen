@@ -1,0 +1,124 @@
+---
+id: ENISO11073104172017
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Personal health device communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10417: Device specialization -- Glucose meter (ISO/IEEE 11073-10417:2017)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Personal health device communication - Part 10417:
+    Device specialization -- Glucose meter (ISO/IEEE 11073-10417:2017)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:62190,6232&cs=10B002165FECC8A1B59DDC0951B8A67AF
+docidentifier:
+- content: EN ISO 11073-10417:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-10-08'
+- type: issued
+  at: '2017-05-17'
+- type: announced
+  at: '2017-08-31'
+- type: published
+  at: '2017-11-30'
+- type: obsoleted
+  at: '2017-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Within the context of the ISO/IEEE 11073 family of standards for device
+    communication, ISO/IEEE 11073-10417:2017 establishes a normative definition of
+    communication between personal telehealth glucose meter devices and compute engines
+    (e.g., cell phones, personal computers, personal health appliances, and set top
+    boxes) in a manner that enables plug-and-play interoperability. It leverages appropriate
+    portions of existing standards, including ISO/IEEE 11073 terminology, information
+    models, application profile standards, and transport standards. It specifies the
+    use of specific term codes, formats, and behaviors in telehealth environments
+    restricting optionality in base frameworks in favor of interoperability. This
+    standard defines a common core of communication functionality for personal telehealth
+    glucose meters.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11073-10417:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38462&cs=192772BDF549A45A3230B7949FFC739E1
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO/IEEE 11073-10417
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:83976&cs=14520332FD25F3FD27324D68F92F43A73
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11073'
+    partnumber: '10417'

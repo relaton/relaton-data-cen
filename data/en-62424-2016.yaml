@@ -1,0 +1,143 @@
+---
+id: EN624242016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Representation of process control engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requests in P&I diagrams and data exchange between P&ID tools and PCE-CAE
+    tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Representation of process control engineering - Requests in P&I diagrams
+    and data exchange between P&ID tools and PCE-CAE tools
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55426,1257871&cs=14797D5C40E32B0D7CA24538562D41DB1
+docidentifier:
+- content: EN 62424:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-08-19'
+- type: issued
+  at: '2016-11-11'
+- type: announced
+  at: '2016-11-19'
+- type: published
+  at: '2017-05-19'
+- type: obsoleted
+  at: '2019-08-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62424:2016 specifies how process control engineering requests are represented in a P&ID for automatic transferring data between P&ID and PCE tool and to avoid misinterpretation of graphical P&ID symbols for PCE. It also defines the exchange of process control engineering request relevant data between a process control engineering tool and a P&ID tool by means of a data transfer language (called CAEX). These provisions apply to the export/import applications of such tools. This second edition cancels and replaces the first edition published in 2008. This edition constitutes a technical revision. It is a compatible extension of the first edition. The main changes and extensions are:
+
+    - updated definitions and new definitions;
+
+    - identification replaced with reference designation;
+
+    - updated PCE categories and process functions;
+
+    - CAEX version 3.0, introduction of: native multiple role support;
+
+    - nested interfaces;
+
+    - life cycle meta information;
+
+    - a separate Attribute library;
+
+    - updated examples;
+
+    - updated electronic data model of the PCE request: new normative attribute library for basic PCE request attributes;
+
+    - new informative extended attribute library for further PCE request attributes;
+
+    - new informative electronic data model for the PCE request.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62424:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55624&cs=129D2DEFAD4415CBA045E625624A9DB2F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61511-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61511-1,55426&cs=1A148375D3F4BB394928E82217F68BC0B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13849-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-13849-1,55426&cs=122D5309B9367C40DF5612BE146E300D7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62424'

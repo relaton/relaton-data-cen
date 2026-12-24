@@ -1,0 +1,129 @@
+---
+id: EN1289612026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference data model
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Common concepts'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Reference data model - Part 1: Common concepts'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80151,6259&cs=1CC1CB6A6E5E77252986B8C571088C696
+docidentifier:
+- content: EN 12896-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-04-15'
+- type: issued
+  at: '2026-07-01'
+- type: announced
+  at: '2026-10-31'
+- type: published
+  at: '2027-01-31'
+- type: obsoleted
+  at: '2027-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    This document incorporates data structures used by all other data domains of Transmodel. It is composed of the following data packages:
+    -	versions and validity;
+    -	responsibility;
+    -	generic framework;
+    -	reusable components;
+    -	explicit frames referring to generic data.
+    The data structures represented in this part are either generic patterns that can be explicitly reused in other domains (e.g., a generic model for version frames, a generic grouping mechanism, etc.) or are referenced by different other parts (e.g., service calendar model).
+    This document itself is composed of the following parts:
+    -	main document representing the data model for the concepts shared by the different domains covered by Transmodel (normative);
+    -	Annex A containing the data dictionary and attribute tables, i.e., the list of all the concepts present in the main document, together with their definitions (normative);
+    -	Annex B, indicating the data model evolutions (informative),
+    -	Annex C, presenting the Transmodel development history (informative),
+    -	Annex D, describing all conventions, methodology and notations for conceptual modelling (informative),
+    -	Annex E, providing a clear overview to help readers understand the core principles, structure, and purpose of Transmodel (informative),
+    -	Annex F, providing information on the Functional domains and Modes of operation (informative).
+    -	Annex G, providing details of the significant technical changes between this document and EN 12896-1:2015 (informative).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40902&cs=10CF6B59453F09781CB857CAC4C592F01
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:80151&cs=1309EB0CA22889B9D65277D4AF8388AC8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12896'
+    partnumber: '1'

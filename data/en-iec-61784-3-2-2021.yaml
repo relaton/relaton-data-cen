@@ -1,0 +1,270 @@
+---
+id: ENIEC61784322021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-2: Functional safety fieldbuses -- Additional specifications for
+    CPF 2'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 3-2: Functional safety
+    fieldbuses -- Additional specifications for CPF 2'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69469,1257871&cs=1CB1F04121449AC80F2D8F47E5DC0352F
+docidentifier:
+- content: EN IEC 61784-3-2:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-06-23'
+- type: issued
+  at: '2021-06-25'
+- type: announced
+  at: '2021-09-23'
+- type: published
+  at: '2022-03-23'
+- type: obsoleted
+  at: '2024-06-23'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 61784-3 (all parts) specifies a safety communication
+    layer (services and protocol) based on CPF 2 of IEC 61784-1, IEC 61784-2 and IEC
+    61158 Type 2. It identifies the principles for functional safety communications
+    defined in IEC 61784-3 that are relevant for this safety communication layer.
+    This safety communication layer is intended for implementation in safety devices
+    only.\r\nNOTE 1 It does not cover electrical safety and intrinsic safety aspects.
+    Electrical safety relates to hazards such as electrical shock. Intrinsic safety
+    relates to hazards associated with potentially explosive atmospheres.\r\nThis
+    document defines mechanisms for the transmission of safety-relevant messages among
+    participants within a distributed network using fieldbus technology in accordance
+    with the requirements of IEC 61508 (all parts)1 for functional safety. These mechanisms
+    may be used in various industrial applications such as process control, manufacturing
+    automation and machinery.\r\nThis document provides guidelines for both developers
+    and assessors of compliant devices and systems.\r\nNOTE 2 The resulting SIL claim
+    of a system depends on the implementation of the selected functional safety communication
+    profile within this system - implementation of a functional safety communication
+    profile according to this document in a standard device is not sufficient to qualify
+    it as a safety device."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58949&cs=1C4CF2E567148A7792DB9463C406F4CFF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61131-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61131-3,69469&cs=1AE172D21FE87369A71C2D21B632ACCA5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-3-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61158-3-2,69469&cs=1DF89A6D6BFF149FCE9B3B700328B0EDA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61326-3-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61326-3-1,69469&cs=1EBA8AE283BE2FF8E4DB3AC3411AFBCCF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61508-SPACE-series,69469&cs=1CF1E9129E338C9DEF9708C05B18072C6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62026-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62026-3,69469&cs=16919B34CD960243684047A2FB6320FE0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61131-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61131-2,69469&cs=1204FCCAC25908F85E39D68A1B01FD769
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-3-19
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61158-3-19,69469&cs=1E15976B433DA95C340E10010F4C7A149
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-4-19
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61158-4-19,69469&cs=1732A03F259C896745F1FCC0D669432ED
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-5-19
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61158-5-19,69469&cs=1F42FB77CD28A75CBDD8B763C90DB1230
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-5-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61158-5-2,69469&cs=166DEC3AF014A70103DADB4CD7E06CA7B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-6-19
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61158-6-19,69469&cs=1963C043E80E7130649A5B1F554C99EA5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-6-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61158-6-2,69469&cs=188668C199C9B6565806717460DA87841
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61326-3-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61326-3-2,69469&cs=101C998C5F7887AD85349E89EF1FBD5D2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61784-1,69469&cs=100DC75C719EAD6155655E83D573D9305
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61784-2,69469&cs=1F27F373C6742357A4827462CB97F4FB0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-3:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67814&cs=1E2A79C10359CB9971B7B46DE2C558850
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-5-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61784-5-2,69469&cs=162F4B743BCF324BFC4AE283D4818ED14
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61918
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61918,69469&cs=13A62239DAB18C300D1C38FA4C0179D98
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61784'
+    partnumber: '3'

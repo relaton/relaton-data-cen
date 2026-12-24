@@ -1,0 +1,122 @@
+---
+id: ENISOIEC1540812026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Evaluation criteria for IT security
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Introduction and general model (ISO/IEC 15408-1:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information security, cybersecurity and privacy protection - Evaluation
+    criteria for IT security - Part 1: Introduction and general model (ISO/IEC 15408-1:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80041,2307986&cs=113E4DD9492E2968195010257DD94C601
+docidentifier:
+- content: EN ISO/IEC 15408-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-03-14'
+- type: issued
+  at: '2026-05-27'
+- type: announced
+  at: '2026-08-31'
+- type: published
+  at: '2026-11-30'
+- type: obsoleted
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document establishes the general concepts and principles of information technology (IT) security evaluation. It specifies the general model of evaluation given in this document, which in its entirety is intended to be used as the basis for evaluation of security properties of IT products.
+    This document provides an overview of all parts of the ISO/IEC 15408 series. It describes the various parts of the ISO/IEC 15408 series i.e.
+
+    defines the terms and abbreviations used in all parts of the series; establishes the core concept of a Target of Evaluation (TOE);
+    describes the evaluation context; and
+    describes the audience to which the evaluation criteria is addressed.
+
+    Additionally, this document introduces the basic security concepts necessary for the evaluation of IT products.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 15408-1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:77285&cs=1DC49F977F5CF60D9ED99D4ADC21CB2DE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 18045
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-18045,80041&cs=1F79482CC81E3C187768C8D9D9B559FE3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15408'
+    partnumber: '1'

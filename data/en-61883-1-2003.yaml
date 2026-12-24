@@ -1,0 +1,121 @@
+---
+id: EN6188312003
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Consumer audio/video equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Consumer audio/video equipment - Digital interface - Part 1: General'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42149,1258737&cs=1DCBE39E4262D5772D02D3CD44DFEC2A4
+docidentifier:
+- content: EN 61883-1:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2003-03-01'
+- type: issued
+  at: '2003-04-10'
+- type: announced
+  at: '2003-06-01'
+- type: published
+  at: '2003-12-01'
+- type: obsoleted
+  at: '2006-03-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: specifies a digital interface for consumer electronic audio/video equipment
+    using IEEE 1394, High Performance Serial Bus. It describes the general packet
+    format, data flow management and connection management for audio-visual data,
+    and also the general transmission rules for control commands. The object of this
+    standard is to define a transmission protocol for audio-visual data and control
+    commands which provides for the interconnection of digital audio and video equipment,
+    using IEEE 1394.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61883-1:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51775&cs=1BECF870426D4CB06C8EF0CE2C6C6BA4E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61883-1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46502&cs=1438422C53DB557E66EAD3CD77171F9C9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61883'
+    partnumber: '1'

@@ -1,0 +1,122 @@
+---
+id: ENISO191102006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methodology for feature cataloguing (ISO 19110:2005)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Methodology for feature cataloguing (ISO 19110:2005)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:26157,6268&cs=1401F8C76ED438C48E43630AD738694AC
+docidentifier:
+- content: EN ISO 19110:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-06-16'
+- type: issued
+  at: '2006-07-05'
+- type: announced
+  at: '2006-10-31'
+- type: published
+  at: '2007-01-31'
+- type: obsoleted
+  at: '2007-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 19110:2005 defines the methodology for cataloguing feature types and
+    specifies how the classification of feature types is organized into a feature
+    catalogue and presented to the users of a set of geographic data. ISO 19110:2005
+    is applicable to creating catalogues of feature types in previously uncatalogued
+    domains and to revising existing feature catalogues to comply with standard practice.
+    ISO 19110:2005 applies to the cataloguing of feature types that are represented
+    in digital form. Its principles can be extended to the cataloguing of other forms
+    of geographic data.\r\nISO 19110:2005 is applicable to the definition of geographic
+    features at the type level. ISO 19110:2005 is not applicable to the representation
+    of individual instances of each type and excludes spatial, temporal, and portrayal
+    schemas as specified in ISO 19107, ISO 19108, and the future ISO 19117, respectively.
+    It also excludes collection criteria for feature instances.\r\nISO 19910:2005
+    may be used as a basis for defining the universe of discourse being modelled in
+    a particular application, or to standardize general aspects of real world features
+    being modelled in more than one application."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19110:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38205&cs=1A0CE041053603D7C2CE7B158AFB1F31C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:26157&cs=1AFA3467331322C0F34CA8E8F9C4E1002
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19110'

@@ -1,0 +1,130 @@
+---
+id: EN61290132015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical amplifiers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-3: Power and gain parameters -- Optical power meter method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical amplifiers - Test methods - Part 1-3: Power and gain parameters
+    -- Optical power meter method'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58474,1258127&cs=102C076CF696139592710109F7A34C8D8
+docidentifier:
+- content: EN 61290-1-3:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-03-31'
+- type: issued
+  at: '2015-06-12'
+- type: announced
+  at: '2015-07-01'
+- type: published
+  at: '2015-12-31'
+- type: obsoleted
+  at: '2018-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic systems and active devices
+      identifier:
+      - type: number
+        content: 86C
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 61290-1-3:2015 applies to all commercially available optical amplifiers (OA) and optically amplified subsystems. It applies to OA using optically pumped fibres (OFA based on either rare-earth doped fibres or on the Raman effect), semiconductors (SOA), and waveguides (POWA). The object of this part of IEC 61290-1 is to establish uniform requirements for accurate and reliable measurements, by means of the optical power meter test method, of the following OA parameters, as defined in IEC 61291-1:
+
+    - nominal output signal power;
+
+    - gain;
+
+    - polarization-dependent gain;
+
+    - maximum output signal power;
+
+    - maximum total output power. All numerical values followed by (‡) are suggested values for which the measurement is assured. Other values may be acceptable but should be verified. This part of IEC 61290-1 applies to single-channel amplifiers. For multichannel amplifiers, the IEC 61290-10 series applies. This third edition cancels and replaces the second edition published in 2005. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - Detail description of most parameters has been described in IEC 61290-1 and removed from this part;
+
+    - Description of maximum output signal power and maximum total output power are added.
+    Keywords: optical amplifiers (OA), single-channel amplifiers, optical power meter test method
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61290-1-3:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46760&cs=103B86B7E1C21BE562258BA6B317B917B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61290-1-3:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:71246&cs=130ABD52BF91CB2FE1C573B78DFA37ABA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61290'
+    partnumber: '1:3'

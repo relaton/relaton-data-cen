@@ -1,0 +1,127 @@
+---
+id: ENISO131202019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Syntax to represent the content of healthcare classification systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Classification Markup Language (ClaML) (ISO 13120:2019)
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Syntax to represent the content of healthcare classification
+    systems - Classification Markup Language (ClaML) (ISO 13120:2019)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:61341,6232&cs=1CE3B89B882D8422DA1FE7F74E99D2A92
+docidentifier:
+- content: EN ISO 13120:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-11-16'
+- type: issued
+  at: '2019-05-29'
+- type: announced
+  at: '2019-08-31'
+- type: published
+  at: '2019-11-30'
+- type: obsoleted
+  at: '2019-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    The main purpose of ClaML is to formally represent the content and hierarchical structure of healthcare classification systems in a markup language for the safe exchange and distribution of data and structure between organizations and dissimilar software products.
+    The scope of healthcare classification systems covered by this document encompasses terminologies, and is constrained to traditional paper-based systems (like ICD-10) and systems built according to categorial structures and a cross thesaurus (like ICNP)[2]. ClaML is intended for representation of healthcare classification systems in which classes have textual definitions, hierarchical ordering, named hierarchical levels (such as "chapter", "section"), inclusion and exclusion criteria, and codes. It is not intended to cover any formal representation, neither for definition or composition of concepts, nor for specification of classification rules. Systems with such formal specifications can at best be partially represented using ClaML, and are hence out of scope. Most of the notes and examples in this document relate to ICD. This is because ICD is the most common classification system in the scope of this document. As a highly complex classification system it is an inexhaustible source for examples of nearly any kind. But all these notes and examples represent also other similar classification systems, if applicable, which are usually less complex. An overview of currently known classification systems using ClaML is provided in a separate document which is electronically available (see 7.3).
+    This document is not intended to:
+    a)    provide a normative syntax on how a healthcare classification system is to be constructed;
+    b)    define link types between elements in a healthcare classification system (this is left to the developers of healthcare classification systems);
+    c)    provide a representation for direct viewing or printing.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13120:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:32452&cs=158552853307E453281CEECD0ABD66DF5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3166-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3166-1,61341&cs=1B8EA7DD87DDFA602878B614909F17AF0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639-1,61341&cs=1D2901AC1D6BD5B02F13DE6B89D16FB44
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13120'

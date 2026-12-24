@@ -1,0 +1,183 @@
+---
+id: ENISO191322008
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Location-based services
+  type: title-main
+- language: en
+  script: Latn
+  content: Reference model (ISO 19132:2007)
+  type: title-part
+- language: en
+  script: Latn
+  content: Geographic information - Location-based services - Reference model (ISO
+    19132:2007)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:30225,6268&cs=1102407EC3C14C162072DEF668AFCC30C
+docidentifier:
+- content: EN ISO 19132:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-08-15'
+- type: issued
+  at: '2008-08-27'
+- type: announced
+  at: '2008-11-30'
+- type: published
+  at: '2009-02-28'
+- type: obsoleted
+  at: '2009-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 19132:2007 defines a reference model and a conceptual framework for
+    location-based services (LBS), and describes the basic principles by which LBS
+    applications may interoperate. This framework references or contains an ontology,
+    a taxonomy, a set of design patterns and a core set of LBS service abstract specifications
+    in UML. ISO 19132:2007 further specifies the framework's relationship to other
+    frameworks, applications and services for geographic information and to client
+    applications.\nISO 19132:2007 addresses, for an LBS system, the first three basic
+    viewpoints as defined in the Reference Model for Open Distributed Processing (RM-ODP,
+    see ISO/IEC 10746-1). These viewpoints are the Enterprise Viewpoint – detailing
+    the purpose, scope, and policies of the system; Information Viewpoint – detailing
+    the semantics of information and processing within the system; Computational Viewpoint
+    – detailing the functional decomposition of the system.\nThe fourth and fifth
+    viewpoints are addressed only in requirements or examples. These are the Engineering
+    Viewpoint – detailing the infrastructure for distribution; Technology Viewpoint
+    – detailing the technology for implementation;\nReference models and frameworks
+    can be defined at a variety of levels, from conceptual design to software documentation.
+    ISO 19132:2007 defines the conceptual framework for and the type of applications
+    included within LBS, establishes general principles for LBS for both mobile and
+    fixed clients, specifies the interface for data access while roaming, defines
+    the architectural relationship with other ISO geographic information standards,
+    and identifies areas in which further standards for LBS are required. \nISO 19132:2007
+    does not address rules by which LBS are developed, nor general principles for
+    roaming agreements for mobile clients and tracking targets."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 19132 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:85258&cs=119E9A71F132B6CDCE39651D5426A2F08
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19107
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19107,30225&cs=17E6964A9EBE9216DE436628A52583FBE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19109
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19109,30225&cs=140879F6C7113B453CC7D27950032C970
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19110
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19110,30225&cs=1266B05DE65C0B166436E29CF87DE296D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19112
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19112,30225&cs=1CEB58499D05F1405DD2C0D647ED65549
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19133
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19133,30225&cs=1F7F1DA56901AAD5CA620A99660B88AD9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19136
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19136,30225&cs=1A7807904AF4191E5B8910C321AC2ADB4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:30225&cs=1616B83122E090FA7F085808F861384BE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19132'

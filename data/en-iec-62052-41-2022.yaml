@@ -1,0 +1,179 @@
+---
+id: ENIEC62052412022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements, tests and test conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 41: Energy registration methods and requirements for multi-energy
+    and multi-rate meters'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment - General requirements, tests and test
+    conditions - Part 41: Energy registration methods and requirements for multi-energy
+    and multi-rate meters'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74174,1257151&cs=1AA1D1602F7C75B476CD487D792527F2B
+docidentifier:
+- content: EN IEC 62052-41:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-12-02'
+- type: issued
+  at: '2022-12-09'
+- type: announced
+  at: '2023-03-02'
+- type: published
+  at: '2023-09-02'
+- type: obsoleted
+  at: '2025-12-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62052-41:2022 applies only to newly manufactured multi-energy and/or multi-rate static meters and it applies to their type tests only.
+
+    This document applies to electricity metering equipment designed to:
+
+    • measure and control electrical energy on networks with voltage up to 1 000 V AC, or 1 500 V DC;
+
+    • have all functional elements, including add-on modules, enclosed in, or forming a single meter case with exception of indicating displays;
+
+    • operate with integrated displays;
+
+    • operate with detached indicating displays, or without an indicating display;
+
+    • be installed in a specified matching socket or rack;
+
+    • optionally, provide additional functions other than those for measurement of electrical energy.
+
+    Meters designed for operation with Low Power Instrument Transformers (LPITs as defined in the IEC 61869 series) may be tested for compliance with this document and the relevant IEC 62053 series documents only if such meters and their LPITs are tested together as directly connected meters.
+
+    This document does not apply to:
+
+    • meters for which the voltage line-to-neutral derived from nominal voltages exceeds 1 000 V AC, or 1 500 V DC;
+
+    • meters intended for connection with low power instrument transformers (LPITs as defined in the IEC 61869 series of standards) when tested without such transformers;
+
+    • metering systems comprising multiple devices (except for LPITs) physically remote from one another;
+
+    • portable meters;
+
+    • meters used in rolling stock, vehicles, ships and airplanes;
+
+    • laboratory and meter test equipment;
+
+    • reference standard meters;
+
+    • data interfaces to the register of the meter;
+
+    • matching sockets or racks used for installation of electricity metering equipment.
+
+    This document does not cover measures for the detection and prevention of fraudulent attempts to compromise a meter’s performance (tampering).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62052-11:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63672&cs=168EC325DB360FFE909768B662CF2C320
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62053-21:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63673&cs=102E4A2FDDE06991FD355BA6040B908CF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62053-22:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63674&cs=1B1847FF60CF71868E17365BEDA7667F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62053-23:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63675&cs=18C332FF2C6A63FAA4A019C2CED257151
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62053-24:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63676&cs=17E235A7A9ECEE2057C3C0B99E17F86E9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62052'
+    partnumber: '41'

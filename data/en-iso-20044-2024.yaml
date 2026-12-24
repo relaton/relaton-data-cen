@@ -1,0 +1,126 @@
+---
+id: ENISO200442024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of radioactivity in the environment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Air: aerosol particles'
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method using sampling by filter media (ISO 20044:2022)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Measurement of radioactivity in the environment - Air: aerosol particles
+    - Test method using sampling by filter media (ISO 20044:2022)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:79152,1222800&cs=13077B83EF2B470B57A8821232C770E47
+docidentifier:
+- content: EN ISO 20044:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-07-07'
+- type: issued
+  at: '2024-07-17'
+- type: announced
+  at: '2024-10-31'
+- type: published
+  at: '2025-01-31'
+- type: obsoleted
+  at: '2025-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Nuclear energy, nuclear technologies, and radiological protection
+      identifier:
+      - type: number
+        content: '430'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document provides guidance for
+    —    the sampling process of the aerosol particles in the air using filter media. This document takes into account the specific behaviour of aerosol particles in ambient air (Annex B).
+    —    Two methods for sampling procedures with subsequent or simultaneous measurement:
+    —    the determination of the activity concentration of radionuclides bound to aerosol particles in the air knowing the activity deposited in the filter;
+    —    the operating use of continuous air monitoring devices used for real time measurement.
+    The activity concentration is expressed in becquerel per cubic metre (Bq∙m-3).
+    This document describes the test method to determine activity concentrations of radionuclides bound to aerosol particles after air sampling passing through a filter media designed to trap aerosol particles. The method can be used for any type of environmental study or monitoring.
+    The test method is used in the context of a quality assurance management system (ISO/IEC 17025[2]).
+    This document does not cover the details of measurement test techniques (gamma spectroscopy, global alpha and beta counting, liquid scintillation, alpha spectrometry) used to determine the activity deposited in the media filter, which are either based on existing standards or internal methods developed by the laboratory in charge of those measurements. Also, this document does not cover the variability of the aerosol particle sizes as given by the composition of the dust contained in ambient air[3][4]. This document does not address to sampling of radionuclides bound to aerosol particles in the effluent air of nuclear facilities [see ISO 2889:2021][5].
+    The procedures described here facilitate the sampling of aerosol bound radionuclides. It is supposed to conform to the national and international requirements for monitoring programmes safety standards of IAEA[6].
+    The characteristics of the sampling location (coordinates, type of vegetation, obstacles) need to be documented prior to commencing the monitoring. The guidelines of the World Meteorology Organization (WMO) include the criteria for representative measurements of temperature, wind-speed, wind direction, humidity and precipitation for all the weather stations in the world[7].
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11929-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11929-1,79152&cs=1113847F5731FC591FB1A9F995E5F1AD7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:79152&cs=1AC6E42EF5F128F6E2E3C2CC9BC078A51
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 13.040.01
+    text: Air quality in general
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '20044'

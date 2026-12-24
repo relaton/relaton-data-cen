@@ -1,0 +1,106 @@
+---
+id: EN6254162011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Mappings'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 6: Mappings'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:54939,1257871&cs=17F79588CD25A4522837E25394B506A31
+docidentifier:
+- content: EN 62541-6:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-11-22'
+- type: issued
+  at: '2011-12-09'
+- type: announced
+  at: '2012-02-22'
+- type: published
+  at: '2012-08-22'
+- type: obsoleted
+  at: '2014-11-22'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62541-6:2011 specifies the OPC Unified Architecture (OPC UA) mapping
+    between the security model described in IEC 62541-2, the abstract service definitions,
+    described in IEC 62541-4, the data structures defined in IEC 62541-5 and the physical
+    network protocols that can be used to implement the OPC UA specification.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-6:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55394&cs=1E921BB53430D3A3D4CE3B8E1FEE882DF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '6'

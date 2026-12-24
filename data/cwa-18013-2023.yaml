@@ -1,0 +1,101 @@
+---
+id: CWA180132023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Collaborative emergency response
+  type: title-intro
+- language: en
+  script: Latn
+  content: Common addressing format and emergency identification protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: Collaborative emergency response - Common addressing format and emergency
+    identification protocol
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78020,3059518&cs=1771E8D2714817AEA25B8243C357F8E71
+docidentifier:
+- content: CWA 18013:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-02-18'
+- type: issued
+  at: '2023-07-05'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Collaborative emergency response - Common addressing format and emergency
+          identification protocol
+      identifier:
+      - type: number
+        content: CER
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    This CWA specifies a hierarchical naming system for public and private safety agencies and emergency authorities. It covers a common addressing format to be used by authorities, in order to uniquely be identified. This addressing format identifies the agencies and their teams/departments, enabling the quick and easy selection of the agencies that should share a specific piece of information.
+    Additionally, the specifications of an emergency discovery mechanism are provided, enabling the hosting, indexing and discovery of the available agencies, through the usage of their unique address. Each agency will be represented by a record on the mechanism that will associate the operational and technical characteristics of the agency with the related unique address. Specifications on the data structures and the functionalities that are required to register and get details about an agency are provided.
+    The message can be targeted to the designated groups such as the incident management and command & control system designers and engineers and decision-makers in emergency management.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:78020&cs=18646E25680250952AE6F534DF7B848FD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.200'
+    text: Accident and disaster control
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18013'

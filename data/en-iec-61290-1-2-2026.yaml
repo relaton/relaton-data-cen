@@ -1,0 +1,144 @@
+---
+id: ENIEC61290122026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical amplifiers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-2: Power and gain parameters -- Electrical spectrum analyzer method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical amplifiers - Test methods - Part 1-2: Power and gain parameters
+    -- Electrical spectrum analyzer method'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:81227,1258127&cs=1181C2E7D6C1D183CF0D8F4F020F371BE
+docidentifier:
+- content: EN IEC 61290-1-2:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-03-11'
+- type: issued
+  at: '2026-03-20'
+- type: announced
+  at: '2026-09-30'
+- type: published
+  at: '2027-03-31'
+- type: obsoleted
+  at: '2029-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic systems and active devices
+      identifier:
+      - type: number
+        content: 86C
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61290-1-2:2026 applies to all commercially available optical amplifiers
+    (OAs) and optically amplified sub-systems. It applies to OAs using optically pumped
+    fibres (OFAs based on either rare-earth doped fibres or on the Raman effect),
+    semiconductors (SOAs), and planar optical waveguides (POWAs). This document does
+    not apply to polarization-maintaining optical amplifiers. This document defines
+    uniform requirements for accurate and reliable measurements, by means of the electrical
+    spectrum analyzer test method, of the following OA parameters, as defined in IEC
+    61291-1, Clause 3:\n\r\na) nominal output signal power;\n\r\nb) gain;\n\r\nc)
+    reverse gain;\n\r\nd) maximum gain;\n\r\ne) polarization-dependent gain.\n\r\nIn
+    addition, this test method provides a means for measuring the following parameters:\n\r\n-
+    maximum gain wavelength;\n\r\n- gain wavelength band.\n\r\nThis document specifically
+    covers single-channel amplifiers. For multichannel amplifiers, the IEC 61290-10
+    series applies.\n\r\nNOTE 1 The applicability of the test methods described in
+    this document to distributed Raman amplifiers is for further study.\n\r\nNOTE
+    2 A test method for polarization-maintaining optical amplifiers is for further
+    study.\n\r\nThis third edition cancels and replaces the second edition published
+    in 2005. This edition constitutes a technical revision. This edition includes
+    the following significant technical changes with respect to the previous edition:\n\r\na)
+    addition of information on the applicability of this document to the scope;\n\r\nb)
+    harmonization of the scope with the IEC 61290-1 series;\n\r\nc) addition of safety
+    recommendations to Clause 4 and Clause 5;\n\r\nd) correction of an error in Clause
+    7, item e);\n\r\ne) replacement of the term \"wavelength measurement accuracy\"
+    with \"wavelength accuracy\"."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61290-1-2:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42471&cs=1F10694CDEC1B00987C21362A3CE91D3E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60793-1-40
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60793-1-40,81227&cs=14D93C3B6D512D1D7C4DE6D818CA67BD8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61291-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61291-1,81227&cs=1F59279EEC4D844FE6B7F16932CEFAD40
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61290'
+    partnumber: '1'

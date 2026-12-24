@@ -1,0 +1,142 @@
+---
+id: EN166612015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles and Tyre Pressure Gauges (TPG)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperability between Tyre Information Systems (TIS) and TPG
+  type: title-main
+- language: en
+  script: Latn
+  content: Interfaces and Requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: Road vehicles and Tyre Pressure Gauges (TPG) - Interoperability between
+    Tyre Information Systems (TIS) and TPG - Interfaces and Requirements
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:37545,6282&cs=1B9110715D69D16F6852174B8F76B0079
+docidentifier:
+- content: EN 16661:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-04-16'
+- type: issued
+  at: '2015-06-10'
+- type: announced
+  at: '2015-09-30'
+- type: published
+  at: '2015-12-31'
+- type: obsoleted
+  at: '2015-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Road vehicles
+      identifier:
+      - type: number
+        content: '301'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard applies to the tyre pressure gauges (TPG) which
+    operate using pressure equipment (devices used in fixed or mobile installations)
+    to inflate the tyres of road using vehicles (M1 and M2 categories) and which may
+    be capable of interacting with vehicles equipped with tyre pressure monitoring
+    systems (TPMS) whereby the TPG may be steered by the TPMS/vehicle.\r\nTo set the
+    correct tyre inflation, this European Standard defines requirements and processes
+    for the interoperability of TPG with TPMS/vehicle, through standardized interfaces
+    and data exchange formats allowing advanced information, management and control
+    systems between TPG and TPMS/vehicle. The architecture is open and scalable to
+    support the different levels of interoperability (from full interoperability to
+    fully manual).\r\nThis European Standard does not define communication protocols
+    (works specifically made under M/453 European mandate).\r\nThis European Standard
+    may be applied to all TPG categories referenced in the revision of EN 12645.\r\nThe
+    driver/operator is considered as being responsible for the validation of the parameters
+    and tyre pressure.\r\nThis European Standard will be applicable upon development
+    of Infrastructure solution (V2I-I2V communication solutions).\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI DTS 101556-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-DTS-SPACE-101556-2,37545&cs=1A13116081A520D917CB914CF745D9F98
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639-1,37545&cs=1A8020A78CD53EC2CECC5169B7826B9C9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:37545&cs=1AFB9CE6948288AA5201C641AE0ACBA19
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16661'

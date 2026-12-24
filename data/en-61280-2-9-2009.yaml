@@ -1,0 +1,128 @@
+---
+id: EN61280292009
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic communication subsystem test procedures
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-9: Digital systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Optical signal-to-noise ratio measurement for dense wavelength-division
+    multiplexed systems
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic communication subsystem test procedures - Part 2-9: Digital
+    systems - Optical signal-to-noise ratio measurement for dense wavelength-division
+    multiplexed systems'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:56089,1258127&cs=1A0A304142FD65578C5C2229569C442E8
+docidentifier:
+- content: EN 61280-2-9:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-04-01'
+- type: issued
+  at: '2009-04-22'
+- type: announced
+  at: '2009-07-01'
+- type: published
+  at: '2010-01-01'
+- type: obsoleted
+  at: '2012-04-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic systems and active devices
+      identifier:
+      - type: number
+        content: 86C
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61280-2-9:2009 provides a parameter definition and a test method for
+    obtaining optical signal-to-noise ratio (OSNR) using apparatus that measures the
+    optical spectrum at a multichannel interface. Because noise measurement is made
+    on an optical spectrum analyzer, the measured noise does not include source relative
+    intensity noise (RIN) or receiver noise. Three implementations for an optical
+    spectrum analyser (OSA) are discussed:  - a diffraction-grating-based OSA,  -
+    a Michelson interferometer-based OSA,  - and a Fabry-Perot-based OSA.  This second
+    addition cancels and replaces the first edition published in 2002 and constitutes
+    a technical revision. The main changes from the previous edition are as follows:  -
+    A paragraph has been added to the Scope describing the limitations due to signal
+    spectral width and wavelength filtering;  - and Annex B has been added to further
+    explain error in measuring noise level due to signal spectral width and wavelength
+    filtering.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61280-2-9:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47777&cs=1FE127C310206CAFC254EB76C9E581E2B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61290-3-1:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43195&cs=1BF2390810BAA93223E469AA985502008
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61280'
+    partnumber: '2:9'

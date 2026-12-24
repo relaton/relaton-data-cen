@@ -1,0 +1,165 @@
+---
+id: EN179552024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial valves
+  type: title-intro
+- language: en
+  script: Latn
+  content: Functional safety of safety-related automated valves
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial valves - Functional safety of safety-related automated valves
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68267,6052&cs=1557821B1B5F2BA9CA41570387B185928
+docidentifier:
+- content: EN 17955:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-07-07'
+- type: issued
+  at: '2024-08-07'
+- type: announced
+  at: '2024-11-30'
+- type: published
+  at: '2025-02-28'
+- type: obsoleted
+  at: '2025-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial valves
+      identifier:
+      - type: number
+        content: '69'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines the requirements for how mechanical compliant items
+    in a final element can be evaluated according to the principles of EN 61508 to
+    integrate them into a safety-related system. It provides a method to determine
+    all relevant factors, associated with the product, and thereby meet the specific
+    needs of users of the product.\r\nThe basic prerequisite for the application of
+    this document is that the intended use is known. This document describes a system
+    to minimize systematic faults to achieve the targeted Safety Integrity Level (SIL).\r\nThis
+    document is applied to single compliant items (e.g. valve, actuator or mechanical
+    portions of solenoid valves) or to assemblies of several of these compliant items
+    and interconnecting compliant items and components (e.g. gears, adaptors, brackets,
+    etc.). Electrical, electronic or programmable electronic components are assessed
+    according to EN 61508.\r\nThis document does not apply to:\r\n-\tmanually operated
+    valves;\r\n-\titems in safety systems or risk-reducing devices that are not assessed
+    and operated according to the principles of functional safety (e.g. automatic
+    safety valves like pressure relief valves).\r\nThe methods described can also
+    be used for other mechanical compliant items in a final element of the safety-related
+    system if the applicability is confirmed by appropriate expert knowledge (e.g.
+    dampers, brakes, clutches).\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:55737&cs=1F6B50FFE552C6778351767C2A850E1ED
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:47376&cs=10BB211A83FC94EB12DB7376CB0C736D8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-4:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:55469&cs=1405828E2260D6FAE2F3BD7F73197351E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-6:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:54485&cs=17960675328460E1A700B553D7F616F5D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-7:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:46696&cs=1EB7EF5D1023127224D85663A16FB7E0F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60812
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60812,68267&cs=15CC8BE0AD98105A02E81ED8D7182CDD3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:68267&cs=1118234E1EFD3F8D4D114A646ED8C0A40
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 23.060.01
+    text: Valves in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17955'

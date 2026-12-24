@@ -1,0 +1,127 @@
+---
+id: ENIEC607931342021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical fibres
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-34: Measurement methods and test procedures'
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibre curl
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical fibres - Part 1-34: Measurement methods and test procedures -
+    Fibre curl'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69739,1258369&cs=1DF0DAFB28D3BCAAB86837BBBE2F79E41
+docidentifier:
+- content: EN IEC 60793-1-34:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-03-17'
+- type: issued
+  at: '2021-03-19'
+- type: announced
+  at: '2021-06-17'
+- type: published
+  at: '2021-12-17'
+- type: obsoleted
+  at: '2024-03-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Optical fibres and optical fibre cables
+      identifier:
+      - type: number
+        content: 86A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60793-1-34:2021 is available as IEC 60793-1-34:2021 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 60793-1-34:2021 establishes uniform requirements for the mechanical characteristic: fibre curl or latent curvature in uncoated optical fibres, i.e. a specified length of the fibre has been stripped from coating. Fibre curl has been identified as an important parameter for minimizing the splice loss of optical fibres when using passive alignment fusion splicers or active alignment mass fusion splicers.Two methods are recognized for the measurement of fibre curl, in uncoated optical fibres:
+
+    - method A: side view microscopy;
+
+    - method B: laser beam scattering.
+
+    Both methods measure the radius of curvature of an uncoated fibre by determining the amount of deflection that occurs as an unsupported fibre end is rotated about the fibre's axis. Method A uses visual or digital video methods to determine the deflection of the fibre while method B uses a line sensor to measure the maximum deflection of one laser beam relative to a reference laser beam. By measuring the deflection behaviour of the fibre as it is rotated about its axis and understanding the geometry of the measuring device, the fibre's radius of curvature can be calculated from simple circular models, the derivation of which are given in Annex C. Both methods are applicable to type B optical fibres as described in IEC 60793 (all parts). Method A is the reference test method, used to resolve disputes. This third edition cancels and replaces the second edition published in 2006. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - modification of several derivation equations for laser scattering;
+
+    - change of angular increment from 10° to 30° to 10° to 45°;
+
+    - change of Annex B from informative to normative.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60793-1-34:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48900&cs=1557F29EC7222EFA137A3E1073BDDCAE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60793 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60793-SPACE-series,69739&cs=1ECF9B87F2BFBFE3119E4567527200816
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60793'
+    partnumber: '1'

@@ -1,0 +1,175 @@
+---
+id: CENTR166902014
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines for EFC applications based on in-vehicle ITS stations
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Guidelines for EFC applications based on in-vehicle
+    ITS stations
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:37480,6259&cs=173133B1ACD7A6080D8A8E3857840E1F6
+docidentifier:
+- content: CEN/TR 16690:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-05-10'
+- type: issued
+  at: '2014-07-02'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Report (TR) contains an analysis of the technical and operational
+    feasibility of using a generic ITS Station as specified in ETSI EN 302 665, Intelligent
+    Transport Systems (ITS); Communications Architecture, for EFC applications compliant
+    to the requirements specified in ISO 17573, EN ISO 12855, CEN ISO/TS 17575 (all
+    parts), EN ISO 14906, EN 15509, CEN ISO/TS 12813, CEN ISO/TS 13141 and CEN/TS
+    16439.\r\nThe scope of this Technical Report includes:\r\n-\tdescription of the
+    context of Cooperative ITS and the ITS Stations;\r\n-\tproviding details of the
+    context of EFC applications;\r\n-\toutlining the basic architectural concepts
+    and role model of both EFC and Cooperative ITS;\r\n-\tidentification of core requirement
+    areas for operation of an EFC application on an ITS Station;\r\n-\tspecification
+    of a set of recommendations for functional, operational and security requirements
+    to the ITS Station supporting the EFC application(s);\r\n-\tdescription of a possible
+    role model in which the roles known in EFC applications make use of the roles
+    in the C-ITS system in order to provide EFC services in an C-ITS context;\r\n-\tprovision
+    of considerations in particular areas of EFC like certification and governances;\r\n-\tguideless
+    and recommendations for further standardization work in this area;\r\n-\temphasising
+    on security related elements of EFC that need to be considered in a C-ITS environment.\r\nThe
+    scope of this Technical Report is limited to in-vehicle ITS Stations. However,
+    an EFC service always requires the involvement of in-vehicle and central functionalities.
+    Furthermore, for enforcement purposes as well as in DSRC based toll domains for
+    toll charging purposes also, it is essential that road-side based functions are
+    provided and operated. In order to facilitate EFC services a set of functionalities,
+    tasks and responsibilities are defined and specified in an EFC role model (ISO
+    17573). These functionalities, tasks and responsibilities are shared between the
+    roles Toll Charger, Toll Service Provider, Road User and Interoperability Management.
+    All these roles interact with each other. As a consequence this Technical Report
+    provides in various areas explanations that are beyond the in-vehicle environment.
+    This is required in order to present the full environment and context. It keeps
+    the readability of this document at a sound level and provides valuable information
+    to those readers which are not yet familiar with EFC in detail.\r\nOutside the
+    scope of this Technical Report is:\r\n-\tdetailed technical specifications for
+    EFC services and applications on C-ITS systems;\r\n-\timplementation specific
+    elements."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 12813
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN-SPACE-ISO%2FTS-SPACE-12813,37480&cs=15A371FEF94827E30B4EDFCEBFD987FA1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 13141
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN-SPACE-ISO%2FTS-SPACE-13141,37480&cs=1C8D9D4785E05759E57759FE895104C98
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 17575-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN-SPACE-ISO%2FTS-SPACE-17575-2,37480&cs=13674C623C744E77181B248970EEFA5A5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15509
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-15509,37480&cs=1ACF08931DD6CA69BCFE92EF7D1C4EB9A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14906
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-14906,37480&cs=195DED8DE24593356BEBA65EA24384171
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17573
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17573,37480&cs=1FA1614177A9EDA7E1A44589AF7D63BAD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:37480&cs=16BC8BE072FE9E7FCF7DDA6498EDDF8D2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16690'

@@ -1,0 +1,123 @@
+---
+id: CENISOTS198442015
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Identification of medicinal products
+  type: title-main
+- language: en
+  script: Latn
+  content: Implementation guidelines for data elements and structures for the unique
+    identification and exchange of regulated information on substances (ISO/TS 19844:2015)
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Identification of medicinal products - Implementation
+    guidelines for data elements and structures for the unique identification and
+    exchange of regulated information on substances (ISO/TS 19844:2015)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:59944,6232&cs=1FCC0554190D4EAC2C105F75DD0E5F1DB
+docidentifier:
+- content: CEN ISO/TS 19844:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+  at: '2015-12-23'
+- type: announced
+  at: '2016-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO/TS 19844:2015 is used in the implementation of ISO 11238. ISO/TS 19844:2015
+    defines substances based on their scientific identity (i.e. what they are) rather
+    than on their use or method of production.\r\nISO 11238 provides the conceptual
+    framework for defining substances and specified substances and for assigning unique
+    identifiers in the context of the ISO IDMP standards. ISO 11238 describes general
+    concepts for defining and distinguishing substances and a high level model for
+    the structuring of information for substances. ISO/TS 19844:2015 provides detailed
+    explanations of each type or grouping of substance information, an element-by-element
+    description for implementation of ISO 11238, and examples for a variety of substances
+    and specified substances. \r\nThis first edition of ISO/TS 19844:2015 will only
+    address substances, and Groups 1 to 3 of the specified substances as defined in
+    ISO 11238 and Annexes A, B, C, and D. It is anticipated that specified substances
+    Group 4, as defined in ISO 11238, will be addressed in a subsequent edition of
+    ISO/TS 19844:2015. Some information that would typically fall under specified
+    substances Group 4 may be covered in the Annexes of ISO/TS 19844:2015. This information,
+    although not defining of either a substance or a specified substance Group 1,
+    may be essential to distinguishing substances.\r\nISO/TS 19844:2015 addresses
+    the following:\r\nData elements necessary for defining substances and specified
+    substances Groups 1 to 3; \r\nThe logical use of data elements as defined in ISO
+    11238;\r\nSubstances and specified substances Groups 1 to 3 business rules for
+    \r\n- determining necessary data elements,\r\n- distinguishing and defining materials
+    according to ISO 11238,\r\n- triggering the assignment of identifiers."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 19844:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61975&cs=1899952E0EA4874BE69A8BA0AE12AE498
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19844'

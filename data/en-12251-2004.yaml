@@ -1,0 +1,134 @@
+---
+id: EN122512004
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Secure User Identification for Health Care
+  type: title-main
+- language: en
+  script: Latn
+  content: Management and Security of Authentication by Passwords
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Secure User Identification for Health Care - Management
+    and Security of Authentication by Passwords
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:23359,6232&cs=1A1B0EC7CA6C04B65CA236A1C824F94BF
+docidentifier:
+- content: EN 12251:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-06-21'
+- type: issued
+  at: '2004-08-18'
+- type: announced
+  at: '2004-11-30'
+- type: published
+  at: '2005-02-28'
+- type: obsoleted
+  at: '2005-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document is designed to improve the authentication of individual
+    users of health care IT systems, by strengthening the automatic software procedures
+    associated with the management of user identifiers and passwords, without resorting
+    to additional hardware facilities.\r\nThis document applies to all information
+    systems (hereafter called systems) within the health care environment that handle
+    or store sensitive person identifiable health information, using passwords as
+    the only means of authenticating the entered user identifier, i.e., verifying
+    the claimed identity of a user. Systems that fall within the scope of this document
+    include for example electronic patient record systems, patient administrative
+    systems and laboratory systems, containing personal health information.\r\nThis
+    document does not apply to systems outside the health care environment. Neither
+    does it apply to systems within the health care environment that use other means
+    of identification and authentication, such as smart cards, biometric methods or
+    other technical facilities.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12251:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12570&cs=13C4A73BDF535C36A2098B086CED92189
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 7498-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-7498-2,23359&cs=1D8DEEF5E2C6FFCF524FAFF6EF45EFB8E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:23359&cs=1BCA2BEC6D94ABED51DC5F0A6CEF55D85
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12251'

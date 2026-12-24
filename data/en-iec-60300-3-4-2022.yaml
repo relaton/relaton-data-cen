@@ -1,0 +1,127 @@
+---
+id: ENIEC60300342022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dependability management
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-4: Application guide'
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of dependability requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Dependability management - Part 3-4: Application guide - Specification
+    of dependability requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:64448,1258073&cs=1B6C9B04884133F2547F168A7C5AC8568
+docidentifier:
+- content: EN IEC 60300-3-4:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-04-15'
+- type: issued
+  at: '2022-04-22'
+- type: announced
+  at: '2022-07-15'
+- type: published
+  at: '2023-01-15'
+- type: obsoleted
+  at: '2025-04-15'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Dependability
+      identifier:
+      - type: number
+        content: '56'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60300-3-4:2022 gives guidance on specifying dependability requirements and collating these requirements in a specification, together with a list of the means of assuring the achievement of the dependability requirements.
+
+    The guidance provided includes:
+
+    • specifying quantitative and qualitative reliability, maintainability, supportability and availability requirements;
+
+    • advising acquirers on how to ensure that the requirements can be fulfilled by suppliers;
+
+    • advising suppliers to help them meet the acquirer's requirements.
+
+    Other obligations, such as legislation and governmental regulations, can also place requirements on items, in addition to any requirements derived in accordance with this document.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60300-3-4:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48709&cs=16A01F8F050836624B18071C871F76F1A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-192
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-192,64448&cs=1954A15C86036DB27E23454C4F358DA3E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.100.40
+    text: Research and development
+  - code: 03.120.01
+    text: Quality in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60300'
+    partnumber: '3'

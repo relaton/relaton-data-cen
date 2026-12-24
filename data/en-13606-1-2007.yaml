@@ -1,0 +1,137 @@
+---
+id: EN1360612007
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic health record communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Reference model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Electronic health record communication - Part 1:
+    Reference model'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:21974,6232&cs=19335DECD296AACCE1667E89B7A4C151E
+docidentifier:
+- content: EN 13606-1:2007
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-12-15'
+- type: issued
+  at: '2007-02-28'
+- type: announced
+  at: '2007-05-31'
+- type: published
+  at: '2007-08-31'
+- type: obsoleted
+  at: '2007-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard specifies the communication of part or all of the
+    electronic health record (EHR) of a single identified subject of care between
+    EHR systems, or between EHR systems and a centralised EHR data repository.\r\nIt
+    may also be used for EHR communication between an EHR system or repository and
+    clinical applications or middleware components (such as decision support components)
+    that need to access or provide EHR data. \r\nThis European Standard will predominantly
+    be used to support the direct care given to identifiable individuals, or to support
+    population monitoring systems such as disease registries and public health surveillance.
+    Uses of health records for other purposes such as teaching, clinical audit, administration
+    and reporting, service management, research and epidemiology, which often require
+    anonymisation or aggregation of individual records, are not the focus of this
+    European Standard but such secondary uses might also find the standard useful.\r\nThis
+    Part 1 of the multipart series is an Information Viewpoint specification as defined
+    by the Open Distributed Processing – Reference model: Overview (ISO/IEC 10746-1).
+    This European Standard is not intended to specify the internal architecture or
+    database design of EHR systems."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 13606-1:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12511&cs=1A266A6E45A02A6ABCD274E5F0F615B4E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13606-1:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:37863&cs=147585FBADD71647D521F7DDB81A6C2B1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:21974&cs=15708976522CE73605B586DBA075148B5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13606'
+    partnumber: '1'

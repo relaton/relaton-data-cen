@@ -1,0 +1,118 @@
+---
+id: FprEN183561
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Customer Data Access and Portability in the Insurance Sector – Part 1:
+    Semantic interface and data model'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Customer Data Access and Portability in the Insurance Sector – Part 1:
+    Semantic interface and data model'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:81833,2066522&cs=1855B07DD95272A856BEB4E378986B4AD
+docidentifier:
+- content: FprEN 18356-1
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Digital information Interchange in the Financial Industry
+      identifier:
+      - type: number
+        content: '445'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "Article 20 GDPR and Article 4 and 5 the proposed FIDA Regulation require
+    the data access and portability of customer data. To support this demand CEN/TC
+    445 will organise the standardisation project with its Working Group 1 in which
+    the following European standardisation deliverable will be developed.\r\n\r\nEuropean
+    Standard (EN) for the semantic specification of the interfaces\r\n\r\nThe scope
+    of this EN for customer (natural or legal person) data access and portability
+    in the insurance sector should be based on the insurance-specific part of the
+    proposed FIDA Regulation and therefore should contain:\r\n\r\n•\tSemantic specifications
+    for the processes to support the data access and portability. These specifications
+    define on the business level the functions and the behaviour for the following
+    process interfaces:\r\n- Request of the customer to the data holder for an actual
+    transfer of the customer data (Article 4 FIDA).\r\n- Transfer of the requested
+    customer data from the data holder to the requesting customer (Article 4 FIDA).\r\n-
+    Request of a data user to a data holder for an actual transfer of customer data
+    under a permission of the customer (Article 5 FIDA).\r\n- Transfer of the requested
+    customer data from the data holder to the requesting data user (Article 5 FIDA).\r\n\r\n•\tSematic
+    specifications for the customer data to be transferred by the above processes.
+    The scope of the customer data will be limited to the insurance-specific part
+    of the FIDA proposal defined in the Article 2 (1) and Article 3 (3) of FIDA. These
+    specifications define on the business level each element of the customer data
+    with identification, name, precise definition, and value type (text, number, amount,
+    quantity, percentage, date, etc.). The composition of these data elements forms
+    a semantic data model for the insurance-specific customer data. The data model
+    will consist of the following parts:\r\n- General data of the policy holder (including
+    address, contact details, profession, payment means, etc.).\r\n- General data
+    of the insurance policy (including policy number, insurance product and coverages,
+    insured period, premium amounts, etc.).\r\n- Data specific to the consumers’ insured
+    assets which are collected for the purposes of a demands and needs test.\r\n-
+    Data depending on class of business, such as\r\n- Motor insurance (details about
+    vehicle, usage, drivers),\r\n- Property insurance (details about building, household
+    or other objects),\r\n- Liability insurance (details about insured persons and
+    their activities),\r\n- Accident insurance (details about insured persons and
+    their activities),\r\n- Insurance-based investment products (details about insured
+    persons and the savings, investments, pension rights, etc.).\r\n\r\nThe EN specifies
+    the processes and the data model on the semantic level in a syntax-neutral format,
+    independent from its representation in a concrete implementation syntax."
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.060'
+    text: Finances. Banking. Monetary systems. Insurance
+  - code: 35.240.20
+    text: IT applications in office work
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18356'
+    partnumber: '1'

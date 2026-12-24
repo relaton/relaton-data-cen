@@ -1,0 +1,108 @@
+---
+id: ENIEC6255932018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Use case methodology
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Definition of use case template artefacts into an XML serialized
+    format'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Use case methodology - Part 3: Definition of use case template artefacts
+    into an XML serialized format'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62067,1258595&cs=196EB34B8DD8F511883A0A74CA1A0A302
+docidentifier:
+- content: EN IEC 62559-3:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-01-17'
+- type: issued
+  at: '2018-03-09'
+- type: announced
+  at: '2018-04-17'
+- type: published
+  at: '2018-10-17'
+- type: obsoleted
+  at: '2021-01-17'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: System aspects of electrical energy supply
+      identifier:
+      - type: number
+        content: 8X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62559-3:2017 defines the core concepts and their serialization into XML syntactic format of a use case template, an Actor list and list for detailed requirements  This provides a common XML format for importing/exporting use case information between a variety of modelling software and repositories.
+
+    For complex systems, the use case methodology supports a common understanding of functionalities, Actors and processes across different technical committees or even different organizations. Developed as software engineering tool, the methodology can be used to support the development of standards as it facilitates the analysis of requirements in relation to new or existing standards. Further arguments for the use case methodology and background information are available in IEC 62559-1.
+
+    This part of IEC 62559 establishes the interfaces between the different use case repositories and/or UML engineering software tools. Once this level of interoperability is achieved, IEC 62559 can provide a reliable mechanism to interpret those XML data in order to represent graphically UML use cases.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62559-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62559-2,62067&cs=1795D9655E17A25E6E55A895A9B95C118
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62559'
+    partnumber: '3'

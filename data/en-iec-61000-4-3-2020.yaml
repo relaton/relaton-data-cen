@@ -1,0 +1,147 @@
+---
+id: ENIEC61000432020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-3 : Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiated, radio-frequency, electromagnetic field immunity test
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-3 : Testing and measurement
+    techniques - Radiated, radio-frequency, electromagnetic field immunity test'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:64480,1258289&cs=1ABBEE5FD66B1D98527E4D69DE4495C32
+docidentifier:
+- content: EN IEC 61000-4-3:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-10-13'
+- type: issued
+  at: '2020-10-30'
+- type: announced
+  at: '2021-01-13'
+- type: published
+  at: '2021-07-13'
+- type: obsoleted
+  at: '2023-10-13'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61000-4-3:2020 is applicable to the immunity requirements of electrical and electronic equipment to radiated electromagnetic energy. It establishes test levels and the required test procedures. The object of this document is to establish a common reference for evaluating the immunity of electrical and electronic equipment when subjected to radiated, radio-frequency electromagnetic fields. The test method documented in this part of IEC 61000 describes a consistent method to assess the immunity of an equipment or system against RF electromagnetic fields from RF sources not in close proximity to the EUT. The test environment is specified in Clause 6. NOTE 1 As described in IEC Guide 107, this is a basic EMC publication for use by product committees of the IEC. As also stated in Guide 107, the IEC product committees are responsible for determining whether this immunity test standard should be applied or not, and if applied, they are responsible for determining the appropriate test levels and performance criteria. TC 77 and its sub-committees are prepared to co-operate with product committees in the evaluation of the value of particular immunity tests for their products. NOTE 2 Immunity testing against RF sources in close proximity to the EUT is defined in IEC 61000-4-39. Particular considerations are devoted to the protection against radio-frequency emissions from digital radiotelephones and other RF emitting devices. NOTE 3 Test methods are defined in this part for evaluating the effect that electromagnetic radiation has on the equipment concerned. The simulation and measurement of electromagnetic radiation is not adequately exact for quantitative determination of effects. The test methods defined in this basic document have the primary objective of establishing an adequate reproducibility of testing configuration and repeatability of test results at various test facilities. This document is an independent test method. It is not possible to use other test methods as substitutes for claiming compliance with this document. This fourth edition cancels and replaces the third edition published in 2006, Amendment 1:2007 and Amendment 2:2010. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - testing using multiple test signals has been described;
+
+    - additional information on EUT and cable layout has been added;
+
+    - the upper frequency limitation has been removed to take account of new services;
+
+    - the characterization of the field as well as the checking of power amplifier linearity of the immunity chain are specified.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-3:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44294&cs=1063FBEC838213E25C026529DEE640DC8
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-3:2006/A1:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53707&cs=1B31A49893E3691A5D19BF52BC842AFEE
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-3:2006/A2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46448&cs=1D42D31317EC42EFBB20B67A14C5C262B
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-3:2006/IS1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42316&cs=1AB9F5B1A1B2B19D58E514643BCB975CA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-161
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-161,64480&cs=1291D7F5E0A1366BDD40FB920B624D9DB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '4'

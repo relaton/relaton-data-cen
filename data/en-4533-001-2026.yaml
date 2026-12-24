@@ -1,0 +1,158 @@
+---
+id: EN45330012026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fibre optic systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Handbook -- Part 001: Termination methods and tools'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Fibre optic systems - Handbook -- Part 001: Termination
+    methods and tools'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78734,6378&cs=1E91BCAC82ADCA176EF425F2919D63584
+docidentifier:
+- content: EN 4533-001:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-12-14'
+- type: issued
+  at: '2026-12-23'
+- type: announced
+  at: '2027-03-31'
+- type: published
+  at: '2027-07-30'
+- type: obsoleted
+  at: '2027-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tGeneral\r\nThis document examines the termination of optical fibre
+    cables used in aerospace applications. Termination is the act of installing an
+    optical terminus onto the end of a buffered fibre or fibre optic cable. It encompasses
+    several sequential procedures or practices. Although termini have specific termination
+    procedures, many share common elements and these are discussed in this document.
+    Termination is required to form an optical link between any two network or system
+    components or to join fibre optic links together.\r\nThe fibre optic terminus
+    features a precision ferrule with a tight tolerance central bore hole to accommodate
+    the optical fibre (suitably bonded in place and highly polished). Accurate alignment
+    with another (mating) terminus is provided within the interconnect (or connector)
+    alignment mechanism. As well as single fibre ferrules, it is noted that multi-fibre
+    ferrules exist (e.g. the MT ferrule), and these are also discussed in this document.\r\nAnother
+    technology used to connect 2 fibres is the expanded beam. 2 ball lenses are used
+    to expand, collimate and then refocus the light from and to fibres. Contacts are
+    not mated together. It helps reducing the wear between 2 contacts and allows more
+    mating cycles. This technology is less sensitive to misalignments and dust. Losses
+    are remaining more stable than butt joint contact even if the nominal loss is
+    higher.\r\nNOTE\tCurrent terminology in the aerospace fibre optics community refers
+    to an optical terminus or termini. The term optical contact can be seen in some
+    documents and has a similar meaning. However, the term contact is now generally
+    reserved for electrical interconnection pins. The optical terminus (or termini)
+    is housed within an interconnect (connector is an equivalent term). Interconnects
+    can be single-way or multi-way. The interconnect or connector will generally house
+    the alignment mechanism for the optical termini (usually a precision split-C sleeve
+    made of ceramic or metal). It is important that the reader is aware of these different
+    terms.\r\nAn optical link can be classified as a length of fibre optic cable terminated
+    at both ends with fibre optic termini. The optical link provides the transmission
+    line between any two components via the optical termini which are typically housed
+    within an interconnecting device (typically a connector) with tight tolerancing
+    within the alignment mechanisms to ensure a low loss light transmission.\r\nThis
+    document explains the need for high integrity terminations, provides insight into
+    component selection issues and suggests best practice when terminating fibres
+    into termini for high integrity applications. A detailed review of the termination
+    process can be found in Clause 4 of this document and is organized in line with
+    the sequence of a typical termination procedure.\r\nThe vast number of cable constructions
+    and connectors available make defining a single termination instruction that is
+    applicable to all combinations very difficult. Therefore, this handbook concentrates
+    on the common features of most termination practices and defining best practice
+    for current to near future applications of fibre optics on aircraft. This has
+    limited the studies within this part to currently available ‘avionic’ silica fibre
+    cables and adhesive filled butt-coupled type connectors. Many of the principles
+    described, however, would still be applicable for other termination techniques.
+    Other types of termination are considered further in EN 4533 004.\r\nIt is noted
+    that the adhesive based pot-and-polish process is applicable to the majority of
+    single-way fibre optic interconnects connectors and termini for multi-way interconnects
+    and connectors. They share this commonality.\r\n1.2\tNeed for high-integrity terminations\r\nIn
+    order to implement a fibre optic based system on an aircraft, it is vital to ensure
+    that all the constituent elements of the system will continue to operate, to specification,
+    over the life of the system.\r\n..."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4533-001:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41670&cs=1172A4A1570E8DAD0CE7A43EF46390698
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:78734&cs=1B86DE7F525D02657C023841307C66B9D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '4533'
+    partnumber: '001'

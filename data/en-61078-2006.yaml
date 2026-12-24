@@ -1,0 +1,117 @@
+---
+id: EN610782006
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Analysis techniques for dependability
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reliability block diagram and boolean methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Analysis techniques for dependability - Reliability block diagram and boolean
+    methods
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:52513,1258073&cs=17FCA630FEB646D4BA41FABB5A54B7F9F
+docidentifier:
+- content: EN 61078:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-03-01'
+- type: issued
+  at: '2006-05-18'
+- type: announced
+  at: '2006-06-01'
+- type: published
+  at: '2006-12-01'
+- type: obsoleted
+  at: '2009-03-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Dependability
+      identifier:
+      - type: number
+        content: '56'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard describes procedures for modelling the dependability
+    of a system and for using the model in order to calculate reliability and availability
+    measures. The RBD modelling technique is intended to be applied primarily to systems
+    without repair and where the order in which failures occur does not matter. For
+    systems where the order of failures is to be taken into account or where repairs
+    are to be carried out, other modelling techniques, such as Markov analysis, are
+    more suitable.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61078:1993
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:58284&cs=18BD831D6C018A01211B121E7AE5B40CE
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61078:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60119&cs=1E26BEFF71445FA72C53AB246AF925314
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: 03.120.99
+    text: Other standards related to quality
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61078'

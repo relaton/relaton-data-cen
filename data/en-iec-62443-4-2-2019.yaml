@@ -1,0 +1,139 @@
+---
+id: ENIEC62443422019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security for industrial automation and control systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-2: Technical security requirements for IACS components'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Security for industrial automation and control systems - Part 4-2: Technical
+    security requirements for IACS components'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:64827,1257871&cs=193A550DA8F0B18F4B89AA80C371928F0
+docidentifier:
+- content: EN IEC 62443-4-2:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-04-03'
+- type: issued
+  at: '2019-04-12'
+- type: announced
+  at: '2019-07-03'
+- type: published
+  at: '2020-01-03'
+- type: obsoleted
+  at: '2022-04-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62443-4-2:2019 provides detailed technical control system component requirements (CRs) associated with the seven foundational requirements (FRs) described in IEC TS 62443-1-1 including defining the requirements for control system capability security levels and their components, SL-C(component).
+
+    As defined in IEC TS 62443-1-1 there are a total of seven foundational requirements (FRs):
+
+    a) identification and authentication control (IAC),
+
+    b) use control (UC),
+
+    c) system integrity (SI),
+
+    d) data confidentiality (DC),
+
+    e) restricted data flow (RDF),
+
+    f) timely response to events (TRE), and
+
+    g) resource availability (RA).
+
+    These seven FRs are the foundation for defining control system security capability levels. Defining security capability levels for the control system component is the goal and objective of this document as opposed to SL-T or achieved SLs (SL-A), which are out of scope.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-3-3:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:66556&cs=1BADC469A95C90365461A33FF47C6B770
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-4-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62443-4-1,64827&cs=10CAEF3E5F9D6E8806E7D2A57490EC2EE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 62443-1-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-62443-1-1,64827&cs=1CCBC192F2AB9FEF2171A13D522EC3BB3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62443'
+    partnumber: '4'

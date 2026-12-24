@@ -1,0 +1,116 @@
+---
+id: CENTS1512122011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal Services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hybrid Mail
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Secured electronic postal services (SePS) interface specification
+    -- EPCM Service'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Postal Services - Hybrid Mail - Part 2: Secured electronic postal services
+    (SePS) interface specification -- EPCM Service'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:34377,6301&cs=143C020755959F83374193EDE9BDC375C
+docidentifier:
+- content: CEN/TS 15121-2:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-08-09'
+- type: issued
+  at: '2011-01-19'
+- type: announced
+  at: '2011-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies a secured electronic postal service, referred
+    to as the Electronic Postal Certification Mark (EPCM) service, which provides
+    a chain of evidence, stored by an administration as a trusted third party, to
+    prove the existence of an electronic event, for a certain content, at a certain
+    date and time, and involving one or more identified parties.\r\nThe service is
+    defined by reference to the concepts, schemas and operations defined in \r\nCEN/TS
+    15121-1, Postal Services - Hybrid Mail - Part 1: Secured electronic postal services
+    (SePS) interface specification - Concepts, schemas and operations. It requires
+    support for five core SePS operations and permits optional support seven others.
+    \r\nThis version of the specification does not cover:\r\n-\ta description of the
+    issues surrounding inter-operability between multiple postal SePS implementations
+    when a business transaction Lifecycle requires the participation of more than
+    one SePS implementation in a cross-border scenario involving two or more postal
+    services; \r\n-\tissues surrounding SePS usage in a ‘multiple Certificate Authority’
+    scenario where inter-operating posts are participating in a cross-border transaction
+    as described above; \r\n-\texamination of \"Certificate Authority deployment model\"
+    alternatives necessitated by the cross-border scenarios described above."
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN/TS 15121-2 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:79608&cs=17EA21C35C1869CDAE8E7F48129DB129B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.240'
+    text: Postal services
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15121'
+    partnumber: '2'

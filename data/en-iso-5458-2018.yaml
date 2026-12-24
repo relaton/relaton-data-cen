@@ -1,0 +1,149 @@
+---
+id: ENISO54582018
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Geometrical tolerancing
+  type: title-main
+- language: en
+  script: Latn
+  content: Pattern and combined geometrical specification (ISO 5458:2018)
+  type: title-part
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS) - Geometrical tolerancing - Pattern
+    and combined geometrical specification (ISO 5458:2018)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:41272,6271&cs=18758CA237CD73E49BB98BB2E4BE6AD31
+docidentifier:
+- content: EN ISO 5458:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-02-25'
+- type: issued
+  at: '2018-06-06'
+- type: announced
+  at: '2018-09-30'
+- type: published
+  at: '2018-12-31'
+- type: obsoleted
+  at: '2018-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Dimensional and geometrical product specification and verification
+      identifier:
+      - type: number
+        content: '290'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document establishes complementary rules to ISO 1101 to be applied to pattern specifications and defines rules to combine individual specifications, for geometrical specifications e.g. using the symbols POSITION, SYMMETRY, LINE PROFILE and SURFACE PROFILE, as well as STRAIGHTNESS (in the case where the toleranced features are nominally coaxial) and FLATNESS (in the case where the toleranced features are nominally coplanar) as listed in Annex C.
+    These rules apply when a set of tolerance zones are grouped together with location or orientation constraints, through the use of the CZ, CZR or SIM modifiers.
+    This document does not cover the use of the pattern specifications when the least and maximum material requirement is applied (see ISO 2692).
+    This document does not cover the establishment of common datum (see ISO 5459) based on pattern features.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 5458:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14389&cs=17F76E25F5ED6739F27B675CC8FB94C7F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1101
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-1101,41272&cs=18BE5B6DF19BFBB0C1580BBBFB0C7588D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17450-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17450-1,41272&cs=13F86ACA419719B5D973BCAE5C072E009
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17450-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17450-2,41272&cs=1F8BF67CE4C967168C7625E0F04BD0E10
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 22432
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-22432,41272&cs=121ADF9F12594991B02DE8484B37F5200
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8015,41272&cs=1163F75898D55D60D68292BF7B6B88D3A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.040.10
+    text: Limits and fits
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '5458'

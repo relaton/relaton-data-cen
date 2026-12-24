@@ -1,0 +1,115 @@
+---
+id: ENISO2159712020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information container for linked document delivery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Exchange specification
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Container (ISO 21597-1:2020)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information container for linked document delivery - Exchange specification
+    - Part 1: Container (ISO 21597-1:2020)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:65562,1991542&cs=122A8C8D42A45AEB3D28AEA3E111464CF
+docidentifier:
+- content: EN ISO 21597-1:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-04-20'
+- type: issued
+  at: '2020-04-22'
+- type: announced
+  at: '2020-07-31'
+- type: published
+  at: '2020-10-31'
+- type: obsoleted
+  at: '2020-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Information Modelling (BIM)
+      identifier:
+      - type: number
+        content: '442'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines an open and stable container format to exchange files of a heterogeneous nature to deliver, store and archive documents that describe an asset throughout its entire lifecycle.
+    It is suitable for all parties dealing with information concerning the built environment, where there is a need to exchange multiple documents and their interrelationships, either as part of the process or as contracted deliverables. The format is intended to use resources either included in the container (such as documents) or referenced remotely (such as web resources). A key feature is that the container can include information about the relationships between the documents. Relevant use-cases reflect the need for information exchange during the entire life cycle of any built asset and can include, but are not limited to, the handover of
+    - a published bidding package,
+    - required project deliverables at a specific project stage (e.g. when proposing different design scenarios),
+    - shared information as background or for further development,
+    - published approval packages, or
+    - information about versions between partners to provide a means to reference particular states of the information and track changes.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 21320-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-21320-1,65562&cs=1DBB83474E82B7F7DB8350B815299583D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.010.01
+    text: Construction industry in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '21597'
+    partnumber: '1'

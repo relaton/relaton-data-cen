@@ -1,0 +1,128 @@
+---
+id: CENTS1661412026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Network and Timetable Exchange (NeTEx)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Public transport network topology exchange format'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Network and Timetable Exchange (NeTEx) - Part 1: Public
+    transport network topology exchange format'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80166,6259&cs=12417FB166F6555BBAEF97A4C4741DEE9
+docidentifier:
+- content: CEN/TS 16614-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-02-09'
+- type: issued
+  at: '2026-02-18'
+- type: announced
+  at: '2026-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "16614 (NeTEx) is composed of a series of standards:\r\n-\tPart 1: Description
+    of the public transport network topology exchange format. \r\n-\tPart 2: Description
+    of the scheduled timetables exchange format.\r\n-\tPart 3: Description of the
+    fare information exchange format.\r\n-\tPart 4: Description of the passenger information
+    European profile (EPIP).\r\n-\tPart 5: Description of the alternative modes exchange
+    format.\r\n-\tPart 6: Description of the accessibility European profile (EPIAP).\r\n\r\nThe
+    present update concerns Part 1.\r\n\r\nAll the parts will be updated together,
+    except Part 6 currently under formal vote (a NWI is produced for each Part). This
+    update is done in a similar timeframe as the Transmodel (EN12896) revision, to
+    achieve the best possible consistency.\r\nThe updated version of TS 16614 is going
+    to be published as NeTEx v2.\r\n\r\nThe global updates consist in the following
+    main extensions/enhancements: \r\n-\tDeck plan allowing for a digitalised representation
+    of spaces and equipment on board vehicles (with considerations of accessibility
+    features),\r\n-\tPhysical layout of compound vehicles (e.g. train composition),\r\n-\tMultiple
+    minor enhancements, adjustments, and fixes to consider all the feedback from the
+    previous versions of NeTEx, especially in the context of the European Delegated
+    Regulation EU 2017/1926\r\nConsistency and coherences with Transmodel and SIRI
+    and OJP have also been challenged and minor updates are to be integrated in this
+    revision.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16614-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:66892&cs=1B7B4DE5ABE6A175AB3BD9DCECB03005E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:80166&cs=1146EF298AF99D1FCB75E164EEB9555D4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16614'
+    partnumber: '1'

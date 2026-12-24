@@ -1,0 +1,142 @@
+---
+id: EN1489012008
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application Interface for smart cards used as Secure Signature Creation
+    Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Basic services'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application Interface for smart cards used as Secure Signature Creation
+    Devices - Part 1: Basic services'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:26839,6205&cs=1A5B6EDB4485529FF069FDB79DE7F85B6
+docidentifier:
+- content: EN 14890-1:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-09-27'
+- type: issued
+  at: '2008-12-03'
+- type: announced
+  at: '2009-03-31'
+- type: published
+  at: '2009-06-30'
+- type: obsoleted
+  at: '2009-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "Part 1 of this series specifies the application interface to Smart Cards
+    during the usage phase, used as Secure Signature Creation Devices (SSCD) according
+    to the Terms of the European Directive on Electronic Signature 1999/93 to enable
+    interoperability and usage as SSCD on a national or European level.\r\nThis document
+    describes the mandatory services for the usage of Smart Cards as SSCDs based on
+    CEN CWA 14890. This covers the signing function, storage of certificates, the
+    related user verification, establishment and use of trusted path and channel,
+    requirements for key generation and the allocation and format of resources required
+    for the execution of those functions and related cryptographic token information.\r\nThereby
+    the functionality of CWA 14890-1 is enhanced in the following areas:\r\n- Device
+    authentication with Elliptic Curves (ELC) for existing asymmetric authentication
+    protocols (RSA Transport, Privacy Protocol),\r\n- Enhancement of existing asymmetric
+    authentication protocols due to privacy and non-traceability constraints,\r\n-
+    Card Verifiable (CV) Certificate Formats (self descriptive) with ELC for all types
+    of authentication and authorization protocols,\r\n- Secure Messaging Tags and
+    use of commands with Odd-INS Code in compliance to the actual ISO/IEC 7816-4,\r\n-
+    Further hash algorithms (SHA2–family) with corresponding Object identifier and
+    Algorithm references,\r\n- Use of AES in authentication protocols,\r\n- Use of
+    AES for secure messaging.\r\nThe following items are out of scope:\r\n1)\tThe
+    physical, electrical and transport protocol characteristics of the card,\r\n2)\tThe
+    external signature creation process and signature environment,\r\n3)\tThe elements
+    required to verify an electronic signature produced by a card used as a SCCD,\r\n4)\tThe
+    error handling process."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CWA 14890-1:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:23627&cs=1882B241B23B47F7A62E067338A318D65
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 419212-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:33927&cs=15F3C60DA6E3043A53D27D102ED3F4F28
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:26839&cs=1F688BBDBF9889B802509EAC22E535BE3
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14890'
+    partnumber: '1'

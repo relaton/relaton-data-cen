@@ -1,0 +1,128 @@
+---
+id: CENTS4192412014
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security Requirements for Trustworthy Systems Supporting Server Signing
+  type: title-main
+- language: en
+  script: Latn
+  content: Security Requirements for Trustworthy Systems Supporting Server Signing
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38189,6205&cs=13DB4898592DEFE78EEE3BFED22A9758F
+docidentifier:
+- content: CEN/TS 419241:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-10-14'
+- type: issued
+  at: '2014-03-26'
+- type: announced
+  at: '2014-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tGeneral\r\nThis document specifies security requirements and recommendations
+    for Trustworthy System Supporting Server Signing (TW4S) that generate advanced
+    electronic signatures as defined in Directive 1999/93/EC. This document may also
+    be applied to electronic signatures complying to Article 5(1) of Directive 1999/93/EC
+    employing a Secure Signature Creation Device (SSCD) compliant with Annex III and
+    supported by a qualified electronic signature.\r\nThe Server Signing Application
+    (SSA) runs on a networked server supporting one or more signatories to remotely
+    sign electronic documents using centralized signature keys held on the signing
+    server under sole control of the signatory.\r\nAn SSA is intended to deliver to
+    the user or to some other application process in a form specified by the user,
+    an Advanced- or where applicable a Qualified - Electronic Signature associated
+    with a Signer's Document as a Signed Data Object.\r\nThis document:\r\n-\tprovides
+    commonly recognized functional models of TW4S;\r\n-\tspecifies overall requirements
+    that apply across all of the services identified in the functional model;\r\n-\tspecifies
+    security requirements for each of the services identified in the SSA.\r\n-\tspecifies
+    security requirements for sensitive system components which may be used by the
+    SSA (e.g. Signature Creation Device (SCDev)).\r\nThis document does not specify
+    technologies and protocols, but rather identifies requirements on the security
+    on technologies to be employed.\r\n1.2\tOut of scope\r\nThe following aspects
+    are considered to be out of scope:\r\n-\tother trusted services that may be used
+    alongside this service such as signature validation service, time-stamping service
+    and information preservation service,\r\n-\tany application or system outside
+    of the SSA,\r\n-\tthe legal interpretation of any form of signature (e.g. the
+    implications of countersignatures, of multiple signatures and of signatures covering
+    complex information structures containing other signatures).\r\n1.3\tAudience\r\nThis
+    document specifies security requirements that are intended to be followed by:\r\n-\tproviders
+    of SSA systems.\r\n-\tTrust Service Providers (TSP) offering signature generation
+    service."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 419241-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61293&cs=197619E59B18776EC4C4865E1AB7A0037
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:38189&cs=140B6E4BD03CE67794C062D5815AE8B96
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '419241'

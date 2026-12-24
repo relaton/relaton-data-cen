@@ -1,0 +1,117 @@
+---
+id: CENISOTS181662016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Numerical welding simulation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Execution and documentation (ISO/TS 18166:2016)
+  type: title-main
+- language: en
+  script: Latn
+  content: Numerical welding simulation - Execution and documentation (ISO/TS 18166:2016)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38725,6103&cs=11B0B4588DD1A38896BE31190F19BCC6D
+docidentifier:
+- content: CEN ISO/TS 18166:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-12-03'
+- type: issued
+  at: '2016-03-30'
+- type: announced
+  at: '2016-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Welding and allied processes
+      identifier:
+      - type: number
+        content: '121'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO/TS 18166:2016 provides a workflow for the execution, validation, verification and documentation of a numerical welding simulation within the field of computational welding mechanics (CWM). As such, it primarily addresses thermal and mechanical finite element analysis (FEA) of the fusion welding (see ISO/TR 25901:2007, 2.165) of metal parts and fabrications.
+    CWM is a broad and growing area of engineering analysis.
+    ISO/TS 18166:2016 covers the following aspects and results of CWM, excluding simulation of the process itself:
+    -      heat flow during the analysis of one or more passes;
+    -      thermal expansion as a result of the heat flow;
+    -      thermal stresses;
+    -      development of inelastic strains;
+    -      effect of temperature on material properties;
+    -      predictions of residual stress distributions;
+    -      predictions of welding distortion.
+    ISO/TS 18166:2016 refers to the following physical effects, but these are not covered in depth:
+    -      physics of the heat source (e.g. laser or welding arc);
+    -      physics of the melt pool (and key hole for power beam welds);
+    -      creation and retention of non-equilibrium solid phases;
+    -      solution and precipitation of second phase particles;
+    -      effect of microstructure on material properties.
+    The guidance given by this Technical Specification has not been prepared for use in a specific industry. CWM can be beneficial in design and assessment of a wide range of components. It is anticipated that it will enable industrial bodies or companies to define required levels of CWM for specific applications.
+    This Technical Specification is independent of the software and implementation, and therefore is not restricted to FEA, or to any particular industry.
+    It provides a consistent framework for-primary aspects of the commonly adopted methods and goals of CWM (including validation and verification to allow an objective judgment of simulation results).
+    Through presentation and description of the minimal required aspects of a complete numerical welding simulation, an introduction to computational welding mechanics (CWM) is also provided. (Examples are provided to illustrate the application of this Technical Specification, which can further aid those interested in developing CWM competency).
+    Clause 4 of this Technical Specification provides more detailed information relating to the generally valid simulation structure and to the corresponding application. Clause 5 refers to corresponding parts of this Technical Specification in which the structure for the respective application cases is put in concrete terms and examples are given. Annex A presents a documentation template to promote the consistency of the reported simulation results.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 18166:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:79011&cs=1D6B16DA0B9F68CF14E274F98D548B49A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.160.01
+    text: Welding, brazing and soldering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18166'

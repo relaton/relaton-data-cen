@@ -1,0 +1,121 @@
+---
+id: EN62541102015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Programs'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 10: Programs'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42079,1257871&cs=14EAF124127AE860B73547E2F4CB8679A
+docidentifier:
+- content: EN 62541-10:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-04-14'
+- type: issued
+  at: '2015-04-24'
+- type: announced
+  at: '2015-07-14'
+- type: published
+  at: '2016-01-14'
+- type: obsoleted
+  at: '2018-04-14'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 62541-10:2015 is part of the overall OPC Unified Architecture (OPC
+    UA) standard series and defines the information model associated with Programs.
+    This includes the description of the NodeClasses, standard Properties, Methods
+    and Events and associated behaviour and information for Programs. This second
+    edition cancels and replaces the first edition published in 2012 and constitutes
+    a technical revision. It includes the following technical changes:\n\n- Based
+    on NIST review, security considerations have been included as 4.2.2;\n\n- Fixed
+    the definition of the Program Diagnostic Type into a data type (5.2.8) and added
+    missing data type for the Program Diagnostic Variable in the ProgramType in Table
+    5;\n\n- Corrected the BrowseName of the audit events for Program Transitions in
+    Table 7. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-10:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51695&cs=1CCA96F61B44D0D0CC15DD3FEE90DFF6E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-10:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:67648&cs=160B9215C72CE11B841C7A2B9BD527C2A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '10'

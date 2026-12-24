@@ -1,0 +1,134 @@
+---
+id: ENISO1854212012
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standardized repair and maintenance information (RMI) terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General information and use case definition (ISO 18542-1:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Standardized repair and maintenance information (RMI)
+    terminology - Part 1: General information and use case definition (ISO 18542-1:2012)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:32973,6282&cs=1FE588C89EEDCE352426725B3B20920B0
+docidentifier:
+- content: EN ISO 18542-1:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-11-30'
+- type: issued
+  at: '2012-12-01'
+- type: announced
+  at: '2013-03-31'
+- type: published
+  at: '2013-06-30'
+- type: obsoleted
+  at: '2013-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Road vehicles
+      identifier:
+      - type: number
+        content: '301'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 18542 is structured in two parts:
+
+    Part 1 defines a framework and a process for agreeing terms;
+    Part 2 defines the process implementation requirements for a terminology management system and for a Registration Authority with a digital annex.
+
+    The basic purpose of ISO 18542 is to facilitate searching of vehicle manufacturer (VM) repair and maintenance information (RMI) websites by independent operators (IOs).
+    ISO 18542-1:2012 provides a general overview and structure of each part of ISO 18542. It also specifies use cases related to repair and maintenance information (RMI) terminology in order to standardize the access to RMI for IOs.
+    The provision of the agreed automotive RMI terminology itself is outside the remit of ISO 18542 and therefore outside the scope of ISO 18542-1:2012. Rather, it is foreseen that the agreed automotive RMI terminology will follow a lifecycle beyond the timeframe of ISO 18542. It will be dependent upon the work of a Registration Authority, a Terminology Review Group for its creation and management, and of a digital annex for its publication. For the development of the digital annex, existing standards will be reviewed and elements included where appropriate and practical.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 18541-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-18541-1,32973&cs=1C16785088BBFB83E13A6F377FE57A63B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 18541-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-18541-2,32973&cs=11046C3865C08113366089BEBDAFF7E7D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 18542-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-18542-2,32973&cs=1B055577AC9AAB6800435C154682E9445
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18542'
+    partnumber: '1'

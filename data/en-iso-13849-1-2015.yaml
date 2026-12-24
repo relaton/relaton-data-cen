@@ -1,0 +1,130 @@
+---
+id: ENISO1384912015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety-related parts of control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General principles for design (ISO 13849-1:2015)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Safety of machinery - Safety-related parts of control systems - Part 1:
+    General principles for design (ISO 13849-1:2015)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:39285,6096&cs=1B4DC74C0492535F90627965F6943E151
+docidentifier:
+- content: EN ISO 13849-1:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-06-20'
+- type: issued
+  at: '2015-12-23'
+- type: announced
+  at: '2016-03-31'
+- type: published
+  at: '2016-06-30'
+- type: obsoleted
+  at: '2016-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Safety of machinery
+      identifier:
+      - type: number
+        content: '114'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 13849-1:2015 provides safety requirements and guidance on the principles for the design and integration of safety-related parts of control systems (SRP/CS), including the design of software. For these parts of SRP/CS, it specifies characteristics that include the performance level required for carrying out safety functions. It applies to SRP/CS for high demand and continuous mode, regardless of the type of technology and energy used (electrical, hydraulic, pneumatic, mechanical, etc.), for all kinds of machinery.
+    It does not specify the safety functions or performance levels that are to be used in a particular case.
+    This part of ISO 13849 provides specific requirements for SRP/CS using programmable electronic system(s).
+    It does not give specific requirements for the design of products which are parts of SRP/CS. Nevertheless, the principles given, such as categories or performance levels, can be used.
+    NOTE 1       Examples of products which are parts of SRP/CS: relays, solenoid valves, position switches, PLCs, motor control units, two-hand control devices, pressure sensitive equipment. For the design of such products, it is important to refer to the specifically applicable International Standards, e.g. ISO 13851, ISO 13856‑1 and ISO 13856‑2.
+    NOTE 2       For the definition of required performance level, see 3.1.24.
+    NOTE 3       The requirements provided in this part of ISO 13849 for programmable electronic systems are compatible with the methodology for the design and development of safety-related electrical, electronic and programmable electronic control systems for machinery given in IEC 62061.
+    NOTE 4       For safety-related embedded software for components with PLr = e, see IEC 61508?3:1998, Clause 7.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13849-1:2008/AC:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:32633&cs=128212DF802014D6E4516288B5D204578
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13849-1:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:29450&cs=152063AA636F3C692481FA97DE69C7107
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13849-1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:64935&cs=14BA95A0FB41D5EF49C1D1EE809F7738C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13849'
+    partnumber: '1'

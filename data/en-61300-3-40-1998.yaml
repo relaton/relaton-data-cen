@@ -1,0 +1,122 @@
+---
+id: EN613003401998
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic test and measurement procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-40: Examinations and measurements -- Extinction ratio of a polarization
+    maintaining (pm) fibre pigtailed connector'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Basic test
+    and measurement procedures - Part 3-40: Examinations and measurements -- Extinction
+    ratio of a polarization maintaining (pm) fibre pigtailed connector'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57002,1258371&cs=1D6330F055A080D62B170EFA8E4DFCFA8
+docidentifier:
+- content: EN 61300-3-40:1998
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1998-04-01'
+- type: issued
+  at: '1998-04-01'
+- type: announced
+  at: '1998-07-01'
+- type: published
+  at: '1999-01-01'
+- type: obsoleted
+  at: '2001-01-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic interconnect, passive and connectorised components
+      identifier:
+      - type: number
+        content: 86BXA
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61300-3-40:1998 describes the procedure to measure the ability of an
+    optical fibre connector to maintain a given extinction ratio across the connection
+    in pm fibre. In this test we limit the measurement to the most common case of
+    nearly linearly polarized light propagating in pm fibre. The term "extinction
+    ratio" used here refers to the proportion of light propagating in the two orthogonal
+    polarization axes of the fibre and is more properly defined as "polarization crosstalk".
+    "Extinction ratio" is the commonly used term. This procedure has been designed
+    for use with dedicated equipment in a manufacturing environment and thus incorporates
+    a rather elaborate test configuration. It should be noted that other more direct
+    test configurations can be used in suitably equipped optical laboratories. These
+    may be the subject of additional test procedures in the future. It should be noted
+    that this test procedure is not designed for long term continuous testing; drift
+    of polarization alignment can occur particularly in the single-mode fibre. Hence,
+    repeated rather than continuous measurement is required for long term testing
+    of components.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1998'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61300-3-55:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66455&cs=1ABFC3DB6A062C68C35D942769C0AB1C9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61300'
+    partnumber: '3:40'

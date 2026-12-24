@@ -1,0 +1,132 @@
+---
+id: EN60118132005
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electroacoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hearing aids
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 13: Electromagnetic compatibility (EMC)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electroacoustics - Hearing aids - Part 13: Electromagnetic compatibility
+    (EMC)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:53953,1257963&cs=1CF735A27A102BB97786D8CAE8A1BED4D
+docidentifier:
+- content: EN 60118-13:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-02-01'
+- type: issued
+  at: '2005-06-23'
+- type: announced
+  at: '2005-05-01'
+- type: published
+  at: '2006-01-01'
+- type: obsoleted
+  at: '2008-02-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electroacoustics
+      identifier:
+      - type: number
+        content: '29'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Covers all relevant EMC phenomena for hearing aids. EMC phenomena, such
+    as RF emission and electrostatic discharge, are not currently known to be a significant
+    problem in connection with hearing aids and are therefore not dealt with. Based
+    on new knowledge, they could be considered in connection with future revisions
+    or extensions of this standard. Hearing aid immunity to high frequency electromagnetic
+    fields originating from wireless telephone systems is currently identified as
+    the only relevant EMC phenomena regarding hearing aids. EN 61000-4-3 is the basis
+    for relevant EMC tests to be conducted on hearing aids. Measurement methods and
+    acceptance levels are described in this standard. For the purpose of this part
+    of EN 60118, two immunity classes of hearing aids are defined related to their
+    use. Bystander compatible is defined as a situation, which ensures that a hearing
+    aid is usable in environments where digital wireless devices are in operation
+    in the proximity of the hearing aid wearer. User compatible hearing aids will
+    ensure that a hearing aid is usable when the hearing aid wearer is using a digital
+    wireless device at the wearer´s own aided ear. Measurement methods for hearing
+    aids with non-acoustic outputs and for hearing aids connected to other equipment
+    by cables are not given in this standard.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60118-13:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46234&cs=1E532EC7699B037CB8A7F6BF3F93E6B59
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60118-13:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53924&cs=16843CD34D97E818B0D303098C3E4B6EE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60118'
+    partnumber: '13'

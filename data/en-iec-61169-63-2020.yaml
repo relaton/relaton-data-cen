@@ -1,0 +1,118 @@
+---
+id: ENIEC61169632020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 63: Sectional specification -- RF coaxial connectors with inner diameter
+    of outer conductor 6,5 mm (0,256 in) with bayonet lock -- Characteristic impedance
+    75 ohms (type BNC75)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 63: Sectional specification -- RF coaxial
+    connectors with inner diameter of outer conductor 6,5 mm (0,256 in) with bayonet
+    lock -- Characteristic impedance 75 ohms (type BNC75)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67180,1258597&cs=16D6E438CAADF07F282A90CC1445BB7DF
+docidentifier:
+- content: EN IEC 61169-63:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-06-30'
+- type: issued
+  at: '2020-07-24'
+- type: announced
+  at: '2020-09-30'
+- type: published
+  at: '2021-03-30'
+- type: obsoleted
+  at: '2023-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: RF and microwave passive components
+      identifier:
+      - type: number
+        content: 46F
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61169-63:2020 which is a sectional specification (SS), provides information and rules for the preparation of detail specifications (DS) for RF coaxial connectors which can preferably be used with RF cables 60096 IEC 50-3 of IEC 60096-2. These connector patterns are for low power, quick connect/disconnect applications using a bayonet type coupling mechanism and are commonly known as type "BNC" with characteristic impedance 75 W.
+
+    It describes the interface dimensions for general purpose connectors, dimensional details for standard test connectors together with gauging information and the mandatory tests selected from IEC 61169-1, applicable to all DS relating to type BNC connectors with characteristic impedance 75 W.
+
+    This document indicates the recommended performance characteristics to be considered when writing a DS and covers test schedules and inspection requirements.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60068-1,67180&cs=1477033B5EB1E1DA33BC7E66CB6508CCB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47085&cs=1AB7AB0379D108AA1F3618081D7903DE5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61169'
+    partnumber: '63'

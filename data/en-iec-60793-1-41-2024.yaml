@@ -1,0 +1,147 @@
+---
+id: ENIEC607931412024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical fibres
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-41: Measurement methods and test procedures'
+  type: title-main
+- language: en
+  script: Latn
+  content: Bandwidth
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical fibres - Part 1-41: Measurement methods and test procedures -
+    Bandwidth'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76132,1258369&cs=1810C687E922C5B6D052A8A15D697B98A
+docidentifier:
+- content: EN IEC 60793-1-41:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-05-24'
+- type: issued
+  at: '2024-05-31'
+- type: announced
+  at: '2024-08-24'
+- type: published
+  at: '2025-02-24'
+- type: obsoleted
+  at: '2027-05-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Optical fibres and optical fibre cables
+      identifier:
+      - type: number
+        content: 86A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60793-1-41:2024 is available as IEC 60793-1-41:2024 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 60793-1-41:2024 describes three methods for determining and measuring the modal bandwidth of multimode optical fibres (see IEC 60793-2-10, IEC 60793-2-30, and the IEC 60793‑2‑40 series). The baseband frequency response is directly measured in the frequency domain by determining the fibre response to a sinusoidaly modulated light source. The baseband response can also be measured by observing the broadening of a narrow pulse of light. The calculated response is determined using differential mode delay (DMD) data. The three methods are:
+
+    Method A – Time domain (pulse distortion) measurement
+
+    Method B – Frequency-domain measurement
+
+    Method C – Overfilled launch modal bandwidth calculated from differential mode delay (OMBc)
+
+    Method A and method B can be performed using one of two launches: an overfilled launch (OFL) condition or a restricted mode launch (RML) condition. Method C is only defined for A1-OM3 to A1-OM5 multimode fibres and uses a weighted summation of DMD launch responses with the weights corresponding to an overfilled launch condition. The relevant test method and launch condition is chosen according to the type of fibre.
+
+    NOTE 1 These test methods are commonly used in production and research facilities and are not easily accomplished in the field.
+
+    NOTE 2 OFL has been used for the modal bandwidth value for LED-based applications for many years. However, no single launch condition is representative of the laser (e.g. VCSEL) sources that are used for gigabit and higher rate transmission. This fact drove the development of IEC 60793-1-49 for determining the effective modal bandwidth of laser optimized 50 µm fibres. See IEC 60793-2-10 and IEC 61280-4-1 for more information.
+
+    This fourth edition cancels and replaces the third edition published in 2010. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) the addition of a direct reference for method A and method B.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60793-1-41:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44156&cs=1EF66D89D83E97B59B9E12B4F1614F6CB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60793-1-20
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60793-1-20,76132&cs=195D2A1BBBCB5012640585DB2F42B475C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60793-1-43
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60793-1-43,76132&cs=110D8793FBA5FE9FF663385CA7ECB702C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60793-1-49
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60793-1-49,76132&cs=1D12E2BF979F492F154D38FFD01D7EAE4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60793'
+    partnumber: '1'

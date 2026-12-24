@@ -1,0 +1,125 @@
+---
+id: EN62056532014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-3: DLMS/COSEM application layer'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS/COSEM suite - Part 5-3:
+    DLMS/COSEM application layer'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57678,1257151&cs=1825BDB2C615490626FE8CC4986BE10C8
+docidentifier:
+- content: EN 62056-5-3:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-07-10'
+- type: issued
+  at: '2014-03-07'
+- type: announced
+  at: '2014-06-07'
+- type: published
+  at: '2014-09-07'
+- type: obsoleted
+  at: '2016-07-10'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 620565-3:2013 specifies the DLMS/COSEM application layer in terms of
+    structure, services and protocols for COSEM clients and servers, and defines how
+    to use the DLMS/COSEM application layer in various communication profiles. It
+    defines services for establishing and releasing application associations, and
+    data communication services for accessing the methods and attributes of COSEM
+    interface objects, defined in IEC 62056-6-2, using either logical name (LN) or
+    short name (SN) referencing. This edition cancels and replaces IEC 62056-53 published
+    in 2006. It constitutes a technical revision.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-53:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50197&cs=1C7050EF3A690110C4EEF227782E982E1
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-5-3:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51082&cs=1EA19BD60DF19366CEF19C60F296FA7BA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  - code: '35.110'
+    text: Networking
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62056'
+    partnumber: '5:3'

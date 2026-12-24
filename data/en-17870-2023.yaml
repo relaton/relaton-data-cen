@@ -1,0 +1,114 @@
+---
+id: EN178702023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: eSafety
+  type: title-main
+- language: en
+  script: Latn
+  content: eCall additional data concept for equipment limitations
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - eSafety - eCall additional data concept
+    for equipment limitations
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:74676,6259&cs=197750E612B2C9A8A583097C3FC126A45
+docidentifier:
+- content: EN 17870:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-04-30'
+- type: issued
+  at: '2023-06-28'
+- type: announced
+  at: '2023-09-30'
+- type: published
+  at: '2023-12-31'
+- type: obsoleted
+  at: '2023-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines an additional data concept that can be transferred as the ‘optional additional data’ part of an eCall MSD, as defined in EN 15722, that can be transferred from a vehicle to a PSAP in the event of a crash or emergency via an eCall communication session.
+    The purpose of this document is to provide means to notify the PSAP of any limitations to the sending equipment that are endorsed by other standards, but not (immediately) apparent to the receiver. Lack of knowledge about these limitations can hamper the emergency process. This document describes an additional data concept which facilitates the inclusion of information about such limitations in a consistent and usable matter.
+    This document can be seen as an addendum to EN 15722; it contains as little redundancy as possible.
+    NOTE 1	The communications media protocols and methods for the transmission of the eCall message are not specified in this document.
+    NOTE 2	Additional data concepts can also be transferred, and it is advised to register any such data concepts using a data registry as defined in EN ISO 24978 [1]. See www.esafetydata.com for an example.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:74676&cs=156046DA831790C19DC883DDA4A2F4AE5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: '13.200'
+    text: Accident and disaster control
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17870'

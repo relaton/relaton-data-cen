@@ -1,0 +1,165 @@
+---
+id: ENISO1036052020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Acceptance and reverification tests for coordinate measuring systems (CMS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Coordinate measuring machines (CMMs) using single and multiple
+    stylus contacting probing systems using discrete point and/or scanning measuring
+    mode (ISO 10360-5:2020)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS) - Acceptance and reverification
+    tests for coordinate measuring systems (CMS) - Part 5: Coordinate measuring machines
+    (CMMs) using single and multiple stylus contacting probing systems using discrete
+    point and/or scanning measuring mode (ISO 10360-5:2020)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:64661,6271&cs=190B4C693F53F6EEE0696113DFB40D157
+docidentifier:
+- content: EN ISO 10360-5:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-03-22'
+- type: issued
+  at: '2020-04-15'
+- type: announced
+  at: '2020-07-31'
+- type: published
+  at: '2020-10-31'
+- type: obsoleted
+  at: '2020-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Dimensional and geometrical product specification and verification
+      identifier:
+      - type: number
+        content: '290'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies acceptance and periodic reverification tests of CMM performance with contacting probing systems and is only applicable to CMMs using:
+    —     any type of contacting probing system; and
+    —     spherical or hemispherical stylus tip(s).
+    NOTE    CMM probing performance tests are specified by the maximum permissible errors (MPEs), due to the impracticality of isolating the performance of the probing system from that of the CMM, even on a small artefact such as a test sphere.
+    This document applies to CMMs supplied with any of the following:
+    a)   single-stylus probing systems;
+    b)   multi-stylus probing systems with fixed multiple styli attached to a single probe (e.g. "star" stylus);
+    c)   multiple probing systems such as those with a stylus for each of their probes;
+    d)   systems with articulating probing systems;
+    e)   stylus and probe changing systems;
+    f)    manual (non-driven) and automated CMMs;
+    g)   installations including a scanning probe, capable of being used in a scanning mode.
+    This document is not applicable to non-contacting probing systems, which require different testing procedures.
+    The term ?combined CMM and multi-stylus probing system size error' has been shortened to ?multi-stylus size error' for convenience. This applies in similar cases.
+    If it is desirable to isolate the probing system performance as far as is practical, the influence of the CMM can be minimized but not eliminated. See Annex C for more information.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10360-5:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:26433&cs=123491C7BCB70327F5FD86E6BBE480E4D
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10360-4:2000/AC:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:22422&cs=1415DCC5AEA988FB3ABC4B7703E6AC016
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10360-4:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14394&cs=16C1FD75AB511D467BFEF99F5F41CDB94
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10360-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10360-1,64661&cs=15E4D2FB96ACEE0D28709F641D1826B13
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10360-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-10360-2,64661&cs=100759685132E84E81906D67A01F56DDF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14253-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14253-1,64661&cs=1E082EDCFBE407355AC175BD0436D077A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '10360'
+    partnumber: '5'

@@ -1,0 +1,207 @@
+---
+id: ENIEC61820322023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations for lighting and beaconing of aerodromes
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-2: Requirements for power supplies'
+  type: title-main
+- language: en
+  script: Latn
+  content: Particular requirements for series circuits
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical installations for lighting and beaconing of aerodromes - Part
+    3-2: Requirements for power supplies - Particular requirements for series circuits'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75540,1258211&cs=13DDF579907189DE74C8234B235E8D712
+docidentifier:
+- content: EN IEC 61820-3-2:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-11-14'
+- type: issued
+  at: '2023-11-24'
+- type: announced
+  at: '2024-02-14'
+- type: published
+  at: '2024-08-14'
+- type: obsoleted
+  at: '2026-11-14'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical installations for lighting and beaconing of aerodromes
+      identifier:
+      - type: number
+        content: '97'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61820-3-2:2023 specifies the requirements for power electronic converter systems (PECS) dedicated to powering aeronautical ground lighting (AGL) circuits with series circuit topology. An example of a traditional implementation is an AGL circuit with 6,6 A RMS nominal current, powered by a constant current regulator (CCR). In addition to revising the requirements for 6,6 A CCR setups, this document introduces requirements for general PECS for new AGL systems including systems specifically designed for LED based luminaires.
+
+    This first edition cancels and replaces IEC 61822 published in 2009. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to IEC 61822:2009:
+
+    a) introduction of power electronic converter systems (PECS) to be used in the aeronautical ground lighting systems other than the 6,6 A aeronautical ground lighting systems;
+
+    b) introduction of classification for different device types;
+
+    c) introduction of IEC 62477-1:2022 and IEC 62477-2:2018 as the basis for safety related requirements.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61822:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44421&cs=1593A834D317DB3EA99FC0ED360C0C00F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-55011,75540&cs=1CE54C05C432F3DF47E73C3A3BF39929B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60038
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60038,75540&cs=1613EF40E3259A4780527445FFF028249
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-6-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-6-5,75540&cs=19E586120E93EC2F2A7A9C79C2BC5C868
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61508-SPACE-series,75540&cs=13B79B622939FE7E21EB79AA3B0587207
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60076-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60076-11,75540&cs=1CB1C3B2EC6896C2AA5F459E97BB03DE0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-6-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61000-6-4,75540&cs=1BE2E7F7763D050A4E43621057BDCF4BE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61439-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61439-1,75540&cs=145A321CC8124CB5571B7A22EB354B1ED
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61439-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61439-2,75540&cs=15FF81EC0EB3BABAD4C28804C85957E3E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61820-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:65921&cs=10A1DE8FE901171B10DBED71B92D80895
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62477-1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:67701&cs=1749F31A7EE10CE96318F381DCA77EB99
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62477-2:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63172&cs=1126C2A29A6C1613726BFF8396C2034B4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: '93.120'
+    text: Construction of airports
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61820'
+    partnumber: '3'

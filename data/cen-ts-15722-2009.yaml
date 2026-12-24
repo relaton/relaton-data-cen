@@ -1,0 +1,119 @@
+---
+id: CENTS157222009
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: ESafety
+  type: title-main
+- language: en
+  script: Latn
+  content: ECall minimum set of data (MSD)
+  type: title-part
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics - ESafety - ECall minimum set of
+    data (MSD)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:27135,6259&cs=188FE97398DBED33687959ED6AA083FC5
+docidentifier:
+- content: CEN/TS 15722:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-02-12'
+- type: issued
+  at: '2009-02-18'
+- type: announced
+  at: '2009-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification defines the standard data concepts that comprise
+    the \"Minimum Set of Data\" to be transferred from a vehicle to a \"Public Safety
+    Answering Point\" (PSAP) in the event of a crash or emergency via an \"eCall\"
+    communication session.\r\n\r\nNOTE 1\tThe communications protocols and methods
+    for the transmission of the eCall message are not specified in this Standard.
+    \r\nNOTE 2\tAdditional data concepts may also be transferred, and any such data
+    concepts should be registered using a data registry as defined in prEN ISO 24978
+    \ (Intelligent transport systems - ITS Safety and emergency messages using any
+    available wireless media - Data Registry procedures)."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15722:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:32117&cs=1B36759E4CD2FE289CA8B7A683A14D3F4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:27135&cs=18BC18513D6C7CCD4C67D625D951B9B74
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15722'

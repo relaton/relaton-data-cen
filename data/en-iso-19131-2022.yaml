@@ -1,0 +1,152 @@
+---
+id: ENISO191312022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data product specifications (ISO 19131:2022)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Data product specifications (ISO 19131:2022)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76124,6268&cs=14F98D95D61A44F8AEB656D8920D35A09
+docidentifier:
+- content: EN ISO 19131:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-10-27'
+- type: issued
+  at: '2022-12-07'
+- type: announced
+  at: '2023-03-31'
+- type: published
+  at: '2023-06-30'
+- type: obsoleted
+  at: '2023-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document describes requirements for the specification of geographic data products, based upon the concepts of other International Standards in the ISO 19100 family of standards. It also provides guidance in the creation of data product specifications, so that they can be easily understood and fit for their intended purpose.
+    This document specifies XML encoding of data product specifications.
+    This document provides OWL representation of the underlying UML model. See Annex F.
+    This document is intended for use by data producers, data providers, service providers and potential users of data products.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19131:2008/A1:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:31412&cs=11C690EF972217838D21085978EFB02F9
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19131:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:29232&cs=193650DFCF1A90D955C613DA3C5A3A0AE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19103
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19103,76124&cs=1A90BB4F34648785A8912572E62440AE7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19108
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19108,76124&cs=15BC9A7039B9FC7BE79BDCA17178C1936
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19115-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19115-1,76124&cs=12D6F59A33EE88E9B4F140491D6D6B6CA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19157
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19157,76124&cs=14DA78771DFC7608BAB194F2740EB31BD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639-2,76124&cs=18957BCE94994FAEA5AC0D365694BFD4E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19131'

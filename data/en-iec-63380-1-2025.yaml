@@ -1,0 +1,123 @@
+---
+id: ENIEC6338012025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard interface for connecting charging stations to local energy management
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements, use cases and abstract messages'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Standard interface for connecting charging stations to local energy management
+    systems - Part 1: General requirements, use cases and abstract messages'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76174,1258145&cs=1CCEE9418278860BB48C31A5EB5246F8B
+docidentifier:
+- content: EN IEC 63380-1:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-05-22'
+- type: issued
+  at: '2025-05-30'
+- type: announced
+  at: '2025-11-30'
+- type: published
+  at: '2026-05-31'
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical systems for electric road vehicles
+      identifier:
+      - type: number
+        content: 69X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63380-1:2025 defines the secure information exchange between local energy management systems and electric vehicle charging stations. The local energy management systems communicate to the charging station controllers via the resource manager.
+
+    This document specifies use cases, the sequences of information exchange and generic data models.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61851-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53160&cs=13E3BD29F31C54BDCD4C3E28C8DFAECCB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15118-20:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:69074&cs=1352A7A686DCAF81FE62AB8A879269663
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15118-2:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:40100&cs=11AB2C9E395ED13668CF665B5CF4C508B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63380'
+    partnumber: '1'

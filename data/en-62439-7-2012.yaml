@@ -1,0 +1,122 @@
+---
+id: EN6243972012
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: High availability automation networks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Ring-based Redundancy Protocol (RRP)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - High availability automation networks
+    - Part 7: Ring-based Redundancy Protocol (RRP)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:49273,1257871&cs=193D525906ECEE10F9480B833199998B8
+docidentifier:
+- content: EN 62439-7:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-01-20'
+- type: issued
+  at: '2012-03-16'
+- type: announced
+  at: '2012-04-20'
+- type: published
+  at: '2012-10-20'
+- type: obsoleted
+  at: '2015-01-20'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62439-7:2011 specifies a redundancy protocol that is based on a ring
+    topology, in which the redundancy protocol is executed at the end nodes, as opposed
+    to being built into the switches. Each node detects link failure and link establishment
+    using media-sensing technologies, and shares the link information with the other
+    nodes, to guarantee fast connectivity recovery times. The nodes have equal RRP
+    network management functions.   This publication is to be read in conjunction
+    with IEC 62439-1:2010.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54575&cs=13AC99E959E6F2544E62072C99207D466
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-191
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-191,49273&cs=19AEA7DC9EC51C1ACBB90527010D5A741
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62439'
+    partnumber: '7'

@@ -1,0 +1,151 @@
+---
+id: ENIEC6243932022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: High availability automation networks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Parallel Redundancy Protocol (PRP) and High-availability Seamless
+    Redundancy (HSR)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - High availability automation networks
+    - Part 3: Parallel Redundancy Protocol (PRP) and High-availability Seamless Redundancy
+    (HSR)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69282,1257871&cs=19B270020FFD05638FD3556E5D2E47EA5
+docidentifier:
+- content: EN IEC 62439-3:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-01-19'
+- type: issued
+  at: '2022-02-11'
+- type: announced
+  at: '2022-04-19'
+- type: published
+  at: '2022-10-19'
+- type: obsoleted
+  at: '2025-01-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1 General\r\nThe IEC 62439 series is applicable to high-availability
+    automation networks based on the Ethernet technology.\r\nThis document:\r\n- specifies
+    PRP and HSR as two related redundancy protocols designed to provide seamless recovery
+    in case of single failure of an inter-bridge link or bridge in the network, which
+    are based on the same scheme: parallel transmission of duplicated information;\r\n-
+    specifies the operation of the precision time protocol (PTP) in networks that
+    implement the two redundancy protocols (Annex A);\r\n- specifies PTP profiles
+    with performance suitable for power utilty automation (Annex B) and industrial
+    automation (Annex C);\r\n- includes for better understanding a tutorial (Annex
+    D) on the PTP features effectively used in high-availability automation networks;\r\n-
+    includes a management information base for PTP (Annex E);\r\n- defines a conformance
+    test suite for the above protocols (Annex F).\r\n1.2 Code component distribution\r\nThis
+    document is associated with Code components. Each Code Component is a ZIP package
+    containing at least the electronic representation of the Code Component itself
+    and a file describing the content of the package (IECManifest.xml).\r\nThe IECManifest
+    contains different sections giving information on:\r\n- the copyright notice;\r\n-
+    the identification of the code component;\r\n- the publication related to the
+    code component;\r\n- the list of the electronic files which compose the code component;\r\n-
+    an optional list of history files to track changes during the evolution process
+    of the code component.\r\nThe Code Components associated with this IEC standard
+    are a set of SNMP MIBs. The Code Component IEC-62439-3-MIB.mib is a file containing
+    the MIBs for PRP/HSR and PTP_SNMP. It is available in a full version, which contains
+    the MIBs defined in this document with the documentation associated and access
+    is restricted to purchaser of this document.\r\nThe Code Components are freely
+    accessible on the IEC website for download at: https://www.iec.ch/sc65c/supportingdocuments/IEC_62439-3.MIB.{VersionStateInfo}.full.zip
+    but the usage remains under the licensing conditions."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62439-3:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66054&cs=197743DA3D545555D50CB841A6313CDEC
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62439-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:81799&cs=19CB3362E8BE4C5E9870A89F317696076
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-192
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-192,69282&cs=101A197AC2764631C4A7B60D94952D5BA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62439'
+    partnumber: '3'

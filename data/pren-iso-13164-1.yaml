@@ -1,0 +1,102 @@
+---
+id: prENISO131641
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radon-222
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General principles (ISO/DIS 13164-1:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Water quality - Radon-222 - Part 1: General principles (ISO/DIS 13164-1:2026)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80901,6211&cs=108AF551A01F6F9F0148DCF32BEA4C8F7
+docidentifier:
+- content: prEN ISO 13164-1
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Water analysis
+      identifier:
+      - type: number
+        content: '230'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 13164-1:2013 gives general guidelines for sampling, packaging, and transporting of all kinds of water samples, for the measurement of the activity concentration of radon-222.
+    The test methods fall into two categories: a) direct measurement of the water sample without any transfer of phase (see ISO 13164‑2); b) indirect measurement involving the transfer of the radon-222 from the aqueous phase to another phase (see ISO 13164‑3).
+    The test methods can be applied either in the laboratory or on site.
+    The laboratory is responsible for ensuring the suitability of the test method for the water samples tested.
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13164-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:68125&cs=1B957D20488AEB2FEE6CE626929867A15
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13164'
+    partnumber: '1'

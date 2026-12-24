@@ -1,0 +1,152 @@
+---
+id: ENIEC61557122022A12022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical safety in low voltage distribution systems up to 1 000 V AC
+    and 1 500 V DC
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment for testing, measuring or monitoring of protective measures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 12: Power metering and monitoring devices (PMD)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical safety in low voltage distribution systems up to 1 000 V AC
+    and 1 500 V DC - Equipment for testing, measuring or monitoring of protective
+    measures - Part 12: Power metering and monitoring devices (PMD)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:70217,1258743&cs=1A7B4037F3F25716DAC146EAE95F9AB77
+docidentifier:
+- content: EN IEC 61557-12:2022/A1:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-06-25'
+- type: issued
+  at: '2022-01-07'
+- type: announced
+  at: '2022-04-07'
+- type: published
+  at: '2022-08-10'
+- type: obsoleted
+  at: '2026-11-10'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Measuring equipment for electrical and electromagnetic quantities
+      identifier:
+      - type: number
+        content: 85X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 61557 specifies requirements for power metering and monitoring
+    devices (PMD) that measure and monitor the electrical quantities within electrical
+    distribution systems, and optionally other external signals. These requirements
+    also defin the performance of PMD in single- and three-phace AC or DC systems
+    having rated voltages up to 1000 V AC or up to 1500 V DC.\r\nThese devices are
+    fixed or portable. They are intended to be used indoors and/or outdoors.\r\nPower
+    metering and monitoring devices  (PMD), as defined in this document, give additional
+    safety information, which aids the verification of the installation and enhances
+    the performance of the distribution systems.\r\nAdditionally, this document specifies
+    requirements for measurement functions dedicated to metering and monitoring of
+    electrical parameters called power metering and monitoring function (PMF) which
+    can be embedded in equipment (EMPF) that is not classified as PMD and for which
+    the main function is not power metering and monitoring.\r\nRequirements for power
+    metering and monitoring function (PMF) and additional requirements for equipments
+    embedding power metering and monitoring function (EPMF) are described in Annex
+    H.\r\nThe power metering and monitoring devices (PMD) for electrical parameters
+    described in this document are used for general industrial and commercial applications.\r\nThis
+    document does not address functional safety and cyber security aspects.\r\nThis
+    document is not applicable to:\r\n- electricity metering equipment that complies
+    with IEC 62053-21, IEC 62053-22, IEC 62053-23 and IEC 62053-24. Nevertheless,
+    uncertainties defined in this document for active and reactive energy measurement
+    are derived from those defined in IEC 62053 (all parts);\r\n- the measurement
+    and monitoring of electrical parameters defined in IEC 61557-2 to IEC 61557-9
+    and IEC 61557-13 or in IEC 62020;\r\n- power quality instrument (PQI) according
+    IEC 62586 (all parts);\r\n- devices covered by IEC 60051 (all parts) (direct acting
+    analogue electrical measuring instrument).\r\nNote 1 Generally such types of devices
+    are used in the following applications or for the following general needs:\r\n-
+    energy management inside the installation, such as facilitating the implementation
+    of documents such as ISO 50001 and IEC 60364-8-1;\r\n- monitoring and/or measurement
+    of electrical parameters;\r\n- measurement and/or monitoring of the quality of
+    energy inside commercial/industrial installations.\r\nNote 2 A measuring and monitoring
+    device of electrical parameters usually consists of several functional modules.
+    All or some of the functional modules are combined in one device. Examples of
+    fuctnional modules are:\r\n- measurement and monitoring of several electrical
+    parameters simultaneously;\r\n- energy measurement and/or monitoring, as well
+    as sometimes compliance with aspects of building regulations;\r\n- alarms functions;\r\n-
+    demand side quality (current and voltage harmonics, over/under voltages, voltage
+    dips and swells, etc.).\r\nNote 3 PMD are historically called power meter, power
+    monitor, power monitor device, power energy monitoring device, power analyser,
+    multifunction meter, measuring multifunction equipment, energe meters.\r\nNote
+    4 Metering, measuring and monitoring applications are explained in Annex A."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61557-12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:81224&cs=13DD39C3B1728322E3A8B38FE83C4144B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 29.080.01
+    text: Electrical insulation in general
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61557'
+    partnumber: '12'

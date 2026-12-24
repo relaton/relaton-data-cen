@@ -1,0 +1,119 @@
+---
+id: ENISO174232018
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cooperative systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Application requirements and objectives (ISO 17423:2018)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Cooperative systems - Application requirements
+    and objectives (ISO 17423:2018)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:64733,6259&cs=1E3296F60E7F3C5B9FC4D0CDC0007A482
+docidentifier:
+- content: EN ISO 17423:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-05-09'
+- type: issued
+  at: '2018-06-06'
+- type: announced
+  at: '2018-09-30'
+- type: published
+  at: '2018-12-31'
+- type: obsoleted
+  at: '2018-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document
+    —          specifies communication service parameters presented by ITS station (ITS-S) application processes to the ITS-S management in support of automatic selection of ITS-S communication profiles in an ITS station unit (ITS-SU),
+    —          specifies related procedures for the static and dynamic ITS-S communication profile selection processes at a high functional level,
+    —          provides an illustration of objectives used to estimate an optimum ITS-S communication profile.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 17423:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:33979&cs=1BC8A777431154B24B9A78C6B128B1934
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17423:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:78996&cs=103D2E473C8E082D298C37C802B196FFA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17423'

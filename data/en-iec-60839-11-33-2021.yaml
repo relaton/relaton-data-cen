@@ -1,0 +1,156 @@
+---
+id: ENIEC6083911332021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm and electronic security systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 11-33: Electronic access control systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Access control configuration based on Web services
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm and electronic security systems - Part 11-33: Electronic access
+    control systems - Access control configuration based on Web services'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:68883,1257171&cs=11F4E984D88AA9FCDC155CE5626BBF39F
+docidentifier:
+- content: EN IEC 60839-11-33:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-09-29'
+- type: issued
+  at: '2021-10-01'
+- type: announced
+  at: '2021-12-29'
+- type: published
+  at: '2022-06-29'
+- type: obsoleted
+  at: '2024-09-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Alarm systems
+      identifier:
+      - type: number
+        content: '79'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 60839 defines the Web services interface for electronic
+    access control systems. This includes listing electronic access control system
+    components, their logical composition, monitoring their states and controlling
+    them. It also includes a mapping of mandatory and optional requirements in accordance
+    with IEC 60839-11-1:2013, as covered by Annex B.\r\nThis document applies to physical
+    security only. Physical security prevents unauthorized personnel, attackers or
+    accidental intruders from physically accessing a building, room, etc.\r\nWeb services
+    usage and device management functionality are outside the scope of this document.
+    Refer to IEC 60839-11-31:2016 for more information.\r\nThis document does not
+    in any way limit a manufacturer to add other protocols or extend the protocol
+    defined here. For rules on how to accomplish this, refer to IEC 60839-11-31:2016."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60839-11-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47090&cs=1AF218DC6D8DCB4C700D4A796E71C6ADB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60839-11-2:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59198&cs=16417668364AE2A94C91082D18CCCFDC8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60839-11-31:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61121&cs=1E9C325AA5E582F5341814050CF327F4F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60839-11-32:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61123&cs=187EB4A8B584C1D2C54A4A17BD9DF811B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 5024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-5024,68883&cs=1ED628D40FFE53F5B9D2169730183A099
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 5246
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-5246,68883&cs=1B28E105E742BF012F1EE29B8C6E4C5D8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60839'
+    partnumber: '11'

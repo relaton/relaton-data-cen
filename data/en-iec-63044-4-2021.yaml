@@ -1,0 +1,154 @@
+---
+id: ENIEC6304442021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Home and building electronic systems (HBES) and building automation and
+    control systems (BACS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: General functional safety requirements for products intended to
+    be integrated in HBES and BACS'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Home and building electronic systems (HBES) and building automation and
+    control systems (BACS) - Part 4: General functional safety requirements for products
+    intended to be integrated in HBES and BACS'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:70427,1258281&cs=1F35E4DEB6ECF83135B51C13D2895496E
+docidentifier:
+- content: EN IEC 63044-4:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-08-03'
+- type: issued
+  at: '2021-08-27'
+- type: announced
+  at: '2021-11-03'
+- type: published
+  at: '2022-05-03'
+- type: obsoleted
+  at: '2024-08-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Home and Building Electronic Systems (HBES)
+      identifier:
+      - type: number
+        content: '205'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63044-4:2021 provides the functional safety requirements for HBES/BACS.
+
+    In addition, it defines functional safety requirements for the interface of equipment intended to be connected to an HBES/BACS network. It does not apply to interfaces to other networks.
+
+    This document does not provide functional safety requirements for safety-related systems.
+
+    This document does not provide requirements on data protection and security.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50491-4-1:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52761&cs=16D2EDB0C06019BE2A0608528BFD275D7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61508-SPACE-series,70427&cs=19C112D9DF7A542CBF5AE34147E497A42
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61709:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61457&cs=1C8F1DEF7968E251179E456057F45C207
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63044-3:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62337&cs=13ECC7DE238D3C5E61BFB429B19BDDB8E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63044-5 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-63044-5-SPACE-series,70427&cs=1A7B74D707FDE8F744219DADFB1590ECE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:HD-SPACE-60364-SPACE-series,70427&cs=126DA56A66E5286C433B3BA1D090BB901
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.120.01
+    text: Electrical accessories in general
+  - code: 29.120.99
+    text: Other electrical accessories
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63044'
+    partnumber: '4'

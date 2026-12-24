@@ -1,0 +1,156 @@
+---
+id: CENTS1661452022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Network and timetable exchange (NeTEx)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Alternative modes exchange format'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Network and timetable exchange (NeTEx) - Part 5: Alternative
+    modes exchange format'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72309,6259&cs=1CC48DE556597EF192D4AC3B804C50F1A
+docidentifier:
+- content: CEN/TS 16614-5:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-04-27'
+- type: issued
+  at: '2022-06-15'
+- type: announced
+  at: '2022-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tGeneral\r\nNeTEx is dedicated to the exchange of scheduled data (network,
+    timetable and fare information). It is based on Transmodel European reference
+    model for PT data. The most recent version of NeTEx v1.1 is based on the most
+    recent version of Transmodel, V6.0 (EN 12986 1/2/3/4/5/6), which now incorporates
+    the prior IFOPT (EN 28701). NeTEx also relates to SIRI (CEN 15531-1/2/3/4) and
+    supports the exchange of information of relevance for passenger information about
+    public transport services and also for running Automated Vehicle Monitoring Systems
+    (AVMS).\r\nNOTE\tNeTEx is an implementation of a subset of Transmodel (including
+    IFOPT); the definitions and explanations of its concepts are extracted directly
+    from Transmodel and reused in NeTEx, sometimes with adaptations in order to fit
+    the NeTEx context. Although the data exchanges targeted by NeTEx Parts 1 to 5
+    are predominantly oriented towards provisioning passenger information systems,
+    AVMS and fare systems with data from transit scheduling systems, it is not restricted
+    to this purpose and NeTEx can also provide an effective solution to many other
+    use cases for transport data exchange.\r\n1.2\t Alternative Modes Scope\r\nThis
+    Part 5 of NeTEx is specifically concerned with the exchange of reference data
+    to support “new” alternative modes for mobility services, adding certain new concepts
+    to the NeTEx schema (indicated as NeTEx v1.2.2), but also to a high degree making
+    use of existing schema elements defined in NeTEx Parts 1, 2 and 3.\r\nThe high-level
+    design for alternative modes support is derived from a conceptual model for alternative
+    modes CEN PT1711 (CEN/TS 17413:2020) prepared by CEN working group TC278 WG17.
+    This CEN Technical Specification describes a conceptual model for alternative
+    modes as an extension to Transmodel V6.0 and based on a detailed set of use cases
+    taken from CEN PT1711 and given in Appendix A.\r\nThe NeTEx format is concerned
+    with a subset of the use cases for reference data (real-time use cases are covered
+    by dynamic protocols such as SIRI and DATEX II). Overall, it is concerned with
+    data for the following purposes:\r\n-\tto be able to integrate legs made on alternative
+    modes with conventional mode legs in seamless trip plans;\r\n-\tto describe the
+    coverage areas of alternative mode mobility services so that trip planning engines
+    and others can make passengers aware of the possibility of using them, and provide
+    appropriate links to invoke the dynamic services;\r\n-\tto be able to find the
+    locations of access points for alternative mode services, such as parking points,
+    pooling stations, etc. including their relation to access points for conventional
+    modes;\r\n-\tto be able to indicate the costs of the mobility services for specific
+    trip legs. Where operators offer a bundle of modes services (for example free
+    cycle use with metro use) to be able to include the “fare product” for alternative
+    mode legs in the sales offer;\r\n-\tto be able to indicate how to book, purchase
+    and pay for mobility services, and how to access them.\r\nNeTEx is primarily concerned
+    with the exchange of reference data to allow the integration of new modes with
+    other data; it does not describe dynamic services. The PT1711 specification indicates
+    the nature of some of these services such as trip planning.\r\n1.3\tTransport
+    modes\r\nAll mass public transport modes are taken into account by NeTEx, including
+    train, bus, coach, metro, tramway, ferry, air, and their submodes. Such modes
+    are provided by transport operators, who may operate one or more modes.\r\nNeTEx
+    part 5 widens the concept of an operator to include providers of other forms of
+    transport, and introduces the separate concept of a “mode of operation” to classify
+    the way services are provided: conventional, flexible, pooling, sharing, etc.\r\n..."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16614-5:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:80156&cs=1FA3397B628D39D67A18C7F8C7AA7F735
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:72309&cs=10BD053CDB3931346B84CF0A13CEEF830
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16614'
+    partnumber: '5'

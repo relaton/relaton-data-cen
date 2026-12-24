@@ -1,0 +1,165 @@
+---
+id: ENIEC6196852020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application integration at electric utilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: System interfaces for distribution management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Distributed energy optimization'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application integration at electric utilities - System interfaces for
+    distribution management - Part 5: Distributed energy optimization'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67138,1258723&cs=19F39C394A4EBDDDC97DC36635178996A
+docidentifier:
+- content: EN IEC 61968-5:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-09-22'
+- type: issued
+  at: '2020-09-25'
+- type: announced
+  at: '2020-12-22'
+- type: published
+  at: '2021-06-22'
+- type: obsoleted
+  at: '2023-09-22'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61968-5:2020 is the description of a set of functions that are needed for enterprise integration of DERMS functions. These exchanges are most likely between a DERMS and a DMS. However, since this is an enterprise integration standard which may leverage IEC 61968-100:2013 for application integration (using web services or JMS) or other loosely-coupled implementations, there are no technical limitations for systems with which a DERMS might exchange information. Also, it should be noted that a DERMS might communicate with individual DER using a variety of standards and protocols such as IEC 61850, IEEE 2030.5, Distribution Network Protocol (DNP), Sunspec Modbus, or perhaps Open Field Message Bus (OpenFMB). One role of the DERMS is to manage this disparity and complexity of communications on the behalf of the system operator. However, the communication to individual DER is out of scope of this standard. Readers should look to those standards to understand communication to individual DER’s smart inverter.
+
+    The scope will be limited to the following use case categories:
+
+    • DER group creation – a mechanism to manage DER in aggregate
+
+    • DER group maintenance – a mechanism to add, remove, or modify the members and/or aggregated capabilities of a given group of DER
+
+    • DER group deletion – removing an entire group
+
+    • DER group status monitoring – a mechanism for quantifying or ascertaining the current capabilities and/or status of a group of DER
+
+    • DER group forecast – a mechanism for predicting the capabilities and/or status of a group of DER for a given time period in the future
+
+    • DER group dispatch – a mechanism for requesting that specified capabilities of a group of DER be dispatched to the grid
+
+    • DER group voltage ramp rate control – a mechanism for requesting that a DER group following a ramp rate curve
+
+    • DER group connect/disconnect – a mechanism to request that DER either isolate themselves, or reconnect to the grid as needed.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 61970-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTS-SPACE-61970-2,67138&cs=12CD1383085FDEE58F44BB97F54F9DE69
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61968-11,67138&cs=1F20D47C5EA3746387280178F7C2D6D6A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-9:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:45030&cs=1103A753A26FA062D1624ABD08795BE54
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62055-31
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62055-31,67138&cs=16E85CA9ACD325045B8412698FEC11E68
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-300
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-300,67138&cs=1DAE5639E3E988C3CA4D3C48C607EEC0F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TR 62051
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTR-SPACE-62051,67138&cs=1A1B59143BDA173AD4928BB8D74DF374A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61968'
+    partnumber: '5'

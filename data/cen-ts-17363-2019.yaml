@@ -1,0 +1,145 @@
+---
+id: CENTS173632019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: ECall optional additional data
+  type: title-main
+- language: en
+  script: Latn
+  content: Linked mobile phone number data concept
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - ECall optional additional data - Linked
+    mobile phone number data concept
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:63469,6259&cs=1CD87F890857A2F1B9EF603A0A60754DF
+docidentifier:
+- content: CEN/TS 17363:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-07-21'
+- type: issued
+  at: '2019-08-28'
+- type: announced
+  at: '2019-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines an eCall \"Optional Additional Data\" concept for
+    the \"Minimum Set of Data\" (MSD) to be transferred from a vehicle to a 'Public
+    Safety Answering Point' (PSAP) in the event of a crash or emergency via an 'eCall'
+    communication transaction.\r\nThis document defines:\r\na)\tProtocol requirements
+    to ensure phone user consent to the provision of the linked 'phone number to the
+    PSAP in the event of an eCall triggering incident;\r\nb)\tDefinition of the OAD
+    concept \"Linked mobile Telephone Number\" (LTN);\r\nc)\tPrivacy provisions;\r\nd)\tAdvice
+    to PSAPs on the use of the eCall OAD LTN;\r\ne)\tExample of an in-vehicle sequence
+    generating the LTN OAD and forwarding it as part of the MSD.\r\nFor clarity, the
+    communications media protocols and methods for the transmission of the eCall message
+    are not specified in this document."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16102
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16102,63469&cs=140ECCD4BF6641A5C7C909F61163C96A8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 24978
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-24978,63469&cs=12C4C072F22C387E399E77B94AE329D63
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-SPACE-series,63469&cs=1BA2BFA3FBCB6210D88AF26951B8FA781
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-T E.123
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-T-SPACE-E.123,63469&cs=1B48B2B56F1E06DB3D46C4A792E3EB77C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:63469&cs=182425BB947C4A82D9B46782BD0E21DCE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.200'
+    text: Accident and disaster control
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17363'

@@ -1,0 +1,236 @@
+---
+id: ENIEC6276952023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field Device Integration (FDI®)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: FDI Information Model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field Device Integration (FDI®) - Part 5: FDI Information Model'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:75025,1257871&cs=1F1E739E3E4FF9C72F9DA794679AECE83
+docidentifier:
+- content: EN IEC 62769-5:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-05-10'
+- type: issued
+  at: '2023-05-19'
+- type: announced
+  at: '2023-08-10'
+- type: published
+  at: '2024-02-10'
+- type: obsoleted
+  at: '2026-05-10'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62769-5:2023 is available as IEC 62769-5:2023 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 62769-5:2023 defines the FDI®[1] Information Model. One of the main tasks of the Information Model is to reflect the topology of the automation system. Therefore, it represents the devices of the automation system as well as the connecting communication networks including their properties, relationships, and the operations that can be performed on them. The types in the AddressSpace of the FDI® Server constitute some kind of catalogue, which is built from FDI® Packages. The fundamental types for the FDI® Information Model are well defined in OPC UA for Devices (IEC 62541‑100). The FDI® Information Model specifies extensions for a few special cases and otherwise explains how these types are used and how the contents are built from elements of DevicePackages.
+
+
+
+    [1] FDI® is a registered trademark of the non-profit organization Fieldbus Foundation, Inc. This information is given for the convenience of users of this document and does not constitute an endorsement by IEC of the trademark holder or any of its products. Compliance does not require use of the trade name. Use of the trade name requires permission of the trade name holder.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-5:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66966&cs=1A678B7EE6C3C65DDBD050020EDED5EF9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-100
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62541-100,75025&cs=14F1848D6B5745DBD44A6D14245358D02
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-1-3:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77825&cs=1471FDF5AB3646FA26E179BAA57AC8387
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61804-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61804-3,75025&cs=137D8A2B2AF9B16DB0AB9EC1D62F1FF04
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61804-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61804-4,75025&cs=1130D08B2988FEAA77072E7B97629D4D2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-3,75025&cs=128D66E237F0D3DED33B11F389F94D630
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-4,75025&cs=123FDE13C5B70FE63F636DFD578950D20
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-5,75025&cs=132C39B01E1BBA2A78366B0A2D9219C85
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-6,75025&cs=1B06DEE2BDC17B2E6EA5811972237F646
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62541-8,75025&cs=1A573EF8413451914562CA7E506A5FC10
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62769-SPACE-series,75025&cs=13D4DE67555C1D9689FB7B6D4FB146BBE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62769-1,75025&cs=113AF9390686A19BE9E540BC70D4A806A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62769-2,75025&cs=1E34E73CC5932EAACF6C0E7D909A2E56D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62769-3,75025&cs=1B65AF0E1CFB49FCA70326038401F07BB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62769-4,75025&cs=14AA9D5EE6F9DC8EC3D189F2420659F24
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62769-6,75025&cs=1B646D82D69CF89A4D4D9B4E2B9102886
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62769-7,75025&cs=1957CFC355C828DAA2C9187CF7CDB55A8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62769'
+    partnumber: '5'

@@ -1,0 +1,140 @@
+---
+id: EN6243342016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: EMC IC modelling
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Models of integrated circuits for RF immunity behavioural simulation
+    -- Conducted immunity modelling (ICIM-CI)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'EMC IC modelling - Part 4: Models of integrated circuits for RF immunity
+    behavioural simulation -- Conducted immunity modelling (ICIM-CI)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:60115,3289823&cs=101A5C89CAC978688F6FE601E67577D23
+docidentifier:
+- content: EN 62433-4:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-06-29'
+- type: issued
+  at: '2016-10-21'
+- type: announced
+  at: '2017-01-21'
+- type: published
+  at: '2017-04-21'
+- type: obsoleted
+  at: '2019-10-21'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |
+    IEC 62433-4:2016 specifies a flow for deriving a macro-model to allow the simulation of the conducted immunity levels of an integrated circuit (IC). This model is commonly called Integrated Circuit Immunity Model - Conducted Immunity, ICIM-CI. It is intended to be used for predicting the levels of immunity to conducted RF disturbances applied on IC pins. In order to evaluate the immunity threshold of an electronic device, this macro-model will be inserted in an electrical circuit simulation tool. This macro-model can be used to model both analogue and digital ICs (input/output, digital core and supply). This macro-model does not take into account the non-linear effects of the IC. The added value of ICIM-CI is that it could also be used for immunity prediction at board and system level through simulations. This part of IEC 62433 has two main parts:
+
+    - the electrical description of ICIM-CI macro-model elements;
+
+    - a universal data exchange format called CIML based on XML. This format allows ICIM-CI to be encoded in a more useable and generic form for immunity simulation.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62433-4:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:83345&cs=183F0AC114CDB32B091E477A420C3F2D8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-55017,60115&cs=1905F148338ADC104DDADCF8A9E903C13
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62132-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62132-1,60115&cs=1C0C3A17A704556917E579B991EC6180B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62132-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62132-4,60115&cs=1D19BA7610A2DF5449126F9D480DFC79F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62433-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62433-2,60115&cs=120F14898462282C9E89C8EC0DA2D2BA0
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62433'
+    partnumber: '4'

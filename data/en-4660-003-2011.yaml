@@ -1,0 +1,129 @@
+---
+id: EN46600032011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Modular and Open Avionics Architectures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 003: Communications/Network'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Modular and Open Avionics Architectures - Part 003:
+    Communications/Network'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:34890,6378&cs=1A80B6CCDA6BF2E1AC70F0E107DA2BC0A
+docidentifier:
+- content: EN 4660-003:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-06-26'
+- type: issued
+  at: '2011-02-23'
+- type: announced
+  at: '2011-05-31'
+- type: published
+  at: '2011-08-31'
+- type: obsoleted
+  at: '2011-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard details the functionality and principle interfaces for the
+    ASAAC (Allied Standard Avionics Architecture Council) Network to ensure the interoperability
+    of Common Functional Modules and design guidelines to assist in implementation
+    of such a network. It is one of a set of standards that define an ASAAC Integrated
+    Modular Avionics (IMA) System. \r\nThe purpose of this standard is to establish
+    by means of well defined interfaces and functionality, a network design that is
+    technology transparent, that is open to a multi-vendor market and that can make
+    the best use of Commercial Off The Shelf (COTS) technologies. Therefore, the associated
+    data communication network topology, protocols and technologies are not identified
+    in this document. For these items the document identifies the issues that should
+    be considered when defining a specific network implementation to support the ASAAC
+    architecture and provides guidelines to assist.\r\nAlthough the physical organisation
+    and implementation of the network shall remain the System Designers choice, in
+    accordance with the best use of the current technology, it is necessary to define
+    interfaces and parameter sets in order to achieve a logical definition of the
+    network with a defined functionality. This definition includes:\r\n-\tThe generic
+    functionality applicable to all networks.\r\n-\tThe logical interfaces to the
+    Operating System and Module Support Layers.\r\n-\tThe physical interfaces to the
+    Common Functional Modules (CFM).\r\nThe ASAAC Standards are intended to be independent
+    of specific technologies, including network technologies. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4660-003:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:60017&cs=10D62704B07A15715C9FFFB2C85E1F493
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:34890&cs=1CFFA391D8F3F53E2DC7F7F93CA9537D2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '4660'
+    partnumber: '003'

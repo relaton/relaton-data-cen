@@ -1,0 +1,121 @@
+---
+id: EN615002011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumentation and control important to safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Data communication in systems performing category A functions
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear power plants - Instrumentation and control important to safety
+    - Data communication in systems performing category A functions
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57584,1258679&cs=146AC952EEE4E8E68D2A973AE7FD08676
+docidentifier:
+- content: EN 61500:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-08-08'
+- type: issued
+  at: '2011-08-12'
+- type: announced
+  at: '2012-02-08'
+- type: published
+  at: '2012-08-08'
+- type: obsoleted
+  at: '2014-08-08'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Instrumentation, control and electrical power systems of nuclear
+          facilities
+      identifier:
+      - type: number
+        content: 45AX
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61500:2009 establishes requirements for data communication which is
+    used in systems performing category A functions in nuclear power plants. It covers
+    also interface requirements for data communication of equipment performing category
+    A functions with other systems including those performing category B and C functions
+    and functions not important to safety. This second edition is intended to accomplish
+    the following:  - to change the focus from multiplexed data transmission to data
+    communication;  - to restrict the scope to communication in systems performing
+    category A functions.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61500:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:66776&cs=152F6C9BE893AF5BF6B726BB845D2733B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:57584&cs=11495CFA69F034A5E8F5C7E5495BBEC9C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61500'

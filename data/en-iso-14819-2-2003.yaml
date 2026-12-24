@@ -1,0 +1,119 @@
+---
+id: ENISO1481922003
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Traffic and Traveller Information (TTI)
+  type: title-intro
+- language: en
+  script: Latn
+  content: TTI Messages via traffic message coding
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Event and information codes for Radio Data System -- Traffic Message
+    Channel (RDS-TMC) (ISO 14819-2:2003)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Traffic and Traveller Information (TTI) - TTI Messages via traffic message
+    coding - Part 2: Event and information codes for Radio Data System -- Traffic
+    Message Channel (RDS-TMC) (ISO 14819-2:2003)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:14067,6259&cs=179236E76515A02B0592214D76E2D8AFD
+docidentifier:
+- content: EN ISO 14819-2:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2002-06-24'
+- type: issued
+  at: '2003-06-01'
+- type: announced
+  at: '2003-09-30'
+- type: published
+  at: '2003-12-31'
+- type: obsoleted
+  at: '2003-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 14819-2:2003 describes the ALERT-C protocol concept and message structure
+    used to achieve densely coded messages to be carried in the RDS-TMC feature. This
+    part (2) of the ENV 12313/EN ISO 14819 series of standards defines the "Events
+    List" to be used in coding those messages.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12313-2:1997
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14025&cs=10A84DF62A357CB0C698E4058CA140FED
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14819-2:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:26417&cs=112795D8EE5B7B15E705E5D2640990839
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14819'
+    partnumber: '2'

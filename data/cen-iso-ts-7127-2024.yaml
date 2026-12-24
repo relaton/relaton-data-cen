@@ -1,0 +1,129 @@
+---
+id: CENISOTS71272024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Light and lighting
+  type: title-intro
+- language: en
+  script: Latn
+  content: Building information modelling properties for lighting
+  type: title-main
+- language: en
+  script: Latn
+  content: Lighting systems (ISO/TS 7127:2023)
+  type: title-part
+- language: en
+  script: Latn
+  content: Light and lighting - Building information modelling properties for lighting
+    - Lighting systems (ISO/TS 7127:2023)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:79629,6150&cs=1CCC092817630BE74992BC8FEE614DE5F
+docidentifier:
+- content: CEN ISO/TS 7127:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-09-30'
+- type: issued
+  at: '2024-10-02'
+- type: announced
+  at: '2025-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Light and lighting
+      identifier:
+      - type: number
+        content: '169'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This technical specification identifies and clarifies lighting properties for digital building design and maintenance.
+    This document provides all the needed properties to design and to describe lighting systems. These properties are intended to be used for mapping between data providers and requesters. The mapping of the identifiers enables the exchange of luminaire and sensing device data within different databases.
+    The unambiguous mapping and description of properties improves the data quality, reduces misinterpretations and the processing time in digital environments. Therefore, the properties listed in this document establish the essential description of lighting systems in BIM systems and databases.
+    The listed properties in this document are used to structure the product data sheet which is complemented with real product information.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 17623:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:67825&cs=1EC8706D7825519A775942C90B48D9705
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN ISO/TS 7127 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84054&cs=11A5BF478116794325D44159CC33C5B37
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 80000-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-80000-7,79629&cs=1A8E83FBCA5F0D6BDD7C8EED1E996FCF2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:79629&cs=14D4A2038EA03C1A1A375F4C7681E47EE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '7127'

@@ -1,0 +1,131 @@
+---
+id: ENISO2453432010
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automatic vehicle and equipment identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic Registration Identification (ERI) for vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Vehicle data (ISO 24534-3:2010)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Automatic vehicle and equipment identification - Electronic Registration
+    Identification (ERI) for vehicles - Part 3: Vehicle data (ISO 24534-3:2010)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:31241,6259&cs=117173B76E22966470E3FD313516910B3
+docidentifier:
+- content: EN ISO 24534-3:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-06-16'
+- type: issued
+  at: '2010-07-15'
+- type: announced
+  at: '2010-10-31'
+- type: published
+  at: '2011-01-31'
+- type: obsoleted
+  at: '2011-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 24534-3:2010 provides requirements for electronic registration identification
+    (ERI) that are based on an identifier assigned to a vehicle (e.g. for recognition
+    by national authorities) suitable to be used for:\r\nelectronic identification
+    of local and foreign vehicles by national authorities; \r\nvehicle manufacturing,
+    in-life maintenance and end-of-life identification (vehicle life cycle management);
+    \r\nadaptation of vehicle data (e.g. for international resales); \r\nsafety-related
+    purposes; \r\ncrime reduction; \r\ncommercial services. \r\nIt adheres to privacy
+    and data protection regulations.\r\nISO 24534-3:2010 defines the vehicle identification
+    data. This data is called the ERI data and includes\r\nthe vehicle identifier,
+    and \r\npossible additional vehicle-related information (as typically included
+    in a vehicle registration certificate). \r\nAll additional vehicle data elements
+    are defined as optional. It is left to local legislation and/or the discretion
+    of a registration authority to use or not to use a particular data element. If
+    used, the value is assumed to be the one registered by the registration authority
+    in accordance with local legislation. ISO 24534-3:2010 only provides the syntax
+    for all these data elements."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 24534-3:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:24876&cs=1179C9B4A3AD2F7B0FD2B50BFC75E8661
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 24534-3:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:36556&cs=1C268AB86E4D2D804B67818221B6602AD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '24534'
+    partnumber: '3'

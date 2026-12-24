@@ -1,0 +1,115 @@
+---
+id: EN61968112010
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application integration at electric utilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: System interfaces for distribution management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: Common information model (CIM) extensions for distribution'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application integration at electric utilities - System interfaces for
+    distribution management - Part 11: Common information model (CIM) extensions for
+    distribution'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:57593,1258723&cs=174F0A47D6AC1096D6FCAE0F810F56048
+docidentifier:
+- content: EN 61968-11:2010
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2010-09-01'
+- type: issued
+  at: '2010-09-17'
+- type: announced
+  at: '2010-12-01'
+- type: published
+  at: '2011-06-01'
+- type: obsoleted
+  at: '2013-09-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61968-11:2010(E) specifies the distribution extensions of the Common
+    Information Model (CIM) specified in IEC 61970-301. It defines a standard set
+    of extensions of common information model, which support message definitions in
+    Parts 3 to 9 of IEC 61968, IEC 61968-13 and IEC 61968-14. The scope of this document
+    is the information model that extends the base CIM for the needs of distribution
+    networks, as well as for integration with enterprise-wide information systems
+    typically used within electrical utilities. The information model is defined in
+    UML which is platform-independent and electronically processable language that
+    is then used to create message payload definitions in different required formats.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-11:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56319&cs=12450DD097E8037022C738D5F83692EE2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61968'
+    partnumber: '11'

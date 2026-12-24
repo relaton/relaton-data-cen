@@ -1,0 +1,114 @@
+---
+id: CENTS1693122017
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic invoicing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: List of syntaxes that comply with EN 16931-1'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic invoicing - Part 2: List of syntaxes that comply with EN 16931-1'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:60603,1883209&cs=11610E1BDC736FBE48BB54B5AAA04B366
+docidentifier:
+- content: CEN/TS 16931-2:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-04-17'
+- type: issued
+  at: '2017-06-28'
+- type: announced
+  at: '2017-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronic Invoicing
+      identifier:
+      - type: number
+        content: '434'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification provides in Clause 7 the list of syntaxes
+    that complies with and allows to express syntactically the core invoice model
+    as specified in EN 16931 1:2017, according to the selection criteria provided
+    by the Standardization Request [1].\r\nThe selection of the syntaxes also derived
+    from the Standardization Request [1]. It states that, to limit costs on public
+    authorities, the list should ideally not exceed five syntaxes. Four syntaxes were
+    taken into account and assessed according to criteria provided by the Standardization
+    Request [1]."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prCEN/TS 16931-2 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84671&cs=10EFCA5D0224FED03D8588E2E82798349
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:60603&cs=1699AFF9EB0F8C336AFA135395BA832A4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16931'
+    partnumber: '2'

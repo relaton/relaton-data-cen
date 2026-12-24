@@ -1,0 +1,116 @@
+---
+id: CENTS16931342017
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic invoicing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-4: Syntax binding for UN/EDIFACT INVOIC D16B'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electronic invoicing - Part 3-4: Syntax binding for UN/EDIFACT INVOIC
+    D16B'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:63742,1883209&cs=16A93E378E061D43B11D23482BFA89040
+docidentifier:
+- content: CEN/TS 16931-3-4:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-07-30'
+- type: issued
+  at: '2017-10-18'
+- type: announced
+  at: '2018-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronic Invoicing
+      identifier:
+      - type: number
+        content: '434'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This CEN Technical Specification (TS) contains the mapping between the
+    semantic data model of an electronic invoice (EN 16931-1) and the following syntax:
+    UN/EDIFACT INVOIC D16B. For each element in the semantic model (including sub-elements
+    or supplementary componentts sucha as Code List identifiers) it is defined which
+    element in the syntax is to be used to contain its information contents. Any mismatches
+    between semantics, format, cardinality or structure are indicated. Any rules to
+    be followed when using the specific syntax are stated informally in this TS. Together
+    with this TS a set of validation artefacts is published, including formalisation
+    of the rules.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16931-3-4:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:69757&cs=125C70FD007EB591B7C4A866AF5A81C99
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:63742&cs=1351E6159958E4A591AB37D3DE6CA462E
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16931'
+    partnumber: '3:4'

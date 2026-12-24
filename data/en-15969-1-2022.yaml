@@ -1,0 +1,166 @@
+---
+id: EN1596912022
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tanks for transport of dangerous goods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital interface for the data transfer between tank vehicle and with stationary
+    facilities
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Protocol specification -- Control, measurement and event data'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Tanks for transport of dangerous goods - Digital interface for the data
+    transfer between tank vehicle and with stationary facilities - Part 1: Protocol
+    specification -- Control, measurement and event data'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:72613,6277&cs=12BB59F5EB2AC6B527701014D523B877F
+docidentifier:
+- content: EN 15969-1:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-09-19'
+- type: issued
+  at: '2022-10-26'
+- type: announced
+  at: '2023-01-31'
+- type: published
+  at: '2023-04-30'
+- type: obsoleted
+  at: '2023-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Tanks for the transport of dangerous goods
+      identifier:
+      - type: number
+        content: '296'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies data protocols and data format for the communication
+    between electronic equipment (TVE), on-board computer (OBC) of the tank vehicle
+    and stationary equipment.\r\nThis document specifies the basic protocol FTL used
+    in the communication (basic protocol layer), the format and structure of FTL-data
+    to be transmitted (data protocol layer) and describes the content of the FTL-data.\r\nThis
+    data protocol can be used for other application e.g. between stationary tank equipment
+    and offices.\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15969-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61585&cs=1043E62E7ABCDA8E3A84DFE15EDBB2273
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13616-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-13616-2,72613&cs=19925CE02913CDC73B02554F15EECE95C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13922+A1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-13922%2BA1,72613&cs=1355048C56855DDD0DEF3E473033D184C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14116:2012+A2:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:66941&cs=1CF636572112CA41E04AE00C67BD7EA79
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15208:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:36868&cs=1899FE02593CCA42FEF5A8C4CCDA927EA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639-1,72613&cs=1CC0389F95031FDBE4C93F91EF3015F19
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:72613&cs=1107C07449D4447E6D01B0B60DF0BC010
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.300'
+    text: Protection against dangerous goods
+  - code: 23.020.10
+    text: Stationary containers and tanks
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15969'
+    partnumber: '1'

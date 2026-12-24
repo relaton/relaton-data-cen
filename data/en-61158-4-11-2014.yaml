@@ -1,0 +1,167 @@
+---
+id: EN611584112014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-11: Data-link layer protocol specification -- Type 11 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-11:
+    Data-link layer protocol specification -- Type 11 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:59099,1257871&cs=119A3C6C33691C4FC44EAAC9E0EB20421
+docidentifier:
+- content: EN 61158-4-11:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-09-19'
+- type: issued
+  at: '2014-10-31'
+- type: announced
+  at: '2014-12-19'
+- type: published
+  at: '2015-06-19'
+- type: obsoleted
+  at: '2017-09-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61158-4-11:2014 specifies procedures for: the timely transfer of data
+    and control information from one data-link user entity to a peer user entity,
+    and among the data-link entities forming the distributed data-link service provider;
+    procedures for giving communications opportunities to all participating DL entities,
+    sequentially and in a cyclic manner for deterministic and synchronized transfer
+    at cyclic intervals up to one millisecond; procedures for giving communication
+    opportunities available for time-critical data transmission together with non-time-critical
+    data transmission without prejudice to the time-critical data transmission; procedures
+    for giving cyclic and acyclic communication opportunities for time-critical data
+    transmission with prioritized access; procedures for giving communication opportunities
+    based on standard ISO/IEC 8802-3 medium access control, with provisions for nodes
+    to be added or removed during normal operation and the structure of the fieldbus
+    DLPDUs used for the transfer of data and control information by the protocol of
+    this standard, and their representation as physical interface data units. This
+    third edition cancels and replaces the second edition published in 2010 and constitutes
+    a technical revision. The main changes are: Subclauses 4.6.1, 4.6.4 and 5.4.6,
+    Clause 6 and 7.2 for the loop-architecture are modified to cover the additional
+    specifications for the higher data rate in the loop-architecture.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-11:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47971&cs=1CD1A87C52415CBCB10044541662E3C20
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-3-11:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:45907&cs=1CD6003F9B680B3C01A5D9AEDFEE9309A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-11:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48475&cs=1CB5CA7361BC05BEB2CCD914E7F5AA68B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10731,59099&cs=150944A6C0C3C727437434A2E036145F7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-1,59099&cs=188069F96995CE3169025AA17171814D1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7498-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-7498-3,59099&cs=1C0AEEFB98D3778BF96C9A061A7FCCDF9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '4:11'

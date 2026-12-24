@@ -1,0 +1,141 @@
+---
+id: EN6226422013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Enterprise-control system integration
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Objects and attributes for enterprise-control system integration'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Enterprise-control system integration - Part 2: Objects and attributes
+    for enterprise-control system integration'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42860,1257871&cs=10AA748AE98DC9FF5D7694C7586117478
+docidentifier:
+- content: EN 62264-2:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-08-01'
+- type: issued
+  at: '2013-10-04'
+- type: announced
+  at: '2013-11-01'
+- type: published
+  at: '2014-05-01'
+- type: obsoleted
+  at: '2016-08-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62264-2:2013 specifies generic interface content exchanged between
+    manufacturing control functions and other enterprise functions. The interface
+    considered is between Level 3 manufacturing systems and Level 4 business systems
+    in the hierarchical model defined in IEC 62264-1. The goal is to reduce the risk,
+    cost, and errors associated with implementing the interface. This second edition
+    cancels and replaces the first edition published in 2004 and constitutes a technical
+    revision. It includes the following technical:  - addition of object models for
+    exchange information used in manufacturing operations management activities;  -
+    displacement of the UML object models that were in IEC 62264-1:2003 into this
+    standard so that the object models and the associated attribute tables were available
+    in the same document;  - addition of the Hierarchy scope object definition to
+    replace the Location attribute used in the previous edition;  - addition of a
+    value type section to define the exchange of non-simple value types;  - definition
+    of simple value types were defined using the ISO 15000-5.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62264-2:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48024&cs=1FB990F63431D7738B93CC83A6E79FA3C
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62264-2:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:75925&cs=1EF51E93270B9B5B419056EA2EAF2780B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62264-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62264-1,42860&cs=12B3F1C985CA69E092AA67BE77BEB933E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19501
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19501,42860&cs=18E5AFEB333333A69F8A6B7AAF4D23DA2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62264'
+    partnumber: '2'

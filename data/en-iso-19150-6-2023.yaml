@@ -1,0 +1,129 @@
+---
+id: ENISO1915062023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ontology
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Service ontology register (ISO 19150-6:2023)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Ontology - Part 6: Service ontology register
+    (ISO 19150-6:2023)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:74632,6268&cs=11925BF2F0867C1854E7E060334B7EAF2
+docidentifier:
+- content: EN ISO 19150-6:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-01-23'
+- type: issued
+  at: '2023-07-12'
+- type: announced
+  at: '2023-10-31'
+- type: published
+  at: '2024-01-31'
+- type: obsoleted
+  at: '2024-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document establishes a standard registration and maintenance mechanism for the registration of ISO 19150-4-conformant geographic information service ontologies.
+    This document makes use of ISO 19135-1 whenever appropriate.
+    This document does not define semantics operators or rules for ontologies, and does not develop any application ontology.
+    In relation to ISO 19101-1:2014, 6.2, this document defines and formalizes the following purposes of the ISO geographic information reference model:
+    —     geographic information service components and their behaviour for data processing purposes over the Web; and
+    —     OWL ontologies to cast ISO/TC 211 International Standards to benefit from and support the Semantic Web.
+    In relation to ISO 19101-1:2014, 8.3, this document addresses the Application:Procedural foundation of the ISO geographic information reference model.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19101-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19101-1,74632&cs=1EF24A112A37254EDEB89E4CF803B5836
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19103
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19103,74632&cs=15E179D932A5FB38759E1187DF25946B6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19150-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19150-4,74632&cs=1BB81C116DE928FEC088B1CFCE3C5115D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19150'
+    partnumber: '6'

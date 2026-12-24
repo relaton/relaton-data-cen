@@ -1,0 +1,207 @@
+---
+id: CENTS1661462024
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Network and timetable exchange (NeTEx)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: European Passenger Information Accessibility Profile'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Network and timetable exchange (NeTEx) - Part 6: European
+    Passenger Information Accessibility Profile'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:75098,6259&cs=196B13C7859E3AC27731681483EF621E9
+docidentifier:
+- content: CEN/TS 16614-6:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-04-15'
+- type: issued
+  at: '2024-06-05'
+- type: announced
+  at: '2024-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document is a profile of the CEN/TS 16614 series. It focuses on information
+    relevant to feed the necessary accessibility passenger information services and
+    excludes operational and fares information. It is based directly on EPIP (CEN/TS
+    16614-4).\r\nThis European Passenger Information Accessibility Profile (EPIAP)
+    for NeTEx is for exchanging passenger information; it describes how to extend
+    EPIP (the European Passenger Information Profile) with additional information
+    (including a minimal set) to feed the necessary accessibility passenger information
+    services in a European wide and multimodal context. EPIAP especially formulates
+    a mandatory minimal implementation that needs to be filled in by everybody to
+    deliver the necessary information for an assessment of the accessibility of site(s),
+    vehicles and on vehicle-site interaction for impaired persons. The minimal level
+    allows an assessment and contains the information to produce PRM TSI if necessary.
+    It will also cover what the current legislation usually warrants. It then describes
+    how additional information must be provided if an organisation decides to provide
+    it (e.g. the information of the full DELFI+ standard in Germany). \r\nEPIP does
+    not reflect part 5 (New Modes) yet. However, EPIAP takes it into account. EPIP
+    will have to be adapted accordingly.\r\nFor EPIAP to be of use, the EC needs to
+    declare the minimal level of EPIAP as mandatory."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16614-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-16614-1,75098&cs=18324110422997195FA1302E7C7539D46
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16614-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-16614-2,75098&cs=10BA17BC2AF548220F6D7B74A6C0187E2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16614-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-16614-3,75098&cs=1A5CB312A87FA6F9F8B038DFB70B36E4C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16614-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-16614-4,75098&cs=12786B3BD4D465E34A5F518FD2C8F762C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16614-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-16614-5,75098&cs=155FF3636DD395931E1CD72A074098BA9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12896-1,75098&cs=11EBF372E3E42EA8C8AFFBF28A829DA11
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12896-4,75098&cs=15EC68501C22377B67CC8137F9AE0B91B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12896-5,75098&cs=1A2B4E4D299D0F5A88ECA1E6B5CC33C4E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12896-6,75098&cs=1085C07909674909F9BC8183E80A008E3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12896-7,75098&cs=1B1049B267CAA2F434E3A09DEECCC33FD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12896-8,75098&cs=153A4D42C8DCC7F9ABF10CBEDA018DEAC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:75098&cs=16D1E6AE3581B5C2A40FF795F8FABA8CC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16614'
+    partnumber: '6'

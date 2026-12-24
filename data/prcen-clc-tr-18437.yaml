@@ -1,0 +1,105 @@
+---
+id: prCENCLCTR18437
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Performance benchmarks of quantum computing applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance benchmarks of quantum computing applications
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:79069,3197951&cs=1D47764A3FD66641B6B982949DD755FC9
+docidentifier:
+- content: prCEN/CLC/TR 18437
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Quantum Technologies
+      identifier:
+      - type: number
+        content: '22'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The scope of the project is to develop a technical report that provides
+    guidelines on how to benchmark quantum applications, i.e., to characterize the
+    performance of quantum algorithms for classes of quantum applications, implemented
+    on different quantum hardware. With specific well-defined benchmarks, quantum
+    computing end-users will learn the performance of a specific quantum computing
+    solution for specific use cases.  At this application level, there is a need to
+    benchmark the performance of methods/algorithms for classes of applications, implemented
+    on different hardware. Comparing classical computing (especially HPC and its well-established
+    libraries ) with the many different paradigms of quantum computing (digital, analog,
+    etc.) is clearly a moving target. Hence, it is expected that this technical report
+    will be regularly updated. \r\nThe report should consider algorithms that can
+    be implemented on Noisy Intermediate-Sc ale Quantum (NISQ) hardware (e.g ., variational
+    hybrid methods), as well as algorithms that require Fault-Tolerant Quantum Computing
+    (FTQC) capacities. While in principle the benchmarks for these two stages of quantum
+    computing should not differ, their focus might be very different. In FTQC, the
+    benchmark should focus largely on the application, rather than on how a computing
+    device to solve a certain problem. For NISQ hardware, the application should again
+    lie central. However, there can be more focus on benchmarking the quantum part
+    specifically , as for NISQ devices the development of the quantum part is specifically
+    of interest. Because of this, properties such as QPU time and fidelities can be
+    relevant aspects of a NISQ application-oriented benchmark. \r\nOther aspects of
+    application-oriented benchmarking to discussed in the report are: which properties
+    are relevant to measure in such benchmarks (accuracy, speed, size, energy, implementation
+    cost); the sort of applications to be considered by such benchmark; the scalability
+    of quantum computing and when it will become advantageous over classical computing;
+    implementation of a given quantum benchmark (specification, ease, degrees of freedom).
+    \ \r\nThe resulting technical report should give best practices in application-level
+    quantum benchmarking and thereby form a reference frame for valid comparison of
+    different (hybrid) quantum approaches to solving specific problems. The report
+    will contribute to assess the potential of specific hardware for specific use
+    cases and bring clarity on which type of quantum advantage quantum computers may
+    provide (accuracy, speed, energy, implementation cost).\r\n\r\n"
+status:
+  stage:
+    content: Under Drafting
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

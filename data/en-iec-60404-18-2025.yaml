@@ -1,0 +1,134 @@
+---
+id: ENIEC60404182025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Magnetic materials
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 18: Permanent magnet (magnetically hard) materials -- Methods of
+    measurement of the magnetic properties in an open magnetic circuit using a superconducting
+    magnet'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Magnetic materials - Part 18: Permanent magnet (magnetically hard) materials
+    -- Methods of measurement of the magnetic properties in an open magnetic circuit
+    using a superconducting magnet'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76923,1258017&cs=1D5C406FB4872DA54EC601AB752858E78
+docidentifier:
+- content: EN IEC 60404-18:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-03-27'
+- type: issued
+  at: '2025-04-11'
+- type: announced
+  at: '2025-10-31'
+- type: published
+  at: '2026-04-30'
+- type: obsoleted
+  at: '2028-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Magnetic alloys and steels
+      identifier:
+      - type: number
+        content: '68'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60404-18:2025 defines the general principle and technical details of the methods of measurement of the DC magnetic properties of permanent magnet materials in an open magnetic circuit using a superconducting magnet (SCM).
+
+    This method is applicable to permanent magnet materials, such as those specified in IEC 60404‑8‑1, the properties of which are presumed homogeneous throughout their volume.
+
+    There are two methods:
+
+    - the SCM-vibrating sample magnetometer (VSM) method;
+
+    - the SCM-extraction method.
+
+    This document also specifies methods to correct the influence of the self-demagnetizing field in the test specimen on the demagnetization curve obtained in an open magnetic circuit. The magnetic properties are determined from the corrected demagnetization curve.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60404-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60404-5,76923&cs=11454F487621C7BA5A77D58FDC9B8B6A7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60404-8-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60404-8-1,76923&cs=19E6113B31CF11D3C05A3D1CAB205116A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-151
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-151,76923&cs=189C50BA6D46FC761634EAB04F1690ADD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '29.030'
+    text: Magnetic materials
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60404'
+    partnumber: '18'

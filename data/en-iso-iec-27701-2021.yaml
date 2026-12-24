@@ -1,0 +1,116 @@
+---
+id: ENISOIEC277012021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-intro
+- language: en
+  script: Latn
+  content: Extension to ISO/IEC 27001 and ISO/IEC 27002 for privacy information management
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements and guidelines (ISO/IEC 27701:2019)
+  type: title-part
+- language: en
+  script: Latn
+  content: Security techniques - Extension to ISO/IEC 27001 and ISO/IEC 27002 for
+    privacy information management - Requirements and guidelines (ISO/IEC 27701:2019)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:70998,2307986&cs=1482F687F87BA70465FCE635EFDD92AAD
+docidentifier:
+- content: EN ISO/IEC 27701:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-04-12'
+- type: issued
+  at: '2021-04-21'
+- type: announced
+  at: '2021-07-31'
+- type: published
+  at: '2021-10-31'
+- type: obsoleted
+  at: '2021-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cybersecurity and Data Protection
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies requirements and provides guidance for establishing, implementing, maintaining and continually improving a Privacy Information Management System (PIMS) in the form of an extension to ISO/IEC 27001 and ISO/IEC 27002 for privacy management within the context of the organization.
+    This document specifies PIMS-related requirements and provides guidance for PII controllers and PII processors holding responsibility and accountability for PII processing.
+    This document is applicable to all types and sizes of organizations, including public and private companies, government entities and not-for-profit organizations, which are PII controllers and/or PII processors processing PII within an ISMS.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27701:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:80176&cs=11986AC0C21CDF773480FEA41141BF368
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:70998&cs=158BFD1DEE36DC297DC6BA6C51A684251
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '27701'

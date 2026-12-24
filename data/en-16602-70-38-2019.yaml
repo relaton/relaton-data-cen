@@ -1,0 +1,139 @@
+---
+id: EN1660270382019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: High-reliability soldering for surface-mount and mixed technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - High-reliability soldering for surface-mount
+    and mixed technology
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:41870,887985&cs=1E61BF12DC48C22CABF4F7198FA8F295B
+docidentifier:
+- content: EN 16602-70-38:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-10-05'
+- type: issued
+  at: '2019-04-17'
+- type: announced
+  at: '2019-07-31'
+- type: published
+  at: '2019-10-31'
+- type: obsoleted
+  at: '2019-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Standard defines the technical requirements and quality assurance
+    provisions for the manufacture and verification of high-reliability electronic
+    circuits based on surface mounted device (SMD) and mixed technology. \r\nThe Standard
+    defines acceptance and rejection criteria for high-reliability manufacture of
+    surface-mount and mixed-technology circuit assemblies intended to withstand normal
+    terrestrial conditions and the vibrational g loads and environment imposed by
+    space flight.\r\nThe proper tools, correct materials, design and workmanship are
+    covered by this document. Workmanship standards are included to permit discrimination
+    between proper and improper work.\r\nThe assembly of leaded devices to through-hole
+    terminations and general soldering principles are covered in ECSS-Q-ST-70-08.
+    \r\nRequirements related to printed circuit boards are contained in ECSS-Q-ST-70
+    10, ECSS-Q-ST-70-11 and ECSS-Q-ST-70-12 . The mounting and supporting of devices,
+    terminals and conductors prescribed herein applies to assemblies at PCB level
+    designed to continuously operate over the mission within the temperature limits
+    of -55 C to +85 C.\r\nFor temperatures outside this normal range, special design,
+    verification and qualification testing is performed to ensure the necessary environmental
+    survival capability.\r\nSpecial thermal heat sinks are applied to devices having
+    high thermal dissipation (e.g. junction temperatures of 110 C, power transistors)
+    in order to ensure that solder joints do not exceed 85 C.\r\nVerification of
+    SMD assembly processes is made on test vehicles (surface mount verification samples).
+    Temperature cycling ensures the operational lifetime for spacecraft. However,
+    mechanical testing only indicates SMD reliability as it is unlikely that the test
+    vehicle represents every flight configuration.\r\nThis Standard does not cover
+    the qualification and acceptance of the EQM and FM equipment with surface-mount
+    and mixed-technology.\r\nThe qualification and acceptance tests of equipment manufactured
+    in accordance with this Standard are covered by ECSS-E-ST-10-03.\r\nThis standard
+    may be tailored for the specific characteristics and constraints of a space project,
+    in accordance with ECSS-S-ST-00.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-70-61:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:72122&cs=13A734F0786704A12C95960A776B61F28
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:41870&cs=15D6677A7EE9F8149C7A7A08F482B5403
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.160.50
+    text: Brazing and soldering
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16602'
+    partnumber: '70:38'

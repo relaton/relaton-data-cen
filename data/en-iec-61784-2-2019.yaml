@@ -1,0 +1,124 @@
+---
+id: ENIEC6178422019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Additional fieldbus profiles for real-time networks based on ISO/IEC/IEEE
+    8802-3'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 2: Additional fieldbus
+    profiles for real-time networks based on ISO/IEC/IEEE 8802-3'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:64470,1257871&cs=18ABCA7CADE64C194E66B4D7A29B91138
+docidentifier:
+- content: EN IEC 61784-2:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-05-15'
+- type: issued
+  at: '2019-05-31'
+- type: announced
+  at: '2019-08-15'
+- type: published
+  at: '2020-02-15'
+- type: obsoleted
+  at: '2022-05-15'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 61784 specifies\r\n- performance indicators supporting
+    classification schemes for Real-Time Ethernet (RTE) requirements;\r\n- profiles
+    and related network components based on ISO/IEC/IEEE 8802-3, IEC 61158 series,
+    and IEC 61784-1;\r\n- RTE solutions that are able to run in parallel with ISO/IEC/IEEE
+    8802-3 based applications.\r\nThese communication profiles are called Real-Time
+    Ethernet communication profiles.\r\nNOTE The RTE communication profiles use ISO/IEC/IEEE
+    8802-3 communication networks and its related network components or IEC 61588
+    and may in some cases amend those standards to obtain RTE features. "
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55423&cs=1C2FE2C6877F3011735DB2DF84A1D1BD6
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-2-19:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:74172&cs=131414BAADFEDE1EF86842E02198E58DF
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61784'
+    partnumber: '2'

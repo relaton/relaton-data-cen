@@ -1,0 +1,143 @@
+---
+id: EN6232545112017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Framework for energy market communications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 451-1: Acknowledgement business process and contextual model for
+    CIM European market'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Framework for energy market communications - Part 451-1: Acknowledgement
+    business process and contextual model for CIM European market'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62470,1258723&cs=111FE22C280364983097A379E5B5C7532
+docidentifier:
+- content: EN 62325-451-1:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-03-06'
+- type: issued
+  at: '2017-06-02'
+- type: announced
+  at: '2017-06-06'
+- type: published
+  at: '2017-12-06'
+- type: obsoleted
+  at: '2020-03-06'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 62325-451-1:2017 specifies a UML package for the acknowledgment business process and its associated document contextual model, assembly model and XML schema for use within the European style electricity markets. The relevant aggregate core components (ACCs) defined in IEC 62325-351 have been contextualized into aggregated business information entities (ABIEs) to satisfy the requirements of the European style market acknowledgment business process. The contextualized ABIEs have been assembled into the acknowledgment document contextual model. This new edition includes the following significant technical changes with respect to the previous edition:
+
+    - addition of an optional attribute ProcessType to the acknowledgement document to ease routing of incoming acknowledgement document instances to the appropriate application;
+
+    - clarification of the activity diagram for the acknowledgement process;
+
+    - addition of the list of constraints on datatypes.
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55217&cs=1179E633CCF9EEBA34E221B5852B1587E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 61970-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTS-SPACE-61970-2,62470&cs=12AE530D560CCFB9205D0A08C355F8376
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-351
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62325-351,62470&cs=147308B6B330386CC4F4463CA21E9FD7E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-450
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62325-450,62470&cs=1BE2F39671FF07D4C67538C1D7ED05FE6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62361-100
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62361-100,62470&cs=108F9CC3227262A5F48F29040289DED47
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62325'
+    partnumber: '451:1'

@@ -1,0 +1,157 @@
+---
+id: EN61810212017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromechanical elementary relays
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-1: Reliability'
+  type: title-main
+- language: en
+  script: Latn
+  content: Procedure for the verification of B10 values
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromechanical elementary relays - Part 2-1: Reliability - Procedure
+    for the verification of B10 values'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62442,1258113&cs=1E90262123B6C2140690EF385F133E920
+docidentifier:
+- content: EN 61810-2-1:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-07-04'
+- type: issued
+  at: '2017-10-06'
+- type: announced
+  at: '2018-01-06'
+- type: published
+  at: '2018-04-06'
+- type: obsoleted
+  at: '2020-10-06'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical relays
+      identifier:
+      - type: number
+        content: '94'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61810-2-1:2017 specifies reliability test procedures for electromechanical elementary relays when enhanced requirements for the verification of reliability apply.
+
+    Particular provisions are given for relays incorporated in safety-related control systems of machinery in accordance with IEC 62061 and ISO 13849-1. For such relays, B10 values for dangerous failures (B10D values) are derived from the tests specified in this document.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    - limitation of tests to 10 M cycles in Clause 5;
+
+    - reduction of required number of test samples to 5 in specified cases;
+
+    - introduction of WeiBayes analysis for routine test under Clause 4.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61810-2-1:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50324&cs=1177EEF0F215427FD1A71EF0FC4120F61
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61810-2-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:83443&cs=1E85AA6EEB85BDB045C196E924A51FAFF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61810-1:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46004&cs=10CEF3505877CE071182D647CC44CA1BF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61810-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62441&cs=18667200630F76C53F3D303D028E4C2B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61810-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61810-3,62442&cs=1218CE1DB1BE7532640DE2A73609FB747
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62061
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62061,62442&cs=1F572FC6CFD7853531F5A9A68AB79B431
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61810'
+    partnumber: '2:1'

@@ -1,0 +1,136 @@
+---
+id: ENISO1384912006
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety-related parts of control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General principles for design (ISO 13849-1:2006)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Safety of machinery - Safety-related parts of control systems - Part 1:
+    General principles for design (ISO 13849-1:2006)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:3047,6096&cs=1EF13A91775AF5E55E6F183E154378987
+docidentifier:
+- content: EN ISO 13849-1:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-10-02'
+- type: issued
+  at: '2006-11-01'
+- type: announced
+  at: '2007-02-28'
+- type: published
+  at: '2007-05-31'
+- type: obsoleted
+  at: '2009-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Safety of machinery
+      identifier:
+      - type: number
+        content: '114'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This standard provides safety requirements and guidance on the principles
+    for the design of safety-related parts of control systems (SRP/CS). For these
+    parts it specifies characteristics and categories required for carrying out related
+    safety functions. It applies to SRP/CSs, regardless of the type of technology
+    and energy used (e.g. electrical, hydraulic, pneumatic, mechanical) for all kinds
+    of machinery. It does not specify which safety functions and which categories
+    shall be used in a particular case. \r\nIn the case of using electronic system(s),
+    this standard is applicable if one or more of the following is satisfied:\r\n1)
+    the required performance level (PLr)is a or b, or\r\n2) the safety function is
+    carried out by hardware where the fault behaviour is clearly determined and assessable,
+    or\r\n3) the contribution of programmable electronic systems within the SRP/CS
+    which carries out the safety function is low (e.g. for monitoring) and the  (PLr)is
+    from a to d, or\r\n4) the safety function is carried out by diverse programmable
+    electronic systems  and the required performance level is from a to d. Depending
+    on the application the diverse programmable electronic system consists of diverse
+    application software and/or diverse operational systems and/or diverse hardware
+    and the required performance level is from a to d, or\r\n5) safety-related parts
+    used (including the software) are designed to the requirements of appropriate
+    standards.\r\nNOTE 1\tFor the definition of required performance level see 3.24.\r\nNOTE
+    2\tThe requirements provided in this standard for programmable electronic systems
+    are compatible with the methodology for the design and development of safety-related
+    electrical, electronic and programmable electronic control systems for machinery
+    given in the horizontal application standard IEC 62061 (under preparation in IEC/TC44/WG7)."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 954-1:1996
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:3023&cs=157B4FDE916D4DCC4173E35A794BD8A2D
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13849-1:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:29450&cs=152063AA636F3C692481FA97DE69C7107
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13849'
+    partnumber: '1'

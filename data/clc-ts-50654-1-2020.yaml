@@ -1,0 +1,148 @@
+---
+id: CLCTS5065412020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: HVDC Grid Systems and connected Converter Stations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guideline and Parameter Lists for Functional Specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Guidelines'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'HVDC Grid Systems and connected Converter Stations - Guideline and Parameter
+    Lists for Functional Specifications - Part 1: Guidelines'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69274,1258595&cs=1A313396828676FD6BEFCA28E81623064
+docidentifier:
+- content: CLC/TS 50654-1:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-04-13'
+- type: issued
+  at: '2020-06-19'
+- type: announced
+  at: '2020-10-13'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: System aspects of electrical energy supply
+      identifier:
+      - type: number
+        content: 8X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1 General\r\nThese Guidelines and Parameter Lists to Functional Specifications
+    describe specific functional requirements for HVDC Grid Systems. The terminology
+    \"HVDC Grid Systems\" is used here describing HVDC systems for power transmission
+    having more than two converter stations connected to a common DC circuit.\r\nWhile
+    this document focuses on requirements, that are specific for HVDC Grid Systems,
+    some requirements are considered applicable to all HVDC systems in general, i.e.
+    including point-to-point HVDC systems. Existing IEC, Cigré or other documents
+    relevant have been used for reference as far as possible.\r\nCorresponding to
+    electric power transmission applications, this document is applicable to high
+    voltage systems, i.e. having typically nominal DC voltages higher than 50 kV with
+    respect to earth are considered in this document.\r\nNOTE: While the physical
+    principles of DC networks are basically voltage independent, the technical options
+    for designing equipment get much wider with lower DC voltage levels, e.g. in case
+    of converters or switchgear.\r\nBoth parts have the same outline and headlines
+    to aid the reader.\r\n\r\n1.2 About the Present Release\r\nThe present release
+    of the Guidelines and Parameter Lists for Functional Specifications describes
+    technical guidelines and specifications for HVDC Grid Systems which are characterized
+    by having exactly one single connection between two converter stations, often
+    referred to as radial systems. When developing the requirements for radial systems,
+    care is taken not to build up potential showstoppers for meshed systems. Meshed
+    HVDC Grid Systems can be included into this specification at a later point in
+    time.\r\nThe Guidelines and Parameter List to the Functional Specification of
+    HVDC Grid Systems cover technical aspects of:\r\n- coordination of HVDC grid and
+    AC systems\r\n- HVDC Grid System characteristics\r\n- HVDC Grid System control\r\n-
+    HVDC Grid System protection\r\n- AC/DC converter stations\r\n- HVDC Grid System
+    installations, including DC switching stations\r\n- models and validation\r\n-
+    HVDC Grid System integration tests\r\nBeyond the present scope, the following
+    content is proposed for future work:\r\n- transmission lines and transition stations\r\n-
+    DC/DC converter stations\r\n- DC line power flow controllers"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 50654-1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64577&cs=1C7A691EB9A0902AA173A34EC3EC3D1B2
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC IEC/TS 63291-1:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:80870&cs=1D96EA95956AA5A60A3DB186E92340BB7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:69274&cs=1184538F1E81DB4C3463D4B361A5A0CBD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50654'
+    partnumber: '1'

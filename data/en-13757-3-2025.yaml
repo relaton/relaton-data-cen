@@ -1,0 +1,142 @@
+---
+id: EN1375732025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Application protocols'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters - Part 3: Application protocols'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77307,6275&cs=162B88CFB783C34DEDA9EB3E4B65E00AD
+docidentifier:
+- content: EN 13757-3:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-02-24'
+- type: issued
+  at: '2025-04-02'
+- type: announced
+  at: '2025-07-31'
+- type: published
+  at: '2025-10-31'
+- type: obsoleted
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication systems for meters
+      identifier:
+      - type: number
+        content: '294'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies application services for communication systems for meters, sensors, and actuators, used to provide metering services.
+    This document specifies application protocols, especially the M-Bus application protocol.
+    This document is intended to be used with the lower layer specifications determined in the relevant parts of the EN 13757 series.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-3:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61820&cs=1FDAD06190A7EC2970CF9C8DE2FBE1825
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-2+A1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-13757-2%2BA1,77307&cs=123A9B58DB3B371CEEC688DEC8C6C2992
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-7:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:77306&cs=1F7C734F610CADC178A281EA37EF82DF7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8859-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8859-1,77307&cs=122E870A81B49FD04FA55915F9AF24C46
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:77307&cs=163CE523D6D085F5EB9AD296D4EFB4B60
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.70
+    text: Application layer
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13757'
+    partnumber: '3'

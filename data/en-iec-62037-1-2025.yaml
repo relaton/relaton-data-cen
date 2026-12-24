@@ -1,0 +1,117 @@
+---
+id: ENIEC6203712025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Passive RF and microwave devices, intermodulation level measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements and measuring methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Passive RF and microwave devices, intermodulation level measurement -
+    Part 1: General requirements and measuring methods'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77726,1257241&cs=1CF9664F27EE276E18BD3B08991BA453F
+docidentifier:
+- content: EN IEC 62037-1:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-04-02'
+- type: issued
+  at: '2025-04-18'
+- type: announced
+  at: '2025-10-31'
+- type: published
+  at: '2026-04-30'
+- type: obsoleted
+  at: '2028-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication cables
+      identifier:
+      - type: number
+        content: 46X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62037-1:2025 deals with the general requirements and measuring methods for intermodulation (IM) level measurement of passive RF and microwave components, which can be caused by the presence of two or more transmitting signals. The test procedures given in this document give the general requirements and measurement methods required to characterize the level of unwanted IM signals using two transmitting signals. The IEC 62037 series addresses the measurement of PIM but does not cover the long-term reliability of a product with reference to its performance. This third edition cancels and replaces the second edition published in 2021. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) added clarification that PIM generation is typically frequency dependent and noted that testing with swept or multiple fixed frequencies often provides more accurate results;
+
+    b) identified multi-port PIM analyzers as a possible test set-up topography;
+
+    c) added specification that test power level does not exceed the power handling capability of the DUT;
+
+    d) updated test specification to include missing parameters needed to properly define a PIM test;
+
+    e) added clarification that PIM test reports include the maximum PIM value measured over the test duration;
+
+    f) corrected error in Figure 3 that was erroneously changed in IEC 62037-1:2021.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62037-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:71240&cs=19994841392EFE56E0A3C4C41B42708C8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62037'
+    partnumber: '1'

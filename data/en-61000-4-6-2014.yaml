@@ -1,0 +1,130 @@
+---
+id: EN61000462014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-6: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Immunity to conducted disturbances, induced by radio-frequency fields
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-6: Testing and measurement
+    techniques - Immunity to conducted disturbances, induced by radio-frequency fields'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42347,1258289&cs=1C1A63031E33CDEA92825BB5F82AE09CB
+docidentifier:
+- content: EN 61000-4-6:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-11-27'
+- type: issued
+  at: '2014-02-21'
+- type: announced
+  at: '2014-02-27'
+- type: published
+  at: '2014-08-27'
+- type: obsoleted
+  at: '2016-11-27'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61000-4-6:2013 relates to the conducted immunity requirements of electrical
+    and electronic equipment to electromagnetic disturbances coming from intended
+    radio-frequency (RF) transmitters in the frequency range 150 kHz up to 80 MHz.
+    Equipment not having at least one conducting wire and/or cable (such as mains
+    supply, signal line or earth connection) which can couple the equipment to the
+    disturbing RF fields is excluded from the scope of this publication. The object
+    of this standard is to establish a common reference for evaluating the functional
+    immunity of electrical and electronic equipment when subjected to conducted disturbances
+    induced by RF fields. The test method documented in IEC 61000-4-6:2013 describes
+    a consistent method to assess the immunity of an equipment or system against a
+    defined phenomenon. This fourth edition cancels and replaces the third edition
+    published in 2008 and constitutes a technical revision. It includes the following
+    significant technical changes with respect to the previous edition:  - use of
+    the CDNs;  - calibration of the clamps;  - reorganization of Clause 7 on test
+    setup and injection methods;  - Annex A which is now dedicated to EM and decoupling
+    clamps;  - Annex G which now addresses the measurement uncertainty of the voltage
+    test level;  - and informative Annexes H, I and J which are new.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-6:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44562&cs=1BB1FE78C15E8B60C0C36DD1A493D4709
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-6:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:70268&cs=1AB4C5AB6C81DFFA0C399A7BA822544F1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '4:6'

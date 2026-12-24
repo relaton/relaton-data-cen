@@ -1,0 +1,151 @@
+---
+id: CENTR161522011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Personalisation and mounting of first mount OBE
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Personalisation and mounting of first mount
+    OBE
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:32190,6259&cs=1381E572FC284474F04E7AB9CC13C58CA
+docidentifier:
+- content: CEN/TR 16152:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-01-17'
+- type: issued
+  at: '2011-03-09'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tBackground and expected benefits of first-mount OBE\r\nIt could be
+    foreseen that in future the DSRC OBE will be delivered by car manufacturer as
+    a feature of the vehicle as they do today with car radio which are parts of the
+    most sold vehicles. For the vehicle owner, the OBE supplier is the car manufacturer
+    acting as an OEM (Original Equipment Manufacturer).\r\nThe integration of first
+    mount OBE by car manufacturer is the only way to create a future mass market for
+    EFC application based upon DSRC as well as GNSS/CN, as at present the integration
+    of this type of OBEs cannot be achieved except for heavy goods vehicles. Regarding
+    DSRC, this is also an opportunity to extend the capability of today’s EFC technologies
+    by providing increased quality of service, and possibly a greater range of services
+    using in-vehicle electronics and resources. \r\n1.2\tPersonalisation concept\r\nThe
+    personalisation procedure is the procedure where the EFC Service Provider initialize,
+    customise, and finally activate the EFC interoperable service to OBE, for a customer
+    with or without existing account. Two different kinds of personalisation methods
+    can be defined:\r\na)\tthe personalisation procedure can be done “over the air”.
+    In such case, personalisation data can be encoded in the OBE by the Service Provider
+    over a secure air-link, or\r\nb)\tpersonalisation data can be loaded directly
+    by the driver into the OBE or Service Provider via a personal storage media. \r\nTheses
+    are two fundamentally different approaches. The second method is perfectly fitted
+    for critical initialisation data, such as encryption keys, to enable the driver
+    to use the same EFC contract in different vehicles, and also to send personalisation
+    data via post to a large number of customers. \r\nIn any case, the personalisation
+    procedure shall be implemented in a practical way. It was reminded that the very
+    large majority of Service Provider distribution networks (and related point of
+    sales) are not suited to (...)"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 17575-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN-SPACE-ISO%2FTS-SPACE-17575-1,32190&cs=197F0B7CAFDCD768FCF3904E31E585643
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14906
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-14906,32190&cs=1BAE2F11AAB0234C344F1C55688A2ED82
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11568-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11568-2,32190&cs=1FBBBAB0C26E3F076D4FA0F8ACC4109A6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 17573
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:prEN-SPACE-ISO-SPACE-17573,32190&cs=16A4D78C7AE8559F5688AF1F75E247CBC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:32190&cs=115A4EF59745B3A980E4F7A1BFBD71593
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16152'

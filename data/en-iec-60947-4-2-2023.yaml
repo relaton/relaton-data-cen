@@ -1,0 +1,203 @@
+---
+id: ENIEC60947422023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-2: Contactors and motor-starters'
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor motor controllers, starters and soft-starters
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 4-2: Contactors and motor-starters
+    - Semiconductor motor controllers, starters and soft-starters'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66830,1929958&cs=1BDBEFADE9428F5DE968A323592FB2A5F
+docidentifier:
+- content: EN IEC 60947-4-2:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-01-11'
+- type: issued
+  at: '2023-03-03'
+- type: announced
+  at: '2023-04-11'
+- type: published
+  at: '2023-10-11'
+- type: obsoleted
+  at: '2026-01-11'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Low-voltage switchgear and controlgear
+      identifier:
+      - type: number
+        content: 121A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60947-4-2:2020 applies to semiconductor motor controllers, starters and soft-starters which can include a series mechanical switching device, intended to be connected to circuits the rated voltage of which does not exceed 1 000 V AC.
+
+    This fourth edition cancels and replaces the third edition published in 2011. This edition constitutes a technical revision.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    - scope exclusions;
+
+    - editorial correction of notes and hanging paragraphs;
+
+    - reference to IEC 62683-1;
+
+    - safety aspects related to:
+
+    - general aspects;
+
+    - limited energy circuits;
+
+    - electronic circuits;
+
+    - mention of dedicated wiring accessories;
+
+    - power consumption measurement;
+
+    - alignment to IEC 60947-1:2020.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-4-2:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48934&cs=12726A5948213EFF15987607F2EBD13FB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44504&cs=10AC06E6154084001D101BA6A6C9D657E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011:2016/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60347&cs=1FBA5B082925285D352F6E5EF1A911FE6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60715
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60715,66830&cs=18C9ECC6C544A710ADC4A447A42D355FD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-3-12,66830&cs=116756E2CF935D4D8BE0C01526EF589EE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-3-3,66830&cs=1E85245B1A7C8ED39E64F22EFB376A99A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61140:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43881&cs=12550317C8FD3709609A0FFD3B6C21FF6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60445
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60445,66830&cs=18ED8D618F8336CA5F7C7450FCB619776
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60730-1:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:72683&cs=1D2E483E2F27C1D810F58DFD7D837A885
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-3-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61000-3-11,66830&cs=163B91ACBC8AC5D0666D10BD7122521A1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60947'
+    partnumber: '4'

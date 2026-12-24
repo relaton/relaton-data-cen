@@ -1,0 +1,106 @@
+---
+id: CENISOTS1912422025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calibration and validation of remote sensing data and derived products
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Synthetic aperture radar (SAR) (ISO/TS 19124-2:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Calibration and validation of remote sensing
+    data and derived products - Part 2: Synthetic aperture radar (SAR) (ISO/TS 19124-2:2025)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77420,6268&cs=1A47087CEDE0248911C45D21800BC44A9
+docidentifier:
+- content: CEN ISO/TS 19124-2:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-12-19'
+- type: issued
+  at: '2025-12-24'
+- type: announced
+  at: '2026-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines the calibration and validation of Earth observing (EO) data acquired by synthetic aperture radar (SAR) sensors and products derived from SAR data. The specified SAR sensors include general working modes and advanced working modes.
+    In this document, calibration addresses the process to correct the data, not only geometrically and radiometrically, but also characteristically for qualitative and quantitative applications. Validation addresses an evaluation of the quality and accuracy of the calibrated data and derived products.
+    This document also addresses the associated metadata related to calibration and validation that has not been defined in other geographic information International Standards.
+    This document does not apply to the calibration of SAR sensors and validation of SAR sensor calibration, which are covered by ISO/TS 19159-3. However, the calibration and validation procedure can be also applied and referenced among others.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 19124-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-19124-1,77420&cs=171788740C7387F54AC18F8E5A460A5F6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19124'
+    partnumber: '2'

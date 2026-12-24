@@ -1,0 +1,211 @@
+---
+id: EN1521332013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: After-theft systems for the recovery of stolen vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Interface and system requirements in terms of short range communication
+    system'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - After-theft systems for the recovery of
+    stolen vehicles - Part 3: Interface and system requirements in terms of short
+    range communication system'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38490,6259&cs=197F9F59E25F858911B3FAFF8DFA15CB9
+docidentifier:
+- content: EN 15213-3:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-04-26'
+- type: issued
+  at: '2013-06-12'
+- type: announced
+  at: '2013-09-30'
+- type: published
+  at: '2013-12-31'
+- type: obsoleted
+  at: '2013-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard focuses on Short Range (SR) Interface/Systems Requirements.
+    SR systems use an interface that allows Detection Equipment to operate some ATSVR
+    functions in the direct line of sight of vehicles. \r\nSR systems enable LEAs
+    in a particular country, to permit LEA personnel to perform actions on vehicles
+    that are within their immediate vicinity. Such actions can include identification
+    of vehicle data or influencing the vehicle from a remote site.\r\nStandards for
+    Automatic Vehicle Identification (AVI) and Automatic Equipment Identification
+    (AEI) are being developed by CEN/TC 278/WG 12 in parallel with ISO/TC 204/WG 4.
+    This ATSVR specification does not prejudice those standards and does not seek
+    to establish parameters for future AVI/AEI standards. DSRC and AVI Standards are
+    seen as basic technology blocks for types of short range ATSVR.\r\nThis part of
+    EN 15213 describes the structure, bit arrangements, number representation and
+    coding of message elements that are typically transmitted as data. There is no
+    requirement to make the messages as short or as effective as possible. Emphasis
+    is placed on making them as clear and unambiguous as possible. \r\nFor Short Range
+    Communications, where there is very little time available for the transfer of
+    data between passing vehicles and detection equipment, only a subset of the message
+    elements described in this document can be transmitted. Therefore, in these cases,
+    the data lengths are reduced to an absolute minimum. \r\nData elements such as
+    times, dates, or geographical coordinates need not be transmitted because the
+    ATSVR consists of various equipment elements that communicate and interact through
+    various interfaces in accordance with standard procedures and protocols facilitating
+    the recovery of stolen vehicles. These processes may involve a human operator.\r\nATSVR
+    elements include the OBE installed in the vehicles, a range of Detecting Equipment
+    and one or more System Operating Centres. One or more supporting Infrastructure
+    Networks provides communications to support the ATSVR. The ATSVR location function
+    may also include one or more supporting Position Reference Sources. \r\nSome Short
+    Range devices may be triggered by or may use long range communications and vice
+    versa.\r\nSome Interfaces are not within the scope of this EN. These comprise
+    interfaces to or from sensors, actuators and human operators; from position reference
+    sources, e.g. GPS, LEAs internal interfaces, etc.\r\nDetection Equipment \"knows\"
+    the time; in case of stationary equipment, it \"knows\" its coordinates, etc.
+    The Detection Equipment may concatenate these data elements to the data coming
+    from the vehicle, when sending a complete data set to ATSVR System Operating Centres
+    or to LEA as described in other parts of this EN.\r\nWherever possible the same
+    specifications, data structures, contents, and definitions have been used throughout
+    this EN. This EN does not seek to define the requirements or actions of the various
+    human elements of the ATSVR, but it does aim to identify the interactions and
+    interfaces that exist amongst the equipment and human elements operating within
+    the system."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 15213-3:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:25517&cs=123D4BC9DC4B17FC9067EFB7B0217D274
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12253
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12253,38490&cs=14A685A970D185D11BEC7ECFC33C4CB16
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12795
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12795,38490&cs=1F8D0FE4C7B57B1F1433869A0D1E8A24B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12834
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12834,38490&cs=175E03301A282444E7EE068CC427B8E99
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13372
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-13372,38490&cs=1A1DB2CE9FD56F5C0F920D56096CF4571
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15213-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:38486&cs=1C6B8143099D47381CF026A2D31EFC32F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15213-2:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:38489&cs=1F2DB224EEAE9D6CCE08644312D406DF1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14906
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-14906,38490&cs=163C032563E55596967B556DF27DF8C9E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:38490&cs=130F6527B1B19F8CE3163900644D88E74
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15213'
+    partnumber: '3'

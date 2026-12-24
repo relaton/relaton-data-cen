@@ -1,0 +1,143 @@
+---
+id: ENIEC614002612019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 26-1: Availability for wind energy generation systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 26-1: Availability for wind energy
+    generation systems'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66954,1258461&cs=1C1802A9924FB8F53B1EA18A9D23A3380
+docidentifier:
+- content: EN IEC 61400-26-1:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-07-03'
+- type: issued
+  at: '2019-07-12'
+- type: announced
+  at: '2019-10-03'
+- type: published
+  at: '2020-04-03'
+- type: obsoleted
+  at: '2022-07-03'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Wind turbines
+      identifier:
+      - type: number
+        content: '88'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61400-26-1:2019 defines an information model from which time-based, and production-based availability indicators for services can be derived and reported.
+
+    The purpose is to provide standardised metrics that can be used to create and organise methods for availability calculation and reporting according to the user’s needs.
+
+    The document provides information categories, which unambiguously describe how data is used to characterise and categorise the operation. The information model specifies category priority for discrimination between possible concurrent categories. Further, the model defines entry and exit criteria to allocate fractions of time and production values to the proper information category. A full overview of all information categories, exit and entry criteria is given in Annex.
+
+    The document can be applied to any number of WTGSs, whether represented by an individual turbine, a fleet of wind turbines, a wind power station or a portfolio of wind power stations. A wind power station is typically made up of all WTGSs, functional services and balance of plant elements as seen from the point of common coupling.
+
+    This first edition cancels and replaces IEC TS 61400-26-1:2011, IEC TS 61400-26-2:2014 and IEC TS 61400-26-3:2016.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 61400-26-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64075&cs=18C72D1FB57C858EB9DD13062D2D923AC
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 61400-26-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64076&cs=13FA4DF1FB9D90F99F8082AFF12F2D33F
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 61400-26-3:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64077&cs=195A6A0F310357822708C27B1652FD123
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61400-1,66954&cs=1E720FA5272918CB2EB7B04A4482343A4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-415
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-415,66954&cs=1A12C89461B256BB9AA4B4C63FEFD858B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61400'
+    partnumber: '26'

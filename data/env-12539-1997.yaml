@@ -1,0 +1,114 @@
+---
+id: ENV125391997
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Request and report messages for diagnostic service departments
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical informatics - Request and report messages for diagnostic service
+    departments
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:12563,6232&cs=11C73C00316702A7F12FADEC5C34435DD
+docidentifier:
+- content: ENV 12539:1997
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1997-02-09'
+- type: issued
+  at: '1997-03-19'
+- type: announced
+  at: '1997-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Prestandard specifies general messages to enable electronic
+    exchange of requests for, and reports of diagnostic services. The information
+    exchanges covered are those between computer systems used by diagnostic service
+    departments and computer systems used by healthcare parties requesting, or receiving
+    results of, diagnostic services.  Within limits identified by subsequent clauses
+    of this scope statement, this E. Prestandard is applicable to messages requesting,
+    or reporting on the resultsof the following diagnostic services:*Radiology*Nuclear
+    medicine*Ultrasound*...
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1997'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14720-1:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12635&cs=130107F4859C7EBF56180322885EF9508
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:12563&cs=16C7E60758A2E9B54578A4E4C3299393A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 11.020.10
+    text: Health care services in general
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '12539'

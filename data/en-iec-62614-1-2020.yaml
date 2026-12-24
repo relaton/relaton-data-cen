@@ -1,0 +1,121 @@
+---
+id: ENIEC6261412020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Multimode launch conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Launch condition requirements for measuring multimode attenuation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optics - Multimode launch conditions - Part 1: Launch condition
+    requirements for measuring multimode attenuation'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:69743,1258127&cs=190279323D4EECFF598C00B1F341C29D3
+docidentifier:
+- content: EN IEC 62614-1:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-15'
+- type: issued
+  at: '2020-08-07'
+- type: announced
+  at: '2020-10-15'
+- type: published
+  at: '2021-04-15'
+- type: obsoleted
+  at: '2023-07-15'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic systems and active devices
+      identifier:
+      - type: number
+        content: 86C
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62614-1: 2020 describes the launch condition requirements used for measuring multimode attenuation in passive components and in installed cable plants. In this document, the fibre types that are addressed include category A1-OMx, where x = 2, 3, 4 and 5 (50 µm/125 µm), and A1-OM1 (62,5 µm/125 µm) multimode fibres, as specified in IEC 60793-2-10. The nominal test wavelengths detailed are 850 nm and 1 300 nm. This document can be suitable for multimode attenuation measurements for other multimode categories and/or other wavelengths, but the source condition for other categories and wavelengths are not defined here. The purpose of these requirements is as follows:
+
+    	to ensure consistency of field measurements when different types of test equipment are used;
+    	to ensure consistency of factory measurements when different types of test equipment are used;
+    	to ensure consistency of field measurements when compared with factory measurements.
+
+    This document describes launch condition requirements for optical attenuation using sources with a controlled encircled flux (EF).
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62614:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48733&cs=1B6F1B8C36810E7FCF62EF99844BC5D88
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61280-1-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61280-1-4,69743&cs=1EC9520BFBB2E69DF605BB3A4803A691C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.01
+    text: Fibre optic systems in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62614'
+    partnumber: '1'

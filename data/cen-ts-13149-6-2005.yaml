@@ -1,0 +1,122 @@
+---
+id: CENTS1314962005
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Road vehicle scheduling and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: CAN message content'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Road vehicle scheduling and control systems - Part
+    6: CAN message content'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:14079,6259&cs=14B165313A187EE709FEC3CB9BECB9F70
+docidentifier:
+- content: CEN/TS 13149-6:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-06-27'
+- type: issued
+  at: '2005-08-10'
+- type: announced
+  at: '2005-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification specifies the choice and the general application's
+    rules of an onboard data transmission bus between the different equipment for
+    service operations and monitoring of the fleet. This applies to equipment installed
+    onboard buses, trolley-buses and tramways only as part of a bus fleet operation.
+    It excludes tramways when they are operated as part of a train, subway or metro
+    operation. This equipment includes operation aid systems, automatic passenger
+    information systems, fare collection systems, etc.\r\nThe equipment directly related
+    to the safety-related functioning of the vehicle (propulsion management, brake
+    systems, door opening systems, etc.) are excluded from the scope of the present
+    standard and are dealt with in other standardisation bodies.\r\nFor the described
+    application two bus systems are standardised. Part 1 to part 3 describe the WORLDFIP
+    bus system and part 4 to part 6 describe the CANopen bus system. There is no ranking
+    between the two bus systems.\r\nThis Technical Specification covers the link between
+    equipment inside a single vehicle. Although it could be applied to multiple vehicles,
+    this application is not explicitly covered by this standard."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:14079&cs=13922F3EB3D14E9B6CC7D76C418500E62
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  - code: 43.080.20
+    text: Buses
+  - code: '45.140'
+    text: Metro, tram and light rail equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13149'
+    partnumber: '6'

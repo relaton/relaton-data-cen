@@ -1,0 +1,130 @@
+---
+id: EN611586192012
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6-19: Application layer protocol specification -- Type 19 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 6-19:
+    Application layer protocol specification -- Type 19 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:48714,1257871&cs=10F806FB4191F514125759D4C56827EE2
+docidentifier:
+- content: EN 61158-6-19:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-03-28'
+- type: issued
+  at: '2012-06-22'
+- type: announced
+  at: '2012-06-28'
+- type: published
+  at: '2012-12-28'
+- type: obsoleted
+  at: '2015-03-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61158-6-19:2010(E) specifies the protocol of the Type 19 fieldbus
+    application layer, in conformance with the OSI Basic Reference Model (ISO/IEC
+    7498-1) and the OSI application layer structure (ISO/IEC 9545). It defines the
+    protocol provided to define the wire-representation of the service primitives
+    defined in IEC 61158-5-19:2010, and the externally visible behavior associated
+    with their transfer. This second edition cancels and replaces the first edition
+    published in 2007 and constitutes a technical revision. The main changes with
+    respect to the previous edition are:  - increasing the number of supported devices
+    (511 instead of 254);  - introducing a communication version identification;  -
+    adding a mechanism for remote address allocation;  - introducing enhanced parameter
+    addressing (32 bit instead of 16 bit);  - restructuring control and status word;  -
+    improving the redundancy and hotplug features;  - improving the error handling;
+    adding a multiplexing protocol (SMP: Type 19 Messaging Protocol).'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-19:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51340&cs=16EC385432E833B24CBCE4C23D885F94E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-6-19:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:59138&cs=1ADF4B80A17D1977DA1FA8D67DE6A3A98
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '6:19'

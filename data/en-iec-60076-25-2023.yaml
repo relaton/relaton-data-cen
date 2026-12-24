@@ -1,0 +1,166 @@
+---
+id: ENIEC60076252023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 25: Neutral grounding resistors'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power transformers - Part 25: Neutral grounding resistors'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:70533,1257153&cs=1F4047EB95CAE2F5769B2BF9C92F80CA6
+docidentifier:
+- content: EN IEC 60076-25:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-03-30'
+- type: issued
+  at: '2023-03-31'
+- type: announced
+  at: '2023-06-30'
+- type: published
+  at: '2023-12-30'
+- type: obsoleted
+  at: '2026-03-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power transformers
+      identifier:
+      - type: number
+        content: '14'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60076-25:2023 applies to dry type natural air-cooled resistors, for neutral grounding of transformers and generators, in order to limit the earth fault current in power systems by means of metallic resistive elements.
+
+    For the purposes of this document, the resistor can be:
+
+    	used alone or in combination with other electrotechnical products not covered by this document, such as (but not limited to): a step-down single-phase transformer, an open triangle or zig-zag transformer (where the neutral point is not available) and a Petersen coil reactor (in order to increase active power contribution to the fault or reduce time constant for proper protection operation or both);
+    	designed, manufactured and verified on a one-off basis or fully standardized and manufactured in quantity.
+
+    Both terms "neutral grounding resistor" (NGR) and "neutral earthing resistor" (NER) can be used. However, for the purposes of this document and in order to avoid any confusion with "neutral earthing reactor" (NER), the term "neutral grounding resistor" (NGR) is used.
+
+    This document specifies:
+
+    	the characteristics of the NGR;
+    	the service conditions requirements for NGRs;
+    	the tests and test methods for confirming that these conditions have been met;
+    	the requirements relating to marking for NGRs.
+
+    Annex A provides guidance on how to consider the effect of resistance variation with temperature.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60060-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43645&cs=19F038D3C1B015190C8913458D1144991
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60076-3:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44660&cs=174AFCEB81D28BFECF2EA909F7D64F616
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60076-3:2013/A1:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64726&cs=10B41116D5F2EF66F46D30B89D2B071A5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:46983&cs=1F6A89AE9BE57E1C7CE4875E391556EEC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991/A1:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44848&cs=1379236D4E11FEE16179BE627971546F7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991/A2:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43747&cs=11FE9EE88319BBD80603154B8174C2F01
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60071-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60071-2,70533&cs=1DF141B36B5C4059CA9CAE8669B545AED
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60076'
+    partnumber: '25'

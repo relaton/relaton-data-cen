@@ -1,0 +1,129 @@
+---
+id: EN50083101999
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: System performance for return paths'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 10: System performance for return paths'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:48131,1258287&cs=19CD7F43A5505C3809A4A247D166B26D7
+docidentifier:
+- content: EN 50083-10:1999
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '1999-02-01'
+- type: issued
+  at: '1999-03-26'
+- type: announced
+  at: '1999-04-01'
+- type: published
+  at: '1999-09-01'
+- type: obsoleted
+  at: '1999-09-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cable networks for television signals, sound signals and interactive
+          services
+      identifier:
+      - type: number
+        content: '209'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard is dealing with the transparent return path of cable networks
+    operated in the frequency range between 5 MHz and 65 MHz or parts thereof. Higher
+    frequencies may be used in fibre based networks. NOTE: In addition it is possible
+    to use the frequency range from 0 to 5 MHz for return path transmissions, e.g.
+    for NMS or other control, monitoring and signaling purposes. Applications below
+    5 MHz are not covered by this standard. An active return path carries typically
+    only return signals. A passive return path can be used for both return and forward
+    signals. This standard lays down the basic methods of measurement for signals
+    typically used in the return path of cable networks in order to assess the performance
+    of those signals and their performance limits. All requirements refer to the performance
+    limits which shall be obtained between the reference points (figure 1) of the
+    return path system. One reference point is the network termination close to the
+    subscriber. It is the last point where all forward and return signals are present
+    and carried on the same cable. If no network termination point exists, the reference
+    point is the system outlet. The other reference point is the input of the return
+    signal receiver (or transceiver). At this point the transparent signal path ends
+    and behind this point the signal is treated in a non-transparent way. The return
+    signal receiver can be situated at the headend but can also be at the node of
+    the coaxial cell or at any other point of the network.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50083-10:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51671&cs=1F6C716A96A4DA42F6A60512C71D91C28
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:48131&cs=1BA42A86EC637A3F3A33AEA3BE4033CFB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50083'
+    partnumber: '10'

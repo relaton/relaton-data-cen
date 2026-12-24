@@ -1,0 +1,116 @@
+---
+id: ENISO70832021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical product documentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Symbols used in technical product documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Proportions and dimensions (ISO 7083:2021)
+  type: title-part
+- language: en
+  script: Latn
+  content: Technical product documentation - Symbols used in technical product documentation
+    - Proportions and dimensions (ISO 7083:2021)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:63161,6320&cs=121B440580F824270BB99AE50B9D2F6AD
+docidentifier:
+- content: EN ISO 7083:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-04-24'
+- type: issued
+  at: '2021-05-26'
+- type: announced
+  at: '2021-08-31'
+- type: published
+  at: '2021-11-30'
+- type: obsoleted
+  at: '2021-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Technical drawings
+      identifier:
+      - type: number
+        content: F01
+      type: technical-committee
+      subtype: SS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the recommended proportions for the symbols used in technical product documentation. It gives recommended dimensions based on the grid related to the line width to be used.
+    This document does not apply to symbols used in process plant documentation, which are covered in ISO 81714-1.
+    The proportions of the symbols are based on the standard heights of lettering given in ISO 3098-1.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 7083:1994
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:18008&cs=1FF707AFCE082C39C11173D60B8CE5C9A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3098-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3098-1,63161&cs=1F4352369328070E09F94159A2CEE9F57
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 01.100.20
+    text: Mechanical engineering drawings
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '7083'

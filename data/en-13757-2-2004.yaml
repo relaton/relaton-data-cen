@@ -1,0 +1,119 @@
+---
+id: EN1375722004
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters and remote reading of meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Physical and link layer'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters and remote reading of meters - Part 2:
+    Physical and link layer'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:20602,6275&cs=1DA1EE2189941131D27459299CED3BF7E
+docidentifier:
+- content: EN 13757-2:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-09-23'
+- type: issued
+  at: '2004-11-24'
+- type: announced
+  at: '2005-02-28'
+- type: published
+  at: '2005-05-31'
+- type: obsoleted
+  at: '2005-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Communication systems for meters
+      identifier:
+      - type: number
+        content: '294'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This European Standard covers the physical and link layer parameters of
+    baseband communication over twisted pair (M Bus) for meter communication systems.
+    It is especially applicable to heat meters, heat cost allocators, water meters
+    and gas meters.\r\nNOTE\tIt is usable also for other meters (like electricity
+    meters) and for sensors and actuators.\r\nFor generic descriptions concerning
+    communication systems for meters and remote reading of meters see EN 13757-1.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-2:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61821&cs=16804B04DBDDC0D7FFC85BF08FB360FC5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:20602&cs=1C9390B482663B1B2801A5DBF5808DC63
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.10
+    text: Physical layer
+  - code: 35.100.20
+    text: Data link layer
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13757'
+    partnumber: '2'

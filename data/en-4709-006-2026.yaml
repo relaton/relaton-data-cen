@@ -1,0 +1,134 @@
+---
+id: EN47090062026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Unmanned Aircraft Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 006: Means to terminate flight, requirements, and verification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Unmanned Aircraft Systems - Part 006: Means to terminate
+    flight, requirements, and verification'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:74637,3222426&cs=10C7B87D0C457B155F37F0D0F45849BCB
+docidentifier:
+- content: EN 4709-006:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-06-29'
+- type: issued
+  at: '2026-10-07'
+- type: announced
+  at: '2027-01-31'
+- type: published
+  at: '2027-04-30'
+- type: obsoleted
+  at: '2027-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Unmanned aircraft systems
+      identifier:
+      - type: number
+        content: '471'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document provides technical specification and verification methods to support compliance with Commission Delegated Regulation (EU) 2019/945 of 12 March 2019 on unmanned aircraft systems and on third-country operators of unmanned aircraft systems.
+    This part provides requirements, test methods and pass criteria for the means to terminate flight (flight termination) for unmanned aircraft systems, in particular addressing:
+    — safety related aspects of the architecture;
+    — descent performance;
+    — means to reduce the effects of impact on ground; and
+    — manufacturer’s instructions.
+    Even if security, including IT security, may be useful from an operational point of view, it falls outside the scope of this document.
+    An activation of the means to terminate the flight by a visual observer is also outside the scope of this document.
+    This document provides voluntary means of demonstrating compliance with the requirements laid out in Regulation (EU) 2019/945.
+    Additional hazards that occur from the characteristics of the payload are excluded and are, conversely, under the responsibility of the UAS manufacturer and UAS operator.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4709-001:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:68772&cs=153C4EABBF581895172AFABE4ECE8078B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4709-005:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:74636&cs=16D4E457B7F6B02CD18DD28DA87FAA7B8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:74637&cs=1BBACDC8341E5E291800A69B931ED9975
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.50
+    text: Air transport
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '4709'
+    partnumber: '006'

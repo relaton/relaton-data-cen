@@ -1,0 +1,142 @@
+---
+id: EN91252025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Quality management systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Non-deliverable software requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: Aerospace series - Quality management systems - Non-deliverable software
+    requirements
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76082,6378&cs=19AD2F60F48BAFFEA4C226ED8F85CFDD5
+docidentifier:
+- content: EN 9125:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-04-07'
+- type: issued
+  at: '2025-05-07'
+- type: announced
+  at: '2025-08-31'
+- type: published
+  at: '2025-11-30'
+- type: obsoleted
+  at: '2025-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies the requirements for the effective control of
+    non-deliverable software. This document can be used during the design, development,
+    test, production, release, use, maintenance, and retirement of non-deliverable
+    software. This can include non-deliverable software procured from external suppliers
+    and utilized in the design, production, evaluation, test, acceptance, or calibration
+    of a deliverable product.\r\nThis document focuses solely on the unique requirements
+    of the operational processes that pertain to non-deliverable software as identified
+    below:\r\nThis document applies to non-deliverable software (including firmware)
+    that affects a deliverable product or service. Following are several applications
+    and supporting examples of non-deliverable software that is within the scope of
+    this document:\r\n—\tdesign and development: modelling, simulation, virtual reality,
+    virtual machine, computer-aided design (CAD), three-dimensional (3D) modelling
+    and analysis tools, software compiler, and code generators;\r\n—\tmanufacturing:
+    additive manufacturing, computer numerical controlled (CNC) programs, robotics,
+    factory automation, tools that load deliverable software, software used in special
+    process (e.g. heat treat, shot peen, sonic wall inspection), and automated manufacturing
+    software (i.e. pick and place);\r\n—\tverification, validation and maintenance:
+    coordinate measuring machine (CMM) programs, hardware or software qualification,
+    code coverage, test scripts, analysis tools, acceptance test, production acceptance,
+    calibration (inspection, test or calibration), simulator, emulator, and software
+    used in post-delivery service provisions.\r\nThe following types of software are
+    not within scope of this document:\r\n—\tdeliverable software (refer to EN 9115);\r\n—\tmanufacturing
+    and measuring equipment embedded software (e.g. operating system, drivers);\r\n—\tenterprise
+    or office software (e.g. MS Office, word processing or spreadsheet applications,
+    Teams, network software, email, employee management system).\r\nOperational processes
+    not covered in this document are addressed by the respective organization’s quality
+    management system (QMS), based on the EN 9100-series (i.e. EN 9100, EN 9110, EN
+    9120) and/or ISO 9001 standards."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 9000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-9000,76082&cs=155AE064C0C48AD4C8D2208B2672E6EC7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:76082&cs=1D40B733D0BF4A730DC856DFA4ABE9049
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  - code: '35.080'
+    text: Software
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '9125'

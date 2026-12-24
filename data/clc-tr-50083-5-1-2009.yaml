@@ -1,0 +1,112 @@
+---
+id: CLCTR50083512009
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-1: IP gateways and interfaces for headends'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 5-1: IP gateways and interfaces for headends'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:46876,1258287&cs=1EB83CEB466C1250E4C486FEF544A43A1
+docidentifier:
+- content: CLC/TR 50083-5-1:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-03-13'
+- type: issued
+  at: '2009-04-30'
+- type: announced
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cable networks for television signals, sound signals and interactive
+          services
+      identifier:
+      - type: number
+        content: '209'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Technical Report is an adjunct to the EN 60728/EN 50083 standards
+    series and describes the characteristics of equipment which is used for the connection
+    of IP based networks to and from headends such as described in EN 60728-5. Specifications
+    from the transmission standard ETSI TS 102 034 are taken into account where applicable.
+    The content of the data streams can be digital video, audio or other digital data.
+    This Technical Report describes the necessary characteristics and parameters of
+    equipment such as IP gateways or IP interfaces on equipment at the input of headends
+    (Figure 1) as well as at the output of headends (Figure 2). Equipment at the input
+    of headends can be either IP gateways which enable the connection to a DVB ASI
+    headend infrastructure according EN 50083-9 or, in the case of modular headend
+    systems can also be single equipment with IP interfaces such as DVB modulators,
+    transcoders, multiplexers and FM radio processors as shown in Figure 1. Edge devices
+    are also covered by this technical report.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:46876&cs=1B47A5149DE0A865FECE877AC83F0D884
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50083'
+    partnumber: '5:1'

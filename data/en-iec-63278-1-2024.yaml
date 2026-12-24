@@ -1,0 +1,115 @@
+---
+id: ENIEC6327812024
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Asset Administration Shell for industrial applications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Asset Administration Shell structure'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Asset Administration Shell for industrial applications - Part 1: Asset
+    Administration Shell structure'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72948,1257871&cs=15E65EA735AE0DF3E65A0CC20861D69D4
+docidentifier:
+- content: EN IEC 63278-1:2024
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-01-18'
+- type: issued
+  at: '2024-01-26'
+- type: announced
+  at: '2024-04-18'
+- type: published
+  at: '2024-10-18'
+- type: obsoleted
+  at: '2027-01-18'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines the structure of a standardized digital representation
+    of an asset, called Asset Administration Shell. The Asset Administration Shell
+    gives uniform access to information and services.\r\nThe purpose of the Asset
+    Administration Shell is to enable two or more software applications to exchange
+    information and to mutually use the information that has been exchanged in a trusted
+    and secure way.\r\nThis document focusses on Asset Administration Shells representing
+    assets of manufacturing enterprises including products produced by those enterprises
+    and the full hierarchy of industrial equipment. It defines the related structures,
+    information, and services.\r\nThe Asset Administration Shell applies to:\r\n-
+    any type of industrial process (discrete manufacturing, continuous process, batch
+    process, hybrid production);\r\n- any industrial sector applying industrial-process
+    measurement, control and automation;\r\n- the entire life cycle of assets from
+    idea to end of life treatment;\r\n- assets which are physical, digital, or intangible
+    entities."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-2 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-62443-2-SPACE-series,72948&cs=1FBC479FF0BD60E398481C693FF39C506
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 71.100.20
+    text: Gases for industrial application
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63278'
+    partnumber: '1'

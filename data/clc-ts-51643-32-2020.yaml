@@ -1,0 +1,167 @@
+---
+id: CLCTS51643322020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage surge protective devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 32: Surge protective devices connected to the DC side of photovoltaic
+    installations -- Selection and application principles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage surge protective devices - Part 32: Surge protective devices
+    connected to the DC side of photovoltaic installations -- Selection and application
+    principles'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:70411,1258617&cs=1A528722A987644BD3C666AAAD48C534B
+docidentifier:
+- content: CLC/TS 51643-32:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-05-25'
+- type: issued
+  at: '2020-07-17'
+- type: announced
+  at: '2020-11-25'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Low voltage surge protective devices
+      identifier:
+      - type: number
+        content: 37A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document describes the principles for selection, installation and
+    coordination of SPDs intended for use in Photovoltaic (PV) systems up to 1500
+    V DC and for the AC side of the PV system rated up to 1000 V rms 50/60 Hz.\r\nThe
+    photovoltaic installation extends from a PV array or a set of interconnected PV-modules
+    to include the associated cabling and protective devices and the converter up
+    to the connection point in the distribution board or the utility supply point.\r\nThis
+    document considers SPDs used in different locations and in different kinds of
+    PV systems:\r\n-\tPV systems located on the top of a building;\r\n-\tPV systems
+    located on the ground like free field power plants characterized by multiple earthing
+    and a meshed earthing system.\r\nThe term PV installation is used to refer to
+    both kinds of PV systems. The term PV power plant is only used for extended free-field
+    multi-earthed power systems located on the ground.\r\nFor PV installations including
+    batteries additional requirements could be necessary.\r\nNOTE 1\tThe HD 60364
+    series, EN 62305 series and CLC/TS 61643 12 also apply.\r\nNOTE 2\tThis document
+    deals only with SPDs and not with surge protective components integrated inside
+    equipment (e.g. inverters, (PCE) power conversion equipment)."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 50539-12:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53026&cs=15CDD454D235DA2A8E47AC5D8B974DC4C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 61643-12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTS-SPACE-61643-12,70411&cs=10BDAAC9471531359565AF354128EAA49
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5/A1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61000-4-5%2FA1,70411&cs=122F661B250B1E84C7CA63E4E7B7C882D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61643-31:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62425&cs=1549A3D5C7304F6E80685C745B34DED6A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-T K.20
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-T-SPACE-K.20,70411&cs=1A0A03283A2198D1D0DF360D0264EDB2D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ITU-T K.21
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ITU-T-SPACE-K.21,70411&cs=18BE15367F5CDABC8753FD2FEE1609225
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:70411&cs=140BCFC7A8D34EE7D2963DC775AD32E94
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '51643'
+    partnumber: '32'

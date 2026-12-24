@@ -1,0 +1,124 @@
+---
+id: CENTS171842018
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: eSafety
+  type: title-main
+- language: en
+  script: Latn
+  content: eCall High level application Protocols (HLAP) using IMS packet switched
+    networks
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - eSafety - eCall High level application
+    Protocols (HLAP) using IMS packet switched networks
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:64452,6259&cs=176D4D806FC624709A51125FE1FE37BE5
+docidentifier:
+- content: CEN/TS 17184:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-03-16'
+- type: issued
+  at: '2018-08-01'
+- type: announced
+  at: '2018-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "In respect of 112-eCall (pan-European eCall) (operating requirements defined
+    in EN 16072), this document defines the high level application protocols, procedures
+    and processes required to provide the eCall service via a packet switched wireless
+    communications network using IMS (Internet protocol Multimedia System) and LTE/
+    4G/E-UTRAN wireless access.\r\nNOTE 1\tThe objective of implementing the pan-European
+    in-vehicle emergency call system (eCall) is to automate the notification of a
+    traffic accident, wherever in Europe, with the same technical standards and the
+    same quality of services objectives by using a PLMN (such as ETSI prime medium)
+    which supports the European harmonized 112/E112 emergency number (TS12 ETSI TS
+    122 003 or IMS packet switched network) and to provide a means of manually triggering
+    the notification of an emergency incident.\r\nNOTE 2\tHLAP requirements for third
+    party services supporting eCall can be found in EN 16102, and have been developed
+    in conjunction with the development of this work item, and are consistent in respect
+    of the interface to the PSAP. This document makes reference to those provisions
+    but does not duplicate them."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 17184:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:72820&cs=122F4F66DE1A28188F3DC83FD23010693
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:64452&cs=1A1402D2CFEC1EFDEA61C27763005E650
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17184'

@@ -1,0 +1,120 @@
+---
+id: EN6251632013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Terrestrial digital multimedia broadcasting (T-DMB) receivers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Common API'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Terrestrial digital multimedia broadcasting (T-DMB) receivers - Part 3:
+    Common API'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:43859,1258737&cs=1FF4929C2704B57291ED0AA0A2FCD6953
+docidentifier:
+- content: EN 62516-3:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-04-15'
+- type: issued
+  at: '2013-04-19'
+- type: announced
+  at: '2013-07-15'
+- type: published
+  at: '2014-01-15'
+- type: obsoleted
+  at: '2016-04-15'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62516-3:2013 describes the T-DMB common application program interface
+    (API). It provides a software platform that, when combined with the T-DMB O/S,
+    forms a universal interface for application programs. This interface allows application
+    programs to be written in such a way that they run on any T-DMB receiver unit,
+    as described in IEC 62516-1:2009 and IEC 62516-2:2011 regardless of its manufacturer.
+    It also defines a software environment that allows multiple application programs
+    to be interoperable on a single receiver unit by sharing the fixed resources of
+    the receiver, and it provides a set of interfaces that the T-DMB middleware and
+    the ASIC specific software use.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62516-1:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42681&cs=1BE5444E423BA19862BA2AAC55AC39A1A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62516-2:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50776&cs=159EF0F259B5BFB9AF2224C59F041C122
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.25
+    text: Television receivers
+  - code: '33.170'
+    text: Television and radio broadcasting
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62516'
+    partnumber: '3'

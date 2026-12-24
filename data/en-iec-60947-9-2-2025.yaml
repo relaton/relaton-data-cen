@@ -1,0 +1,271 @@
+---
+id: ENIEC60947922025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 9-2: Active arc-fault mitigation systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Optical-based internal arc-detection and mitigation devices
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 9-2: Active arc-fault mitigation
+    systems - Optical-based internal arc-detection and mitigation devices'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66447,1929958&cs=17599927A607D18824A06DDF19FAD10CE
+docidentifier:
+- content: EN IEC 60947-9-2:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-05-31'
+- type: issued
+  at: '2025-07-11'
+- type: announced
+  at: '2026-01-31'
+- type: published
+  at: '2026-07-31'
+- type: obsoleted
+  at: '2028-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Low-voltage switchgear and controlgear
+      identifier:
+      - type: number
+        content: 121A
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document covers internal arc-fault control devices, hereinafter referred
+    to as IACD, which\r\nare intended to:\r\n- detect internal arc-faults in low-voltage
+    switchgear and controlgear assemblies, by\r\nprocessing (at a minimum) the optical
+    effect of an internal arc-fault, and\r\n- operate mitigation device (either external
+    or combined)\r\nin order to minimize the effects of the internal arc-fault (see
+    Figure 1).\r\nFor the purpose of this document the terms \"light\" or \"optical\"
+    covers more than visible spectra.\r\nThey may cover also, for example, infrared
+    or ultraviolet electromagnetic radiations (see\r\nAnnex D).\r\nFor combined-type
+    IACD, this document is considered in addition to the relevant product\r\nstandard
+    for internal arc-fault mitigation devices (IARD per IEC TS 63107:2020). Compliance\r\nto
+    the relevant product standard is mandatory and cannot be claimed by testing to
+    this document\r\nalone.\r\nNOTE 1 Low-voltage switchgear and controlgear assemblies
+    are usually described by IEC 61439 series.\r\n[Figure 1]\r\nTherefore, this document
+    covers the following:\r\n- internal arc-fault control device (stand-alone, multifunction
+    or combined);\r\n- one or more associated sensor(s) used to detect optical effect
+    of the internal arc-fault;\r\n- sensor(s), sensing another physical effect, to
+    confirm the fault;\r\n- associated or combined mitigation device.\r\nAn IACD is
+    not intended to trigger under normal operation of low-voltage switchgear and\r\ncontrolgear
+    (i.e. absence of internal arc-fault), including normal arcing associated with\r\noperation
+    of disconnecting and switching devices.\r\nThis document only covers the following
+    methods:\r\n- optical detection of the light caused by an internal arc-fault;\r\n-
+    optional confirmation of internal arc-fault by line current measurement.\r\nMany
+    different conductive materials could be used in LV assemblies (e.g. steel, copper,\r\naluminium).
+    Nevertheless, tests specified in this document are deemed to represent the most\r\ncritical
+    and challenging conditions for arc-detection and cover all combinations of conductive\r\nmaterials.\r\nNOTE
+    2 Compared to other materials (e.g. steel, aluminium), copper leads to a lower
+    optical radiation energy.\r\nThe rated voltage of the assembly in which an IACD
+    is installed does not exceed 1 000 V AC.\r\nSuch devices are designed to be operated
+    and maintained by skilled persons only.\r\nThis document does not cover:\r\n-
+    DC internal arc-fault detection and control;\r\n- overcurrent relays;\r\n- AFDD
+    (arc-fault detection devices) as defined by IEC 62606;\r\n- guidance on installation
+    within assemblies;\r\nNOTE 3 The integration of an IACD into an assembly is described
+    in IEC TS 63107.\r\n- use with additional measures needed for installation and
+    operation within explosive\r\natmospheres. These are given in IEC 60079 series
+    documents;\r\n- requirements for embedded software and firmware design rules;
+    for this subject, the\r\nmanufacturer is responsible for taking additional safety
+    measures;\r\nNOTE 4 IEC TR 63201 describes rules for firmware and embedded software
+    development preventing errors in\r\nsoftware.\r\n- cybersecurity aspects; for
+    this subject, the manufacturer is responsible for taking additional\r\nsafety
+    measures;\r\nNOTE 5 See IEC TS 63208.\r\n- mobile applications.\r\nNOTE 6 Even
+    when addressing internal arc-fault mitigation devices, this document does not
+    supersede any other\r\nrelevant product standard (e.g. IEC 60947-2 or IEC 60947-9-1).\r\nNOTE
+    7 DC arcing fault phenomena are under consideration. Further investigation is
+    needed to comprehend DC\r\narcing phenomena and required sensing."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44504&cs=10AC06E6154084001D101BA6A6C9D657E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55032:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59765&cs=10D260272794FE08EBF1A0692E56F50DA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-27:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51868&cs=1FABC4B5E60988A78A831F1A06D4744B7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-30:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43462&cs=175A2EF04945395801CAB0132BBB6042B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-6:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50440&cs=1FB92ED8C401EB877AF44B3C3CD901E51
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60255-27:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51689&cs=13104282768F182DEA5997BED4DD3B98A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60715:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63208&cs=1CA4E10034C13FE43FAF8E3688EB0D640
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55233&cs=18E6B0D132F2B3549CCEE9D6C00A43F16
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-2:2017/A1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64204&cs=1200260C546A47B47D2405296A4BD19C6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60990:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59449&cs=132A5BCBE2F42BC4E7D675B21C46C9F37
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61482-1-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55482&cs=199D7579EE67E08E9F67BF765AC8E2EC9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60695-2-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60695-2-10,66447&cs=13BEC09BB873D7105C9381C1F8CAD4F0D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60695-2-12
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60695-2-12,66447&cs=10A950B69218CCE4947D32B11FE1A8CCA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-1:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63872&cs=172EB29A4220201D359CF5C861D8F3544
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-9-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64760&cs=1BFFFEF88E8E1C063BF4C845205BEEB7B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61557-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61557-2,66447&cs=11326DC6BE508683D926F04D92E423311
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.120.40
+    text: Switches
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60947'
+    partnumber: '9'

@@ -1,0 +1,108 @@
+---
+id: ENV1315412000
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data communication for HVAC application
+  type: title-intro
+- language: en
+  script: Latn
+  content: Field net
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Objects'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Data communication for HVAC application - Field net - Part 1: Objects'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:11535,6228&cs=18F08004F081D2F467ABFCE39F91F6A60
+docidentifier:
+- content: ENV 13154-1:2000
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2000-09-18'
+- type: issued
+  at: '2000-10-18'
+- type: announced
+  at: '2001-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This prestandard defines FLN-objects and FLN-services to be used on a field
+    level for system neutral exchange of data for HVAC applications. This prestandard
+    defines the semantics of the objects and the abstract services applicable to them
+    and it defines an optional syntax to be used to exchange data with communication
+    front-end unit. The syntax of the object data on the underlying communication
+    (bus) protocol is not within the scope of this prestandard.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:11535&cs=1E42A6B31D7D2E84E848680567B214547
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13154'
+    partnumber: '1'

@@ -1,0 +1,132 @@
+---
+id: EN61000452014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-5: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Surge immunity test
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-5: Testing and measurement
+    techniques - Surge immunity test'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:56414,1258289&cs=151835782A4DD93EB37977154975D9FFB
+docidentifier:
+- content: EN 61000-4-5:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-06-19'
+- type: issued
+  at: '2014-08-22'
+- type: announced
+  at: '2014-09-19'
+- type: published
+  at: '2015-03-19'
+- type: obsoleted
+  at: '2017-06-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61000-4-5:2014 relates to the immunity requirements, test methods, and range of recommended test levels for equipment with regard to unidirectional surges caused by over-voltages from switching and lightning transients. Several test levels are defined which relate to different environment and installation conditions. These requirements are developed for and are applicable to electrical and electronic equipment. The object of this standard is to establish a common reference for evaluating the immunity of electrical and electronic equipment when subjected to surges. The test method documented describes a consistent method to assess the immunity of an equipment or system against a defined phenomenon. This standard defines a range of:
+
+    - test levels;
+
+    - test equipment;
+
+    - test setups; and
+
+    - test procedures. The task of the described laboratory test is to find the reaction of the equipment under test (EUT) under specified operational conditions to surge voltages caused by switching and lightning effects. It is not intended to test the capability of the EUT's insulation to withstand high-voltage stress. Direct injections of lightning currents, i.e. direct lightning strikes, are not considered in this standard. This third edition cancels and replaces the second edition published in 2005, and constitutes a technical revision which includes the following significant technical changes with respect to the previous edition:
+
+    - a new Annex E on mathematical modelling of surge waveforms;
+
+    - a new Annex F on measurement uncertainty;
+
+    - a new Annex G on method of calibration of impulse measuring systems; and
+
+    - a new Annex H on coupling/decoupling surges to lines rated above 200 A. Moreover while surge test for ports connected to outside telecommunication lines was addressed in 6.2 of the second edition (IEC 61000-4-5:2005), in this third edition (IEC 61000-4-5:2014) the normative Annex A is fully dedicated to this topic. In particular it gives the specifications of the 10/700 µs combined wave generator.
+    Keywords: electromagnetic compatibility, EMC, TC77, SC77B
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44018&cs=11EEC07D278CEA396494A3A99AC63FB0C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-SPACE-series,56414&cs=1EA1AF41C300782A738632E59E0FFAF00
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '4:5'

@@ -1,0 +1,163 @@
+---
+id: ENISO131402025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Evaluation of on-board and roadside equipment for conformity to ISO 13141
+    (ISO 13140:2025)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Evaluation of on-board and roadside equipment
+    for conformity to ISO 13141 (ISO 13140:2025)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:80771,6259&cs=13628C3F27337EC8B87EFA484905E6FE3
+docidentifier:
+- content: EN ISO 13140:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-03-05'
+- type: issued
+  at: '2025-07-23'
+- type: announced
+  at: '2025-10-31'
+- type: published
+  at: '2026-01-31'
+- type: obsoleted
+  at: '2026-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the test suite structure (TSS) and test purposes (TP) to evaluate the conformity of on-board equipment (OBE) and roadside equipment (RSE) to ISO 13141.
+    It provides a basis for conformance tests for dedicated short-range communication (DSRC) equipment to support interoperability between different equipment supplied by different manufacturers.
+    ISO 13141 specifies requirements for the localization augmentation communication (LAC) interface level, but not for the OBE or RSE internal functional behaviour. Consequently, tests regarding OBE and RSE functional behaviour remain outside the scope of this document.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13140-1:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:59889&cs=163C78C35E451116F6CEA566EB26DE175
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12834:2003
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:20574&cs=18E1408052239097726B70C0B09B6138E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13372:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:20575&cs=1AC5C72FEA6B951B1B2E753CBF441F82E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15509:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:71840&cs=1FB15F8657EF2D12BCC0EF2AAB9F568E9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15876
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-15876,80771&cs=1C93ACC6BD2DE11B8993F59CC2A80C51A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14816
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14816,80771&cs=18088D8EF228804D9947087FF6B8F1705
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3166-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3166-1,80771&cs=16E2A88B512CD93CBE9543114CE973CAD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 17573-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-17573-2,80771&cs=1743A319D1E1FB5EC1F8379DB525BA731
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13140'

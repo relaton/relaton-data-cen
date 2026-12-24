@@ -1,0 +1,141 @@
+---
+id: EN619705522016
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 552: CIMXML Model exchange format'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    552: CIMXML Model exchange format'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:61199,1258723&cs=198CEF02097286133475748003C614EB1
+docidentifier:
+- content: EN 61970-552:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-11-01'
+- type: issued
+  at: '2016-12-23'
+- type: announced
+  at: '2017-02-01'
+- type: published
+  at: '2017-08-01'
+- type: obsoleted
+  at: '2019-11-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61970-552:2013 specifies a Component Interface Specification (CIS)
+    for Energy Management Systems Application Program Interfaces. This part specifies
+    the format and rules for exchanging modelling information based upon the CIM.
+    It uses the CIM RDF Schema presented in IEC 61970-501 as the meta-model framework
+    for constructing XML documents of power system modelling information. The style
+    of these documents is called CIMXML format. This standard supports a mechanism
+    for software from independent suppliers to produce and consume CIM described modelling
+    information based on a common format.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-552:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:55602&cs=1322D3591E85D8F6785632C84ABC6458E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 61970-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTS-SPACE-61970-2,61199&cs=1CBF1EB07DBD3C6A06217F467E8D07C00
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-501:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54515&cs=16D435E0DF3BF76C592705A67FFF302CC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-SPACE-series,61199&cs=1B9EA88E0C0CC4B2BCE1C772281E42F30
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: W3C
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:W3C,61199&cs=1BE1F21EC777C1F9409232F0F88CD994A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61970'
+    partnumber: '552'

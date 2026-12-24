@@ -1,0 +1,142 @@
+---
+id: EN617843132017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-13: Functional safety fieldbuses -- Additional specifications for
+    CPF 13'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 3-13: Functional safety
+    fieldbuses -- Additional specifications for CPF 13'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66058,1257871&cs=19DAA043ACAA68EDFEAABC9BF3B1B21F7
+docidentifier:
+- content: EN 61784-3-13:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-08-19'
+- type: issued
+  at: '2017-12-01'
+- type: announced
+  at: '2018-03-01'
+- type: published
+  at: '2018-06-01'
+- type: obsoleted
+  at: '2020-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61784-3-13:2016 specifies a safety communication layer (services and protocol) based on CPF 13 of IEC 61784-2 and IEC 61158 Type 13. It identifies the principles for functional safety communications defined in IEC 61784-3 that are relevant for this safety communication layer. This safety communication layer is intended for implementation in safety devices only. This second edition cancels and replaces the first edition published in 2010. This edition constitutes a technical revision. The main changes with respect to the previous edition are listed below:
+
+    - change of trade name to openSAFETY;
+
+    - addition of Slim Safety PDU;
+
+    - addition of SOD CRC;
+
+    - addition of SSDO block transfer services;
+
+    - addition of connection valid bit to SPDO;
+
+    - addition of number of retries for reset guarding;
+
+    - addition of user parameters that are writeable at any time;
+
+    - corrections and editorial improvements.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3-13:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:42059&cs=18B44B928B805170155BC3911D04549D4
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-3-13:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:73971&cs=18C1F7E38E12C3B016FB8B7B58C8B0C3E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:66058&cs=1EB1C00EBA6FD87E200BB70FD7542214A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61784'
+    partnumber: '3:13'

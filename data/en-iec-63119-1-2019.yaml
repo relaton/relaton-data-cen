@@ -1,0 +1,119 @@
+---
+id: ENIEC6311912019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information exchange for electric vehicle charging roaming service
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information exchange for electric vehicle charging roaming service - Part
+    1: General'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66405,1258145&cs=140CEA623E85C4141375BF13288BE9A5C
+docidentifier:
+- content: EN IEC 63119-1:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-07-31'
+- type: issued
+  at: '2019-08-23'
+- type: announced
+  at: '2019-10-31'
+- type: published
+  at: '2020-04-30'
+- type: obsoleted
+  at: '2022-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical systems for electric road vehicles
+      identifier:
+      - type: number
+        content: 69X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63119-1:2019 establishes a basis for the other parts of IEC 63119, specifying the terms and definitions, general description of the system model, classification, information exchange and security mechanisms for roaming between EV charge service providers (CSP), charging station operators (CSOs) and clearing house platforms through roaming endpoints. It provides an overview and describes the general requirements of the EV roaming service system.
+
+    IEC 63119 (all parts) is applicable to high-level communication involved in information exchange/interaction between different CSPs, as well as between a CSP and a CSO with or without a clearing house platform through the roaming endpoint.
+
+    IEC 63119 (all parts) does not specify the information exchange, either between the charging station (CS) and the charging station operator (CSO), or between the EV and the CS.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63119-1:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:76173&cs=109B65B6877810F638CE4B44C2D5E61D3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 5246
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-5246,66405&cs=1349C0D19456CBEAB10458E8EA1CB943B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  - code: 35.240.01
+    text: Application of information technology in general
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63119'
+    partnumber: '1'

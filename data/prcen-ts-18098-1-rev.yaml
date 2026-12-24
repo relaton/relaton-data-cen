@@ -1,0 +1,113 @@
+---
+id: prCENTS180981rev
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Digital Identity Wallet – Guidelines for the onboarding of person identification
+    data – Part 1: Overview and description'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Digital Identity Wallet – Guidelines for the onboarding of person identification
+    data – Part 1: Overview and description'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:84571,6205&cs=13C29F3CF9AD30280C81B508002739174
+docidentifier:
+- content: prCEN/TS 18098-1 rev
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines and describes the concept of on-boarding of person
+    identification data (PID) within a Wallet. The scope of this document includes
+    cases where a natural person is the User in control of a Wallet, which includes
+    natural person who is in control of their own information, as well as natural
+    persons who control information to represent another natural person or a legal
+    person.\r\n\r\nEXAMPLE         If a natural person represents a legal person,
+    the PID provider can issue a \"representation PID\" in its own Wallet Unit for
+    representation purposes controlled by the natural person Wallet User. The \"representation
+    PID\" is a kind of attestation which contains PID about the natural person (representative)
+    and about the legal person (representee).\r\n\r\nThis document considers a single
+    set of PID attributes linked to a single Wallet Unit. This does not exclude the
+    issuance of multiple PIDs representing the same set of PID attributes, e.g. batch
+    issuance. This document is limited to the on-boarding of an unique set of person
+    identification data, complying with the legal provisions of eIDAS, in particular
+    (1) issued in accordance with Union or National laws, and (2) conformant with
+    the relevant implementing act.\r\nThis document also provides the general workflow,
+    the roles and responsibilities at stake.\r\nThe following aspects are out of scope
+    of this document:\r\n•\tthe on-boarding of person identification data within a
+    Wallet where the User is a legal person;\r\n•\tother types of on-boarding, such
+    as:\r\n-\tprovisioning of person identification data after revocation, expiration
+    or deletion;\r\n-\taddition of other Attributes (under the shape of attestations)
+    in accordance with the requirement of Level of Assurance “High” which are not
+    part of the set of person identification data but are part of the legal identity
+    under National’s laws;\r\n-\tmanagement of person identification data (deletion,
+    update, etc.);\r\n-\tprovisioning of person identification data which is not compliant
+    with the relevant implementing act;\r\n-\tprovisioning of a partial set of person
+    identification data;\r\n-\tprovisioning of supplemental set(s) of person identification
+    data (multiple PIDs)."
+status:
+  stage:
+    content: Under Drafting
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 18098:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:77237&cs=1721EE7C54F677551C899FC96785093A1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

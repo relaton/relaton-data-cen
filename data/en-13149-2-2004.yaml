@@ -1,0 +1,141 @@
+---
+id: EN1314922004
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Road vehicle scheduling and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: WORLDFIP cabling specifications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Road vehicle scheduling and control systems - Part
+    2: WORLDFIP cabling specifications'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:23152,6259&cs=184433B550CCA912356F38EA2E60E28EC
+docidentifier:
+- content: EN 13149-2:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-04-01'
+- type: issued
+  at: '2004-08-18'
+- type: announced
+  at: '2004-11-30'
+- type: published
+  at: '2005-02-28'
+- type: obsoleted
+  at: '2005-02-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines the cabling specifications for an onboard data transmission
+    bus between the different parts of equipment for service operations and monitoring
+    of the fleet.\r\nThis document is applicable to equipment installed onboard buses,
+    trolley buses and tramways only as part of a bus fleet operation. This equipment
+    include operations aid systems, automatic passenger information systems, fare
+    collection systems, etc.\r\nEquipment directly related to the functioning of the
+    vehicle (e.g. driver dashboard, engine management, brake systems, door opening
+    systems) are excluded from the scope of this document and are dealt with in other
+    standardisation bodies.\r\nThis document is not applicable to tramways operated
+    as part of a train, subway or metro operation.\r\nTwo alternative transmission
+    buses will be accepted. This document refers to one of them (known as WORLFIP
+    and specified in EN 50170). A second set of standards will be published for the
+    other solution (so called CAN). The selected bus system, between the two standardised
+    alternatives, shall be subject to an agreement between each transport operating
+    organisation and its equipment providers.\r\nThis document covers the link between
+    equipment inside a single vehicle. Although it could be applied to multiple vehicles,
+    this application is not explicitly covered by this document.\r\nThis document
+    is the second part of a set of standards related to the onboard transmission bus,
+    which will define the following aspects for each allowed transmission bus:\r\n-\tchoice
+    of the bus and general application's rules (EN 13149-1)\r\n-\tcabling specifications
+    (EN 13149-2, this document)\r\n-\tmessage content specifications (prCEN TS 13149-3,
+    under development)\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 13149-2:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14075&cs=13A4119D86BEB97F22FB07317F4F99A38
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:23152&cs=1D6E5EB2BCCCCBD31BEBF707112AA642C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.160'
+    text: Microprocessor systems
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.080.20
+    text: Buses
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '13149'
+    partnumber: '2'

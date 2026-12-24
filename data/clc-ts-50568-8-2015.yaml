@@ -1,0 +1,188 @@
+---
+id: CLCTS5056882015
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: SMITP B-PSK PLC communication profile for neighbourhood networks
+    -- Including: The Original-SMITP PLC B-PSK communication profile, The Original-SMITP
+    Local data exchange profile and The Original-SMITP IP communication profile'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS/COSEM suite - Part 8: SMITP
+    B-PSK PLC communication profile for neighbourhood networks -- Including: The Original-SMITP
+    PLC B-PSK communication profile, The Original-SMITP Local data exchange profile
+    and The Original-SMITP IP communication profile'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:46165,1257151&cs=1ECAD0BD0C2B1AEFF8BD42F8E2A1FE203
+docidentifier:
+- content: CLC/TS 50568-8:2015
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-11-11'
+- type: issued
+  at: '2015-04-24'
+- type: announced
+  at: '2015-07-24'
+- type: published
+- type: obsoleted
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical energy measurement and control
+      identifier:
+      - type: number
+        content: '13'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification contains 4 profile specifications:\r\n•\tthe
+    DLMS/COSEM SMITP B-PSK PLC Profile (clause 4)\r\n•\tthe Original-SMITP B-PSK PLC
+    Profile (clause 5)\r\n•\tthe Original-SMITP IP Profile (clause 6)\r\n•\tthe Original-SMITP
+    Local data exchange profile (clause 7)\r\nThe DLMS/COSEM SMITP B-PSK profile defines
+    the use of the CLC/FprTS 50568-4 communication protocol and methods to access
+    and exchange data modelled by the COSEM objects of EN 62056 6 2 via the EN 62056-5-3
+    application layer. This section forms part of the DLMS/COSEM suite as described
+    in FprEN 62056-1-0.\r\nNOTE\tIn the following, the expression Original-SMITP refers
+    to the open protocol originally developed and maintained by the Meters and More
+    Open Technologies association (see Foreword).\r\nThe Original-SMITP Profiles define
+    the access and exchange of data modelled by the Original-SMITP data model (clause
+    9) using the Original-SMITP application services (Clause 8).\r\nThe “Original-SMITP”
+    specifications refer to smart metering system specifications defined prior to
+    the availability of the DLMS/COSEM SMITP B-PSK PLC Profile. The “Original-SMITP”
+    specifications do not form part of the DLMS/COSEM suite of EN 62056."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 50568-4:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53743&cs=1A7693005C033B24401FABAE0CA6D7D24
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-21
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62056-21,46165&cs=14A51C18472A71DDB93840E581C02390C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-42
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62056-42,46165&cs=16457C68FA8D4775F17C4E918281C8934
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-5-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62056-5-3,46165&cs=1242706123A9657C14E944B394A20E556
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-6-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62056-6-2,46165&cs=1A0518E39B84AE82FDC0178CC3B9F42BD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1177
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-1177,46165&cs=14B239704879A1FBE557557A87EDE2CAC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1745
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-1745,46165&cs=125A4230E5E9CA17BA4FE80FD0EA5E4D8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 7498
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-7498,46165&cs=198FE129FF97DA4DC6C6755063256DDB2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:46165&cs=1D2A9419C407FAE6F75CC00520C454920
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50568'
+    partnumber: '8'

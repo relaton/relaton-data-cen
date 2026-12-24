@@ -1,0 +1,112 @@
+---
+id: CENTS158732009
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal Services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Open Standard Interface
+  type: title-main
+- language: en
+  script: Latn
+  content: Address Data File Format for OCR/VCS Dictionary Generation
+  type: title-part
+- language: en
+  script: Latn
+  content: Postal Services - Open Standard Interface - Address Data File Format for
+    OCR/VCS Dictionary Generation
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:31080,6301&cs=1441C2C361772486891924893135B0931
+docidentifier:
+- content: CEN/TS 15873:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2009-03-01'
+- type: issued
+  at: '2009-03-25'
+- type: announced
+  at: '2009-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Transport, Logistics and Postal Services
+      identifier:
+      - type: number
+        content: '320'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document defines a file format for the generation of postal address
+    directories. It is designed to hold all information necessary to support address
+    reading software including data required for forwarding applications. In typical
+    postal automation systems these files will be processed by directory generation
+    software which creates application specific loadable data. This data – usually
+    referred to as operational directory – is heavily compressed and contains access
+    tables tailored for the specific reading software.\r\nNot in the scope of this
+    document are topics external to file like compression, checksums, the interface
+    for transmission to the supplier, modification permissions, error handling on
+    inconsistent data and undo in updates.\r\n\r\n"
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:31080&cs=131EE905BF0E7983DD0469F193B905105
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '03.240'
+    text: Postal services
+  - code: 35.240.69
+    text: IT applications in postal services
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15873'

@@ -1,0 +1,172 @@
+---
+id: ENIEC617842202023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-20: Additional real-time fieldbus profiles based on ISO/IEC/IEEE
+    8802-3 -- CPF 20'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial networks - Profiles - Part 2-20: Additional real-time fieldbus
+    profiles based on ISO/IEC/IEEE 8802-3 -- CPF 20'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:78032,1257871&cs=15D21A06E92B0F89C3C5487AF43E1465F
+docidentifier:
+- content: EN IEC 61784-2-20:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-06-09'
+- type: issued
+  at: '2023-06-23'
+- type: announced
+  at: '2023-09-09'
+- type: published
+  at: '2024-03-09'
+- type: obsoleted
+  at: '2026-06-09'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61784-2-20:2023 defines Communication Profile Family 20 (CPF 20). CPF 20 specifies a set of Real-Time Ethernet (RTE) communication profiles (CPs) and related network components based on the IEC 61158 series (Type 25), ISO/IEC/IEEE 8802-3 and other standards.
+
+    For each RTE communication profile, this document also specifies the relevant RTE performance indicators and the dependencies between these RTE performance indicators.
+
+    NOTE 1 All CPs are based on standards or draft standards or International Standards published by the IEC or on standards or International Standards established by other standards bodies or open standards processes.
+
+    NOTE 2 The RTE communication profiles use ISO/IEC/IEEE 8802-3 communication networks and its related network components and in some cases amend those standards to obtain RTE features.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:64470&cs=15A8D1509DDE92862AF1FDEA660D78771
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61158-SPACE-series,78032&cs=155CDED80EE56CC4C01865C367D61C90B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-3-25:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64472&cs=1DD310D068D96968A0E1D0F73A2851318
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-4-25:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64473&cs=1F4AA879BA9956930DCE23D9C0A62BD56
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-5-25:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:69564&cs=1B1F78ECA01F1A5BBB86AB4886FAF9225
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-6-25:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:70057&cs=1EF96CF1735EDAEA57C1A1371D5EC5BB1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-2-0:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77833&cs=1C996F1C04FF5F1B6B70901B76F77BB1B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC/IEEE 8802-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC%2FIEEE-SPACE-8802-3,78032&cs=1835DB94AE9E63F84DA8024A08F45A1C1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61784'
+    partnumber: '2'

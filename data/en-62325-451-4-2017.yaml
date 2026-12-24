@@ -1,0 +1,164 @@
+---
+id: EN6232545142017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Framework for energy market communications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 451-4: Settlement and reconciliation business process, contextual
+    and assembly models for European market'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Framework for energy market communications - Part 451-4: Settlement and
+    reconciliation business process, contextual and assembly models for European market'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62977,1258723&cs=1F70567647E3DE07C3FF92A110A144720
+docidentifier:
+- content: EN 62325-451-4:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-05-16'
+- type: issued
+  at: '2017-07-07'
+- type: announced
+  at: '2017-08-16'
+- type: published
+  at: '2018-02-16'
+- type: obsoleted
+  at: '2020-05-16'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62325-451-4:2017(E) specifies a package for the settlement and reconciliation business process and the associated document contextual model, assembly model and XML schema for use within European style markets. Is based on the European style market profile (ESMP) (IEC 62325-351) and provides a uniform layout for the transmission of aggregated data in order to settle the electricity market. The purpose of this document is only to enable the information exchange necessary to carry out the computation of settlement and reconciliation. This new edition includes the following significant technical changes with respect to the previous edition:
+
+    - removal of the attributes “quantity” and “secondary quantity” of the class “Point”;
+
+    - introduction of the classes “Quantity” and "Reason" from IEC 62351-351 UML package.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-4:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56005&cs=19B044726724E6FAA2B1220ACE7A8B524
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 61970-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTS-SPACE-61970-2,62977&cs=1C78C6FCA909B7FC0A86B1A9BDC8AB6FE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-301
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62325-301,62977&cs=1D59CDB5A2E71A34F2211813E03931EA4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-351
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62325-351,62977&cs=1668F95DACFFAE04ECEFBDECF158277B2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-450:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:49737&cs=17E4F2E32EBFD7812F5D8FE8FD1EDEF3F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62325-451-1,62977&cs=194CAA25BA7AFA71F9CF7CC54E72273C4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62325-451-2,62977&cs=1C48ECD86ADED483B35DE472E0D486935
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62361-100
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62361-100,62977&cs=1E0B52DB3E6831C83EBEEE29675FAC676
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62325'
+    partnumber: '451:4'

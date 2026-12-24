@@ -1,0 +1,120 @@
+---
+id: ENISO1652622020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement and evaluation of the X-ray tube voltage
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Constancy check by the thick filter method (ISO 16526-2:2011)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Non-destructive testing - Measurement and evaluation of the X-ray tube
+    voltage - Part 2: Constancy check by the thick filter method (ISO 16526-2:2011)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:69092,6120&cs=198372FA0159376427476CD9E958654A3
+docidentifier:
+- content: EN ISO 16526-2:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-01-06'
+- type: issued
+  at: '2020-03-04'
+- type: announced
+  at: '2020-06-30'
+- type: published
+  at: '2020-09-30'
+- type: obsoleted
+  at: '2020-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Non-destructive testing
+      identifier:
+      - type: number
+        content: '138'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 16526-2:2011 specifies a constancy check of a X-ray system where mainly the X-ray voltage is checked and also the tube current and the constitution of the target which can be changing due to ageing of the tube.
+    The thick filter method is based on a measurement of the dose rate behind a defined thick filter using defined distances between the X-ray tube, the filter and the measuring device.
+    This method is very sensitive to changes of the voltage, but it does not provide an absolute value for the X-ray tube voltage. Therefore, a reference value is needed and, it is recommended to find this reference, for example, within the acceptance test of the system.
+    The thick filter method is a rather simple technique and may be applied by the operator of an X-ray system to perform regularly a constancy check of the system.
+    The method can also be applied for consistency checks after changing components which may affect the X-ray tube voltage.
+    This method can be applied for all types of X-ray systems, i. e. for constant potential, half wave and impulse wave generators with a tube current larger than 1 mA.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12544-2:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:4820&cs=19F7EB357C21AB257055D3495853886D5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:69092&cs=1DE4F28E94F77912F024A0B980B8F51FA
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16526'
+    partnumber: '2'

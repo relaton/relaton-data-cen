@@ -1,0 +1,122 @@
+---
+id: CWA173562018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interoperability of security systems for the surveillance of widezones
+  type: title-main
+- language: en
+  script: Latn
+  content: Interoperability of security systems for the surveillance of widezones
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:68549,2341530&cs=1F187C4856D8F01BDEBADA760C3113739
+docidentifier:
+- content: CWA 17356:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-11-07'
+- type: issued
+  at: '2018-12-19'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Interoperability of security systems for the surveillance of widezones
+      identifier:
+      - type: number
+        content: ZONeSEC
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This CWA will provide guidance on aspects of the information exchange
+    requirements between entities in widezone surveillance systems used in critical
+    infrastructures. These entities can comprise human actors and system components.
+    In particular, the CWA focuses on the services, data and metadata that need to
+    be exchanged.\r\nGiven the distributed nature of widezone surveillance systems,
+    the CWA gives guidance and offers guidelines on the architecture in order to address
+    any processing and communication performance limitations. The CWA introduces the
+    concepts of security capillaries and clusters that can enhance the overall system’s
+    performance, interoperability, scalability and ease of deployment and use.\r\nThe
+    CWA covers the security requirements regarding the interaction of physical and
+    cyber-threats in a widezone surveillance system, both in terms of data communication
+    and storage, as well as the protection of the sensing units themselves. The CWA
+    also covers representation of the surveillance information to the different stakeholders,
+    although the emphasis is not on human computer interaction (HCI).\r\nThe CWA offers
+    recommendations on the type of information exchanged, the use of data models for
+    exchanging sensor observations, the use of metadata models for describing the
+    measurement process, the means to validate the conformance of information exchanged
+    to the models selected. It provides references to industry standard protocols
+    which describe implementation aspects like the OGC's Sensor Web Enablement (SWE)
+    industry standards for sensor data representation and discovery. However, it does
+    not cover implementation details of the exact communication protocols, data models,
+    data structures used, or specific schemas for the description of message interfaces,
+    the syntax of the exchange or the file formatting required for the exchange. The
+    CWA also does not cover simulation and training processes for security personnel.\r\nThe
+    CWA is for use by organizations responsible for designing, configuring, operating
+    and maintaining wide area security systems. It is also of use to those organizations
+    manufacturing components for the surveillance market that will interoperate with
+    modern or/and legacy surveillance platforms.\r\nThe CWA is also of interest in
+    the procurement of surveillance systems that combine best-of-breed technological
+    solutions from several vendors. It is also of interest to risk assessment analysts
+    and to public authorities involved in dealing with the protection of widezones.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:68549&cs=1E4C1EAD26AC74623310D39A355088A90
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  - code: 35.240.01
+    text: Application of information technology in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17356'

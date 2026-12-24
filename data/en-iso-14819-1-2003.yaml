@@ -1,0 +1,123 @@
+---
+id: ENISO1481912003
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Traffic and Travel Information (TTI)
+  type: title-intro
+- language: en
+  script: Latn
+  content: TTI Messages via traffic message coding
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Coding protocol for Radio Data System -- Traffic Message Channel
+    (RDS-TMC) using ALERT-C (ISO 14819-1:2003)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Traffic and Travel Information (TTI) - TTI Messages via traffic message
+    coding - Part 1: Coding protocol for Radio Data System -- Traffic Message Channel
+    (RDS-TMC) using ALERT-C (ISO 14819-1:2003)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:14066,6259&cs=1E7CC1015EC3062E2ED588D3808582C79
+docidentifier:
+- content: EN ISO 14819-1:2003
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2002-06-24'
+- type: issued
+  at: '2003-06-01'
+- type: announced
+  at: '2003-09-30'
+- type: published
+  at: '2003-12-31'
+- type: obsoleted
+  at: '2003-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 14819-1:2003 specifies the coding protocol for Radio Data System -
+    Traffic Message Channel (RDS-TMC) - RDS-TMC using the ALERT-C protocol that is
+    designed to provide mostly event-orientated road driver information messages.\r\nMany
+    \"hooks\" have been left for future development and indeed a few status-orientated
+    road driver information messages were included. This protocol is designed to be
+    closely linked to the ALERT-Plus protocol, which is specifically designed for
+    status-orientated road driver information; both protocols may be available in
+    the same RDS transmission.\r\nThe ALERT-Plus protocol is specified in ENV 12313-4."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12313-1:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:14052&cs=14BBC0435624F67388CF9BB53772C414C
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14819-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:36540&cs=13D9630D868B3F33BB16C6241803DD1C2
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14819'
+    partnumber: '1'

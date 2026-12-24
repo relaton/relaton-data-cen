@@ -1,0 +1,129 @@
+---
+id: EN14908102025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Data Communication in Building Automation, Controls and Building Management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control Network Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Web Services for Control Networking Protocol Specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Open Data Communication in Building Automation, Controls and Building
+    Management - Control Network Protocol - Part 10: Web Services for Control Networking
+    Protocol Specification'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:76834,6228&cs=1DA5304765E9FD68C6D2F0DC949BBF920
+docidentifier:
+- content: EN 14908-10:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-02-17'
+- type: issued
+  at: '2025-04-02'
+- type: announced
+  at: '2025-07-31'
+- type: published
+  at: '2025-10-31'
+- type: obsoleted
+  at: '2025-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Automation, Controls and Building Management
+      identifier:
+      - type: number
+        content: '247'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies an open and extensible standard for residential, commercial, and industrial control and automation applications using the EN 14908-1 control network protocol and related protocols (EN 14908-2 to EN 14908-9) to provision and manage IoT devices, to access and update data from the devices, and to aggregate data from diverse devices and protocols for delivery to external applications and services.
+    The  web services as specified in this document are implemented on a central gateway or edge server that communicates with multiple sensor, actuator, and controller edge devices using one or more edge protocols such as EN 14908-1, and also interfaces with one or more enterprise and cloud services or applications.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-14908-5,76834&cs=17DC173938B298E01ACA9E26B6399B485
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-14908-6,76834&cs=1188DF9365628E65FC7FE073E7040A7DA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:76834&cs=19B3B306300785BAA340CAD520A29049B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.140.01
+    text: Installations in buildings in general
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '14908'
+    partnumber: '10'

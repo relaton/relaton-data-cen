@@ -1,0 +1,229 @@
+---
+id: ENIEC626762312019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Video surveillance systems for use in security applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-31: Live streaming and control based on web services'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Video surveillance systems for use in security applications - Part 2-31:
+    Live streaming and control based on web services'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65678,1257171&cs=1EEA950BD62B463647B4DAC9614428C16
+docidentifier:
+- content: EN IEC 62676-2-31:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-07-31'
+- type: issued
+  at: '2019-08-30'
+- type: announced
+  at: '2019-10-31'
+- type: published
+  at: '2020-04-30'
+- type: obsoleted
+  at: '2022-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Alarm systems
+      identifier:
+      - type: number
+        content: '79'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62676-2-31:2019 defines procedures for communication between network video clients and video transmitter devices. This new set of specifications makes it possible to build network video systems with devices and receivers from different manufacturers using common and well-defined interfaces.
+
+    These interfaces cover functions such as media and imaging configuration, real-time streaming of audio and video, pan, tilt and zoom (PTZ) control as well as analytics.
+
+    The management and control interfaces defined in this document are described as web services. Annex F contains XML schema and Web Service Description Language (WSDL) definitions for the introduced network services.
+
+    This first edition, together with IEC 60839-11-31 and IEC 62676-2-32, cancels and replaces IEC 62676-2-3:2013. This edition includes the following significant technical changes with respect to IEC 62676-2-3:2013:
+
+    a) addition of the Media2 service;
+
+    b) additional methods for the imaging service;
+
+    c) method duplicates from the device IO service have been removed;
+
+    d) both the display and analytics device service are no more included.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62676-2-3:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:51564&cs=126DC7CE872DEC9FAF96F90CAA448F7DD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60839-11-31
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60839-11-31,65678&cs=1B65CDB25FE0D06FAB0794EE19A69651C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 12639
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-12639,65678&cs=19A7BB2C18148D12868FF7C32104563EB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 1952
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-1952,65678&cs=19765CD1328922ED0880DC2B3D0228D92
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 2326
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-2326,65678&cs=1103FB01278D6492FC8038E8E1C91EF1C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 2435
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-2435,65678&cs=17B95C8384AFBEBF67362D50EE55B599F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 2818
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-2818,65678&cs=11256E32E11377D5DFB63C19775DED976
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 3016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-3016,65678&cs=119DA81188909C2BCB9656F8D14524870
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 3550
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-3550,65678&cs=166D8A5989A361DBD8A01DF7998886F8D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 3551
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-3551,65678&cs=19F79D6C106A512468E25715BA755003D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 3640
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-3640,65678&cs=149A1C2162D5AFE022CFB636ED24D396F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 3984
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-3984,65678&cs=1FBA9CBF767F727BB1BC596AAEA9B7291
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 4566
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-4566,65678&cs=1CD396EE7E7E2686BC7DFA6A71B58BA4C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 6455
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-6455,65678&cs=130373E0EB5928C2E6C03250E86129C1B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: RFC 7798
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:RFC-SPACE-7798,65678&cs=1C46EE3E4C4ECC4EE944C2800D52E8148
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62676'
+    partnumber: '2'

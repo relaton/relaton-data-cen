@@ -1,0 +1,128 @@
+---
+id: EN61375332012
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic railway equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Train communication network  (TCN)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-3: CANopen Consist Network (CCN)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic railway equipment - Train communication network  (TCN) - Part
+    3-3: CANopen Consist Network (CCN)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:42755,1257173&cs=1FBBC29AB67C271382FF4D4E1D3DDCDBC
+docidentifier:
+- content: EN 61375-3-3:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-07-26'
+- type: issued
+  at: '2012-08-03'
+- type: announced
+  at: '2012-10-26'
+- type: published
+  at: '2013-04-26'
+- type: obsoleted
+  at: '2015-07-26'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61375-3-3:2012 specifies the data communication bus inside consists
+    that are based on CANopen. CANopen was developed for use in, but is not limited
+    to, industrial automation applications. These applications may include devices
+    such as input/output modules, motion controllers, human machine interfaces, sensors,
+    closed-loop controllers, encoders, hydraulic valves or programmable controllers.
+    This part of IEC 61375 applies to all equipment and devices operated on a CANopen-based
+    consist network within TCN architecture as described in IEC 61375-1.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61375-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61375-1,42755&cs=146BE331D097B0D1C3A2F2DF562A7578F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61375-2-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61375-2-1,42755&cs=1C2FC06DBD835B8D3CA6A7A8DD551DFA5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61375-2-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61375-2-2,42755&cs=10B472DE05D87323942089F48DD8DA29A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61375'
+    partnumber: '3:3'

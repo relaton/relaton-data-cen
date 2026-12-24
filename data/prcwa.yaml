@@ -1,0 +1,125 @@
+---
+id: prCWA
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Continuous security and privacy monitoring processes for the connected
+    remote care medical device ecosystem
+  type: title-main
+- language: en
+  script: Latn
+  content: Continuous security and privacy monitoring processes for the connected
+    remote care medical device ecosystem
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:84563,3934797&cs=147020E007DB41A09255F72561FAE4088
+docidentifier:
+- content: prCWA
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Continuous security and privacy monitoring processes for the connected
+          remote care medical device ecosystem
+      identifier:
+      - type: number
+        content: CYMEDSEC
+      type: technical-committee
+      subtype: WS
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This workshop focuses on the continuous monitoring and testing of the
+    data processing governance and privacy of connected medical devices for remote
+    care and their supporting ecosystem components. It aims to focus on the support
+    of information security management of all related components participating in
+    data processing and privacy-related governance with respect to remote care connected
+    medical devices in coherent way, leaving out of its scope issues related to operational
+    or clinical assurance. The framework described in this workshop aims to address
+    issues in:\r\n- Remote care medical device hardware: both embedded and peripheral
+    devices connected to healthcare networks.\r\n- Remote care medical device software:
+    including software incorporated into remote care medical devices (as per IEC 62304)
+    and external applications that interface with such devices.\r\n- Intermediary
+    components, such as data transfer hubs, gateways, and edge/fog computing nodes.\r\n-
+    Associated services include cloud-based solutions, remote maintenance, and health
+    IT systems integrating connected devices.\r\n- Artificial Intelligence (AI) and
+    Machine Learning (ML) models, including their development, deployment, monitoring,
+    and mitigation of bias or adversarial manipulation.  \r\nRemote care is medical
+    and health support delivered outside of traditional clinics using digital tools
+    (including AI-enabled tools), which enable patients and doctors connect through
+    video calls, phone check-ins, apps, and wearable medical devices to track vital
+    signs, manage chronic illnesses, and provide treatment without an in-person visit.
+    \r\n\r\nThe workshop will:\r\n- Specify best practices for DevSecOps integration
+    into connected medical device lifecycle management.\r\n- Describe MLOps processes
+    tailored to AI/ML-driven medical device applications.\r\n- Provide guidelines
+    for data processing governance and privacy monitoring processes operating continuously
+    throughout the device and ecosystem lifecycle.\r\n- Allow for the definitions
+    of testing and validation methodologies for connected environments, including
+    interoperability, threat resilience, and data protection compliance. \r\n\r\nThe
+    following are within the scope of this CWA:\r\n- All classes of remote care connected
+    medical devices, regardless of form factor or intended medical purpose. This includes
+    medical device consumer wearables and applications which include in their intended
+    purpose the sharing of information between doctor and patient, that may be used
+    to influence care. \r\n- Cybersecurity and privacy processes spanning design,
+    manufacturing, deployment, operation, and decommissioning.\r\n- Integration with
+    relevant standards (e.g., ISO 13485, ISO 14971, IEC 62304, IEC 80001-1, ISO 81001-1,
+    IEEE 2621, NIST SP 800-53).\r\n- Continuous vulnerability assessment, risk management,
+    incident response, and regulatory reporting processes. \r\n\r\nThe following are
+    explicitly excluded from the scope of this CWA:\r\n- Medical devices not providing
+    remote care (e.g., purely in health care institution medical devices), non-connected
+    medical devices with no digital communication capabilities.\r\n- General healthcare
+    IT systems not directly interacting with remote care connected medical devices.\r\n-
+    Implementation of national or regional legal requirements (though such requirements
+    may be referenced for alignment).\r\n- Definition of safety requirements for connected
+    medical devices.\r\n- Clinical efficacy and safety or functional safety evaluation
+    of medical devices not directly linked to security and privacy , as the focus
+    of this CWA is security and privacy, not clinical performance.\r\n- Consumer health
+    and wellness devices (e.g., fitness trackers), unless they form part of a regulated
+    medical device ecosystem. \r\n\r\nThis workshop will not\r\n- replace or modify
+    regulatory or normative safety compliance,\r\n- provide safety assurance for connected
+    medical devices"
+status:
+  stage:
+    content: Under Drafting
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

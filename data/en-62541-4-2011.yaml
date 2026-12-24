@@ -1,0 +1,111 @@
+---
+id: EN6254142011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Services'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 4: Services'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:43251,1257871&cs=1D4A1450CE695EC2EE6225E8E82339936
+docidentifier:
+- content: EN 62541-4:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-11-24'
+- type: issued
+  at: '2011-12-09'
+- type: announced
+  at: '2012-02-24'
+- type: published
+  at: '2012-08-24'
+- type: obsoleted
+  at: '2014-11-24'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62541-4:2011 defines the OPC Unified Architecture (OPC UA) Services.
+    The Services described are the collection of abstract Remote Procedure Calls (RPC)
+    that are implemented by OPC UA Servers and called by OPC UA Clients. All interactions
+    between OPC UA Clients and Servers occur via these Services. The defined Services
+    are considered abstract because no particular RPC mechanism for implementation
+    is defined in this part of IEC 62541. IEC 62541-6 specifies one or more concrete
+    mappings supported for implementation. For example, one mapping in IEC 62541-6
+    is to XML Web Services. In that case the Services described in this part of IEC
+    62541 appear as the Web service methods in the WSDL contract.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-4:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46220&cs=19148746F8915C2635F2B1310749D102F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '4'

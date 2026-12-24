@@ -1,0 +1,162 @@
+---
+id: EN41924122019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Trustworthy Systems Supporting Server Signing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Protection profile for QSCD for Server Signing'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Trustworthy Systems Supporting Server Signing - Part 2: Protection profile
+    for QSCD for Server Signing'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:60568,6205&cs=1015D9CA44BC6547780EAAECAF79D12C4
+docidentifier:
+- content: EN 419241-2:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-11-26'
+- type: issued
+  at: '2019-02-27'
+- type: announced
+  at: '2019-05-31'
+- type: published
+  at: '2019-08-31'
+- type: obsoleted
+  at: '2019-08-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The scope of proposed 419 241 part 2 (PP TSCM) covers security requirements
+    to reach compliance with Annex II of Regulation No 910/2014 of the remote (qualified
+    TSP operated) parts of the system, other than those relating to Signature Activation
+    Data (SAD) management and the operation of the Signature Activation Protocol (SAP),
+    assuming use of a cryptographic module conforming to EN 419 221-5. EN 419 241
+    part 2 will be balloted simultaneously with EN 419241 Part 3 Protection profile
+    for Signature Activation Data management and Signature Activation Protocol(PP-SAD+SAP).
+    These two new parts of EN 419 241, used in conjunction with the protection for
+    PP for Cryptographic Module for Trust Services (EN 419 221-5), will contain security
+    requirements for level 2 (sole control) as specified in TS 419 241 in a formal
+    manner aligned with common criteria. These two new parts of EN 419 241, with EN
+    419 221-5, will support the certification of a system for remote qualified electronic
+    signature or seal creation devices (remote QSCD) which meet the requirements of
+    EU Regulation No 910/2014: The electronic signature creation data can be reliably
+    protected by the legitimate signatory (sole control) against use by others, where
+    the generation and management of the signature creation data is carried out by
+    a qualified trust service provider on behalf of a signatory. \r\rThe scope of
+    proposed 419 241 part 3 (PP-SAD+SAP) covers security requirements to reach compliance
+    with Annex II of Regulation No 910/2014 on the management of the SAD and the operation
+    of the SAP used to provide sole control of the signatory or seal creator for the
+    remote QSCD signing or sealing functions. The proposed parts 2 and 3 are to be
+    independent of specific authentication mechanism and signature activation protocol
+    to allow maximum flexibility with respect to future solutions and to allow supporting
+    several authentication mechanisms. The proposed part 3 is to take into account:
+    a) potential implementations that require dedicated functional components, owned
+    by the signatory or seal creator, which are for the purposes of ensuring sole
+    control, and b) potential implementations that do not require such dedicated functional
+    components but still ensuring sole control of the signatory or seal creator. The
+    proposed part 3 covers requirements up to the interface to the signatory or seal
+    creator needed for authentication and the interface to the signature creation
+    application for selection, checking and display of data to be signed (e. g. a
+    signature creation application as defined in EN 419 111) while requirements on
+    the signature creation application itself are out of scope. It is proposed that
+    part 3 (PP-SAD+SAP) forms the prime reference for server signing that may be certified
+    according to Regulation No 910/2014 including Annex II, and that this part requires
+    components certified according to part 2 (PP TSCM) and EN 419221-5. "
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 419241-2 rev
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84547&cs=148A18F418FA5AC841C00C921C1A8B78B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 419221-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-419221-5,60568&cs=1A8D1BDC16F65179EECF014B4251C6BA0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 419241-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-419241-1,60568&cs=14A6B341836C0AC6027D7B907502D04E5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:60568&cs=192834F706B0FCA88B974B7DB58CB0474
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '419241'
+    partnumber: '2'

@@ -1,0 +1,161 @@
+---
+id: ENIEC600343012026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 30-1: Efficiency classes of line operated AC motors (IE code)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 30-1: Efficiency classes of line operated
+    AC motors (IE code)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:79496,1257145&cs=1FC9F1F5FA71DBA08411EE7FD05735F36
+docidentifier:
+- content: EN IEC 60034-30-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-05'
+- type: issued
+  at: '2026-01-23'
+- type: announced
+  at: '2026-07-31'
+- type: published
+  at: '2027-01-31'
+- type: obsoleted
+  at: '2029-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Rotating machinery
+      identifier:
+      - type: number
+        content: '2'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60034-30-1:2025 specifies efficiency classes for single-speed electric motors that are rated in accordance with IEC 60034‑1 or IEC 60079‑0 and are rated for operation on a sinusoidal either 50 Hz or 60 Hz, or both voltage supply.
+
+    The motors within this document:
+
+    - have a rated power PN from 0,12 kW to 1 000 kW;
+
+    - have a rated voltage UN from 50 V up to and including 1 000 V;
+
+    - have 2, 4, 6 or 8 poles;
+
+    - are capable of continuous operation at their rated power with a temperature rise within the specified insulation temperature class;
+
+    NOTE 1 Most motors covered by this document are rated for duty type S1 (continuous duty). However, some motors that are rated for other duty cycles are still capable of continuous operation at their rated power, and these motors are also covered by this document.
+
+    - are marked with any ambient temperature within the range of –30 °C to +60 °C;
+
+    NOTE 2 The rated efficiency and efficiency classes are based on 25 °C ambient temperature in accordance with IEC 60034‑2‑1.
+
+    NOTE 3 Motors exclusively rated for temperatures outside the range – 30 °C and +60 °C are considered to be of special construction and are consequently excluded from this document.
+
+    NOTE 4 Smoke extraction motors with a temperature class of up to and including 400 °C are covered by this document.
+
+    - are marked with an altitude up to 4 000 m above sea level.
+
+    NOTE 5 The rated efficiency and efficiency class are based on a rating for altitudes up to 1 000 m above sea level.
+
+    This document establishes a set of nominal efficiency values based on supply frequency, number of poles and motor output power. No distinction is made between motor technologies, supply voltage or motors with increased insulation designed specifically for converter operation even though not all motor technologies are capable of reaching the higher efficiency classes (see Table 1). This makes different motor technologies fully comparable with respect to their energy efficiency potential.
+
+    The efficiency of power-drive systems is not covered by this document. Motor losses due to harmonic content of the supply voltage, losses in cables, filters and frequency-converters, are not covered.
+
+    Motors with flanges, feet or shafts with mechanical dimensions different from IEC 60072‑1 are covered by this document.
+
+    Geared motors are covered by this document including those incorporating non-standard shafts and flanges.
+
+    This document does not apply to the following:
+
+    - Single-speed motors with 10 or more poles or multi-speed motors.
+
+    - Motors with mechanical commutators (such as DC motors).
+
+    - Motors completely integrated into a machine (for example pump, fan and compressor) that cannot be practically tested separately from the machine even with provision of a temporary end-shield and drive-end bearing. This means the motor: a) shares common components (apart from connectors such as bolts) with the driven unit (for example, a shaft or housing) and b) is not designed in such a way as to enable the motor to be separated from the driven unit as an entire motor that can operate independently of the driven unit. That is, for a motor to be excluded from this document, the process of separation shall render the motor inoperative.
+
+    - Totally enclosed air-over machines (TEAO, IC418), i.e. totally enclosed frame-surface cooled machines intended for exterior cooling by a ventilating means external to the machine. Efficiency testing of such motors can be performed with the fan removed and the cooling provided by an external blow
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-30-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43650&cs=18D3A87DF7F3D866D551DE98A0CCAEF2C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60034-2-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60034-2-1,79496&cs=1094C0D0EBC4C9585604CC001BB1CA594
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN IEC 60034-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:FprEN-SPACE-IEC-SPACE-60034-1,79496&cs=1999C66FB3A3CFD458E7D9E525CEFB701
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60034'
+    partnumber: '30'

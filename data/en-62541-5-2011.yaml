@@ -1,0 +1,108 @@
+---
+id: EN6254152011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Information model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 5: Information model'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:56428,1257871&cs=111798F3AF0C640221EB4A8E0452E032D
+docidentifier:
+- content: EN 62541-5:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-11-22'
+- type: issued
+  at: '2011-12-09'
+- type: announced
+  at: '2012-02-22'
+- type: published
+  at: '2012-08-22'
+- type: obsoleted
+  at: '2014-11-22'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62541-5:2011 defines the Information Model of the OPC Unified Architecture
+    (OPC UA). The Information Model describes standardised Nodes of a server's AddressSpace.
+    These Nodes are standardised types as well as standardised instances used for
+    diagnostics or as entry points to server specific Nodes. Thus, the Information
+    Model defines the AddressSpace of an empty OPC UA server. However, it is not expected
+    that all servers will provide all of these Nodes.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62541-5:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:47548&cs=1BF50419F1CAA8853B277833C15BFAD32
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62541'
+    partnumber: '5'

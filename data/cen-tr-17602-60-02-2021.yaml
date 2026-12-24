@@ -1,0 +1,172 @@
+---
+id: CENTR1760260022021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Techniques for radiation effects mitigation in ASICs and FPGAs handbook
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Techniques for radiation effects mitigation in
+    ASICs and FPGAs handbook
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73866,887985&cs=15ACDBBB601C0F3F62B2FBEFC9C61EE53
+docidentifier:
+- content: CEN/TR 17602-60-02:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-11-22'
+- type: issued
+  at: '2021-12-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This handbook provides a compilation of different techniques that can
+    be used to mitigate the adverse effects of radiation in integrated circuits (ICs),
+    with almost exclusive attention to Application Specific Integrated Circuits (ASICs)
+    and Field Programmable Gate Arrays (FPGAs) to be used in space, and excluding
+    other ICs like power devices, MMIC or sensors.\r\nThe target users of this handbook
+    are developers and users of ICs which are meant to be used in a radiation environment.
+    Following a bottom-up order, the techniques are presented according to the different
+    stages of an IC development flow where they can be applied. Therefore, users of
+    this handbook can be IC engineers involved in the selection, use or development
+    of IC manufacturing processes, IC layouts and ASIC standard cell libraries, analogue
+    and digital circuit designs, FPGAs, embedded memories, embedded software and the
+    immediate electronic system (printed circuit board) containing the IC that can
+    experience the radiation effects.\r\nIn addition, this handbook contains an overview
+    of the space radiation environment and its effects in semiconductor devices, a
+    section on how to validate the good implementation and effectiveness of the mitigation
+    techniques, and a special section providing some general guidelines to help with
+    the selection of the most adequate mitigation techniques including some examples
+    of typical space project scenarios.\r\nThe information given in this ECSS Handbook
+    is provided only as guidelines and for reference, and not to be used as requirements.
+    ECSS Standards provide requirements that can be made applicable, while, ECSS Handbooks
+    provide guidelines."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16601-00-01
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16601-00-01,73866&cs=10AD531902B8A184F8CBCE5C1E54FB472
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-60
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16602-60,73866&cs=1FE61DB1B2F432CC40FB284E39430A678
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-60-02
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16602-60-02,73866&cs=16A23FE0C5AC1821E8075EE2AE85F5199
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-60-15
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16602-60-15,73866&cs=1E024BFD31E2A5789AA702491A3FBB697
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-10-04
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-16603-10-04,73866&cs=1A4CF9CFE018C1D22A71BBEB679284227
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ESCC 22900
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ESCC-SPACE-22900,73866&cs=1A28CC83F25871B4101499DDB720367C0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ESCC 25100
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ESCC-SPACE-25100,73866&cs=12B6741894F182448132D2DA1B4A42B0C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:73866&cs=1F69FA68CF7544D35CC8AD7DFC9148D1B
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17602'
+    partnumber: '60:02'

@@ -1,0 +1,157 @@
+---
+id: ENIEC619704012022
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 401: Profile framework'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    401: Profile framework'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:71347,1258723&cs=1D7644B8EF4CEA85AE409AF7595A5C67E
+docidentifier:
+- content: EN IEC 61970-401:2022
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2022-07-04'
+- type: issued
+  at: '2022-07-15'
+- type: announced
+  at: '2022-10-04'
+- type: published
+  at: '2023-04-04'
+- type: obsoleted
+  at: '2025-07-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document describes how IEC 61970-450 (all parts), IEC 61970-600 (all
+    parts) profile specifications are structured and created. Profile specifications
+    describe a subset of the Canonical CIM dedicated to a specific data exchange.
+    The Canonical CIM is described in IEC 61970-300 (all parts) as well as in IEC
+    61968-11.\r\nRules for creation or extension of Canonical CIM are outside the
+    scope of this document.\r\nThis document specifies the structure of a profile
+    specification and the rules for selecting subsets of information from the Canonical
+    CIM. It standardizes the operations used to create the profile elements from the
+    Canonical CIM. As Canonical CIM is described in UML the operations are described
+    in terms of UML classes, attributes, and roles.\r\nIt is possible to map UML to
+    RDFS or OWL, so any of the languages UML, RDFS or OWL can be used to describe
+    the created profiles. Specification of languages (UML, RDFS or OWL) used to describe
+    profiles as well as how profiles are presented and edited in user interfaces are
+    outside the scope of this document. Languages used to describe profiles are specified
+    in other specifications. Relevant specifications are referenced in Clause 2.\r\nUML
+    supports adding free text that describes further restrictions on UML constructs,
+    e.g. classes, attribute values, association roles and cardinalities. Languages
+    such as OCL and SHACL are dedicated to describing constraints. OCL is used to
+    describe constraints for object data described in UML while SHACL is used to describe
+    constraints on graph data described by RDFS or OWL. OCL is within the scope of
+    this document, but SHACL is not.\r\nThis document supports profiles describing
+    data exchanged as CIMXML datasets or messages. The exchange format within the
+    scope is in accordance with IEC 61970-552 but other formats are possible.\r\nTool
+    interoperability and serialisation formats are outside the scope of this document."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CLC/TS 61970-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CLC%2FTS-SPACE-61970-2,71347&cs=190ED0AEB948012E3793191340541323E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61968-11,71347&cs=1A0DEF4B5759DE8DB6723D2E39EDFBC32
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61970-SPACE-series,71347&cs=1528C2064CCA0F3728A9ECFB655CDB1A0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-501:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:54515&cs=16D435E0DF3BF76C592705A67FFF302CC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-552
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61970-552,71347&cs=1922F4B6583B526E50F2D0DED85692D94
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61970'
+    partnumber: '401'

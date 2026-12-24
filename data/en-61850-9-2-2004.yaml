@@ -1,0 +1,110 @@
+---
+id: EN61850922004
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems in substations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 9-2: Specific Communication Service Mapping (SCSM)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampled values over ISO/IEC 8802-3
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems in substations - Part 9-2: Specific
+    Communication Service Mapping (SCSM) - Sampled values over ISO/IEC 8802-3'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:47674,1258723&cs=118327042A5DAB022479DAFFC6D603328
+docidentifier:
+- content: EN 61850-9-2:2004
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2004-04-01'
+- type: issued
+  at: '2004-05-12'
+- type: announced
+  at: '2004-07-01'
+- type: published
+  at: '2005-01-01'
+- type: obsoleted
+  at: '2007-04-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Defines the Specific Communication Service Mapping for the transmission
+    of sampled values according to the abstract specification in EN 61850-7-2. The
+    mapping is that of the abstract model on a mixed stack using direct access to
+    an ISO/EN 8802-3 link for the transmission of the samples in combination with
+    EN 61850-8-1.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-9-2:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:54757&cs=1427AA3811D72A9BC68128A70F20B4119
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61850'
+    partnumber: '9:2'

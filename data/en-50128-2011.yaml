@@ -1,0 +1,160 @@
+---
+id: EN501282011
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication, signalling and processing systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Software for railway control and protection systems
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Communication, signalling and processing systems
+    - Software for railway control and protection systems
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:43626,1257173&cs=1A14A5A2102DBE84E81CD67E6AFD7F46C
+docidentifier:
+- content: EN 50128:2011
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2011-04-25'
+- type: issued
+  at: '2011-06-17'
+- type: announced
+  at: '2011-10-25'
+- type: published
+  at: '2012-04-25'
+- type: obsoleted
+  at: '2017-04-25'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: '1.1	This European Standard specifies the process and technical requirements
+    for the development of software for programmable electronic systems for use in
+    railway control and protection applications. It is aimed at use in any area where
+    there are safety implications. These systems can be implemented using dedicated
+    microprocessors, programmable logic controllers, multiprocessor distributed systems,
+    larger scale central processor systems or other architectures. 1.2	This European
+    Standard is applicable exclusively to software and the interaction between software
+    and the system of which it is part. 1.3	This European Standard is not relevant
+    for software that has been identified as having no impact on safety, i.e. software
+    of which failures cannot affect any identified safety functions. 1.4	This European
+    Standard applies to all safety related software used in railway control and protection
+    systems, including –	application programming, –	operating systems, –	support tools,
+    –	firmware. Application programming comprises high level programming, low level
+    programming and special purpose programming (for example: Programmable logic controller
+    ladder logic). 1.5	This European Standard also addresses the use of pre-existing
+    software and tools. Such software may be used, if the specific requirements in
+    7.3.4.7 and 6.5.4.16  on pre-existing software and for tools in 6.7 are fulfilled.
+    1.6	Software developed according to any version of this European Standard will
+    be considered as compliant and not subject to the requirements on pre-existing
+    software. 1.7	This European Standard considers that modern application design
+    often makes use of generic software that is suitable as a basis for various applications.
+    Such generic software is then configured by data, algorithms, or both, for producing
+    the executable software for the application. The general Clauses 1 to 6 and 9
+    of this European Standard apply to generic software as well as for application
+    data or algorithms. The specific Clause 7 applies only for generic software while
+    Clause 8 provides the specific requirements for application data or algorithms.
+    1.8	This European Standard is not intended to address commercial issues. These
+    should be addressed as an essential part of any contractual agreement. All the
+    clauses of this European Standard will need careful consideration in any commercial
+    situation. 1.9	This European Standard is not intended to be retrospective. It
+    therefore applies primarily to new developments and only applies in its entirety
+    to existing systems if these are subjected to major modifications. For minor changes,
+    only 9.2 applies. The assessor has to analyse the evidences provided in the software
+    documentation to confirm whether the determination of the nature and scope of
+    software changes is adequate. However, application of this European Standard during
+    upgrades and maintenance of existing software is highly recommended. '
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50128:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:45071&cs=190A7AC4F21B7CFCF7FA5B68B54025867
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50716:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:72410&cs=11DF9877F65753447446120FE89105B65
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:43626&cs=154C2A6904FC7EA6A56D0902ABF313671
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '45.020'
+    text: Railway engineering in general
+  - code: '93.100'
+    text: Construction of railways
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50128'

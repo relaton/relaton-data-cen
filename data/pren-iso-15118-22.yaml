@@ -1,0 +1,120 @@
+---
+id: prENISO1511822
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Road vehicles — Vehicle to grid communication interface — Part 22: 2nd
+    generation protocol security requirements conformance test plan'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Road vehicles — Vehicle to grid communication interface — Part 22: 2nd
+    generation protocol security requirements conformance test plan'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:85295,6282&cs=12453291EC78F25486AA94013B08019F1
+docidentifier:
+- content: prEN ISO 15118-22
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Road vehicles
+      identifier:
+      - type: number
+        content: '301'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies all security-related test cases to be applied
+    to and correctly handled by EVs (EVCC) and EVSEs (SECC) implementing ISO 15118-20
+    with AC and DC energy transfer modes only. The document considers the use cases
+    defined in ISO 15118-1:2019.\nThe test system will comprise:\n-\tA simulated SECC
+    to verify the correct behaviour of a real EVCC\n-\tA simulated EVCC to verify
+    the correct behaviour of a real SECC\n-\tSimulated PKIs and security backend systems
+    to verify the correct behaviour of a real EVCC and SECC\n\nThe document specifies
+    test cases for some of the security requirements defined in ISO 15118-20, verifying
+    the following aspects:\n-\tTLS handshake\n-\tCertificate structure and profile\n-\tCertificate
+    validity and revocation check\n-\tPlug-n-Charge authorization\n-\tXML Signature
+    \n-\tEnd-to-end security\n\nThe test cases cover positive tests (according to
+    ISO 15118-20). In addition, error scenarios (e.g., incorrectly formatted certificate,
+    invalid TLS handshake, etc.).\nThe test cases will focus on black-box testing
+    of EVCC and SECC while relevant secondary actors are under test system's control
+    for reproduceable test results. The test cases will also test EVCC and SECC's
+    behaviour or information (e.g., certificates) provided by them even if the origin
+    of the information is from a secondary actor.\nThe test cases will be structured
+    according to OSI-layers 2, 4, and 7, depending on their testability from a (non-)
+    functional perspective (e.g., TLS, XMLSig.)\nThe test cases will include standard
+    test case attributes like pre-conditions, test behaviours, expected results to
+    evaluate pass or fail and post-conditions to be applied returning the system under
+    test to a safe state.\nThis document specifies all security-related test cases
+    to be applied to and correctly handled by EVs (EVCC) and EVSEs (SECC) implementing
+    ISO 15118-20 with AC and DC energy transfer modes only. The document considers
+    the use cases defined in ISO 15118-1:2019.\nThe test system will comprise:\n-\tA
+    simulated SECC to verify the correct behaviour of a real EVCC\n-\tA simulated
+    EVCC to verify the correct behaviour of a real SECC\n-\tSimulated PKIs and security
+    backend systems to verify the correct behaviour of a real EVCC and SECC\n\nThe
+    document specifies test cases for some of the security requirements defined in
+    ISO 15118-20, verifying the following aspects:\n-\tTLS handshake\n-\tCertificate
+    structure and profile\n-\tCertificate validity and revocation check\n-\tPlug-n-Charge
+    authorization\n-\tXML Signature \n-\tEnd-to-end security\nThe test cases cover
+    positive tests (according to ISO 15118-20). In addition, error scenarios (e.g.,
+    incorrectly formatted certificate, invalid TLS handshake, etc.).\nThe test cases
+    will focus on black-box testing of EVCC and SECC while relevant secondary actors
+    are under test system's control for reproduceable test results. The test cases
+    will also test EVCC and SECC's behaviour or information (e.g., certificates) provided
+    by them even if the origin of the information is from a secondary actor.\nThe
+    test cases will be structured according to OSI-layers 2, 4, and 7, depending on
+    their testability from a (non-) functional perspective (e.g., TLS, XMLSig.)\nThe
+    test cases will include standard test case attributes like pre-conditions, test
+    behaviours, expected results to evaluate pass or fail and post-conditions to be
+    applied returning the system under test to a safe state."
+status:
+  stage:
+    content: Under Drafting
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15118'
+    partnumber: '22'

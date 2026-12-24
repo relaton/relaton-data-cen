@@ -1,0 +1,153 @@
+---
+id: CENTS1821212026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Personal identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for biometric products
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements and application profile definition'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Personal identification - Requirements for biometric products - Part 1:
+    General requirements and application profile definition'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:77618,6205&cs=1F1320A2931DEC9B1C089A2CBE658B321
+docidentifier:
+- content: CEN/TS 18212-1:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-03-20'
+- type: issued
+  at: '2026-04-15'
+- type: announced
+  at: '2026-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Personal identification and related personal devices with secure
+          element, systems, operations and privacy in a multi sectorial environment
+      identifier:
+      - type: number
+        content: '224'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This Technical Specification (TS) series provide a generic framework for the establishment of requirements and their evaluation methodology for biometric products. The requirements depend on the biometric mode considered, and are adapted to each scenario, through the definition of a variety of application profiles (APs). In addition, this TS series provides the definition of the individual tests that can be applied to a biometric product.
+    This document specifies the context for the evaluation of biometric products within the context of the European Union, as well as the general requirements for such evaluation. This will be defined in a biometric mode-independent point of view, as well as not being biased by the particular application which is the target of the biometric product to be assessed.
+    This first part defines the following items:
+    -	biometric evaluation process;
+    -	biometric evaluation phases;
+    -	how to define each particular biometric test;
+    -	how to define the profiling for a particular application.
+    NOTE 1   Future parts of the CEN/TS series are planned to address the specifics of each biometric mode. For each of these modalities, this document specifies application-independent tests, as well as a set of APs, that detail the applicable tests, the evaluation parameters, and the passing criteria.
+    NOTE 2   Regarding biometrics for public sector applications, see also BSI TR 03121 [7] which can apply.
+    NOTE 3   For an overview of sectors addressed in the Cybersecurity Act, see Regulation (EU) 2019/881.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN 18212-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:84614&cs=1063BEA5E11825C41775B5ECC7A566EF2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 18099
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-18099,77618&cs=14B7EB1443C8B6FDF90E46475A7AB715B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 2382-37
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO%2FIEC-SPACE-2382-37,77618&cs=16FD18CA6F9C7F3848E11902DB3DE1FEC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19989-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19989-1,77618&cs=1E2C468199D3E2A85D63641A8BA43BC5E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19989-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-19989-3,77618&cs=12CD15F7B4F99255DFA2237F7CA5404F3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:77618&cs=11120FC754072838689B49929F1AD1822
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18212'
+    partnumber: '1'

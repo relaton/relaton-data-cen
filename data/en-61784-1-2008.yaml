@@ -1,0 +1,144 @@
+---
+id: EN6178412008
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Fieldbus profiles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 1: Fieldbus profiles'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:55821,1257871&cs=15E7189456B666BF91B2D4154E621592B
+docidentifier:
+- content: EN 61784-1:2008
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-05-01'
+- type: issued
+  at: '2008-06-13'
+- type: announced
+  at: '2008-08-01'
+- type: published
+  at: '2009-02-01'
+- type: obsoleted
+  at: '2011-05-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'It defines a set of protocol specific communication profiles based primarily
+    on the IEC 61158 series, to be used in the design of devices involved in communications
+    in factory manufacturing and process control. Each profile selects specifications
+    for the communications protocol stack at a device. It contains a minimal set of
+    required services at the Application Layer and specification of options in intermediate
+    layers defined through references. If no Application Layer is included, then a
+    minimal set of required services at the Data-link layer is specified. The appropriate
+    references to the protocol specific types are given in each communication profile
+    family or associated profiles. It includes the following significant technical
+    changes from the previous edition: partition of IEC 61158 parts 3, 4 ,5, and 6
+    of the third edition into multiple parts numbered for example IEC 61158 6 1,  6
+    2,  6 3,  ; deletion of the former Type 6 fieldbus in IEC 61158 series and CPF
+    7 for lack of market relevance; addition of new types of fieldbuses in IEC 61158
+    series leading to new CPF 8, 9, and 16.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61491:1998
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48639&cs=1FC24B35D6F3F5466E8BFE1AC25631F27
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-1:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48320&cs=1663E68F6A0B5CC78543B15A9AD05F805
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-1:2004/corrigendum Dec. 2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52051&cs=119565B05BF1173A4DEE0DA9E9D67D563
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50694&cs=1BE61BE9932A6BF0D7628EECECE5922BE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61784'
+    partnumber: '1'

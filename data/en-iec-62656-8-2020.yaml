@@ -1,0 +1,171 @@
+---
+id: ENIEC6265682020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standardized product ontology register and transfer by data parcels
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Web service interface for data parcels'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Standardized product ontology register and transfer by data parcels -
+    Part 8: Web service interface for data parcels'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66046,1257891&cs=1158F9E8B95D8F6B4A98084681499DFB5
+docidentifier:
+- content: EN IEC 62656-8:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-07-29'
+- type: issued
+  at: '2020-08-14'
+- type: announced
+  at: '2020-10-29'
+- type: published
+  at: '2021-04-29'
+- type: obsoleted
+  at: '2023-07-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Product properties and classes and their identification
+      identifier:
+      - type: number
+        content: 3D
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62656-8:2020 specifies a web service interface to exchange data parcel(s) conformant to IEC 62656-1, between a parcel server and a parcel client or between parcel servers. This interface comprises three basic services: a registration service, resolution service and subscription service.
+
+    This document includes the following:
+
+    – holistic use scenario;
+
+    – detailed specification of the three basic services;
+
+    – JSON and XML notation schemas for data parcel(s).
+
+    The following items are outside the scope of this document:
+
+    – user identification and authorization;
+
+    – query language for a data parcel;
+
+    – transportation protocol;
+
+    – data and communication security techniques.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62656-1:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:53175&cs=1CAABD16919530E2D78E8525F15D11083
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13584-32
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-13584-32,66046&cs=1D9283AA8A239B272364412CED24B835C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3166-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-3166-1,66046&cs=1CB04C8843B9C3A47E6F10EF95BC0693F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 639-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-639-1,66046&cs=151A73110F493D48C0970825D8FA179C5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8601-1,66046&cs=16AD396ECD522EA38AB91B28D7AD1548E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-8601-2,66046&cs=1A5322A43C6377C4F6F69E5D6A9DE5342
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 21778
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-21778,66046&cs=107B4813CB4578F3204810E033E267FFE
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 01.040.01
+    text: Generalities. Terminology. Standardization. Documentation (Vocabularies)
+  - code: '01.110'
+    text: Technical product documentation
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62656'
+    partnumber: '8'

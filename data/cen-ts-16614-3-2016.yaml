@@ -1,0 +1,157 @@
+---
+id: CENTS1661432016
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Network and Timetable Exchange (NeTEx)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Public transport fares exchange format'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Network and Timetable Exchange (NeTEx) - Part 3: Public
+    transport fares exchange format'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38466,6259&cs=13B84F430364C9CCF87186C8863BC5330
+docidentifier:
+- content: CEN/TS 16614-3:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2015-08-17'
+- type: issued
+  at: '2016-03-23'
+- type: announced
+  at: '2016-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1\tGeneral\r\nNeTEx is dedicated to the exchange of scheduled data (network,
+    timetable and fare information). It is based on Transmodel V5.1 (EN 12986), IFOPT
+    (EN 28701) and SIRI (CEN/TS 15531-4, CEN/TS 15531-5 and EN 15531-1, EN 15531-2,
+    EN 15531-3 ) and supports the exchange of information of relevance for passenger
+    information about public transport services and also for running Automated Vehicle
+    Monitoring Systems (AVMS).\r\nNOTE\tNeTEx is a refinement and an implementation
+    of Transmodel and IFOPT; the definitions and explanations of these concepts are
+    extracted directly from the respective standard and reused in NeTEx, sometimes
+    with adaptations in order to fit the NeTEx context. Although the data exchanges
+    targeted by NeTEx are predominantly oriented towards provisioning passenger information
+    systems and AVMS with data from transit scheduling systems, it is not restricted
+    to this purpose and NeTEx can also provide an effective solution to many other
+    use cases for transport data exchange.\r\n1.2\tFares scope\r\nThis Part 3 of NeTEx,
+    is specifically concerned with the exchange of fare structures and fare data,
+    using data models that relate to the underlying network and timetable models defined
+    in Part 1 and Part 2 and the Fare Collection data model defined in Transmodel
+    V51. See the use cases below for the overall scope of Part 3. In summary, it is
+    concerned with data for the following purposes:\r\n(i)\tTo describe the many various
+    possible fare structures that arise in public transport (for example, flat fares,
+    zonal fares, time dependent fares, distance based fares, stage fares, pay as you
+    go fares, season passes, etc., etc.).\r\n(ii)\tTo describe the fare products that
+    may be purchased having these fare structures and to describe the conditions that
+    may attach to particular fares, for example if restricted to specific groups of
+    users, or subject to temporal restrictions. These conditions may be complex.\r\n(i)\tTo
+    allow actual price data to be exchanged. Note however that NeTEx does not itself
+    specify pricing algorithms or how fares should be calculated. This is the concern
+    of Fare Management Systems. It may be used may be used to exchange various parameters
+    required for pricing calculations that are needed to explain or justify a fare.\r\n(iii)\tTo
+    include the attributes and the text descriptions necessary to present fares and
+    their conditions of sale and use to the public.\r\nNeTEx should be regarded as
+    being ‘upstream’ of retail systems and allows fare data to be managed and integrated
+    with journey planning and network data in public facing information systems. It
+    is complementary to and distinct from the ‘downstream’ ticketing and retail systems
+    that sell fares and of the control systems that validate their use. See ‘Excluded
+    Use Cases’ below for further information on the boundaries of NeTEx with Fare
+    Management Systems.\r\n1.3\tTransport modes\r\nAll mass public transport modes
+    are taken into account by NeTEx, including train, bus, coach, metro, tramway,
+    ferry, and their submodes. It is possible to describe airports, air journeys,
+    and air fares, but there has not been any specific consideration of any additional
+    requirements  that apply specifically to air transport.\r\n1.4\tCompatibility
+    with existing standards and recommendations\r\nThe overall approach for the definition
+    of fares within NeTEx Part 3 follows the approach used by Transmodel V5.1, namely
+    the definition of access rights rather than of just products.\r\nThis approach,
+    used in Transmodel V5.1 (Fare Collection data model) to specify the access rights
+    related to the urban public transport (for all urban modes) has been extended
+    to cover access rights for long-distance rail.\r\nNOTE\tThe concepts from Transmodel
+    V5.1 and IFOPT used and/or modified by NeTEx are incorporated into Transmodel
+    V6 to guarantee compatibility and coherence of standards."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16614-3:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:66890&cs=1AE579555A2818F97DDC2637938EB8FC4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:38466&cs=14E783CD15EEA50AF651733B9352D5285
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16614'
+    partnumber: '3'

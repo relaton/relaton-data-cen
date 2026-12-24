@@ -1,0 +1,155 @@
+---
+id: EN155092023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperability application profile for DSRC
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Interoperability application profile for DSRC
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:71840,6259&cs=1AB535917CA97437E81A2521C500C49AB
+docidentifier:
+- content: EN 15509:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-01-30'
+- type: issued
+  at: '2023-03-29'
+- type: announced
+  at: '2023-06-30'
+- type: published
+  at: '2023-09-30'
+- type: obsoleted
+  at: '2023-09-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    The scope for this European Standard is limited to:
+    -	payment method: Central account based on EFC-DSRC;
+    -	physical systems: OBU, RSE and the DSRC interface between them (all functions and information flows related to these parts);
+    -	DSRC-link requirements;
+    -	EFC transactions over the DSRC interface;
+    -	data elements to be used by OBU and RSE used in EFC-DSRC transactions;
+    -	security mechanisms for OBU and RSE used in EFC-DSRC transactions.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15509:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:38347&cs=16417CDDE31A749E20C8FFBB8491BC7FB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12834
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12834,71840&cs=1712CA0090F023767DEB47A310BFF383B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13372:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:20575&cs=1AC5C72FEA6B951B1B2E753CBF441F82E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14906:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:73930&cs=1E86DD527C9B33B1DB81CC29C100BEA72
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17573-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-17573-3,71840&cs=17F7AFB994E7931471B9B0A3F06F0697F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 9646-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-9646-7,71840&cs=1BF6C08E83A6CF7B66557B1EEED3F5646
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:71840&cs=177AB418A8DF838F3CE89FE195B8F8A13
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15509'

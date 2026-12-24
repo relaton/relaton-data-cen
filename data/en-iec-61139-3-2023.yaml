@@ -1,0 +1,161 @@
+---
+id: ENIEC6113932023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Single-drop digital communication interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Wireless extensions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial networks - Single-drop digital communication interface - Part
+    3: Wireless extensions'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74558,1257871&cs=1AA547548A135B6476BC409290B638688
+docidentifier:
+- content: EN IEC 61139-3:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-12-06'
+- type: issued
+  at: '2023-12-08'
+- type: announced
+  at: '2024-03-06'
+- type: published
+  at: '2024-09-06'
+- type: obsoleted
+  at: '2026-12-06'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61139-3:2023 specifies a wireless single-drop digital communication interface (SDCI wireless).
+
+    This is an extension to the single-drop digital communication interface (SDCI) technology that is specified in IEC 61131-9.
+
+    This document specifies the wireless communication services and protocol (physical layer, data link layer and application layer in accordance with the ISO/OSI reference model) for W‑Masters and W‑Devices.
+
+    NOTE This document does not cover the integration into higher level systems such as fieldbuses.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61131-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61131-1,74558&cs=1DE68A5A530693D223B50C2F7B292F769
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62657-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62657-1,74558&cs=1CA672E862B348726279517E6086086D7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61131-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61131-2,74558&cs=12A0D1C18CC7590F5BEDBF713424FF7B4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61131-9:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:73695&cs=1C56BA5AFC646847FD29F09C5CAA0E2A8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61158-1,74558&cs=1B7D9C6A0E822C531F29C349B75F99FF7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 328 V2.1.1 (2016-11)
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-EN-SPACE-300-SPACE-328-SPACE-V2.1.1-SPACE-%282016-11%29,74558&cs=109D1DEDC7E013AA4005C13702970ECFD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 440
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-EN-SPACE-300-SPACE-440,74558&cs=1154E57F0DECD0BE3C4F434E37EB383BD
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61139'
+    partnumber: '3'

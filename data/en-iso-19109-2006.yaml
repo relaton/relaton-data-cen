@@ -1,0 +1,120 @@
+---
+id: ENISO191092006
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rules for application schema (ISO 19109:2005)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Rules for application schema (ISO 19109:2005)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:26156,6268&cs=1143382D6EAAD0179CF2B2ED6E4DBC385
+docidentifier:
+- content: EN ISO 19109:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-06-16'
+- type: issued
+  at: '2006-07-05'
+- type: announced
+  at: '2006-10-31'
+- type: published
+  at: '2007-01-31'
+- type: obsoleted
+  at: '2007-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 19109:2005(E) defines rules for creating and documenting application
+    schemas, including principles for the definition of features. Its scope includes
+    the following:\r\nconceptual modelling of features and their properties from a
+    universe of discourse;\r\ndefinition of application schemas;\r\nuse of the conceptual
+    schema language for application schemas;\r\ntransition from the concepts in the
+    conceptual model to the data types in the application schema;\r\nintegration of
+    standardized schemas from other ISO geographic information standards with the
+    application schema.\r\nThe following are outside the scope:\r\nchoice of one particular
+    conceptual schema language for application schemas;\r\ndefinition of any particular
+    application schema;\r\nrepresentation of feature types and their properties in
+    a feature catalogue;\r\nrepresentation of metadata;\r\nrules for mapping one application
+    schema to another;\r\nimplementation of the application schema in a computer environment;\r\ncomputer
+    system and application software design;\r\nprogramming."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19109:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:36911&cs=1BADF25DE0BB296A22829B3FD6131C1C4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:26156&cs=18011B9BF71204714340B8FC4824601FB
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19109'

@@ -1,0 +1,167 @@
+---
+id: EN180522025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: ESafety
+  type: title-main
+- language: en
+  script: Latn
+  content: ECall end to end conformance testing for eCall HLAP in hybrid circuit switched/packet
+    switched network environments
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - ESafety - ECall end to end conformance
+    testing for eCall HLAP in hybrid circuit switched/packet switched network environments
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:78219,6259&cs=15CDFB846FE96916EB911BEBECF34EDE2
+docidentifier:
+- content: EN 18052:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-07-06'
+- type: issued
+  at: '2025-10-29'
+- type: announced
+  at: '2026-01-31'
+- type: published
+  at: '2026-04-30'
+- type: obsoleted
+  at: '2026-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document describes the key actors in the eCall chain of service provision in hybrid circuit switched/packet switched network
+    environments as:
+    1) In-Vehicle System (IVS)/vehicle,
+    2) Mobile Network Operator (MNO),
+    3) Public Safety Answering Point (PSAP),
+    and to provide conformance tests for actor groups 1) – 3).
+    NOTE 1 Conformance tests are not appropriate nor required for vehicle occupants, although they are the recipient of the service.
+    NOTE 2 Third party eCall systems (TPS-eCall) are not within the scope of this deliverable. This is because the core TPS-eCall
+    standard (EN 16102) does not specify the communications link between the vehicle and the TPS service provider.
+    NOTE 3 These conformance tests are partly based on the appropriate conformance tests from EN 16454 and CEN/prEN 17240.
+    This deliverable therefore adapts and revises Conformance Test Protocols (CTP) from EN 16454 and CEN/prEN 17240 for hybrid circuit switched/packet switched network environments.
+    This document complements EN 16454 and CEN/prEN 17240 and provides a suite of conformance tests for IVS equipment, MNOs and PSAPs, required to ensure and demonstrate compliance with CEN/prEN 17905.
+    The scope covers conformance testing of new engineering developments, products and systems, and does not imply testing associated with individual installations in vehicles or locations.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15722
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-15722,78219&cs=12E5F99914CFE454DAE50FDC273890BB2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16062:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:71841&cs=168AFEF9731E788C09B7ADB75DBFA07F4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16072:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:78465&cs=1C0B2CDCD3E81E23F5F16C566CB112AC3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17905:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:75420&cs=1B844B464023DB3D3EEB6B32063F2723F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 123167 V 16.4.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-123167-SPACE-V-SPACE-16.4.0,78219&cs=15496E3A2DA26C02476ED4B889E32B821
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI TS 124229 V 16.16.0
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ETSI-SPACE-TS-SPACE-124229-SPACE-V-SPACE-16.16.0,78219&cs=13905C082288D68158AC08BB574C02000
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:78219&cs=1D7AEEE90D8C6C7CBE6CB55476B60BEB1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18052'

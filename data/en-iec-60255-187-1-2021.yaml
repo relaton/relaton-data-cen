@@ -1,0 +1,137 @@
+---
+id: ENIEC6025518712021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measuring relays and protection equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 187-1: Functional requirements for differential protection'
+  type: title-main
+- language: en
+  script: Latn
+  content: Restrained and unrestrained differential protection of motors, generators
+    and transformers
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Measuring relays and protection equipment - Part 187-1: Functional requirements
+    for differential protection - Restrained and unrestrained differential protection
+    of motors, generators and transformers'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63266,1258747&cs=101EC3C8DFC27FD0482CCA65237B8B3FA
+docidentifier:
+- content: EN IEC 60255-187-1:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-09-01'
+- type: issued
+  at: '2021-09-17'
+- type: announced
+  at: '2021-12-01'
+- type: published
+  at: '2022-06-01'
+- type: obsoleted
+  at: '2024-09-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Measuring relays and protection equipment
+      identifier:
+      - type: number
+        content: 95X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60255-187-1:2021 specifies the minimum requirements for functional and performance evaluation of (longitudinal) differential protection designed for the detection of faults in ac motors, generators and transformers. This document also defines how to document and publish performance test results. This document defines the influencing factors that affect the accuracy under steady state conditions and performance characteristics during dynamic conditions. The test methodologies for verifying performance characteristics and accuracy are also included in this document.
+
+    This document, together with IEC 60255-187-2 and IEC 60255-187-3, cancels and replaces IEC 60255-13. This document includes the following significant technical changes with respect to IEC 60255-13:
+
+    a) IEC 60255-13 has been significantly revised to follow the common structure of the functional standards for protection relays (IEC 60255-1xx series). IEC 60255-187-1 has been developed to address the restrained and unrestrained differential protection of motors, generators and transformers. The revisions include detailed description of the functions including the performance specification, testing and documentation requirements.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60255-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60255-1,63266&cs=155E915276303E9D93841B437763359A1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-8-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-8-1,63266&cs=17E11C6DF698FDB3506600F58DB0A2801
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61869-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61869-2,63266&cs=14291E326B2A6524271ACA8C3E2CA0A19
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61869-9
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-61869-9,63266&cs=1C5BDCC5B41BFA67CBD30A9FD32A3BA15
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60255'
+    partnumber: '187'

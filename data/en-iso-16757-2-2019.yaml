@@ -1,0 +1,128 @@
+---
+id: ENISO1675722019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data structures for electronic product catalogues for building services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Geometry (ISO 16757-2:2016)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Data structures for electronic product catalogues for building services
+    - Part 2: Geometry (ISO 16757-2:2016)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:64933,1991542&cs=1108FD43DFF67534E3B8F1DF489A61DC9
+docidentifier:
+- content: EN ISO 16757-2:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-05-19'
+- type: issued
+  at: '2019-05-29'
+- type: announced
+  at: '2019-08-31'
+- type: published
+  at: '2019-11-30'
+- type: obsoleted
+  at: '2019-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Building Information Modelling (BIM)
+      identifier:
+      - type: number
+        content: '442'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO 16757-2:2016 describes the modelling of building services product geometry. The description is optimized for the interchange of product catalogue data and includes
+    -      shapes for representing the product itself,
+    -      symbolic shapes for the visualization of the product's function in schematic diagrams,
+    -      spaces for functional requirements,
+    -      surfaces for visualization, and
+    -      ports to represent connectivity between different objects.
+    The shape and space geometry is expressed as Constructive Solid Geometry (CSG) based on geometric primitives concatenated to boundary representations by Boolean operations. ISO 16757-2:2016 uses the applicable primitives from ISO 10303‑42 and from ISO 16739 and adds primitives which are required for the special geometry of building services products. For symbolic shapes, line elements are also used.
+    ISO 16757-2:2016 neither describes the inner structure and internal functionality of the product nor the manufacturing information because this is typically not published within a product catalogue.
+    Building services products can have millions of variant dimensions. To avoid the exchange of millions of geometries, a parametric model is introduced which allows the derivation of variant-specific geometries from the generic model. This is necessary to reduce the data to be exchanged in a catalogue to a manageable size. The parametric model will result in smaller data files, which can be easier transmitted during data exchanges.
+    The geometry model used does not contain any drawing information such as views, line styles or hatching.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16757-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-16757-1,64933&cs=1DA7AA9D376A2FEA3458A8EC904828A69
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6707-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-6707-1,64933&cs=1BF2E8D8C5CFC3841BE17CE31FC32634E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:64933&cs=18B4932CD69E38E7338E83CAAADE438E9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.010.01
+    text: Construction industry in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16757'
+    partnumber: '2'

@@ -1,0 +1,93 @@
+---
+id: prCENTS1693132rev
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic invoicing – Part 3-2 Syntax binding of EN 16931-1 to ISO/IEC
+    19845 (UBL) invoice and credit note
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic invoicing – Part 3-2 Syntax binding of EN 16931-1 to ISO/IEC
+    19845 (UBL) invoice and credit note
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:85235,1883209&cs=176541191FFA3E56E8093FDF8CCD5EBB3
+docidentifier:
+- content: prCEN/TS 16931-3-2 rev
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electronic Invoicing
+      identifier:
+      - type: number
+        content: '434'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This CEN Technical Specification (TS) contains the mapping between the
+    semantic data model of an electronic invoice (EN 16931-1) and the UBL syntax.
+    For each element in the semantic model (including sub-elements or supplementary
+    components such as Code List identifiers) it is defined which element in the syntax
+    is to be used to contain its information contents. Any mismatches between semantics,
+    format, cardinality or structure are indicated. Any rules to be followed when
+    using the specific syntax are stated informally \r\nin this TS. If later versions
+    of UBL support the semantics more accurately, this is indicated. For earlier versions
+    (from UBL 2.1 onwards) also a solution is presented.\r\n"
+status:
+  stage:
+    content: Under Drafting
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16931-3-2:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:83248&cs=1F2C9ABE663BB01CBA0152B13B83C7BC1
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  structuredidentifier:
+  - agency:
+    - CEN

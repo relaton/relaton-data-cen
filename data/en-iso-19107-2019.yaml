@@ -1,0 +1,141 @@
+---
+id: ENISO191072019
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spatial schema (ISO 19107:2019)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Spatial schema (ISO 19107:2019)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:58615,6268&cs=107A6C82C70C428401CF73E79EFDF35B9
+docidentifier:
+- content: EN ISO 19107:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-05-11'
+- type: issued
+  at: '2019-12-18'
+- type: announced
+  at: '2020-03-31'
+- type: published
+  at: '2020-06-30'
+- type: obsoleted
+  at: '2020-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies conceptual schemas for describing the spatial characteristics
+    of geographic entities, and a set of spatial operations consistent with these
+    schemas. It treats "vector" geometry and topology. It defines standard spatial
+    operations for use in access, query, management, processing and data exchange
+    of geographic information for spatial (geometric and topological) objects. Because
+    of the nature of geographic information, these geometric coordinate spaces will
+    normally have up to three spatial dimensions, one temporal dimension and any number
+    of other spatially dependent parameters as needed by the applications. In general,
+    the topological dimension of the spatial projections of the geometric objects
+    will be at most three.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19107:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:24035&cs=1E9C911104A776AAA31A383D7142186E2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19103
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19103,58615&cs=17C2E4CD6555D14619AC11766A4F6EAFD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19108
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19108,58615&cs=16F721DE0E3C165443772C38BDEE4B46A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19109
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19109,58615&cs=1ED4DB8EC837FCFDC27CDB6742B35E916
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19111
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-19111,58615&cs=128D74F7FF409F367E62A9116C781384D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19107'

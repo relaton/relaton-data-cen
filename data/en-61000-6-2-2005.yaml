@@ -1,0 +1,139 @@
+---
+id: EN61000622005
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6-2: Generic standards'
+  type: title-main
+- language: en
+  script: Latn
+  content: Immunity for industrial environments
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 6-2: Generic standards - Immunity
+    for industrial environments'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:46597,1258289&cs=1291A3CE0530E15A0891E82EAD6976867
+docidentifier:
+- content: EN 61000-6-2:2005
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2005-06-01'
+- type: issued
+  at: '2005-08-26'
+- type: announced
+  at: '2005-09-01'
+- type: published
+  at: '2006-03-01'
+- type: obsoleted
+  at: '2008-06-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electromagnetic Compatibility (EMC)
+      identifier:
+      - type: number
+        content: '210'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: applies to electrical and electronic apparatus intended for use in industrial
+    environments, as described below. Immunity requirements in the frequency range
+    0 Hz to 400 GHz are covered. No tests need to be performed at frequencies where
+    no requirements are specified. This generic EMC immunity standard is applicable
+    if no relevant dedicated product or product-family EMC immunity standard exists.
+    This standard applies to apparatus intended to be connected to a power network
+    supplied from a high or medium voltage transformer dedicated to the supply of
+    an installation feeding manufacturing or similar plant, and intended to operate
+    in or in proximity to industrial locations, as described below. This standard
+    applies also to apparatus which is battery operated and intended to be used in
+    industrial locations. The environments encompassed by this standard are industrial,
+    both indoor and outdoor. The immunity requirements have been selected to ensure
+    an adequate level of immunity for apparatus at industrial locations. The levels
+    do not, however, cover extreme cases, which may occur at any location, but with
+    an extremely low probability of occurrence. Not all disturbance phenomena have
+    been included for testing purposes in this standard, but only those considered
+    as relevant for the equipment covered by this standard. These test requirements
+    represent essential electromagnetic compatibility immunity requirements.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-6-2:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46137&cs=1BD8B544B981054CD3A0EBA3E88D2CFB9
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-6-2:2001/IS1:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:53403&cs=1C406D754F9F2A03690837AD2BD315386
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-6-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:60994&cs=183E440BAA4DF3F4A233E8693F82DF90D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61000'
+    partnumber: '6:2'

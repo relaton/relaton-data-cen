@@ -1,0 +1,190 @@
+---
+id: CENISOTS211842021
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cooperative intelligent transport systems (C-ITS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Global transport data management (GTDM) framework (ISO/TS 21184:2021)
+  type: title-main
+- language: en
+  script: Latn
+  content: Cooperative intelligent transport systems (C-ITS) - Global transport data
+    management (GTDM) framework (ISO/TS 21184:2021)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:64102,6259&cs=1F893080AA4ED34726C6B91E3932C793D
+docidentifier:
+- content: CEN ISO/TS 21184:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-12-12'
+- type: issued
+  at: '2021-03-31'
+- type: announced
+  at: '2021-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies a global transport data management (GTDM) framework composed of
+    —     global transport basic data model,
+    —     global transport access control data model,
+    —     global transport function monitor data model, and
+    —     sensor and control network data model
+    to support data exchange between applications.
+    This document defines standardized data classes in a Global Transport Data Format (GTDF), and the means to manage them.
+    Application and role-based access control to resources in GTDF are specified in accordance with IEEE 1609.2 certificates.
+    This document specifies GTDM as an ITS-S capability which is an optional feature (ITS-capabilities are specified in ISO 24102-6).
+    The GT access control (GTAC) data model specifies access permissions to data and function control by defining role-based mechanisms.
+    The GT function monitor (GTFM) data model specifies a configuration method to generate a flow logic for monitoring purposes, e.g. observing data parameters with respect of a defined limit.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 17496
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:CEN%2FTS-SPACE-17496,64102&cs=1444E689D8C3264E59FAFEB0067140D39
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEEE 1609.2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEEE-SPACE-1609.2,64102&cs=133FC661D57068837660AD263D3CE4D12
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5646,64102&cs=1B0E2A17FEF11BE0869405EC6BD0863E6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14229-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-14229-1,64102&cs=190EB6EC5EEABD515A95FD0C21B909621
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 21217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-21217,64102&cs=1F3712001DBB056DD5F3F4F91D40C12E7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 22900-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-22900-2,64102&cs=178455AD815B3EC087F8635F89C4491A9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 24102-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-24102-6,64102&cs=156383DA9E7FD96335DDA2BC086F5F1F8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8824-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8824-1,64102&cs=1E0BF7082D6368360D70C10F5F07415F0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 8825-7
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-8825-7,64102&cs=125A0D3B590E962EA9E85D983A1F99635
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 17429
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-17429,64102&cs=18820C6F5F806BC61940A6CC4D044EA09
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 21177
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-21177,64102&cs=1C41EBEB39E7326CF8925990DE85DB159
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '21184'

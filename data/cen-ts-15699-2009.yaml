@@ -1,0 +1,125 @@
+---
+id: CENTS156992009
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Clinical knowledge resources
+  type: title-main
+- language: en
+  script: Latn
+  content: Metadata
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Clinical knowledge resources - Metadata
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:26973,6232&cs=1E18B1D7E9EC8ED52B8E60C11F57121E6
+docidentifier:
+- content: CEN/TS 15699:2009
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2008-11-06'
+- type: issued
+  at: '2009-01-28'
+- type: announced
+  at: '2008-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification defines a number of metadata elements that
+    describe documents containing medical knowledge, primarily digital documents provided
+    as web resources, accessible from databases or via file transfer, but can be applicable
+    also to paper documents, e.g. articles in the medical literature.\r\nThe metadata
+    should:\r\n\tsupport unambiguous and international understanding of important
+    aspects to describe a document e.g. purpose, issuer, intended audience, legal
+    status and scientific background; \r\n\tbe applicable to different kinds of digital
+    documents\r\ne.g. recommendation from consensus of a professional group, regulation
+    by a governmental authority, clinical trial protocol from a pharmaceutical company,
+    scientific manuscript from a research group, advice to patients with a specific
+    disease, review article;\r\n\tbe possible to present to human readers \r\nincluding
+    health professionals as well as citizens/patients\r\n\tbe potentially usable for
+    automatic processing \r\ne.g. to support search engines to restrict matches to
+    documents of a certain type or quality level.\r\nThe metadata here described is
+    not intended to: \r\n\tdescribe documents about a single patient, such as medical
+    records;\r\n\tdescribe details of the medical content of the document (but some
+    idea of the content can be described via keywords or codes);\r\n\tprescribe criteria
+    for the quality of the document content."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13119:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:32451&cs=1B15EB9445710871C4F34E91E3FF45138
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:26973&cs=1E069B297309E40202B38550486877133
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15699'

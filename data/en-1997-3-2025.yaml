@@ -1,0 +1,619 @@
+---
+id: EN199732025
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Eurocode 7
+  type: title-intro
+- language: en
+  script: Latn
+  content: Geotechnical design
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Geotechnical structures'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Eurocode 7 - Geotechnical design - Part 3: Geotechnical structures'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:70338,6231&cs=1BC8E8C498F3D4ABBD3DD5CECFD39F903
+docidentifier:
+- content: EN 1997-3:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2024-12-29'
+- type: issued
+  at: '2025-03-19'
+- type: announced
+  at: '2025-06-30'
+- type: published
+  at: '2027-09-30'
+- type: obsoleted
+  at: '2028-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Structural Eurocodes
+      identifier:
+      - type: number
+        content: '250'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    1.1	Scope of FprEN 1997-3
+    (1)	This document provides specific rules to be applied in the design and verification of geotechnical structures.
+    1.2	Assumptions
+    (1)	This document is intended to be used in conjunction with EN 1990, which establishes principles and requirements for the safety, serviceability, robustness, and durability of structures, including geotechnical structures, and other construction works.
+    NOTE	Additional or amended provisions can be necessary for assessment of existing structures, see prEN 1990-2.
+    (2)	This document is intended to be used in conjunction with EN 1997-1, which provides general rules for the design and verification of geotechnical structures.
+    (3)	This document is intended to be used in conjunction with EN 1997-2, which gives provisions for determining ground properties from ground investigations.
+    (4)	This document is intended to be used in conjunction with the other Eurocodes for the design of geotechnical structures, including temporary geotechnical structures.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1997-2:2007/AC:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:34660&cs=16CB09F48FF272A293C7FC83C1CFBA5F5
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1997-2:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:23735&cs=17137D7C54F0854BB05BE879BA93ED565
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1997-1:2004/AC:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:32593&cs=19EF3D931814077F73EC7995EE95CD5BF
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1997-1:2004/A1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:39171&cs=1E0667F6F85AAD825A7499FC0DFE6BC6A
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1997-1:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:12442&cs=122A3D6C76F6E8D86C448E98804D6C907
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 10025 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-10025-SPACE-series,70338&cs=196B648AF8350AE1DC1354C04379E8A12
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 10079
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-10079,70338&cs=106D077B3F401277EADB79EFB755EEFB1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 10080
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-10080,70338&cs=1CB16992525A538F91B60B59CFB240077
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 10218-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-10218-1,70338&cs=19084CD09A41D50F62FDA77A10409C30B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 10218-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-10218-2,70338&cs=1DF8ABC4DEEC3E64C795D30F26FC4AF24
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 10223-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-10223-3,70338&cs=18410382A2E76B00F581B3501AA28D209
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 10223-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-10223-6,70338&cs=1BE15F0E7842E7854B55F523D66B5FF68
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 10223-8
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-10223-8,70338&cs=181A1CCC5CC1BB1C9FD8E478CD6FA4F35
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 10244-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-10244-2,70338&cs=11D22A706C8B18F329EF6EFE2E9ED298D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 10245 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-10245-SPACE-series,70338&cs=1A6B5F4A780793E562D6B1DCA04DEEF95
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12063
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12063,70338&cs=11848527C8B95BA849D30ECDBB81D8FF8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12699
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12699,70338&cs=15ECA7C7A3E51128507BF7B86C9DE026A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12715
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12715,70338&cs=16105689025D8A7B7AE9F5659291164BE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12716
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12716,70338&cs=14D5203B10B35245CDA43A5E69038DBF8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12794+A1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-12794%2BA1,70338&cs=147375CA4EB3E9231E21AA976C56B2CBD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13251
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-13251,70338&cs=12AA083B51F58116A1702F59755FEE821
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13438
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-13438,70338&cs=17D3D3C747EE38FB318375835C4A65C17
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13670
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-13670,70338&cs=19078DE14398A7F297149EF88A38873DA
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13738
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-13738,70338&cs=13ED8A5EB8DEB455736947ED0B6A131EE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14199
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-14199,70338&cs=1F235C6B6ECD23EC6B6CA6A559E32BC17
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14475:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:25169&cs=12CD8C14BE058E2C225E4181B6A0DBF33
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14487-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-14487-1,70338&cs=16AE7520EEB5FF43EF3AEA6D654724B64
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14490:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:29261&cs=18721CF2CD1FF7D26DED2C8EA1D256299
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14679
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-14679,70338&cs=1871D9F24A8DC3B28EABC5D6C914ADC63
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1536+A1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1536%2BA1,70338&cs=176EFD9CBC0740F9C2F3EC660331EDB5D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1537
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1537,70338&cs=1DB06B33E5AF29C46761E4ABA4BDFDAF4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1538+A1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1538%2BA1,70338&cs=14258289C1F398CA27716740F6B4A88A7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1563
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1563,70338&cs=18A135990FACBCA5858E0A53DC0B3A0DB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1991-2:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:72737&cs=19FE19341942C74FC075DCA33B2303FB3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1992 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1992-SPACE-series,70338&cs=1832646DB0166AB4B11A91A8A21EAC9A2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1992-1 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1992-1-SPACE-series,70338&cs=1C762E882A69EB9C8EB9CCF33064E0DC4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1992-1-1:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:73026&cs=16F3813EC692D0D84462DD74B1AB6E1E1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-SPACE-series,70338&cs=1F286F4F8C16E7F79573197DFB87063F5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-1 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-1-SPACE-series,70338&cs=1529FE594829E9F657591481BF57CD353
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-1-1:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:64985&cs=1F1574BE97432FFA5284A3DA828681FA5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-3 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-3-SPACE-series,70338&cs=1DFA9C4245EFB170900A444A375B53FD5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-4 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1993-4-SPACE-series,70338&cs=1B434028F6CEA4BC159B637DC883B96EF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-5:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:68461&cs=1CF6205DAD0A85E0EB8F6DA00C0464767
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1994 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1994-SPACE-series,70338&cs=1997136A58A2C2B9E66A421D99A4AEC87
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1994-1 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1994-1-SPACE-series,70338&cs=1FDD53A1BD4E4BDD9F6F34E5F316A1EC3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1995 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1995-SPACE-series,70338&cs=181E40E689575D81FE0AAF48A60D4E856
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1995-1 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1995-1-SPACE-series,70338&cs=150FF0061049A9F5DD544228AB855B076
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1996 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1996-SPACE-series,70338&cs=1777AC87808CA8BECD522841CF4F674D0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1996-1 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-1996-1-SPACE-series,70338&cs=17A871139E866A50FF77EF7E1B4E7361B
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1997-1:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:70336&cs=13C527A2D89FAD8F223F3808F55897F79
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1997-2:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:70337&cs=1AD00D8F9C80BE5588F050C45E7F293B0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 206+A2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-206%2BA2,70338&cs=14DB9CE1864EB1B77041E47A76E5B4FE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 771-3+A1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-771-3%2BA1,70338&cs=13C646686D9FF27EEB137C48D70D3B38D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10319
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-10319,70338&cs=10D52C7930AB96AFF0C4B61C870461FE8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12957-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-12957-1,70338&cs=1D9C92232ED77337BFD40D2B2F45F2E17
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12957-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-12957-2,70338&cs=18D27D86A0BE9BB36320C196CBCC4ADEE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 1461
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-1461,70338&cs=11075EF231E26CA4872E5E47269AF6668
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22282-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-22282-4,70338&cs=17B0735932485E506E7122D0FB2084DC9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22477-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-22477-1,70338&cs=167AA1EE2E07FD1C20A7D4D7CFAF0ED5C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22477-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-22477-10,70338&cs=1CCE2A7578560B36C9DFBE320C556BFBF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22477-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-22477-2,70338&cs=1DFA07ED632815CCD371015156CA5A767
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22477-4
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-ISO-SPACE-22477-4,70338&cs=1DDE30C5D62CA781D44C29BD6B481AC38
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22477-5:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:110:::::FSP_PROJECT:58799&cs=15BC02EED2E830DE4F02C1C48578CF276
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:70338&cs=1A610D46FE895DC569C9283DF3497030D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  - code: '93.020'
+    text: Earthworks. Excavations. Foundation construction. Underground works
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '1997'
+    partnumber: '3'

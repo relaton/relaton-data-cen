@@ -1,0 +1,114 @@
+---
+id: ENIEC611232020
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reliability testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Compliance test plans for success ratio
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability testing - Compliance test plans for success ratio
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66396,1258073&cs=1FE60B3C80AB448ECBC1FFBB8B68C17E2
+docidentifier:
+- content: EN IEC 61123:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-12-27'
+- type: issued
+  at: '2020-02-21'
+- type: announced
+  at: '2020-03-27'
+- type: published
+  at: '2020-09-27'
+- type: obsoleted
+  at: '2022-12-27'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Dependability
+      identifier:
+      - type: number
+        content: '56'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61123:2019 is intended to define a procedure to verify if a reliability of an item/system complies with the stated requirements. The requirement is assumed to be specified as the percentage of success (success ratio) or the percentage of failures (failure ratio). This document can be used where a number of items are tested (number of trials performed) and classified as passed or failed. It can also be used where one or a number of items are tested repeatedly. The procedures are based on the assumption that the probability of success or failure is the same from trial to trial (statistically independent events). Plans for fixed trial/failure terminated tests as well as truncated sequential probability ratio tests (SPRTs) are included. This document contains extensive tables with ready-to-use SPRT plans and their characteristics for equal and non-equal risks for supplier and customer. In the case of the reliability compliance tests for constant failure rate/intensity, IEC 61124 applies. This second edition cancels and replaces the first edition published in 1991. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    The sequential probability ratio test (SPRT) [1, 2][1] has been significantly developed in recent years [3, 4, 5]. This edition contains shorter and accurate tests, a wide range of test plans, and significant additional characteristic data, as follows:
+
+    the tests are significantly truncated (the maximum trial numbers are low) without substantially increasing the expected number of trials to decision (ENT);
+
+    the true producer’s and consumer’s risks (α', β') are given and very close to the nominal (α, β);
+
+    the range of the test parameters is wide (failure ratio, risks and discrimination ratio);
+
+    the test plans include various risk ratios (not restricted to equal risks only);
+
+    the values of ENT are accurate and given in the relevant region (for practical use);
+
+    guidelines for extension of the test sets (interpolation and extrapolation) are included.
+
+    In Annex C, the use of the cumulative binomial distribution function of Excel that simplifies the procedure of designing has been added (Clause C.3).
+
+    Keywords: verify if a reliability of an item/system complies with the stated requirements
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: 03.120.30
+    text: Application of statistical methods
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61123'

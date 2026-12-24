@@ -1,0 +1,135 @@
+---
+id: ENIEC632572026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power line communication for DC shutdown equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication signal, physical layer
+  type: title-main
+- language: en
+  script: Latn
+  content: Power line communication for DC shutdown equipment - Communication signal,
+    physical layer
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:74793,1258463&cs=1408BB345926292B762C242E513CD5BF3
+docidentifier:
+- content: EN IEC 63257:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-06-10'
+- type: issued
+  at: '2026-07-03'
+- type: announced
+  at: '2027-01-31'
+- type: published
+  at: '2027-07-31'
+- type: obsoleted
+  at: '2029-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Solar photovoltaic energy systems
+      identifier:
+      - type: number
+        content: '82'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 63257:2026 applies to photovoltaic (PV) system components and communication
+    networks supporting the communication of the DC shutdown equipment using power
+    line communication.\n\r\nThis document defines how to propagate the operational
+    state of the entire PV system (normal / shutdown) to the individual power production
+    components comprising the PV system. The document also describes requirements
+    and constraints associated with power line communication networks that are used
+    to support this application.\n\r\nThis document defines the communication requirements
+    for reducing the output voltage of the DC cables that leave a PV array. This output
+    voltage reduction function can support emergency responders during firefighting
+    operations. For this function, communication is necessary from the inverter /
+    initiator to the PV-modules."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44504&cs=10AC06E6154084001D101BA6A6C9D657E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011:2016/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:60347&cs=1FBA5B082925285D352F6E5EF1A911FE6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55011:2016/A2:2021
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63075&cs=1CB54F1677C6E660D1273721E37E8C46F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61836
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61836,74793&cs=1808BE4104DBF0D36D9488D3DDAC26B9D
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '63257'

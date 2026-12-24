@@ -1,0 +1,147 @@
+---
+id: ENIEC617442023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Calibration of fibre optic chromatic dispersion test sets
+  type: title-main
+- language: en
+  script: Latn
+  content: Calibration of fibre optic chromatic dispersion test sets
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:72493,1258121&cs=19C93FF4E81DA0BE6F53C7E427909547B
+docidentifier:
+- content: EN IEC 61744:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-05-09'
+- type: issued
+  at: '2023-05-12'
+- type: announced
+  at: '2023-08-09'
+- type: published
+  at: '2024-02-09'
+- type: obsoleted
+  at: '2026-05-09'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optics
+      identifier:
+      - type: number
+        content: '86'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61744:2023 provides standard procedures for the calibration of optical fibre chromatic dispersion (CD) test sets. This document is applicable to all types of CD test sets, with the exception that measurements on multimode optical fibres are excluded. The purpose of this document is to define a standard procedure for calibrating optical fibre chromatic dispersion (CD) test sets. The detailed calibration steps used vary according to the measurement technique used in the CD test set. Whilst it is acknowledged that chromatic dispersion also occurs in multimode fibre and this fibre can be measured on many CD test sets, this document will restrict discussion to single mode fibre measurements applications only. The purpose of the procedures outlined in this document is to focus manufacturers and users of CD test sets toward the reduction of measurement uncertainty in chromatic dispersion determination in optical fibres under all applicable conditions. The procedures apply to calibration laboratories and to the manufacturers or users of CD test sets for the purpose of
+
+    a) calibrating CD test sets, and
+
+    b) evaluating the level of performance of the instrument.
+
+    Use of the procedures also allows correct evaluation of CD test set uncertainty, relative and traceable to appropriate (for example, national) standards. This third edition cancels and replaces the second edition published in 2005. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) updated terms and definitions;
+
+    b) the use of a reference fibre standard for calibration is now allowed and at the same level as the other calibration method;
+
+    c) Annex B was split into a new Annex B (on calibration uncertainty, still normative) and a new Annex C (on uncertainty at operating conditions, informative);
+
+    d) removed former C.3.4 on interferometric method since this method is no longer supported in IEC 60793-1-42;
+
+    e) removed Annex D and other references in text to calibration compensation to align with other calibration documents;
+
+    f) removed Annex E and other references in text to use of air wavelength since it is not used in the fibre domain.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61744:2005
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46376&cs=11C424DABC6ABC45D5D1435A823A66387
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62129-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62129-1,72493&cs=1558A5F050183DEEF0A578F20EC5A0C30
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62129-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62129-2,72493&cs=18201A46D6FC943E66DCD5522E5508004
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60050-731,72493&cs=18DCFE0AC5CC4178722646273262FA549
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC Guide 98-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-Guide-SPACE-98-3,72493&cs=194969F98918F202925259055CF0483E6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.01
+    text: Fibre optic systems in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61744'

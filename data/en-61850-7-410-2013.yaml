@@ -1,0 +1,165 @@
+---
+id: EN6185074102013
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-410:  Basic communication structure'
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydroelectric power plants -- Communication for monitoring and control
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems for power utility automation - Part
+    7-410:  Basic communication structure - Hydroelectric power plants -- Communication
+    for monitoring and control'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:52462,1258723&cs=182D8ABA41E31826B2319E3CF524193BF
+docidentifier:
+- content: EN 61850-7-410:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-12-04'
+- type: issued
+  at: '2013-01-18'
+- type: announced
+  at: '2013-03-04'
+- type: published
+  at: '2013-09-04'
+- type: obsoleted
+  at: '2015-12-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power systems management and associated information exchange
+      identifier:
+      - type: number
+        content: '57'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61850-7-410:2012 specifies the additional common data classes, logical
+    nodes and data objects required for the use of IEC 61850 in a hydropower plant.
+    The main changes with respect to the previous edition are as follows:  - the logical
+    nodes in IEC 61850-7-410:2007 that were not specific to hydropower plants have
+    been transferred to IEC 61850-7-4:2010;  - the definitions of logical nodes in
+    this edition of IEC 61850-7-410 have been updated;  - most of the modelling examples
+    and background information included in IEC 61850-7-410:2007 have been transferred
+    to IEC/TR 61850-7-510.  This new edition of IEC 61850-7-410 includes additional
+    general-purpose logical nodes that were not included in IEC 61850-7-4:2010, but
+    are required in order to represent the complete control and monitoring system
+    of a hydropower plant.'
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-410:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56383&cs=19D27E04C2379C748B163BFD30B7F58CC
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61850-7-410:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:74770&cs=1437182AB949DC6C7E8ABA3D857B3D3DC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61850-7-1,52462&cs=1CE20D894B0624F416D38374641C1AC7E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-2:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57530&cs=1A419BE1E61F9D39E35FED45A271F5AE5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-3:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:44825&cs=197449B546337B41FEA89489BB4EED5A9
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-4:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43175&cs=1A6E698D63D06D56E2132BCEA18747E41
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/TS 61850-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC%2FTS-SPACE-61850-2,52462&cs=16E7495111494892358B6F780A4F71A4A
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61850'
+    partnumber: 7:410

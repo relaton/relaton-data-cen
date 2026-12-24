@@ -1,0 +1,136 @@
+---
+id: CENTS1679412017
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication between contactless readers and fare media
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Implementation requirements for ISO/IEC 14443'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Communication between contactless readers and fare
+    media - Part 1: Implementation requirements for ISO/IEC 14443'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:61206,6259&cs=114AC7149A19370B42AC5837F1D7DF159
+docidentifier:
+- content: CEN/TS 16794-1:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-04-17'
+- type: issued
+  at: '2017-07-19'
+- type: announced
+  at: '2017-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Technical Specification constitutes the 2nd edition of CEN/TS 16794-1.
+    It sets out the technical requirements to be met by contactless Public Transport
+    (PT) devices in order to be able to interface together using the ISO/IEC 14443
+    standard contactless communications protocol. \r\nThis Technical Specification
+    applies to PT devices:\r\nPT readers which are contactless fare management system
+    terminals acting as a PCD contactless reader based on ISO/IEC 14443 standard series;\r\nPT
+    objects which are contactless fare media acting as a PICC contactless object based
+    on ISO/IEC 14443 standard series.\r\nThis new version also addresses interoperability
+    of consumer-market NFC mobile devices, compliant to NFC Forum specifications,
+    with above mentioned PT devices.\r\nAn interface–oriented test approach is used
+    to evaluate the conformity of PT devices and is defined in CEN/TS 16794-2.\r\nApplication-to-application
+    exchanges executed once contactless communication has been established at RF level
+    fall outside the scope of this document. In line with the rules on independency
+    between OSI protocol layers, this document works on the assumption that application-to-application
+    exchanges are not contingent on the type of contactless communication established
+    or by the parameters used for the low-level protocol layers that serve as the
+    platform for these application-to-application exchanges."
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16794-1:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:41722&cs=16F17DBA0FADD34598269C28E996C88A4
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN/TS 16794-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:66331&cs=19FDA4576227506E9F778575876B875B6
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:61206&cs=12035327E357340F3AB94D5DC25FF0308
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16794'
+    partnumber: '1'

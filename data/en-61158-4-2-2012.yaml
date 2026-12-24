@@ -1,0 +1,134 @@
+---
+id: EN61158422012
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-2: Data-link layer protocol specification -- Type 2 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-2:
+    Data-link layer protocol specification -- Type 2 elements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:49763,1257871&cs=1418CD1FD38731DFE576CCAC520EC47A3
+docidentifier:
+- content: EN 61158-4-2:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-03-28'
+- type: issued
+  at: '2012-05-25'
+- type: announced
+  at: '2012-06-28'
+- type: published
+  at: '2012-12-28'
+- type: obsoleted
+  at: '2015-03-28'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61158-4-2:2010(E) describes the protocol that provides communication
+    opportunities to all participating data-link entities, sequentially and in a cyclic
+    synchronous manner. Foreground scheduled access is available for time-critical
+    activities together with background unscheduled access for less critical activities.
+    Deterministic and synchronized transfers can be provided at cyclic intervals up
+    to 1 ms and device separations of 25 km. This performance is adjustable dynamically
+    and on-line by re-configuring the parameters of the local link whilst normal operation
+    continues. By similar means, DL connections and new devices may be added or removed
+    during normal operation. This protocol provides means to maintain clock synchronization
+    across an extended link with a precision better than 10 s. This second edition
+    cancels and replaces the first edition published in 2007 and constitutes a technical
+    revision. The main changes with respect to the previous edition are:  -Clause
+    2 and Bibliography: update of normative and bibliographic references;  - subclause
+    3.5: update of abbreviations;  - subclause 7.6: updates of the Ethernet Link object;  -
+    subclause 7.7: minor update of the Devicenet object (additional attribute);  -
+    new subclauses 7.9 and 7.10: new DLR and QoS objects;  - new Clause 10: new DLR
+    protocol.'
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-2:2008
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57119&cs=1A8F2776C06563DC78EE6735D3525E7E3
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-2:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:59096&cs=1EC4AE7C0BEF0204134B6D787C38CF589
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61158'
+    partnumber: '4:2'

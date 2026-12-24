@@ -1,0 +1,163 @@
+---
+id: EN5012142006
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Emission and immunity of the signalling and telecommunications
+    apparatus'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Electromagnetic compatibility - Part 4: Emission
+    and immunity of the signalling and telecommunications apparatus'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:43301,1257173&cs=1AD9EBB94F691793220383B5DF4DB6447
+docidentifier:
+- content: EN 50121-4:2006
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2006-07-01'
+- type: issued
+  at: '2006-07-28'
+- type: announced
+  at: '2007-01-01'
+- type: published
+  at: '2007-07-01'
+- type: obsoleted
+  at: '2009-07-01'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard applies to signalling and telecommunication apparatus
+    which is installed in the railway environment. Signalling and telecommunication
+    apparatus mounted in vehicles is covered by EN 50121-3-2. This standard specifies
+    limits for emission and immunity and provides performance criteria for signalling
+    and telecommunications (S&T) apparatus which may interfere with other apparatus
+    in the railway environment, or increase the total emissions for the railway environment
+    beyond the limits defined in the appropriate standard and so risk causing Electro-Magnetic
+    Interference (EMI) to apparatus outside the railway system.  Apparatus which complies
+    with the emission levels of EN 61000-6-4 will meet the emission requirements of
+    this standard provided that emissions from any d.c. power port are within the
+    emissions limits specified for a.c. power ports. The immunity levels of EN 61000-6-2
+    will also be adequate except for the special case of apparatus as defined in note
+    1 of Table 1. This standard provides the immunity requirements for such apparatus.  The
+    immunity levels given for the apparatus will in most cases allow the apparatus
+    to perform as intended in the railway environment (see note). The immunity level
+    establishes a common reference for evaluating the performance of the apparatus
+    when subject to interference resulting from direct exposure of the apparatus and
+    associated cables to a radio frequency field, or by coupling of the interference
+    from a remote source. If a port is intended to transmit or receive for the purpose
+    of radio communication (intentional radiators. e.g. transponder systems), then
+    the emission and immunity limits in this standard at the communication frequency
+    do not apply. The standard does not specify basic personal safety requirements
+    for apparatus such as protection against electric shock, unsafe operation, insulation
+    co-ordination and related dielectric tests. The requirements were developed for
+    and are applicable to this set of apparatus when operating under normal conditions.
+    Fault conditions of the apparatus have not been taken into account. The requirements
+    and test methods also apply to telecommunications and signalling data and power
+    lines connected to the equipment under test (EUT). The frequency range considered
+    is from d.c. to 400 GHz. No measurements need to be performed at frequencies where
+    no requirement is specified. For products in the scope of EN 61000-3-2 or EN 61000-3-3,
+    the requirements of those standards apply. Testing methods are given in the basic
+    standards listed in Clause 2, Normative references.  These specific provisions
+    are to be used in conjunction with the general provisions in EN 50121-1. NOTE    The
+    immunity and emission levels do not of themselves guarantee that the integration
+    of apparatus will necessarily be satisfactory. The standard cannot cover all the
+    possible configurations of the apparatus, but the test levels are sufficient to
+    achieve satisfactory EMC in the majority of cases.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-4:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46388&cs=1CE2249CAEE8BA248D3C1C7CCDCB69ACF
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-4:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:46950&cs=11267DCFB1E86BB6DCDFBB4BC7DAEBB71
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:43301&cs=17751092C36847D5A37E583DB67A240DC
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50121'
+    partnumber: '4'

@@ -1,0 +1,132 @@
+---
+id: EN1660350012014
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Space data links
+  type: title-main
+- language: en
+  script: Latn
+  content: Telemetry synchronization and channel coding
+  type: title-part
+- language: en
+  script: Latn
+  content: Space engineering - Space data links - Telemetry synchronization and channel
+    coding
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:40193,887985&cs=18D7D9C6CEA1264F1108B98C8A2F33C65
+docidentifier:
+- content: EN 16603-50-01:2014
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2014-04-11'
+- type: issued
+  at: '2014-09-24'
+- type: announced
+  at: '2014-12-31'
+- type: published
+  at: '2015-03-31'
+- type: obsoleted
+  at: '2015-03-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Space
+      identifier:
+      - type: number
+        content: '5'
+      type: technical-committee
+      subtype: JTC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This Standard establishes a common implementation of space telemetry channel
+    coding systems.\r\nSeveral space telemetry channel coding schemes are specified
+    in this Standard. The specification does not attempt to quantify the relative
+    coding gain or the merits of each scheme, nor the design requirements for encoders
+    or decoders. However, some application profiles are discussed in Annex D. Performance
+    data for the coding schemes specified in this Standard can be found in CCSDS 130.1
+    G 1. Annex G describes the related mission configuration parameters.\r\nFurther
+    provisions and guidance on the application of this standard can be found in the
+    following publications:\r\n-\tECSS-E-ST-50, Communications, which defines the
+    principle characteristics of communication protocols and related services for
+    all communication layers relevant for space communication (physical- to application-layer),
+    and their basic relationship to each other. \r\n-\tThe handbook ECSS-E-HB-50,
+    Communications guidelines, which provides information about specific implementation
+    characteristics of these protocols in order to support the choice of a certain
+    communications profile for the specific requirements of a space mission.\r\nUsers
+    of this present standard are invited to consult these documents before taking
+    decisions on the implementation of the present one.\r\nThis standard may be tailored
+    for the specific characteristics and constraints of a space project in conformance
+    with ECSS-S-ST-00.\r\n"
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-50-21:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:73113&cs=18219FB7F19362484B0B28F6100840227
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:40193&cs=15C33766296E6494DCCF99183A3E87E07
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '16603'
+    partnumber: '50:01'

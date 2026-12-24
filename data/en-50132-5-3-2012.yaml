@@ -1,0 +1,147 @@
+---
+id: EN50132532012
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: CCTV surveillance systems for use in security applications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-3: Video transmission -- Analogue and digital video transmission'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - CCTV surveillance systems for use in security applications
+    - Part 5-3: Video transmission -- Analogue and digital video transmission'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:58023,1257171&cs=1488153BB13F697BD173870881E870CB2
+docidentifier:
+- content: EN 50132-5-3:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-05-15'
+- type: issued
+  at: '2012-06-29'
+- type: announced
+  at: '2012-11-15'
+- type: published
+  at: '2013-05-15'
+- type: obsoleted
+  at: '2015-05-15'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Alarm systems
+      identifier:
+      - type: number
+        content: '79'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The purpose of the transmission system in a closed circuit television
+    (CCTV) installation is to provide reliable transmission of video signals between
+    the various CCTV equipments in security, safety and monitoring applications. Along
+    with high-resolution video interfaces and transmission, the analogue video signals
+    are still in use today for video transmission and offer interlaced scanning and
+    the film aspect ratio of 4:3. The complexity of a video transmission system varies
+    in accordance with the requirements of the installation. Examples of the different
+    types of video transmission systems covered by this European Standard are as follows:
+    a)	using dedicated cable transmission media: –	coaxial cable; –	twisted pair cable;
+    –	fibre optic cable; b)	using wireless transmission methods: –	microwave; –	infrared;
+    –	radio transmission; NOTE 1	These transmission methods apply to non-compressed
+    video signals. NOTE 2	Multiple analogue video signals may be combined in one physical
+    transmission path using multiplexing techniques. c)	using analogue high-resolution
+    video interfaces: –	VESA and VGA; d)	using digital uncompressed high-resolution
+    video interfaces: –	HDMI; –	DVI. This European Standard specifies the minimum
+    requirements for the specification and testing of the performance of a video transmission
+    channel involving transmitter, receiver or intermediate devices associated with
+    the selected transmission media, for use in CCTV surveillance systems. Video transmission
+    equipment may be combined with additional functions, e.g. for audio or data transmission.
+    These functions are not included in this European Standard. This European Standard
+    covers the transmission of colour and black and white video signals in accordance
+    with the former CCIR Report 624 4, 625 lines, 50 fields per second and today ITU
+    R Report  BT.624 4. IP based video transmission is covered in the European Standard
+    EN 50132-5-1 and EN 50132-5-2. '
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50132-5:2001
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44205&cs=17EA379AA42AB2F983839BBADF75D021B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62676-3:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:49314&cs=1D7BBAE6E3659F0197415DE211C1679FF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:12:::::FSP_SURR_WI:58023&cs=1BFF515658F39DD47CBB555B3BA2E2C17
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '50132'
+    partnumber: '5:3'

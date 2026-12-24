@@ -1,0 +1,157 @@
+---
+id: ENIEC6265742025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Coexistence of wireless systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Coexistence management with central coordination of wireless applications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial networks - Coexistence of wireless systems - Part 4: Coexistence
+    management with central coordination of wireless applications'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:77664,1257871&cs=12B592D50FDB7D9F01CFA2EE7C0DDBC14
+docidentifier:
+- content: EN IEC 62657-4:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-03-21'
+- type: issued
+  at: '2025-04-04'
+- type: announced
+  at: '2025-10-31'
+- type: published
+  at: '2026-04-30'
+- type: obsoleted
+  at: '2028-04-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62657-4:2025 specifies a concept and methods for central coordination (CC) of automation applications using wireless communications to extend the coexistence management according to IEC 62657-2. It establishes system elements, interfaces and relationships for a central coordination. Functions, data, and data exchange for assessing and maintaining the coexistence state are specified.
+
+    This document specifies the central coordination point (CCP) approach as one example of the usage of the formal description given in IEC 62657-3. This document is applicable to develop, implement, or modify procedures or solutions.
+
+    This document provides requirements for automated coexistence management systems.
+
+    This document provides requirements for:
+
+    – determination of the coexistence state,
+
+    – automated coexistence management procedures,
+
+    – CC amendments for existing wireless communication solutions,
+
+    – CC functions that coordinate legacy and new wireless communication systems,
+
+    – CC sequences and message formats for data exchange.
+
+    This document is not restricted to a specific radio frequency range nor is it restricted to a specific wireless communication technology.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) The data item (parameter) to be exchanged between CCP and CMWCA and CMWD to ensure interoperability between CCP providers and device providers.
+
+    b) The sequence of services conducted between CCP and CMWCA and CMWD are now defined. When the CCP providers and the device providers implement similar process, clearly defined sequence and unified execution specifications ensure interoperability as expected.
+
+    c) The message formats of sequence diagram to be exchanged between CCP and CMWCA and CMWD are defined. By defining the message formats, the hierarchical structure of each data (parameter), and implementing the same message format by the CCP provider and the device provider, enables to exchange data correctly and ensure interoperability.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62657-4:2022
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:65920&cs=1214324BB68EA6CCF84C298A97AB3349A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62657-2:2025
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:77665&cs=12FE605482CE995D594988ECD141C07E4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 8259
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-8259,77664&cs=1B10AFA279D076E8FE4182399859A7E2F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10731
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10731,77664&cs=1EA531C80BC6AFFE904F5541754E0483C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62657'
+    partnumber: '4'

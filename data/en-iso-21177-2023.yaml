@@ -1,0 +1,119 @@
+---
+id: ENISO211772023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: ITS station security services for secure session establishment and authentication
+    between trusted devices (ISO 21177:2023)
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems - ITS station security services for secure
+    session establishment and authentication between trusted devices (ISO 21177:2023)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:71942,6259&cs=148541C52FFB184BF453846CCE61F77E4
+docidentifier:
+- content: EN ISO 21177:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-02-20'
+- type: issued
+  at: '2023-04-19'
+- type: announced
+  at: '2023-07-31'
+- type: published
+  at: '2023-10-31'
+- type: obsoleted
+  at: '2023-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document contains specifications for a set of ITS station security services required to ensure the authenticity of the source and integrity of information exchanged between trusted entities, i.e.:
+    —    between devices operated as bounded secured managed entities, i.e. "ITS Station Communication Units" (ITS-SCU) and "ITS station units" (ITS-SU) as specified in ISO 21217; and
+    —    between ITS-SUs (composed of one or several ITS-SCUs) and external trusted entities such as sensor and control networks.
+    These services include the authentication and secure session establishment which are required to exchange information in a trusted and secure manner.
+    These services are essential for many intelligent transport system (ITS) applications and services including time-critical safety applications, automated driving, remote management of ITS stations (ISO 24102-2), and roadside/infrastructure-related services.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: CEN ISO/TS 21177:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:64101&cs=1AA132A163A187F7D7A9725BE85DF0BB7
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 21177:2024
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:78204&cs=1CDD5A5186D9E4E3844B3697DFA29557C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: '35.030'
+    text: IT Security
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '21177'

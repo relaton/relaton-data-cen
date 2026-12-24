@@ -1,0 +1,284 @@
+---
+id: ENIEC6204032021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Uninterruptible power systems (UPS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Method of specifying the performance and test requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Uninterruptible power systems (UPS) - Part 3: Method of specifying the
+    performance and test requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66459,1258337&cs=10EE58D3951027A3B44306833D24A1BAA
+docidentifier:
+- content: EN IEC 62040-3:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-05-26'
+- type: issued
+  at: '2021-05-28'
+- type: announced
+  at: '2021-08-26'
+- type: published
+  at: '2022-02-26'
+- type: obsoleted
+  at: '2024-05-26'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Power electronics
+      identifier:
+      - type: number
+        content: 22X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This part of IEC 62040 establishes the performance and test requirements
+    applied to movable, stationary and fixed electronic uninterruptible power systems
+    (UPS) that\r\n- are supplied from AC voltage not exceeding 1 000 V,\r\n- deliver
+    AC output voltage not exceeding 1 000 V,\r\n- incorporate an energy storage device
+    not exceeding 1 500 V DC, and\r\n- have a primary function to ensure continuity
+    of load power.\r\nThis document specifies performance and test requirements of
+    a complete UPS and, where applicable, of individual UPS functional units. Requirements
+    for the individual UPS functional units found in IEC publications listed in the
+    Bibliography apply so far that they are not in contradiction with this document.\r\nUPS
+    are developed for a wide range of power, from less than hundred watts to several
+    megawatts, to meet requirements for availability and quality of power to a variety
+    of loads.\r\nRefer to Annex A and Annex B for information on typical UPS configurations
+    and topologies.\r\nThis document also includes UPS performance and test requirements
+    related to UPS switches that interact with UPS functional units to maintain continuity
+    of load power.\r\nThis document does not cover\r\n- conventional AC and DC distribution
+    boards and their associated switches,\r\n- stand-alone static transfer systems
+    covered by IEC 62310-3,\r\n- rotary UPS covered by IEC 88528-11, and\r\n- DC UPS
+    covered by IEC 62040-5-3.\r\nNOTE 1 This document recognises that continuity of
+    load power to information technology (IT) equipment represents a major UPS application.
+    The UPS output characteristics specified in this document are therefore also aimed
+    at ensuring compatibility with the requirements of IT equipment. This, subject
+    any limitation stated in the manufacturer’s declaration, includes requirements
+    for steady state and transient voltage variation as well as for the supply of
+    both linear and non-linear load characteristics of IT equipment.\r\nNOTE 2 Test
+    loads specified in this document simulate both linear and non-linear load characteristics.
+    Their use permits verification of the performance declared by the manufacturer
+    while minimising complexity and energy consumption during the tests.\r\nNOTE 3
+    This document is aimed at 50 Hz and 60 Hz applications but does not exclude other
+    frequency applications within the domain of IEC 60196. This is subject to an agreement
+    between manufacturer and purchaser with respect to any particular requirements
+    arising."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62040-3:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44333&cs=1DB997467E52B82CB1DEAF21A1B10F3CC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60038:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55078&cs=1D4E1DA58E7F4B5AC3240EE81165AB16E
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-1:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57980&cs=111E15C52D1966D1AF608FDA455B1E727
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-27:2009
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51868&cs=1FABC4B5E60988A78A831F1A06D4744B7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-2:2007
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:42921&cs=11931A49D4B156FA02C4E49C451DF9B33
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-78:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:48057&cs=131385A6A101E00B7DFC23B963A628439
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60146-1-1:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:51540&cs=1D3018EFE16A7B5FAE1EB31CD8505E440
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60146-2:2000
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:50586&cs=1757DE1C96C3F5A27B006E0242E53E23D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-2:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:47660&cs=1843AB64D04222DA00B4EBD93905D4772
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-2:2002/A1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62624&cs=12AA4DDC58E805D8FE0F434BA96C79190
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-2:2002/A2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64872&cs=10DFD79FAA4C847E278D89351CCA574F0
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-12:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:43659&cs=1C8CDEADCF6EEFFE58D9D313F13C026E7
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60664-1:2020
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:64235&cs=1EC6A50D85579A99AAAC104F452B339DB
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-3-2:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63381&cs=1108640B6A771BA6831D905F9871EF9AF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62040-1:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61153&cs=11297072096F054637B04F14683809D84
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62040-2:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:61154&cs=132E4920B6E667B2E4644AAE384740293
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 3746:2010
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:23316&cs=122B1980654CAE732D6C0A1C5918F6EB2
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 4180:2019
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:68584&cs=1A971CBAE3AD5119B4A9B8A333DA6F485
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:HD-SPACE-60364-1,66459&cs=1598C1013D2E09149BBACAF8C15196706
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-5-52
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:HD-SPACE-60364-5-52,66459&cs=1F54ABEFD056DA7941E10788995B12130
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62040'
+    partnumber: '3'

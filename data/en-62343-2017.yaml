@@ -1,0 +1,114 @@
+---
+id: EN623432017
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dynamic modules
+  type: title-intro
+- language: en
+  script: Latn
+  content: General and guidance
+  type: title-main
+- language: en
+  script: Latn
+  content: Dynamic modules - General and guidance
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:62568,1258127&cs=147EF213129D7B846885521883681F0ED
+docidentifier:
+- content: EN 62343:2017
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2017-06-27'
+- type: issued
+  at: '2017-10-20'
+- type: announced
+  at: '2018-01-20'
+- type: published
+  at: '2018-04-20'
+- type: obsoleted
+  at: '2020-10-20'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Fibre optic systems and active devices
+      identifier:
+      - type: number
+        content: 86C
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 62343:2017(E) applies to all commercially available optical dynamic modules and devices. It describes the products covered by the IEC 62343 series, defines terminology, fundamental considerations and basic approaches. The object of this document is to: establish uniform requirements for operation, reliability and environmental properties of dynamic modules (DMs) to be implemented in the appropriate DM standard, and provide assistance to the purchaser in the selection of consistently high-quality DM products for his particular applications, as well as in the consultation of the appropriate specific DM standard(s). This document covers performance templates, performance standards, reliability qualification requirements, hardware and software interfaces and related testing methods. Since a dynamic module integrates an optical module/device, printed wiring board, and software/firmware, the standards developed in the series will mimic appropriate existing standards. On the other hand, since "dynamic module" is a relatively new product category, the dynamic module standards series will not be bounded by the existing practices where requirements differ. The safety standards as related to dynamic modules are mostly optical power considerations, which is covered by IEC TC 76: Optical radiation safety and laser equipment. This second edition cancels and replaces the first edition published in 2013. This edition constitutes a technical revision. This edition includes the following significant technical change with respect to the previous edition: the inclusion of definitions for the wavelength selective switch.
+
+
+
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62343:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44293&cs=11472EA80E87C101EC5C1FCEBDDA27FFB
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62343:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:75438&cs=127F86F9B987E8937A13932FDF10CED78
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.180.01
+    text: Fibre optic systems in general
+  - code: 33.180.99
+    text: Other fibre optic equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62343'

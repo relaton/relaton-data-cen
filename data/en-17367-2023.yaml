@@ -1,0 +1,115 @@
+---
+id: EN173672023
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Waste Management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data communication between communication management system and the back
+    office system for stationary waste collection containers
+  type: title-main
+- language: en
+  script: Latn
+  content: Functional specification and the semantic data model
+  type: title-part
+- language: en
+  script: Latn
+  content: Waste Management - Data communication between communication management
+    system and the back office system for stationary waste collection containers -
+    Functional specification and the semantic data model
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:73480,6164&cs=10DC841ECA41B79E34AC7531A444BD29C
+docidentifier:
+- content: EN 17367:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-03-17'
+- type: issued
+  at: '2023-05-03'
+- type: announced
+  at: '2023-08-31'
+- type: published
+  at: '2023-11-30'
+- type: obsoleted
+  at: '2023-11-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Waste management
+      identifier:
+      - type: number
+        content: '183'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document defines the standard for exchanging stationary waste collection container information between the collection container system and the back-office systems.
+    This document defines the way to exchange data between the "Communication Management System" of the collection container and the "Back-Office Systems".
+    The exchange of data between the "Collection Container Systems" and the "Communication Management Systems" or the "Back-Office Systems" is excluded.
+    This document targets two streams of information in the waste processing industry:
+    -	The processing of transactions and system information for the deposit of waste from the communication management systems to the back office systems.
+    -	The processing of authorization and configuration information from the back-office systems to the communication management systems.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:73480&cs=1010015ECFC338E1C0DF6C36C7654E8C8
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 13.030.40
+    text: Installations and equipment for waste disposal and treatment
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17367'

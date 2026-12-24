@@ -1,0 +1,187 @@
+---
+id: CENISOTS174262016
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cooperative systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Contextual speeds (ISO/TS 17426:2016)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Cooperative systems - Contextual speeds
+    (ISO/TS 17426:2016)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:35916,6259&cs=1ACF91F4CFC5251A998ADC4AE6B07E32B
+docidentifier:
+- content: CEN ISO/TS 17426:2016
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2016-01-25'
+- type: issued
+  at: '2016-03-23'
+- type: announced
+  at: '2016-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    ISO/TS 17426:2016
+    -      specifies the Contextual Speed Information Service, namely the general requirements regarding the provision of the Contextual Speed Information Service, the data flow supporting the service, and the presentation of the service result,
+    -      specifies the requirements to be fulfilled by the Contextual Speed Information Service,
+    -      specifies the ITS Station (ITS-S) application processes of the vehicle ITS station, roadside ITS station, central ITS station, and personal ITS station that are required to instantiate the Contextual Speed Information Service,
+    -      specifies sets of communication requirements and objectives (profiles) using the methods defined in ISO 17423 to select the level of performance (best effort or real-time, etc.), confidence and security (authentication, encryption, etc.) for each Contextual Speed Information Service communication flow between ITS stations,
+    -      selects relevant functions and procedures provided by the ITS station facilities layer (see ISO 17429), and
+    -      specifies messages, messages sets structure, content, and syntax to be used by the Contextual Speed Information Service.
+    ISO/TS 17426:2016 considers the scenario for the transmission of Contextual Speed information from the infrastructure/roadside to the vehicle, for onward presentation to the vehicle's driver. This scenario foresees that the calculation of Contextual Speed information is performed on the Infrastructure side, not within the vehicle.
+    Mandatory speed limits or advisory speed recommendations are output of the Contextual Speed Information Service which (in the scenario considered in this Technical Specification) is run by the Road Operator in its Traffic Control Centre or comparable infrastructure (e.g. Roadside ITS Station). To transfer this information to the vehicle (and therefore the driver) over the air (wireless communication), defined messages are required. These messages are specified in this Technical Specification.
+    When Contextual Speed information arrives in the vehicle, further pre-processing might be necessary before the Contextual Speed information, and, if available, additional explanations on speed limits or recommendations, can be presented to the driver. This Technical Specification specifies the requirements that need to be fulfilled when processing the messages. It does not specify how the vehicle handles the incoming messages.
+    The production of information supporting this application, its qualification and its relevance are out of the scope of this Technical Specification.
+    ISO/TS 17426:2016 addresses Use Case 1 "Provision of mandatory speed limit information into vehicle ? for driver awareness purposes" and Use Case 2 "Provision of advisory speed information into vehicle ? for driver awareness purposes".
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 21217
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-21217,35916&cs=1E96D90E18A64ADCFC314B87CB25FE9FD
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 24102-3
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-24102-3,35916&cs=161551284045FDA07043176FB50F0FC7F
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 24102-6
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-24102-6,35916&cs=133864194F116FC438B791A85590E2E81
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 17419
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-17419,35916&cs=1D1256D7D99F81DAECBCDE594956F3E67
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 17423
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-17423,35916&cs=1648840B135C267761AC0ABFFB0091663
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 17425
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-17425,35916&cs=16F86AC48DAB16B710D350F30777CBA3D
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 17427
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-17427,35916&cs=107FDA92CA3473CF8451D373CECB0AFBF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 17429
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-17429,35916&cs=17817CDA941C204EE9B346C6587CDE8F3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 18750
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-18750,35916&cs=14C4464C17BC664E818D12A7390207B38
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 19321
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-19321,35916&cs=1417439FDCE114D8947E2FF2CC636ED48
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '17426'

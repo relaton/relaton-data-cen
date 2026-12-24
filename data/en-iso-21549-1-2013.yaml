@@ -1,0 +1,109 @@
+---
+id: ENISO2154912013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Patient healthcard data
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General structure (ISO 21549-1:2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Patient healthcard data - Part 1: General structure
+    (ISO 21549-1:2013)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:37482,6232&cs=141A9D68C48432755C99B2AA91BBEDFFD
+docidentifier:
+- content: EN ISO 21549-1:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-06-02'
+- type: issued
+  at: '2013-06-19'
+- type: announced
+  at: '2013-09-30'
+- type: published
+  at: '2013-12-31'
+- type: obsoleted
+  at: '2013-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 21549-1:2013 defines a general structure for the different types of
+    data to be defined in other parts of ISO 21549 using UML notation. ISO 21549 defines
+    data structures held on patient healthcards compliant with the physical dimensions
+    of ID-1 cards, as defined by ISO/IEC 7810.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 21549-1:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:22070&cs=1C0B54C5364E31580D4E6C710394BA0D4
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '21549'
+    partnumber: '1'

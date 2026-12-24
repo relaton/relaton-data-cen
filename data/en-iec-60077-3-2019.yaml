@@ -1,0 +1,159 @@
+---
+id: ENIEC6007732019
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electric equipment for rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Electrotechnical components -- Rules for DC circuit-breakers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Electric equipment for rolling stock - Part 3:
+    Electrotechnical components -- Rules for DC circuit-breakers'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66676,1257173&cs=164D36508EF6A378CF55F9B4C89589DB7
+docidentifier:
+- content: EN IEC 60077-3:2019
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-11-29'
+- type: issued
+  at: '2019-12-20'
+- type: announced
+  at: '2020-02-29'
+- type: published
+  at: '2020-08-29'
+- type: obsoleted
+  at: '2022-11-29'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Electrical and electronic applications for railways
+      identifier:
+      - type: number
+        content: 9X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60077-3:2019 is available as IEC 60077-3:2019 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 60077-3:2019 gives the rules for circuit-breakers, the main contacts of which are connected to DC power and/or auxiliary circuits. The nominal voltage of these circuits does not exceed 3 000 V DC according to IEC 60850. This part of IEC 60077, together with IEC 60077-2, states specifically:
+
+    a) the characteristics of the circuit-breakers;
+
+    b) the service conditions with which circuit-breakers complies with reference to:
+
+    - operation and behaviour in normal service;
+
+    - operation and behaviour in the case of short circuit
+
+    - dielectric properties;
+
+    c) the tests for confirming the compliance of the components with the characteristics under the service conditions and the methods to be adopted for these tests;
+
+    d) the information to be marked on, or given with, the circuit breaker.
+
+    This second edition cancels and replaces the first edition, issued in 2001. This edition includes the following main technical changes with regard to the previous edition:
+
+    - procedure of verification of temperature rise is changed;
+
+    - air-tightness test as type test, insulation resistance measurement are added.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60077-3:2002
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:44001&cs=10BE8B4A8062E0B877DD53F9179481208
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60077-1:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62141&cs=16CDAF37954BA3BC72E7B6F8AD8A9EBE1
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60077-2:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:62142&cs=12D94C5DE69B3E06A2A959D7001A2E6E5
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61373
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61373,66676&cs=1318B253DEEC7A835705737B35EBD6AB3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60529
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IEC-SPACE-60529,66676&cs=1CFD5D0F6C09CDD2C446CD4EE47285EB5
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60077'
+    partnumber: '3'

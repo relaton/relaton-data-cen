@@ -1,0 +1,148 @@
+---
+id: ENIEC6113132025
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Programmable controllers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Programming languages'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Programmable controllers - Part 3: Programming languages'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:76178,1257871&cs=13A0DE954C0D430779867AE8CFD4DB8EE
+docidentifier:
+- content: EN IEC 61131-3:2025
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2025-06-26'
+- type: issued
+  at: '2025-07-04'
+- type: announced
+  at: '2026-01-31'
+- type: published
+  at: '2026-07-31'
+- type: obsoleted
+  at: '2028-07-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61131-3:2025 specifies the syntax and semantics of programming languages for programmable controllers as defined in IEC 61131-1.
+
+    This document specifies the syntax and semantics of a unified suite of programming languages for programmable controllers (PCs). This suite consists of the textual language structured text (ST), and the graphical languages, ladder diagram (LD) and function block diagram (FBD).
+
+    An additional set of graphical and equivalent textual elements named sequential function chart (SFC) is defined for structuring the internal organization of programs and function blocks. Also, configuration elements are defined which support the installation of programmable controller programs into programmable controller systems.
+
+    In addition, features are defined which facilitate communication among programmable controllers and other components of automated systems.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) inclusion of UTF-8 strings and their associated functions;
+
+    b) Annex B contains a comprehensive list of features that have been added, removed or deprecated in comparison to IEC 61131-3:2013.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61131-3:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43683&cs=1F4966FB721437C609CAEDD2BDC90F891
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61131-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61131-1,76178&cs=1F8DF5F8FADDA2F24034CC79181C490C4
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61131-5
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61131-5,76178&cs=16FE7D5EFF0FCC4A702221804680032FC
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-10646,76178&cs=1ECBA3A40BD9FD7D61B7439C7856B0E10
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 60559
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-60559,76178&cs=182C2B53853E2C472639F17E57E76C309
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61131'
+    partnumber: '3'

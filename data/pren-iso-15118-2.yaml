@@ -1,0 +1,110 @@
+---
+id: prENISO151182
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vehicle-to-Grid Communication Interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Network and application protocol requirements (ISO/DIS 15118-2:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Vehicle-to-Grid Communication Interface - Part 2: Network
+    and application protocol requirements (ISO/DIS 15118-2:2025)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:81319,6282&cs=17576AF91E80C37E5EF5AA2039709018D
+docidentifier:
+- content: prEN ISO 15118-2
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Road vehicles
+      identifier:
+      - type: number
+        content: '301'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 15118-2:2014 specifies the communication between battery electric
+    vehicles (BEV) or plug-in hybrid electric vehicles (PHEV) and the Electric Vehicle
+    Supply Equipment. The application layer message set defined in ISO 15118-2:2014
+    is designed to support the energy transfer from an EVSE to an EV. ISO 15118-1
+    contains additional use case elements describing the bidirectional energy transfer.
+    The implementation of these use cases requires enhancements of the application
+    layer message set defined herein. \nThe purpose of ISO 15118-2:2014 is to detail
+    the communication between an EV (BEV or a PHEV) and an EVSE. Aspects are specified
+    to detect a vehicle in a communication network and enable an Internet Protocol
+    (IP) based communication between EVCC and SECC.\nISO 15118-2:2014 defines messages,
+    data model, XML/EXI based data representation format, usage of V2GTP, TLS, TCP
+    and IPv6. In addition, it describes how data link layer services can be accessed
+    from a layer 3 perspective. The Data Link Layer and Physical Layer functionality
+    is described in ISO 15118-3."
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15118-2:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:40100&cs=1C9151E8F4611D52ACAAA792C43282839
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '15118'
+    partnumber: '2'

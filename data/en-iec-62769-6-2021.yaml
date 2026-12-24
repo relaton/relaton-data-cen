@@ -1,0 +1,115 @@
+---
+id: ENIEC6276962021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field Device Integration (FDI)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Technology Mapping'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field Device Integration (FDI) - Part 6: Technology Mapping'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:66967,1257871&cs=197370C8D2248EB1D5C7A4ED6013FA422
+docidentifier:
+- content: EN IEC 62769-6:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-03-12'
+- type: issued
+  at: '2021-03-19'
+- type: announced
+  at: '2021-06-12'
+- type: published
+  at: '2021-12-12'
+- type: obsoleted
+  at: '2024-03-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62769 specifies the technology mapping for the concepts
+    described in the Field Device Integration (FDI) standard. The technology mapping
+    focuses on implementation regarding the components FDI Client and User Interface
+    Plug-in (UIP) that are specific only to the WORKSTATION platform/.NET as defined
+    in IEC 62769-4.
+status:
+  stage:
+    content: Withdrawn
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62769-6:2015
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:56249&cs=104C96402A84DCABFCB992E9BECBD3E6E
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-6:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:75329&cs=1C643427F8D2BD48469BD875B27DFAC50
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62769'
+    partnumber: '6'

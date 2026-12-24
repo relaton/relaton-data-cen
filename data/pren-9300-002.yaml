@@ -1,0 +1,107 @@
+---
+id: prEN9300002
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: LOTAR
+  type: title-main
+- language: en
+  script: Latn
+  content: 'LOng Term Archiving and Retrieval of digital technical product documentation
+    such as 3D, CAD and PDM data -- Part 002: Requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - LOTAR - LOng Term Archiving and Retrieval of digital
+    technical product documentation such as 3D, CAD and PDM data -- Part 002: Requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:81316,6378&cs=1D61F56CBE2D205A1081320E287D6CD07
+docidentifier:
+- content: prEN 9300-002
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Aerospace
+      type: technical-committee
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "This document specifies business requirements for processes intended to
+    preserve digital data.\r\nNOTE\tData are stored and maintained for the purpose
+    of retrievability and usability during the required archiving period. In addition,
+    for the purpose of some business requirements, data are authentically preserved
+    and accessed.\r\nThis document is intended to allow for different implementations
+    based on a company’s specific business environment.\r\nThis document is not intended
+    to incorporate company specific requirements and does not dictate specific organizational
+    structures within a company. This document does not specify a design or an implementation
+    of an archive system. Actual implementations can distribute responsibilities or
+    break out functionality differently.\r\nThis document assumes that all requirements
+    for configuration management of the product data are in place and therefore are
+    not specifically described in this document."
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9300-002:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:63947&cs=1EC8007C0422E093C43901409BB2080E7
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '9300'
+    partnumber: '002'

@@ -1,0 +1,162 @@
+---
+id: ENIEC6101020322021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control and
+    laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-032: Particular requirements for hand-held and hand-manipulated
+    current sensors for electrical test and measurement'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety requirements for electrical equipment for measurement, control
+    and laboratory use - Part 2-032: Particular requirements for hand-held and hand-manipulated
+    current sensors for electrical test and measurement'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:65605,2448818&cs=11C355C28C3BC82D8B7A2A2C4A82970C6
+docidentifier:
+- content: EN IEC 61010-2-032:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2019-07-26'
+- type: issued
+  at: '2021-11-12'
+- type: announced
+  at: '2022-02-12'
+- type: published
+  at: '2022-05-12'
+- type: obsoleted
+  at: '2024-11-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Safety of measuring, control, and laboratory equipment
+      identifier:
+      - type: number
+        content: 66X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |+
+    IEC 61010-2-032:2019 is available as IEC 61010-2-032:2019 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 61010-2-032:2019 specifies safety requirements for hand-held and hand-manipulated current sensors described below. These current sensors are for measuring, detecting or injecting current, or indicating current waveforms on circuits without physically opening the current path of the circuit being measured. They can be stand-alone current sensors or accessories to other equipment or parts of combined equipment (see Figure 101). These include measurement circuits which are part of electrical test and measurement equipment, laboratory equipment, or process control equipment. These current sensors and circuits need additional protective means between the current sensor, the circuit and an operator. This fourth edition cancels and replaces the third edition published in 2012. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    - It has been indicated that current sensors used as fixed equipment are not within the scope of this document.
+
+    - Fork-style current sensors have been added.
+
+    - Requirements from Part 2-033 applicable to clamp multimeters that have a primary purpose of measuring voltage on live mains have been included in the new normative Annex EE.
+
+    - Clearances and creepage distances for measuring circuit terminals exceeding 1 000 V a.c. or 1 414 V d.c. and for wet locations have been specified.
+
+    - Reduced creepage distances are allowed to be according to material group I for all insulating materials.
+
+    - Requirements for input/output circuits of Type A, Type B and Type C current sensors have been detailed in 6.9.102.
+
+    - Requirements for output circuit leads have been modified.
+
+    - The Jaw impact test has been limited to the front of the jaws.
+
+    - The abrasion test for cords of flexible current sensors has been removed and replaced by a pressure test at high temperature.
+
+    - The voltage source for testing overvoltage limiting components or circuits may be limited to 400 V.
+
+    - Reference to IEC 61010-031 for probe assemblies has been added.
+
+    - Requirements for the prevention of transient overvoltages for mains voltage measuring circuits have been added.
+
+    - Requirements for measuring circuits from 1 000 V to 3 000 V have been added.
+
+    - An informative Annex CC about the dimensions of banana terminals has been added.
+
+    - A flowchart for insulation according to the type of circuit has been added in a new Annex DD.
+
+
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61010-2-032:2012
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:57779&cs=1CBB8E2A5B4A94E11E24D29EFD223DE71
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: FprEN IEC 61010-2-032:2023
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:76088&cs=1B6302A853C4AFF6D5BE0DADFBBFA340B
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 61010-2-032:2026
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:82036&cs=163696B850F4381766DBE25FCB3C8E81C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61180
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-61180,65605&cs=1759323379D2D5600A6BBDA6F6A540C7F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '61010'
+    partnumber: '2'

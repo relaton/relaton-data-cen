@@ -1,0 +1,194 @@
+---
+id: ENIEC6271412018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Engineering data exchange format for use in industrial automation systems
+    engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automation markup language
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Architecture and general requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Engineering data exchange format for use in industrial automation systems
+    engineering - Automation markup language - Part 1: Architecture and general requirements'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63595,1257871&cs=1B4C0C79D7D335E4169386782863E6AA2
+docidentifier:
+- content: EN IEC 62714-1:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-06-04'
+- type: issued
+  at: '2018-06-29'
+- type: announced
+  at: '2018-09-04'
+- type: published
+  at: '2019-03-04'
+- type: obsoleted
+  at: '2021-06-04'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Industrial-process measurement, control and automation
+      identifier:
+      - type: number
+        content: 65X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    NEW!IEC 62714-1:2018 is available as IEC 62714-1:2018 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 62714-1:2018 is a solution for data exchange focusing on the domain of automation engineering. The data exchange format defined in the IEC 62714 series (Automation Markup Language, AML) is an XML schema based data format and has been developed in order to support the data exchange in a heterogeneous engineering tools landscape. The goal of AML is to interconnect engineering tools in their different disciplines, e.g. mechanical plant engineering, electrical design, process engineering, process control engineering, HMI development, PLC programming, robot programming, etc. This second edition cancels and replaces the first edition published in 2014. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) use of CAEX 3.0 according to IEC 62424:2016
+
+    b) improved modelling of references to documents outside of the scope of the present standard,
+
+    c) modelling of references between CAEX attributes and items in external documents,
+
+    d) revised role libraries,
+
+    e) modified Port concept,
+
+    f) modelling of multilingual expressions,
+
+    g) modelling of structured attribute lists or array,
+
+    h) a new AML container format,
+
+    i) a new standard AML attribute library
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62714-1:2014
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:50834&cs=1CBD5761AEF36D64471AE0235F69A263C
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN IEC 62714-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:82703&cs=13FC203E6572373D2BD7E29DFCFC0614C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62424:2016
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:55426&cs=15CA2AB42224EA137904AC08DB536FC85
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62714 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-62714-SPACE-series,63595&cs=107058CA7E667C6DE48F6AF399469760A
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 2046
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-2046,63595&cs=1AA0DA0C74B7920D498DF9AE964BB9BCF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 4122
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-4122,63595&cs=1948220FCD44B812347FD0514D6549C83
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: IETF RFC 5646
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:IETF-SPACE-RFC-SPACE-5646,63595&cs=16F089CF1094E681D92F0D782B9770E95
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 29500-2
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC-SPACE-29500-2,63595&cs=156AAA79F60E774E2B4B7B2EB18958BFF
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/PAS 17506
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FPAS-SPACE-17506,63595&cs=1E17C68F7AE991485F2DDD8BAB0DE50E6
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.060'
+    text: Languages used in information technology
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62714'
+    partnumber: '1'

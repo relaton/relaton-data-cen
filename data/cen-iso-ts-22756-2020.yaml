@@ -1,0 +1,120 @@
+---
+id: CENISOTS227562020
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health Informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for a knowledge base for clinical decision support systems
+    to be used in medication-related processes (ISO/TS 22756:2020)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health Informatics - Requirements for a knowledge base for clinical decision
+    support systems to be used in medication-related processes (ISO/TS 22756:2020)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:66561,6232&cs=1DB7DD999B1A881B7497FDD43C22C0CFC
+docidentifier:
+- content: CEN ISO/TS 22756:2020
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2020-09-04'
+- type: issued
+  at: '2020-09-30'
+- type: announced
+  at: '2020-12-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    This document specifies the requirements for developing a knowledge base for drug-related problems that cohere with the intended drug use, to be used in rule-based clinical decision support systems (CDSS), such as the criteria for selecting a raw data source and the quality criteria for the development and maintenance for the rules or clinical rules for drug safety. It also describes the process of how to develop a knowledge base, the topics to be considered by the developers of a knowledge base, and it gives guidance on how to do this.
+    This document gives guidelines for the development of a knowledge base:
+    —     with rules to enhance decisions and actions in drug-related problems that cohere with the intended drug use;
+    —     which can be used by all kinds of healthcare professionals, such as those who prescribe, dispense, administer or monitor medicines;
+    —     which can be used in every care setting, including chronic and acute care, primary and specialized care;
+    —     which is a repository of evidence/practice bases rules, assessed by experts;
+    —     which is meant to be used in conjunction with a medicinal product dictionary;
+    —     whose knowledge is structured in rules and therefore to be used in the type of rule-based CDSS.
+    This document does not:
+    —     describe the exact content of a knowledge base i.e. the outcome of the process of developing rules.
+    —     provide the requirements for a clinical decision support system, the software that uses the knowledge base combined with the patient's data, and presents the outcome of the rules to the healthcare professional. These requirements are described in ISO/DTS 22703[1].
+    —     give the requirements for non-medication knowledge bases. Some aspects of the requirements in this document are general in nature and applicable to other kinds of knowledge bases, but this document does not address all of the requirements of non-medication knowledge bases.
+
+    [1] Under preparation. Stage at the time of publication: ISO/DTS 22703.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11615
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO-SPACE-11615,66561&cs=1D12FB20A70AF21B77F5508EA4781C2D3
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TS 19256
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FTS-SPACE-19256,66561&cs=15993ECD7B0720AA6D7AC901A61E95D09
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '22756'

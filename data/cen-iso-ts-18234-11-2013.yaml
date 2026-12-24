@@ -1,0 +1,104 @@
+---
+id: CENISOTS18234112013
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Traffic and Travel Information (TTI) via transport protocol experts group,
+    generation 1 (TPEG1) binary data format
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: Location Referencing Container (TPEG1-LRC) (ISO/TS 18234-11:2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - Traffic and Travel Information (TTI) via
+    transport protocol experts group, generation 1 (TPEG1) binary data format - Part
+    11: Location Referencing Container (TPEG1-LRC) (ISO/TS 18234-11:2013)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:36792,6259&cs=1EE63D8368AABF58A0D60F5B037A1EDE7
+docidentifier:
+- content: CEN ISO/TS 18234-11:2013
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2013-01-14'
+- type: issued
+  at: '2013-02-06'
+- type: announced
+  at: '2013-05-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Intelligent transport systems
+      identifier:
+      - type: number
+        content: '278'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO/TS 18234-11:2013 establishes the method of signalling the specific
+    location referencing used by all TPEG1 applications that require detailed location
+    information to be delivered to client devices such as TPEG1-RTM, TPEG1-PTI, TPEG1-TEC
+    or TPEG1-PKI. The TPEG1-Location Referencing Container (TPEG1-LRC) is described
+    as well as how it is used to signal which specific location referencing method
+    is in use for a particular TPEG Message. It is able to handle Location Referencing
+    methods that are external to the present ISO series and the internal location
+    referencing method (TPEG1-LOC) defined in Part 6 of this series.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '18234'
+    partnumber: '11'

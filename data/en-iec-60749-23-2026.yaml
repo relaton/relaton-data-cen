@@ -1,0 +1,119 @@
+---
+id: ENIEC60749232026
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 23: High temperature operating life'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 23:
+    High temperature operating life'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:80807,3289823&cs=1F9BA43567B46D08B0068AB77764741EF
+docidentifier:
+- content: EN IEC 60749-23:2026
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2026-01-13'
+- type: issued
+  at: '2026-01-30'
+- type: announced
+  at: '2026-07-31'
+- type: published
+  at: '2027-01-31'
+- type: obsoleted
+  at: '2029-01-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Semiconductors and Trusted Chips Implementation
+      identifier:
+      - type: number
+        content: 47X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60749-23:2025 specifies the test used to determine the effects of bias conditions and temperature on solid state devices over time. It simulates the device operating condition in an accelerated way and is primarily for device qualification and reliability monitoring. A form of high temperature bias life using a short duration, popularly known as "burn-in", can be used to screen for infant-mortality related failures. The detailed use and application of burn-in is outside the scope of this document.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) absolute stress test definitions and resultant test durations have been updated.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-23:2004
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43051&cs=12992393B614F576DD70125E5E7FE1DEF
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-23:2004/A1:2011
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:48779&cs=1C05BA99A49146B9EF635DDD646E95897
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60749'
+    partnumber: '23'

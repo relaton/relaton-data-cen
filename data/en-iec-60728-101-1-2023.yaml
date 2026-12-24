@@ -1,0 +1,165 @@
+---
+id: ENIEC6072810112023
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 101-1: RF cabling for two-way home networks with all-digital channels
+    load'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 101-1: RF cabling for two-way home networks with all-digital channels load'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:73743,1258287&cs=182DB4EA4F77422C8D91CA4906CAB76DD
+docidentifier:
+- content: EN IEC 60728-101-1:2023
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2023-07-12'
+- type: issued
+  at: '2023-07-28'
+- type: announced
+  at: '2023-10-12'
+- type: published
+  at: '2024-04-12'
+- type: obsoleted
+  at: '2026-07-12'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Cable networks for television signals, sound signals and interactive
+          services
+      identifier:
+      - type: number
+        content: '209'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60728-101-1:2023 provides the requirements and describes the implementation guidelines of RF cabling for two-way home networks; it is applicable to any home network that distributes signals provided by CATV/MATV/SMATV cable networks (including individual receiving systems) having a coaxial cable output. It is also applicable to home networks where some part of the distribution network uses wireless links, for example in place of the receiver cord.
+
+    This part of IEC 60728 is therefore applicable to RF cabling for two-way home networks with wired cords or wireless links inside a room and primarily intended for television and sound signals operating between about 5 MHz and 3 300 MHz. The frequency range is extended to 6 000 MHz for distribution techniques that replace wired cords with a wireless two-way communication inside a room (or a small number of adjacent rooms) that uses the 5 GHz to 6 GHz band.
+
+    In a building divided into apartment blocks, the distribution of the signals inside the home starts from the home network interface (HNI) up to the system outlet or terminal input. The requirements at the system outlet are given in IEC 60728-101:2016, Clause 5 and the requirements at the HNI are given in IEC 60728-101:2016, Clause 7. In Clause 5 of this document, additional requirements are given.
+
+    This document deals with various possibilities to distribute signals in a home network, using coaxial cables, balanced pair cables, fibre optic cables (glass or plastic) and also wireless links inside a room (or a small number of adjacent rooms) to replace wired cords.
+
+    This document gives references to basic methods of measurement of the operational characteristics of the home cable network in order to assess its performance.
+
+    All requirements refer to the performance limits, which are obtained between the input(s) at the home network interface (HNI) and the output at any system outlet when terminated in a resistance equal to the nominal load impedance of the system, unless otherwise specified. Where system outlets are not used, the above applies to the terminal input.
+
+    The present document also provides limits for the accumulation of degradations if the home network is subdivided into a number of parts, using different transmission media (e.g. coaxial cabling, balanced cabling, optical cabling, wireless links).
+
+    Clause 5 defines the performance limits measured at system outlet or terminal input for an unimpaired (ideal) test signal applied at the HNI. Under normal operating conditions for any digital channel and meeting these limits, the cumulative effect of the impairment of any single parameter at the HNI and that due to the home network produces signals not worse than the requirements given in IEC 60728-101-2. For digitally modulated signals, the quality requirement is a QEF (quasi error-free) reception.
+
+    This document describes the physical layer connection for home networks. Description of protocols required for layer 2 and higher layers is out of the scope of this document. Logical connections between devices within the home network are therefore not always guaranteed.
+
+    This International Standard is to be used in conjunction with IEC 60728-101:2016.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-1
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60728-1,73743&cs=177DBCCC6747D629165358FED3B636E65
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-10
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-60728-10,73743&cs=196BAB5659B3B3E2C428011ACA37A1CA8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-101:2017
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:59581&cs=1470084A9164D02ADF2ADE9AC9E4A3790
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60728-3:2018
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:63042&cs=12BEB5173A7D6F947A1B30D857078C0A8
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60966 series
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:EN-SPACE-IEC-SPACE-60966-SPACE-series,73743&cs=1E861A44051CAC99F44E0B0CC8D5D53EE
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC/IEEE 8802-11
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:111:::::FSP_PROJECT_CROSSREF,FSP_PROJECT:ISO%2FIEC%2FIEEE-SPACE-8802-11,73743&cs=13F8A78E6630BAAE3DA7D883D84EF755F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60728'
+    partnumber: '101'

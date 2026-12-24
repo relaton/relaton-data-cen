@@ -1,0 +1,140 @@
+---
+id: ENISO191432012
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Filter encoding (ISO 19143:2010)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Filter encoding (ISO 19143:2010)
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:37058,6268&cs=1966259E680932ADDB6B5E3217670E57D
+docidentifier:
+- content: EN ISO 19143:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-03-09'
+- type: issued
+  at: '2012-04-04'
+- type: announced
+  at: '2012-07-31'
+- type: published
+  at: '2012-10-31'
+- type: obsoleted
+  at: '2012-10-31'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Geographic Information
+      identifier:
+      - type: number
+        content: '287'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 19143:2010 describes an XML and KVP encoding of a system neutral syntax
+    for expressing projections, selection and sorting clauses collectively called
+    a query expression.\nThese components are modular and intended to be used together
+    or individually by other International Standards which reference ISO 19143:2010.
+    \nISO 19143:2010 defines an abstract component, named AbstractQueryExpression,
+    from which other specifications can subclass concrete query elements to implement
+    query operations. \nIt also defines an additional abstract query component, named
+    AbstractAdhocQueryExpresison, which is derived from AbstractQueryExpression and
+    from which other specifications can subclass concrete query elements which follow
+    the following query pattern: \n\nAn abstract query element from which service
+    specifications can subclass a concrete query element that implements a query operation
+    that allows a client to specify a list of resource types, an optional projection
+    clause, an optional selection clause, and an optional sorting clause to query
+    a subset of resources that satisfy the selection clause.\n\nThis pattern is referred
+    to as an ad hoc query pattern since the server in not aware of the query until
+    it is submitted for processing. This is in contrast to a stored query expression,
+    which is stored and can be invoked by name or identifier. \nISO 19143:2010 also
+    describes an XML and KVP encoding of a system-neutral representation of a select
+    clause. The XML representation is easily validated, parsed and transformed into
+    a server-specific language required to retrieve or modify object instances stored
+    in some persistent object store. \nISO 19143:2010 defines the XML encoding for
+    the following predicates.\n- A standard set of logical predicates: and, or and
+    not.\n- A standard set of comparison predicates: equal to, not equal to, less
+    than, less than or equal to, greater than, greater than or equal to, like, is
+    null and between.\n- A standard set of spatial predicates: equal, disjoint, touches,
+    within, overlaps, crosses, intersects, contains, within a specified distance,
+    beyond a specified distance and BBOX.\n- A standard set of temporal predicates:
+    after, before, begins, begun by, contains, during, ends, equals, meets, met by,
+    overlaps and overlapped by.\n- A predicate to test whether the identifier of an
+    object matches the specified value.\nISO 19143:2010 defines the XML encoding of
+    metadata that allows a service to declare which conformance classes, predicates,
+    operators, operands and functions it supports. This metadata is referred to as
+    Filter Capabilities."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO 19143
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:61360&cs=1615F1144AC41BFBC4FDE0BE3A5BEBF17
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: "\n        \n      "
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=205:12:::::FSP_SURR_WI:37058&cs=190E518B02EF5BA70FBBF53741B33C47C
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '19143'

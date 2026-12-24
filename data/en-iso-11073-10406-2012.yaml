@@ -1,0 +1,123 @@
+---
+id: ENISO11073104062012
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Personal health device communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10406: Device specialization -- Basic electrocardiograph (ECG) (1-
+    to 3-lead ECG) (ISO/IEEE 11073-10406:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Personal health device communication - Part 10406:
+    Device specialization -- Basic electrocardiograph (ECG) (1- to 3-lead ECG) (ISO/IEEE
+    11073-10406:2012)'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:38477,6232&cs=1027F4763D4F515BF47AE4DCE3209A8C1
+docidentifier:
+- content: EN ISO 11073-10406:2012
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2012-11-30'
+- type: issued
+  at: '2012-12-01'
+- type: announced
+  at: '2013-03-31'
+- type: published
+  at: '2013-06-30'
+- type: obsoleted
+  at: '2013-06-30'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Health informatics
+      identifier:
+      - type: number
+        content: '251'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "Within the context of the ISO/IEEE 11073 family of standards for device
+    communication, a normative definition of the communication between personal basic
+    electrocardiograph (ECG) devices and managers (e.g. cell phones, personal computers,
+    personal health appliances, and set top boxes) in a manner that enables plug-and-play
+    interoperability is established in ISO/IEEE11073-10406:2012. \nAppropriate portions
+    of existing standards including ISO/IEEE 11073 terminology and IEEE 11073-20601
+    information models are leveraged. The use of specific term codes, formats and
+    behaviours in telehealth environments restricting optionality in base frameworks
+    in favour of interoperability is specified. A common core of communication functionality
+    for personal telehealth basic ECG (1- to 3-lead ECG) devices is defined. Monitoring
+    ECG devices are distinguished from diagnostic ECG equipment with respect to support
+    for wearable ECG devices, limiting the number of leads supported by the equipment
+    to three, and not requiring the capability of annotating or analysing the detected
+    electrical activity to determine known cardiac phenomena. \nISO/IEEE 11073-10406:2012
+    is consistent with the base framework and allows multifunction implementations
+    by following multiple device specializations (e.g. ECG and respiration rate)."
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletedBy
+  bibitem:
+    type: standard
+    formattedref:
+      content: prEN ISO/IEEE 11073-10406
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CEN:110:::::FSP_PROJECT:83977&cs=1185FE5111C75D2013F539E0FCA21E2F9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '11073'
+    partnumber: '10406'

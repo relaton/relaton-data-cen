@@ -1,0 +1,137 @@
+---
+id: EN1993162025prA1
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Eurocode 3
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design of steel structures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-6: Strength and stability of shell structures'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Eurocode 3 - Design of steel structures - Part 1-6: Strength and stability
+    of shell structures'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT,FSP_ORG_ID:84106,6231&cs=194810D6D9CF13C39B42D65E1E8FB8577
+docidentifier:
+- content: EN 1993-1-6:2025/prA1
+  type: CEN
+  primary: true
+date:
+- type: adapted
+- type: issued
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Structural Eurocodes
+      identifier:
+      - type: number
+        content: '250'
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "1.1 Scope \r\n(1) EN 199316 provides rules for the structural design of
+    plated steel structures that have the form of a shell of revolution (axisymmetric
+    shell).\r\n(2) This document is applicable to unstiffened fabricated axisymmetric
+    shells formed from isotropic rolled plates using both algebraic and computational
+    procedures, and to stiffened axisymmetric shells with different wall constructions
+    using computational procedures. It also\r\napplies to associated circular or annular
+    plates and to beam section rings and stringer stiffeners where they form part
+    of the complete shell structure. The general computational procedures are applicable
+    to all shell forms.\r\n(3) This document does not apply to manufactured shells
+    or to shell panels or to elliptical shell forms, except that its computational
+    procedures are applicable to all shell structures. This document does not apply
+    to structures under seismic or other dynamic loading. It does not cover the aspects
+    of leakage of stored liquids or solids.\r\n(4) Cylindrical and conical panels
+    are not explicitly covered by this document. However, the provisions of 9.8 can
+    be used provided that appropriate boundary conditions are taken into account.\r\n(5)
+    This document defines the characteristic and design values of the resistance of
+    the structure.\r\n(6) This document is concerned with the requirements for design
+    against the ultimate limit states of:\r\n— plastic failure;\r\n— cyclic plasticity;\r\n—
+    buckling;\r\n— fatigue.\r\n(7) Overall equilibrium of the structure (sliding,
+    uplifting, overturning) is not included in this document. Special considerations
+    for specific applications are included in the relevant application parts of EN
+    1993.\r\n(8) Detailed formulae for the simple calculation of unstiffened cylinders,
+    cones and spherical domes are given in the Annexes.\r\n(9) Provisions for simple
+    calculations on specific stiffened shell types are given in EN 199341.\r\n(10)
+    This document is intended for application to steel shell structures. Where no
+    standard exists for shell structures made of other metals, including high strength
+    steels, the provisions of this document are applicable provided the appropriate
+    material properties of the metal are taken into account.\r\n(11) The provisions
+    of this document are intended to be applied within the temperature ranges defined
+    in the relevant EN 1993 application parts.\r\n(12) Where no application part defines
+    a different range, this document applies to structures within the following limits:\r\n—
+    design metal temperatures lie within the range −50 °C to +100 °C, except when
+    using the special provisions given in 5.1;\r\n— radius to thickness ratios (r/t)
+    within the range 50 to 2 000;\r\n— manufactured circular hollow sections according
+    to EN 10210 and EN 10219 are outside the scope of this document and are covered
+    by EN 199311.\r\nHowever, if no other provisions are available, the rules of this
+    document are useful for manufactured circular hollow sections. In\r\nparticular,
+    this document is applicable to the design of manufactured piles (see EN 19935)
+    provided the imperfections and tolerance requirements of EN 19935 are adopted
+    in place of those specified in this document, and where no other standard covers
+    the specific pile geometry.\r\nNOTE 1 Experimental and theoretical data relating
+    to manufactured circular hollow sections were not considered when this document
+    was drafted. The application of this document to such structures therefore remains
+    the responsibility of the user.\r\nNOTE 2 The stress design rules of this document
+    can be rather conservative if applied to some geometries and loading conditions
+    for relatively thickwalled shells.\r\nNOTE 3 Thinner shells than r/t = 2 000 can
+    be treated using these provisions but the provisions have not been verified for
+    such thin shells.\r\nNOTE 4 The maximum temperature is restricted so that the
+    influence of creep can be ignored where high temperature creep effects are not
+    covered by the relevant application part.\r\n[...]"
+status:
+  stage:
+    content: Under Approval
+copyright:
+- owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '1993'
+    partnumber: '1:6'

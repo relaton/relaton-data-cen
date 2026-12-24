@@ -1,0 +1,124 @@
+---
+id: ENIEC6021632021
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical insulating materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thermal endurance properties
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Instructions for calculating thermal endurance characteristics'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical insulating materials - Thermal endurance properties - Part
+    3: Instructions for calculating thermal endurance characteristics'
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:67390,1258645&cs=1C86527B1A406018ADE5130CCB81955B0
+docidentifier:
+- content: EN IEC 60216-3:2021
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2021-04-20'
+- type: issued
+  at: '2021-04-30'
+- type: announced
+  at: '2021-07-20'
+- type: published
+  at: '2022-01-20'
+- type: obsoleted
+  at: '2024-04-20'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Evaluation and qualification of electrical insulating materials and
+          systems (to be defined)
+      identifier:
+      - type: number
+        content: '112'
+      type: technical-committee
+      subtype: SR
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 60216-3:2021 is available as IEC 60216-3:2021 RLV which contains the International Standard and its Redline version, showing all changes of the technical content compared to the previous edition.IEC 60216-3:2021 specifies the calculation procedures used for deriving thermal endurance characteristics from experimental data obtained in accordance with the instructions of IEC 60216-1 and IEC 60216-2, using fixed ageing temperatures and variable ageing times. The experimental data can be obtained using non-destructive, destructive or proof tests. Data obtained from non-destructive or proof tests can be incomplete, in that it is possible that measurement of times taken to reach the end-point will have been terminated at some point after the median time but before all specimens have reached end-point. The procedures are illustrated by worked examples, and suitable computer programs are recommended to facilitate the calculations.
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    - a new computer program has been included;
+
+    - Annex E " has been completely reworked.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60216-3:2006
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:43186&cs=1171F86B79485935CBFD5C6667D6A3A1C
+- type: cites
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60216-1:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=305:110:::::FSP_PROJECT:57600&cs=1A8191E1C3747D7675341064DB5A483F9
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '60216'
+    partnumber: '3'

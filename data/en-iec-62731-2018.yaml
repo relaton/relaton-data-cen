@@ -1,0 +1,111 @@
+---
+id: ENIEC627312018
+schema_version: v1.5.6
+fetched: '2026-12-24'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Text-to-speech for television
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Text-to-speech for television - General requirements
+  type: main
+source:
+- type: src
+  content: https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT,FSP_ORG_ID:63392,1258737&cs=1D9CCABB08FEE59B1FC557BD568C7708B
+docidentifier:
+- content: EN IEC 62731:2018
+  type: CEN
+  primary: true
+date:
+- type: adapted
+  at: '2018-02-14'
+- type: issued
+  at: '2018-03-23'
+- type: announced
+  at: '2018-05-14'
+- type: published
+  at: '2018-11-14'
+- type: obsoleted
+  at: '2021-02-14'
+contributor:
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    uri:
+    - content: https://cen.eu
+    name:
+    - content: European Committee for Standardization
+    subdivision:
+    - name:
+      - content: Audio, video and multimedia systems and equipment and related sub-systems
+      identifier:
+      - type: number
+        content: 100X
+      type: technical-committee
+      subtype: TC
+    abbreviation:
+      content: CEN
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62731:2018(E) specifies the text-to-speech functionality for a (broadcast) receiver with a text-to-speech system. Such a system may be one device, i.e. a receiver with an integrated text-to-speech generator, or may be two devices, i.e. a receiver interfacing with an external text-to-speech device. This document applies only to completely functional stationary (or semi-stationary) digital TV receivers such as set top boxes, integrated digital TVs, recorders and other products whose primary function is to receive TV content. Where this document refers to TV, this will be shorthand for all such receivers.
+
+    This document does not apply to products that are capable of receiving TV as a secondary function (e.g. PCs or game consoles with digital television receivers). It also does not apply to sub-assemblies (e.g. PC tuner cards).
+
+    This edition includes the following significant technical changes with respect to the previous edition:
+
+    a) in 6.2, the levels of announcement quality were revised as well as considerations for ways in which device users can provide service providers with feedback on incorrectly announced terms.
+
+    b) in 6.3, the following TV functionality was added: the TV can receive updated words, associated conversions and updated conversion rules for the TTS engine via a network connection.
+status:
+  stage:
+    content: Published
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://cen.eu
+      name:
+      - content: European Committee for Standardization
+      abbreviation:
+        content: CEN
+relation:
+- type: obsoletes
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62731:2013
+    source:
+    - type: src
+      content: https://standards.cencenelec.euf?p=CENELEC:110:::::FSP_PROJECT:52617&cs=1AF139323E35A958054A876D8668A4A3F
+place:
+- city: London
+ext:
+  schema_version: v1.0.1
+  doctype:
+    content: international-standard
+  flavor: cen
+  ics:
+  - code: 33.160.25
+    text: Television receivers
+  - code: 33.160.99
+    text: Other audio, video and audiovisual equipment
+  structuredidentifier:
+  - agency:
+    - CEN
+    docnumber: '62731'
