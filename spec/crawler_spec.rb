@@ -64,6 +64,13 @@ RSpec.describe "crawler.rb" do
       .with(hash_including(limit: 5, prune: false))
   end
 
+  it "passes the crash-recovery switches through" do
+    ARGV.replace(["--skip-existing", "--rows-file", "rows.json"])
+    run_crawler
+    expect(CenFetcher::Build).to have_received(:run)
+      .with(hash_including(skip_existing: true, rows_file: "rows.json"))
+  end
+
   it "rebuilds only the index with --reindex" do
     ARGV.replace(["--reindex"])
     run_crawler
