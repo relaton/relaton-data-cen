@@ -72,6 +72,7 @@ module CenFetcher
                 mutex.synchronize do
                   processed += 1
                   seen[slug] = true
+                  progress(processed, total: rows.size)
                 end
                 next
               end
@@ -81,9 +82,16 @@ module CenFetcher
                 processed += 1
                 seen[slug] = true
                 written += 1 if did_write
+                progress(processed, total: rows.size)
               end
             rescue StandardError => e
-              mutex.synchronize { processed += 1 }
+              # The slug still counts as seen: a transient failure must not
+              # let prune delete the document's stored record.
+              mutex.synchronize do
+                processed += 1
+                seen[slug] = true
+                progress(processed, total: rows.size)
+              end
               warn "Error processing #{row.code} (#{row.url}): " \
                    "#{e.class}: #{e.message}"
             ensure
@@ -100,7 +108,17 @@ module CenFetcher
     end
 
     def new_agent
-      Relaton::Core::HttpAgent.new.tap { |a| a.user_agent_alias = "Mac Safari" }
+      Relaton::Core::HttpAgent.new.tap do |a|
+        a.user_agent_alias = "Mac Safari"
+        a.open_timeout = 30
+        a.read_timeout = 120
+      end
+    end
+
+    # A progress line every 500 documents, so a multi-hour crawl's log says
+    # where it stands.
+    def progress(processed, total:)
+      warn "progress #{processed}/#{total}" if (processed % 500).zero?
     end
 
     # A document whose stored record was fetched today: a resumed crawl
@@ -113,7 +131,7 @@ module CenFetcher
     # @return [Boolean] true when the data file was written
     def write_row(store, row, slug, collection)
       hit = Relaton::Cen::Hit.new({ code: row.code, url: row.url }, collection)
-      item = hit.item
+      item = fetch_item(hit, row)
       return false unless item
 
       yaml = item.to_yaml
@@ -121,6 +139,26 @@ module CenFetcher
 
       store.write(slug, yaml)
       true
+    end
+
+    FETCH_ATTEMPTS = 3
+
+    # The detail page fetch, retried when the portal answers an HTTP error
+    # (a burst of concurrent workers gets the occasional HTTP 500). A page
+    # that cannot be built at all — the scraper's own error — is not
+    # retried; the caller warns and skips it.
+    def fetch_item(hit, row, attempts: FETCH_ATTEMPTS)
+      n = 0
+      begin
+        n += 1
+        hit.item
+      rescue Relaton::Core::HttpError => e
+        raise if n >= attempts
+
+        warn "#{e.message} on #{row.code}, retry #{n}"
+        sleep(2**n)
+        retry
+      end
     end
 
     # A record whose serialization is unchanged (the `fetched:` date is the
