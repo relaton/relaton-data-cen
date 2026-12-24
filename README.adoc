@@ -1,0 +1,63 @@
+= relaton-data-cen
+
+Bibliographic data of CEN/CENELEC publications in Relaton YAML format, for the
+`Relaton::Cen` flavor of the
+https://github.com/relaton/relaton[relaton] gem.
+
+== Source
+
+The catalogue is the CEN/CENELEC public standards portal at
+https://standards.cencenelec.eu — an Oracle APEX application (205, page 105).
+It carries no API and no index: the crawler drives the portal's own search
+form (`wwvFlowForm`) the way `Relaton::Cen::HitCollection#search` does — GET
+the portal, follow the redirect, fill `STAND_REF` and the form's facets, POST
+with the session cookie and Referer.
+
+A search returns at most 1000 rows and the page says so when it truncates, so
+the catalogue is enumerated by partitioning on the form's own facets:
+
+* the committee (`TC_CODE_LIST`) — one search per committee option;
+* the deliverable type (`HEAD_LIST`: CWA, EN, HD, TR, TS) — for the
+  committees whose whole result truncates;
+* the printed-reference prefix (`STAND_REF` is a SQL LIKE pattern, e.g.
+  `"EN 5%"`) — for a scope that still truncates.
+
+Every document's detail page is parsed by
+`Relaton::Cen::Scraper.parse_page` from the gem.
+
+Only factual bibliographic metadata is copied: the printed designation,
+title, abstract, publication dates, status, committee, ICS, relations and
+`structuredidentifier` as the detail page states them.
+
+A designation `Pubid::CenCenelec` cannot read (a draft code such as
+`prEN 13306 rev`) is written to `data/` but left out of index-v2. The portal
+also carries the occasional duplicate record for one printed designation;
+rows are de-duplicated by printed code.
+
+== Contents
+
+`data/*.yaml`:: one Relaton YAML document per CEN/CENELEC document
+`index-v2.yaml`, `index-v2.zip`:: the pubid (`Pubid::CenCenelec::Identifier`)
+  index
+
+The machine index (manifest and shards) is published on GitHub Pages at
+https://relaton.github.io/relaton-data-cen/ and read by
+`Relaton::Cen::Bibliography`.
+
+== Crawl
+
+[source,sh]
+----
+bundle install
+bundle exec ruby crawler.rb     # crawl the CEN/CENELEC portal
+bundle exec ruby check_data.rb  # round-trip check of data/*.yaml
+----
+
+The daily `Crawler` workflow runs `crawler.rb`, records `provenance.json`,
+and commits the result. `Deploy` then publishes the Pages index.
+
+== Workflows
+
+The files in `.github/workflows/` are managed by
+https://github.com/relaton/support[relaton/support] (Cimas). Do not edit them
+here: change the templates in `support/cimas-config/gh-actions/`.
