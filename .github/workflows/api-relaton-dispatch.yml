@@ -1,0 +1,33 @@
+name: api.relaton.org ingest
+
+# A push here changes this dataset; tell api.relaton.org to re-ingest
+# this flavor. The receiver (repository_dispatch) lives in
+# relaton/relaton-api-js and ingests only the flavor named below.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Deploy"]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  dispatch:
+    # The workflow_run payload also fires for non-default branches and
+    # failed builds; data-deploy.yml's publish gate skips both, so neither
+    # ever changes the published index and neither may ingest.
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_branch == github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger ingest for this flavor
+        env:
+          GH_TOKEN: ${{ secrets.RELATON_CI_PAT }}
+        run: |
+          curl -fsS -X POST             -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "Accept: application/vnd.github+json"             https://api.github.com/repos/relaton/relaton-api-js/dispatches \
+            -d '{"event_type":"relaton-data-update","client_payload":{"flavor":"cen"}}'
