@@ -1,8 +1,11 @@
 # frozen_string_literal: true
 
-require "cgi"
+# The portal HTML is decoded with the relaton gem's own decoder: CGI keeps
+# class variables and a non-shareable escape table, which raise
+# Ractor::IsolationError in a non-main Ractor (relaton#902, relaton#904).
 require "uri"
 require "relaton/core"
+require "relaton/core/escape"
 
 module CenFetcher
   # The CEN/CENELEC portal search client (standards.cencenelec.eu, Oracle
@@ -146,7 +149,7 @@ module CenFetcher
         m = form_html(page).match(/\baction\s*=\s*"([^"]*)"/i)
         raise "no wwvFlowForm on #{page.uri}" unless m
 
-        URI.join(page.uri.to_s, CGI.unescapeHTML(m[1])).to_s
+        URI.join(page.uri.to_s, Relaton::Core::Escape.unescape_html(m[1])).to_s
       end
 
       def form_html(page)
@@ -248,7 +251,7 @@ module CenFetcher
           value = html_attr(Regexp.last_match[0], "value") || text.strip
           next if value.empty?
 
-          opts << [value, CGI.unescapeHTML(text).strip]
+          opts << [value, Relaton::Core::Escape.unescape_html(text).strip]
         end
         opts
       end
@@ -268,7 +271,7 @@ module CenFetcher
             tds = tr.scan(/<td\b[^>]*>(.*?)<\/td>/mi).map(&:first)
             rows << Row.new(
               code: clean_html(link[2]),
-              url: URI.join(page.uri.to_s, CGI.unescapeHTML(link[1])).to_s,
+              url: URI.join(page.uri.to_s, Relaton::Core::Escape.unescape_html(link[1])).to_s,
               committee: clean_html(tds[0]),
               status: clean_html(tds[2]),
             )
@@ -284,14 +287,14 @@ module CenFetcher
       end
 
       def clean_html(html)
-        CGI.unescapeHTML(html.to_s.gsub(/<[^>]+>/, " "))
+        Relaton::Core::Escape.unescape_html(html.to_s.gsub(/<[^>]+>/, " "))
            .gsub(/\s+/, " ").strip
       end
 
       def html_attr(token, name)
         m = token.match(/\b#{Regexp.escape(name)}\s*=\s*"([^"]*)"/i) ||
             token.match(/\b#{Regexp.escape(name)}\s*=\s*'([^']*)'/i)
-        m && CGI.unescapeHTML(m[1])
+        m && Relaton::Core::Escape.unescape_html(m[1])
       end
     end
   end
