@@ -17,7 +17,7 @@ gem "pubid",
 # relaton-fetch is the producer side: the shared crawler.yml (relaton/support)
 # runs `bundle exec relaton-fetch <dataset>` while this Gemfile names the gem,
 # instead of `bundle exec ruby crawler.rb`. Revert this line to roll back.
-gem "relaton-fetch", git: "https://github.com/relaton/relaton-fetch.git", branch: "main"
+gem "relaton-fetch", "~> 0.1", ">= 0.1.1"
 
 # Pin psych: 5.3.0 breaks the YAML round-trip that check_data.rb depends on
 # (key ordering / quoting). Same pin as relaton-data-nema.
